@@ -1,0 +1,70 @@
+{
+  "slug": "gwalior",
+  "updated": "2026-11-29",
+  "sections": [
+    {
+      "heading": "Malanpur, Ghirongi and Banmore: Gwalior's Industrial Belt",
+      "paragraphs": [
+        "Most of Gwalior's process industry sits outside the city limits. Wikipedia describes Malanpur as an industrial area in Bhind district, 10 km outside Gwalior on NH 92, spread over 625 hectares and managed by the Madhya Pradesh Industrial Infrastructure Development Corporation, formerly AKVN Gwalior. A second estate of 833 hectares lies nearby at Ghirongi.",
+        "Units listed at Malanpur include White Rhino Brewing Company, C.T. Cotton Yarn, Mondelez International, Jamna Auto and Godrej Soaps. Banmore, a town in Morena district, is described as an area of engineering, chemical and agro industries, with foam, paint, TMT bar and plastic pipe makers among its units."
+      ]
+    },
+    {
+      "heading": "Chocolate, Beer and Soap at Malanpur",
+      "paragraphs": [
+        "Mondelez India lists Malanpur among the locations on its India footprint map, and its awards page records that the Malanpur plant won a Green accolade from the Madhya Pradesh State Pollution Control Board for its water and air pollution control measures. The same page notes that Team Malanpur won 19 awards at a Gwalior chapter quality convention.",
+        "These are three different kinds of hygienic duty. Chocolate and confectionery lines move fat-based masses that set on a cold wall and are cleaned dry or with warm fat rather than water, so trace heating, drainage and weld quality matter more than a mirror bore. A brewery runs wort, yeast and bright beer lines that are cleaned with caustic and acid every cycle. A soap plant handles hot caustic and fatty acids, where grade and wall come before finish."
+      ]
+    },
+    {
+      "heading": "The Gwalior Milk Union and Its Revival Plan",
+      "paragraphs": [
+        "Dairy News 7x7 reported in August 2024 that the Madhya Pradesh Cooperative Dairy Federation plans to revive the financially distressed Gwalior and Jabalpur milk unions with the National Dairy Development Board, which was preparing a business roadmap for it. The chief executive of the Gwalior Sahakari Dugdh Sangh said the union collects about 22,000 to 25,000 litres a day from three of its six districts, and that its powder plant cannot be used because milk collection is too low.",
+        "The federation's managing director spoke of reviving and modernising the Gwalior and Jabalpur plants. Any Gwalior dairy buyer replacing pipework in such a project should plan it by stage: 304 or 316L in SF1 at reception, 316L after pasteurisation, and SF4 electropolished tube on lines carrying finished milk to the packing machines."
+      ]
+    },
+    {
+      "heading": "SF1 or SF4 for Gwalior's Food and Beverage Plants",
+      "bullets": [
+        "Chocolate mass, cocoa butter and fat-filling lines: 304 or 316L, SF1, jacketed or trace-heated, sloped to drain.",
+        "Brewery hot wort and cold wort lines: 304 or 316L, SF1.",
+        "Yeast propagation, bright beer and filler supply lines: 316L, SF4 electropolished where carry-over between brews is a risk.",
+        "Caustic, fatty acid and glycerine lines in a soap plant: 316L, wall and weld quality first, SF1 at most.",
+        "Dairy reception and raw-milk lines: 304 or 316L, SF1; pasteurised milk to fillers: 316L, SF4.",
+        "CIP supply and return headers: 316L, the same finish as the lines they clean."
+      ]
+    },
+    {
+      "heading": "Delivery to Gwalior, Malanpur and Banmore",
+      "paragraphs": [
+        "Gwalior is a road delivery from Mumbai into northern Madhya Pradesh; dispatch and transit are confirmed in writing with each quotation, and one consignment can be split for units at Malanpur and Banmore if your order asks for it.",
+        "Nearby city pages:"
+      ],
+      "links": [
+        { "label": "Agra", "href": "/market-area/agra/" },
+        { "label": "Bhopal", "href": "/market-area/bhopal/" },
+        { "label": "Indore", "href": "/market-area/indore/" }
+      ]
+    },
+    {
+      "heading": "Writing a Gwalior RFQ That Gets an Exact Quote",
+      "paragraphs": [
+        "Name the plant type first: confectionery, brewery, soap or dairy. Then list each line with its product, temperature, whether it is jacketed or trace-heated, OD and wall, length, end type and the finish you need. For a brewery, separate hot-side and cold-side lines; for a chocolate plant, mark which lines are cleaned dry.",
+        "Send it from the contact page and the quotation is back within 30 minutes, any day. Supply includes an EN 10204 3.1 certificate linked to heat number, PMI on every length and, on SF4 tube, an internal Ra report for your quality records."
+      ],
+      "links": [
+        { "label": "Request a quotation for Gwalior", "href": "/contact-us/" },
+        { "label": "Brewery industry page", "href": "/industries/brewery-electropolished-pipes/" },
+        { "label": "Electropolished tubes", "href": "/electropolished-tubes/" },
+        { "label": "Electropolished pipes", "href": "/electropolished-pipes/" }
+      ]
+    }
+  ],
+  "sources": [
+    { "title": "Wikipedia: Malanpur", "url": "https://en.wikipedia.org/wiki/Malanpur" },
+    { "title": "Wikipedia: Banmore", "url": "https://en.wikipedia.org/wiki/Banmore" },
+    { "title": "Mondelez International: Our Business in India (India footprint)", "url": "https://www.mondelezinternational.com/india/india-business/" },
+    { "title": "Mondelez International India: Previous Awards", "url": "https://www.mondelezinternational.com/India/Previous-Awards/" },
+    { "title": "Dairy News 7x7: NDDB developing Business Plan to revive MP state dairy cooperative", "url": "https://dairynews7x7.com/news/nddb-developing-plan-to-revive-mp-dairy" }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "jabalpur",
+  "updated": "2026-11-29",
+  "sections": [
+    {
+      "heading": "Jabalpur: Ordnance Factories, Railways and Food Industry",
+      "paragraphs": [
+        "Jabalpur, on the Narmada in eastern Madhya Pradesh, is best known for defence production and as the headquarters of West Central Railway. Wikipedia lists its ordnance factories, a large cantonment with a Military Dairy Farm, and production facilities of Jupiter Wagons, KEC International, Sheela Foam and Udaipur Beverages Ltd.",
+        "Its list of local industries also names a Shaw Wallace gelatin factory, a food processing industry, and vendors for Coca-Cola India and Parle. Those are the plants where hygienic stainless tube is bought: beverage bottling first, then food, gelatin and dairy."
+      ]
+    },
+    {
+      "heading": "The Coca-Cola Bottling Plant in Richhai Industrial Area",
+      "paragraphs": [
+        "Superior Group states that Udaipur Beverages Ltd, a franchisee bottler of The Coca-Cola Company, was set up in 2004 in the Richhai Industrial Area of Jabalpur as a greenfield project finished in 117 days, a record listed by the Limca Book of Records. The plant is spread over 14 acres.",
+        "Its installed lines are listed as a 400 BPM returnable glass line and 766 BPM and 180 BPM PET lines for carbonated drinks, a 350 BPM hot-fill PET line for fruit pulp drinks, a 125 PPM Tetra Pak line and a 400 PPM SIG line. The group also reports a 400 BPM Maaza hot-fill line from Krones AG of Germany, installed in February 2023 at a project cost of INR 900 million."
+      ]
+    },
+    {
+      "heading": "Why Hot-Fill and Carton Lines in Jabalpur Need a Clean Bore",
+      "paragraphs": [
+        "A carbonated drink is acidic and cold, and its syrup room, mixer and filler bowl lines are cleaned between flavours. A fruit pulp drink is harder. The product is pasteurised and filled hot, and it carries pulp and sugar that can lodge in a rough weld or a dead leg. A carton line that fills long-life drinks needs the product path after the heat step to stay sterile.",
+        "So the syrup and pulp lines after pasteurisation, the hot-fill product line to the filler and the aseptic supply to carton machines are the lines worth specifying in electropolished 316L. Water treatment, sugar dissolving and CO2 lines can stay in SF1."
+      ]
+    },
+    {
+      "heading": "Grade and Finish for Jabalpur Beverage and Dairy Lines",
+      "bullets": [
+        "Treated water, sugar dissolving and simple syrup lines: 304 or 316L, SF1.",
+        "Finished syrup and flavour dosing to the mixer: 316L, SF1 or SF4, depending on how often flavours change.",
+        "Pulp drink pasteuriser outlet and hot-fill product line to the filler: 316L, SF4 electropolished, sloped to drain.",
+        "Aseptic product supply to Tetra Pak or SIG carton fillers: 316L, SF4, orbital welded.",
+        "Raw-milk reception at a dairy: 304 or 316L, SF1; pasteurised milk to packing: 316L, SF4.",
+        "CIP supply and return: 316L, the same finish as the lines being cleaned."
+      ]
+    },
+    {
+      "heading": "The Jabalpur Milk Union and Delivery to Jabalpur",
+      "paragraphs": [
+        "Dairy News 7x7 reported in August 2024 that the Madhya Pradesh dairy federation plans to revive the financially distressed Gwalior and Jabalpur milk unions with the National Dairy Development Board, and that its managing director spoke of reviving and modernising both plants. A modernised Jabalpur dairy would need the same split of SF1 and SF4 lines as the beverage plants above.",
+        "Supply reaches Jabalpur by road from Mumbai; dispatch and transit are confirmed in writing with each quotation. Jabalpur Airport at Dumna, about 20 km from the centre, serves eastern Madhya Pradesh. Nearby city pages:"
+      ],
+      "links": [
+        { "label": "Nagpur", "href": "/market-area/nagpur/" },
+        { "label": "Bhopal", "href": "/market-area/bhopal/" },
+        { "label": "Gwalior", "href": "/market-area/gwalior/" }
+      ]
+    },
+    {
+      "heading": "What a Jabalpur Bottler or Food Plant Should Send in an RFQ",
+      "paragraphs": [
+        "Group the lines by duty: water and sugar, syrup room, carbonated filling, hot-fill pulp drinks, aseptic carton filling and CIP. For each, give the product, the maximum temperature, OD and wall, total metres, end type and SF1 or SF4. For a hot-fill line, also state the fill temperature, because it sets the wall and the weld procedure.",
+        "Send it through the contact page and the quotation is ready within 30 minutes, round the clock. Each order carries an EN 10204 3.1 certificate traced to heat number, PMI on every length and, for electropolished lots, an internal Ra report your quality team can file."
+      ],
+      "links": [
+        { "label": "Request a quotation for Jabalpur", "href": "/contact-us/" },
+        { "label": "Beverage industry page", "href": "/industries/beverage-electropolished-pipes/" },
+        { "label": "Electropolished tubes", "href": "/electropolished-tubes/" },
+        { "label": "Electropolished pipes", "href": "/electropolished-pipes/" }
+      ]
+    }
+  ],
+  "sources": [
+    { "title": "Wikipedia: Jabalpur", "url": "https://en.wikipedia.org/wiki/Jabalpur" },
+    { "title": "Superior Group: Udaipur Beverages Ltd, Jabalpur", "url": "https://superior-group.in/udaipur-beverages-ltd-jabalpur/" },
+    { "title": "Dairy News 7x7: NDDB developing Business Plan to revive MP state dairy cooperative", "url": "https://dairynews7x7.com/news/nddb-developing-plan-to-revive-mp-dairy" }
+  ]
+}

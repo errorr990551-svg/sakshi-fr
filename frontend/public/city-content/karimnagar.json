@@ -1,0 +1,72 @@
+{
+  "slug": "karimnagar",
+  "updated": "2026-11-29",
+  "sections": [
+    {
+      "heading": "Karimnagar Dairy and the Thimmapur Mega Dairy",
+      "paragraphs": [
+        "Karimnagar, on the Manair River in northern Telangana, is called the City of Granites, and Wikipedia describes its economy as agro-based, with paddy and cotton the main crops. For stainless process tube the city's anchor is a cooperative: the Karimnagar Milk Producer Company, known as Karimnagar Dairy. Dairy News 7x7 reported in December 2020 that it had grown from 12,000 litres a day to 1.35 lakh litres, with a 5 lakh litre target.",
+        "Telangana Today reported in 2021 that the dairy's mega plant at Nallagonda village in Thimmapur mandal was being built under the Pradhan Mantri Kisan Sampada Yojana of the Union food processing ministry, and in September 2022 that the plant, with a handling capacity of three lakh litres a day, was ready for inauguration. The same report put turnover above Rs 418 crore for 2021-22, with 34 bulk milk cooling units and curd sales up 15.07 per cent."
+      ]
+    },
+    {
+      "heading": "The Automatic Curd Plant at Karimnagar Dairy",
+      "paragraphs": [
+        "Curd is the product that sets Karimnagar apart. Telangana Today reported in March 2023 that a JICA-financed NPDD project worth Rs 90.70 crore would fund an automated curd plant of 1.5 lakh litres capacity, a cattle feed and mineral mixture plant and a walk-in cold store. The Hans India reported on 12 October 2025 that the Union Minister of State for Home Affairs inaugurated the automatic curd plant, and quoted him saying the dairy collects two lakh litres a day and sells 40 lakh litres of curd.",
+        "A curd line is a fermentation line. Milk is standardised, heated, cooled to incubation temperature and dosed with culture before cup or pouch filling. The culture dosing pipe and the inoculated-milk line to the fillers carry live product at a temperature that suits bacteria, so a bore that leaves no film after CIP decides whether one batch contaminates the next. Those are the lines where electropolished 316L earns its cost."
+      ]
+    },
+    {
+      "heading": "Bulk Cooling Units Feeding the Thimmapur Plant",
+      "paragraphs": [
+        "Milk reaches Thimmapur through village collection and bulk milk cooling units. Dairy News 7x7 described one opened at Padthanapalli in Mancherial with a capacity of up to 5,000 litres, set up to stop milk souring before it reaches the plant. Telangana Today reported plans for 15 more units and milk from the erstwhile Nizamabad, Warangal, Medak and Adilabad districts.",
+        "Each cooling unit has a short run of raw-milk pipe from the reception dump tank to the chiller and silo, cleaned daily. A mechanically polished SF1 bore in 304 or 316L is usually enough there; the smoother SF4 finish is better spent at the plant, after pasteurisation, where product no longer gets a second heat treatment."
+      ]
+    },
+    {
+      "heading": "SF1 or SF4 for Each Karimnagar Dairy Line",
+      "bullets": [
+        "Reception, raw-milk chilling and silo lines at a cooling unit or the plant intake: 304 or 316L, SF1.",
+        "Pasteuriser outlet, standardised milk and the buffer tank feed to the curd section: 316L, SF1 or SF4.",
+        "Culture dosing and inoculated-milk lines to the cup and pouch fillers: 316L, SF4 electropolished, sloped to drain.",
+        "Buttermilk and flavoured milk after heat treatment: 316L, SF4 where the line also carries cultured product.",
+        "Ghee and hot butter oil lines: 316L, SF1, trace-heated; the finish matters less than drainage and clean welds.",
+        "CIP supply and return headers serving the curd section: 316L, the same finish as the lines they clean."
+      ]
+    },
+    {
+      "heading": "Delivery to Karimnagar and Thimmapur",
+      "paragraphs": [
+        "Karimnagar is a road delivery from Mumbai through Telangana; dispatch and transit are confirmed in writing with each quotation, so a curd-plant shutdown can be planned around a written date rather than an estimate.",
+        "Nearby Telangana city pages:"
+      ],
+      "links": [
+        { "label": "Ramagundam", "href": "/market-area/ramagundam/" },
+        { "label": "Warangal", "href": "/market-area/warangal/" },
+        { "label": "Siddipet", "href": "/market-area/siddipet/" },
+        { "label": "Hyderabad", "href": "/market-area/hyderabad/" }
+      ]
+    },
+    {
+      "heading": "What a Karimnagar Dairy Buyer Should Put in an RFQ",
+      "paragraphs": [
+        "Split the enquiry by section: cooling unit, plant intake, pasteurisation, curd fermentation and filling, ghee, and CIP. For each line give the product it carries, its temperature, OD and wall, total length, end type (orbital weld, tri-clamp ferrule or flange) and whether it is SF1 or SF4. Mark which lines carry inoculated milk, because those decide the electropolished share of the order.",
+        "Send that list from the contact page and a quotation comes back within 30 minutes, at any hour. Each lot ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and, for SF4 tube, an internal Ra report for your FSSAI audit file."
+      ],
+      "links": [
+        { "label": "Request a quotation for Karimnagar", "href": "/contact-us/" },
+        { "label": "Dairy industry page", "href": "/industries/dairy-electropolished-pipes/" },
+        { "label": "Electropolished tubes", "href": "/electropolished-tubes/" },
+        { "label": "Electropolished pipes", "href": "/electropolished-pipes/" }
+      ]
+    }
+  ],
+  "sources": [
+    { "title": "Wikipedia: Karimnagar", "url": "https://en.wikipedia.org/wiki/Karimnagar" },
+    { "title": "Telangana Today: Karimnagar Dairy's mega project to come up soon at Thimmapur", "url": "https://telanganatoday.com/karimnagar-dairys-mega-project-to-come-up-soon-at-thimmapur-chairman" },
+    { "title": "Telangana Today: Karimnagar Dairy turnover crosses Rs 418 crore during last financial year", "url": "https://telanganatoday.com/karimnagar-dairy-turnover-crosses-rs-418-crore-during-last-financial-year" },
+    { "title": "Telangana Today: Karimnagar Dairy bags JICA-financed NPDD project worth Rs 90.70 crore", "url": "https://telanganatoday.com/karimnagar-dairy-bags-jica-financed-npdd-project-worth-rs-90-70-crore" },
+    { "title": "The Hans India: Automatic curd plant 'churns' at Karimnagar Dairy (12 Oct 2025)", "url": "https://www.thehansindia.com/telangana/automatic-curd-plant-churns-at-karimnagar-dairy-1013884" },
+    { "title": "Dairy News 7x7: Karimnagar dairy opens bulk unit in Mancherial, Telangana", "url": "https://dairynews7x7.com/news/karimnagar-dairy-opens-bulk-unit-in-mancherial-telangana" }
+  ]
+}

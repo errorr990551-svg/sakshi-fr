@@ -1,0 +1,77 @@
+{
+  "slug": "guntur",
+  "updated": "2026-11-29",
+  "sections": [
+    {
+      "heading": "Guntur: Chilli Market Yard, Spices Board and Tobacco Board",
+      "paragraphs": [
+        "Guntur, headquarters of Guntur district in Andhra Pradesh, is known as the Land of Chillies. Wikipedia describes the city as a major hub for the export of chilli, cotton and tobacco, with the largest chilli market yard in Asia, and lists the headquarters of the Tobacco Board and the Spices Board among the agencies based in the city, along with a regional Agmark laboratory.",
+        "That mix matters for stainless tube buyers. Most chilli leaves Guntur as dried pods, but the plants that clean, grind, sterilise and pack it for export run steam and wash systems, and the district's other big processor is a dairy cooperative. Those two industries, spice and milk, are where a hygienic bore pays its way."
+      ]
+    },
+    {
+      "heading": "Spice Processing at Vankayalapadu",
+      "paragraphs": [
+        "The Spices Board set up a Spices Park on 125 acres at Mydavolu and Vankayalapadu villages in Guntur district. Its common chilli processing unit lists a 1 TPH feeding and pre-cleaning line, two 500 kg/hr hammer mills, a powder cooling machine, a dust collection system, a sifter and a blender. The Andhra Pradesh State Warehousing Corporation runs two cold storages of 13,000 MT in total and a 10,000 MT warehouse, spread over 16 plots allotted to it in the park.",
+        "Deccan Herald reported in November 2022 that ITC had opened a Rs 200 crore spices plant at Vankayalapadu with a capacity of 20,000 metric tonnes, offering cleaning, grading, grinding, steam sterilisation, destemming and packing of 15 spice varieties."
+      ]
+    },
+    {
+      "heading": "Where Polished Tube Belongs in a Guntur Spice Plant",
+      "paragraphs": [
+        "Dry spice handling is mostly screw conveyors, hoppers and pneumatic lines, and a polished bore adds little where ground chilli scours the wall. The hygienic duty sits in steam sterilisation. Steam that touches the spice should be clean and free of rust and boiler chemicals, so the line from the steam filter or clean-steam generator to the steriliser, and its condensate drains, are better in 316L than in carbon steel.",
+        "Wash and CIP water for wet cleaning, and any line carrying liquid extract or slurry, should also be 316L. SF1 suits most of these lines. SF4 electropolished tube is worth specifying where an export buyer audits microbial load and asks how the steam path is kept clean between batches."
+      ]
+    },
+    {
+      "heading": "Sangam Dairy at Vadlamudi",
+      "paragraphs": [
+        "Wikipedia records that Sangam Dairy, at Vadlamudi in Chebrolu mandal, was formed by the Guntur district milk producers union. Dairynews.today reported in September 2026 that Sangam Milk Producers Company collects about 8.70 lakh litres a day from a network of around 60 chilling centres, after a peak near 10.50 lakh litres the previous year.",
+        "The same report lists two capacity projects: the Miryalaguda plant going from 1.5 to 3 lakh litres a day, and a new 25-acre plant at Naidupeta planned at 2 lakh litres a day, expandable to 4 lakh. It also mentions an opportunity to supply about 5.80 lakh kg of ghee to the Tirumala Tirupati Devasthanams. More capacity means more pasteuriser, UHT and ghee lines to pipe."
+      ]
+    },
+    {
+      "heading": "Grade and Finish by Line in Guntur Plants",
+      "bullets": [
+        "Culinary or clean steam to a spice steriliser, and its condensate: 316L, SF1; SF4 where the export buyer audits the steam path.",
+        "Spice wash water and CIP lines: 316L, SF1.",
+        "Dairy chilling centre intake and raw-milk lines: 304 or 316L, SF1.",
+        "Pasteurised milk, UHT product and aseptic lines at Vadlamudi-type plants: 316L, SF4 electropolished.",
+        "Ghee clarification and hot butter oil transfer: 316L, SF1, trace-heated and sloped to drain.",
+        "Pneumatic conveying of chilli powder: carbon steel or 304; finish is not the issue here, wear is."
+      ]
+    },
+    {
+      "heading": "Delivery to Guntur, Vadlamudi and Vankayalapadu",
+      "paragraphs": [
+        "Guntur is a road delivery from Mumbai into coastal Andhra Pradesh; dispatch and transit are confirmed in writing with each quotation.",
+        "Other Andhra Pradesh city pages:"
+      ],
+      "links": [
+        { "label": "Vijayawada", "href": "/market-area/vijayawada/" },
+        { "label": "Nellore", "href": "/market-area/nellore/" },
+        { "label": "Kurnool", "href": "/market-area/kurnool/" }
+      ]
+    },
+    {
+      "heading": "Your Guntur RFQ: What to Include",
+      "paragraphs": [
+        "For a spice plant, list the steam lines separately from wash and CIP lines, and give steam pressure, temperature and whether the steam contacts product. For a dairy, group lines by stage: chilling centre, pasteurisation, UHT or aseptic, ghee and CIP. In both cases add OD and wall per size, total metres, end type and SF1 or SF4.",
+        "Submit it through the contact page and the quotation reaches you within 30 minutes. With the material comes an EN 10204 3.1 certificate tied to heat number, PMI on each length and an internal Ra report for every electropolished lot, ready for an export customer's or an FSSAI audit."
+      ],
+      "links": [
+        { "label": "Request a quotation for Guntur", "href": "/contact-us/" },
+        { "label": "Food processing industry page", "href": "/industries/food-processing-electropolished-pipes/" },
+        { "label": "Electropolished tubes", "href": "/electropolished-tubes/" },
+        { "label": "Electropolished pipes", "href": "/electropolished-pipes/" }
+      ]
+    }
+  ],
+  "sources": [
+    { "title": "Wikipedia: Guntur", "url": "https://en.wikipedia.org/wiki/Guntur" },
+    { "title": "Spices Board India: Spices Park at Guntur, Andhra Pradesh", "url": "https://indianspices.com/locations/spices-park-Guntur.html" },
+    { "title": "Deccan Herald: ITC spices unit worth Rs 200 crore inaugurated near Guntur", "url": "https://www.deccanherald.com/india/itc-spices-unit-worth-rs-200-crore-inaugurated-near-guntur-1161536.html" },
+    { "title": "Wikipedia: Vadlamudi (Sangam Dairy)", "url": "https://en.wikipedia.org/wiki/Vadlamudi" },
+    { "title": "Dairynews.today: Sangam Dairy targets Rs 2,500 crore turnover with expansion", "url": "https://dairynews.today/news/sangam_dairy_targets_2_500_crore_turnover_with_expansion_6491652.html" }
+  ]
+}

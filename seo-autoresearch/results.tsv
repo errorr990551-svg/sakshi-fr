@@ -256,3 +256,8 @@ date	path	type	status	nearest_overlap_before	nearest_overlap_after	words_before	
 2026-11-28	/market-area/badlapur/	city-in	discard	-	-	-	-	C1 retry: MPCB lists MIDC Badlapur and CETP only; no named pharma plant source
 2026-11-28	/market-area/bahadurgarh/	city-in	discard	-	-	-	-	C1 retry: no hygienic-process plant source
 2026-11-28	/market-area/chakan/	city-in	discard	-	-	-	-	C1 retry: Tetra Pak Chakan is a packaging plant, not a process line; Amul Khed City operating status still unconfirmed
+2026-11-29	/market-area/guntur/	city-in	keep	0.450	0.350	2286	3092	Spices Board Spices Park page, Deccan Herald (ITC Vankayalapadu), dairynews.today (Sangam), Wikipedia Guntur/Vadlamudi
+2026-11-29	/market-area/gwalior/	city-in	keep	0.512	0.368	2328	3032	Wikipedia Malanpur/Banmore, Mondelez India footprint + awards pages, Dairy News 7x7 (MPCDF/NDDB revival); Banmore 2 lakh LPD plant not used (source not opened)
+2026-11-29	/market-area/hassan/	city-in	keep	0.486	0.375	2034	2799	Wikipedia Hassan, Dairy News 7x7 (HAMUL mega dairy), Deccan Herald x2 (HAMUL 2024-25 turnover, ice cream plant 2017)
+2026-11-29	/market-area/jabalpur/	city-in	keep	0.512	0.368	2337	3049	Wikipedia Jabalpur, Superior Group (Udaipur Beverages, Richhai), Dairy News 7x7 (milk union revival)
+2026-11-29	/market-area/karimnagar/	city-in	keep	0.468	0.360	2129	2939	Telangana Today x3, The Hans India (curd plant), Dairy News 7x7 (Mancherial BMCU), Wikipedia Karimnagar

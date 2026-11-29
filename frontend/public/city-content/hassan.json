@@ -1,0 +1,70 @@
+{
+  "slug": "hassan",
+  "updated": "2026-11-29",
+  "sections": [
+    {
+      "heading": "Hassan's KIADB Industrial Growth Centre",
+      "paragraphs": [
+        "Hassan, in the Malnad region of southern Karnataka, became a municipal corporation in 2025. Wikipedia describes it as an industrial hub where units in the pharma, textile, coffee and food processing sectors, and numerous MSMEs, have set up in the KIADB Industrial Growth Centre. The city also has an HPCL petroleum terminal on 103 acres that supplies fuel to 14 districts.",
+        "For a buyer of hygienic stainless tube, the plant that matters most in that growth centre is the new mega dairy of the Hassan milk union, HAMUL, which Dairy News 7x7 called the second largest unit in the dairy sector. Pharma and food units in the same estate add smaller orders for purified water, process and CIP lines."
+      ]
+    },
+    {
+      "heading": "HAMUL's Mega Dairy at the Hassan Growth Centre",
+      "paragraphs": [
+        "Dairy News 7x7 reported in September 2023 that the Hassan Cooperative Milk Producers' Society Union was building a mega dairy at Hassan Growth Centre at a cost of Rs 560 crore, on 50 acres, with fully automatic machinery imported from Germany and Italy. The plan includes a powder plant, UHT and processing units, and a training centre for milk producers, with procurement and processing to rise from 12 lakh litres a day to 25 lakh litres by 2030.",
+        "Deccan Herald reported in September 2025 that HAMUL recorded a turnover of Rs 2,392.42 crore in 2024-25, and quoted the union's president saying that, for lack of market, it sends 3.5 to 4 lakh litres of milk a day for conversion. A union with that much milk to convert is a buyer of powder, UHT and long-life product lines, where the pipework after the final heat step decides shelf life."
+      ]
+    },
+    {
+      "heading": "Ice Cream and Cold Storage at Hassan",
+      "paragraphs": [
+        "HAMUL also makes ice cream. Deccan Herald reported in January 2017 that the union was setting up an ice cream plant with a capacity of 10,000 litres at an estimated cost of Rs 40 crore, with equipment bought from Europe, plans for extrusion ice creams in a second phase, and a deep-freeze godown of three lakh litres working at minus 40 degrees Celsius.",
+        "Ice cream mix is pasteurised, homogenised and then aged cold for hours before freezing, so the mix lines and ageing-tank outlets hold a rich, sugary product at temperatures where any film left after cleaning has time to grow. Those runs, and the lines from the ageing tanks to the freezers, are where an electropolished 316L bore pays for itself."
+      ]
+    },
+    {
+      "heading": "Matching Grade and Finish to Hassan's Dairy Lines",
+      "bullets": [
+        "Milk reception, raw-milk chilling and silo feed lines: 304 or 316L, SF1.",
+        "Pasteuriser outlet and standardised milk to the UHT and powder sections: 316L, SF1 or SF4.",
+        "UHT product after the sterilising step and aseptic filler supply: 316L, SF4 electropolished, orbital welded and sloped to drain.",
+        "Concentrate feed to a powder plant evaporator and dryer: 316L, SF1; drainage and weld quality matter more than finish here.",
+        "Ice cream mix, ageing-tank outlets and freezer feed lines: 316L, SF4.",
+        "Purified water and CIP lines in Hassan pharma or food units: 316L, the same finish as the product lines they serve."
+      ]
+    },
+    {
+      "heading": "Delivery to Hassan and the Growth Centre",
+      "paragraphs": [
+        "Hassan has no operational airport yet; Wikipedia notes that an airport is under construction 10 km east of the city, near Boovanahalli, and names Mysore as the nearest airport and Kempegowda International at Bengaluru as the nearest international one. Our supply goes by road from Mumbai, and dispatch and transit are confirmed in writing with each quotation.",
+        "Nearby Karnataka city pages:"
+      ],
+      "links": [
+        { "label": "Mysuru", "href": "/market-area/mysuru/" },
+        { "label": "Mangaluru", "href": "/market-area/mangaluru/" },
+        { "label": "Tumakuru", "href": "/market-area/tumakuru/" },
+        { "label": "Bengaluru", "href": "/market-area/bengaluru/" }
+      ]
+    },
+    {
+      "heading": "An RFQ Built for a Hassan Dairy or Ice Cream Plant",
+      "paragraphs": [
+        "List the lines by section: reception, pasteurisation, UHT and aseptic, powder, ice cream mix and ageing, and CIP. Give the product, temperature, OD and wall, total metres and end type for each, and mark SF1 or SF4. Note which lines are on the sterile side of a UHT unit, because those set the electropolished share of the order.",
+        "Send it through the contact page for a quotation within 30 minutes, 24×7. Every lot is supplied with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an internal Ra report for each electropolished lot, for your FSSAI and quality records."
+      ],
+      "links": [
+        { "label": "Request a quotation for Hassan", "href": "/contact-us/" },
+        { "label": "Dairy industry page", "href": "/industries/dairy-electropolished-pipes/" },
+        { "label": "Electropolished tubes", "href": "/electropolished-tubes/" },
+        { "label": "Electropolished pipes", "href": "/electropolished-pipes/" }
+      ]
+    }
+  ],
+  "sources": [
+    { "title": "Wikipedia: Hassan, Karnataka", "url": "https://en.wikipedia.org/wiki/Hassan,_Karnataka" },
+    { "title": "Dairy News 7x7: HAMUL building mega dairy, operations to begin in January", "url": "https://dairynews7x7.com/news/hamul-building-mega-dairy-operations-to-begin-in-january" },
+    { "title": "Deccan Herald: Hassan Milk Union records Rs 5.04 crore net profit", "url": "https://www.deccanherald.com/india/karnataka/hassan-milk-union-records-rs-504-crore-net-profit-mla-h-d-revanna-3707457" },
+    { "title": "Deccan Herald: Hamul ice cream plant set to begin production by June", "url": "https://www.deccanherald.com/content/591813/hamul-ice-cream-plant-set.html" }
+  ]
+}

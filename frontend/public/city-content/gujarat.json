@@ -1,0 +1,93 @@
+{
+  "slug": "gujarat",
+  "updated": "2026-12-03",
+  "sections": [
+    {
+      "heading": "Gujarat: India's Largest Drug-Making State and the Home of Amul",
+      "paragraphs": [
+        "Wikipedia's article on the Gujarat economy ranks the state first in India's pharmaceutical industry, with a 33% share of drug manufacturing, a 28% share of drug exports and 130 USFDA-certified drug manufacturing facilities. It names Ahmedabad and Vadodara as pharmaceutical hubs, and Ahmedabad, Vadodara, Ankleshwar and Vapi as the centres of the chemical industry.",
+        "Growth has not slowed. IBEF reports that the Gujarat government approved 183 new allopathic drug-manufacturing units in FY25, with an estimated combined investment of about Rs 12,000 crore, or roughly Rs 50 crore per plant. Each of those plants needs purified water, clean utilities and product piping, and many are designed for USFDA or EU inspection from the first day."
+      ]
+    },
+    {
+      "heading": "Gujarat Dairy: the Anand Pattern in Steel",
+      "paragraphs": [
+        "Amul, the brand of the Gujarat Cooperative Milk Marketing Federation based in Anand, runs on a three-tier model: village dairy cooperative societies, district milk unions, and the state federation. Wikipedia credits the cooperative with around 3.6 million milk producers. IBEF reports that Gujarat produced 17.28 million tonnes of milk in 2024, fourth in India and 7.49% of the national total.",
+        "For tube buyers the three tiers matter because each one buys different pipe. Village and bulk chilling points need simple 304 or 316L lines that drain and clean well. District union dairies run pasteurisers, UHT plants, cheese and powder lines, where the product-contact share is high and an electropolished bore pays back in shorter CIP cycles."
+      ]
+    },
+    {
+      "heading": "Choosing the Finish for a Gujarat Pharma, Chemical or Dairy Line",
+      "bullets": [
+        "Formulation plants in Ahmedabad and Vadodara built for USFDA inspection: 316L, SF4 electropolished for purified water, water for injection and clean steam.",
+        "API and intermediate plants in Ankleshwar, Dahej and Vapi: 316L, SF1 for solvent and process lines; SF4 only for the final purification and drying train.",
+        "Specialty and agro-chemical units: 316L or 304L with a mill or SF1 finish; electropolishing rarely adds value outside high-purity service.",
+        "District union dairies: 316L, SF4 for pasteurised milk, UHT and cultured product lines; SF1 for raw milk reception and utilities.",
+        "CIP circuits everywhere: 316L, SF1, welded and sloped so they drain fully between cycles."
+      ]
+    },
+    {
+      "heading": "Writing a Gujarat RFQ That Can Be Quoted Quickly",
+      "paragraphs": [
+        "List each line with its medium, temperature, OD and wall (or NPS and schedule), total length, end type and finish, and flag the lines an auditor will inspect. A new Gujarat drug plant should mark which loops are in its validation master plan, because those lines need SF4 tube and an Ra report in the turnover package. Dairies should separate raw milk, processed milk and CIP, since that split sets the electropolished share.",
+        "Use the contact page for the enquiry and expect the quotation within 30 minutes, 24×7. Gujarat orders carry an EN 10204 3.1 certificate traced to heat number, a PMI result for each length and an internal Ra report per electropolished lot."
+      ],
+      "links": [
+        {
+          "label": "Request a quotation for Gujarat",
+          "href": "/contact-us/"
+        },
+        {
+          "label": "Dairy industry page",
+          "href": "/industries/dairy-electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished pipes",
+          "href": "/electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished tubes",
+          "href": "/electropolished-tubes/"
+        }
+      ]
+    },
+    {
+      "heading": "Gujarat City Pages",
+      "paragraphs": [
+        "From its base in Mumbai, Sakshi Forge trucks material into Gujarat; dispatch and transit are confirmed in writing with each quotation. Pages for individual Gujarat cities:"
+      ],
+      "links": [
+        {
+          "label": "Ahmedabad",
+          "href": "/market-area/ahmedabad/"
+        },
+        {
+          "label": "Vadodara",
+          "href": "/market-area/vadodara/"
+        },
+        {
+          "label": "Ankleshwar",
+          "href": "/market-area/ankleshwar/"
+        },
+        {
+          "label": "Anand",
+          "href": "/market-area/anand/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Economy of Gujarat",
+      "url": "https://en.wikipedia.org/wiki/Economy_of_Gujarat"
+    },
+    {
+      "title": "IBEF: Gujarat state profile",
+      "url": "https://www.ibef.org/states/gujarat"
+    },
+    {
+      "title": "Wikipedia: Amul (Gujarat Cooperative Milk Marketing Federation)",
+      "url": "https://en.wikipedia.org/wiki/Amul"
+    }
+  ]
+}

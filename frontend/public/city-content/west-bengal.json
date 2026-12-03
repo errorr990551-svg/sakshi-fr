@@ -1,0 +1,93 @@
+{
+  "slug": "west-bengal",
+  "updated": "2026-12-03",
+  "sections": [
+    {
+      "heading": "West Bengal: Food, Fish, Milk and the Haldia Chemical Belt",
+      "paragraphs": [
+        "IBEF says West Bengal ranks first in India in rice and vegetable production, second in fish, and among the top producers of milk, potato and jute. The Wikipedia entry on West Bengal's economy puts milk output at about 7,650 thousand tonnes in FY 2023-24 and fish output at 2.045 million tonnes in 2022-23, second only to Andhra Pradesh.",
+        "The same article places most state industry in Durgapur, Asansol, Howrah, Kharagpur and the Haldia region. For a stainless tube buyer that means two very different markets: food, dairy and fish processing on one side, and petrochemicals and heavy chemicals on the other."
+      ]
+    },
+    {
+      "heading": "Haldia, Amtala and the State Industrial Parks",
+      "paragraphs": [
+        "Wikipedia's list of state industrial parks includes Haldia Industrial Park in East Medinipur, home to units such as Haldia Petrochemicals, Indian Oil, Tata Chemicals and Mitsubishi Chemicals, and the 125-acre Amtala Food Park in South 24 Parganas, set aside for food processing units. Haldia Petrochemicals, headquartered in Kolkata, runs one of the country's large petrochemical plants at Haldia.",
+        "Petrochemical and fertiliser plants buy a great deal of stainless pipe, but very little of it needs an electropolished bore. The electropolished share of West Bengal demand sits in food parks, dairies, beverage and fish-processing plants, and in any pharmaceutical or nutraceutical unit that runs a purified water system. A Haldia enquiry for petrochemical service is therefore usually quoted in a mill or SF1 finish."
+      ]
+    },
+    {
+      "heading": "Grade and Finish for West Bengal Plants",
+      "bullets": [
+        "Dairy pasteurisation, curd and sweet-making lines (rasgulla and mishti doi plants included): 316L, SF4 where milk or syrup is held warm; SF1 for raw milk and CIP.",
+        "Fish and shrimp processing: 316L with an SF1 bore for flume, brine and ice-water lines; chlorides make 316L the safer grade over 304.",
+        "Food park units in Amtala and around Kolkata: 316L, SF1 for process water and juices; SF4 for aseptic filling.",
+        "Petrochemical and chemical service at Haldia: grade chosen for the chemical, usually with a mill or SF1 finish; electropolishing only for high-purity sampling or reagent lines.",
+        "Pharmaceutical purified water loops: 316L, SF4 electropolished tube, orbital-welded with a continuous fall to low-point drains."
+      ]
+    },
+    {
+      "heading": "What a West Bengal Buyer Should Put in an RFQ",
+      "paragraphs": [
+        "Note for every line the fluid, temperature, chloride exposure, outside diameter and wall (or NPS with schedule), metres required, end preparation and finish. Food and dairy buyers should mark the product-contact lines that their FSSAI or export audit covers, because those set the SF4 share; chemical plants should state the fluid and its concentration so the grade can be checked.",
+        "A West Bengal enquiry sent through the contact page gets a quotation inside 30 minutes, round the clock. Supply comes with a heat-number-traced EN 10204 3.1 certificate, PMI on all lengths and an internal Ra report wherever the tube is electropolished."
+      ],
+      "links": [
+        {
+          "label": "Request a quotation for West Bengal",
+          "href": "/contact-us/"
+        },
+        {
+          "label": "Food processing applications",
+          "href": "/industries/food-processing-electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished pipes",
+          "href": "/electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished tubes",
+          "href": "/electropolished-tubes/"
+        }
+      ]
+    },
+    {
+      "heading": "West Bengal City Pages",
+      "paragraphs": [
+        "Material leaves Sakshi Forge in Mumbai for West Bengal by road or freight, and the dispatch and transit plan is put in writing in every quotation. Pages for individual West Bengal cities:"
+      ],
+      "links": [
+        {
+          "label": "Kolkata",
+          "href": "/market-area/kolkata/"
+        },
+        {
+          "label": "Haldia",
+          "href": "/market-area/haldia/"
+        },
+        {
+          "label": "Howrah",
+          "href": "/market-area/howrah/"
+        },
+        {
+          "label": "Kalyani",
+          "href": "/market-area/kalyani/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "IBEF: West Bengal state profile",
+      "url": "https://www.ibef.org/states/west-bengal"
+    },
+    {
+      "title": "Wikipedia: Haldia Petrochemicals",
+      "url": "https://en.wikipedia.org/wiki/Haldia_Petrochemicals"
+    },
+    {
+      "title": "Wikipedia: Economy of West Bengal",
+      "url": "https://en.wikipedia.org/wiki/Economy_of_West_Bengal"
+    }
+  ]
+}

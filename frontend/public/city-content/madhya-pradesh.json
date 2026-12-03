@@ -1,0 +1,95 @@
+{
+  "slug": "madhya-pradesh",
+  "updated": "2026-12-03",
+  "sections": [
+    {
+      "heading": "Madhya Pradesh: Medicines Are the State's Top Export",
+      "paragraphs": [
+        "IBEF reports that drugs and pharmaceuticals were Madhya Pradesh's top export commodity in FY 2025-26, worth Rs 9,606.30 crore out of total state exports of about Rs 50,866 crore. That makes medicine-making the industry where the state's demand for hygienic stainless tube is concentrated.",
+        "Wikipedia's article on the state economy places the drug plants in two belts. Pithampur near Indore hosts production plants of companies such as Ipca Laboratories, Cipla, Lupin, Glenmark and Unichem. Mandideep near Bhopal hosts pharmaceutical, automobile and textile companies, including Lupin and Procter & Gamble."
+      ]
+    },
+    {
+      "heading": "Pithampur and Mandideep: Two Belts, Two Kinds of Order",
+      "paragraphs": [
+        "Pithampur, in Dhar district, is better known as the Detroit of India for its vehicle plants, but its drug units are the buyers of electropolished tube. Formulation plants there run purified water generation and loops, clean steam for autoclaves, and transfer lines for syrups and solutions.",
+        "Mandideep sits next to Bhopal and mixes pharma with consumer goods, so an order from there often covers both a validated water system and an ordinary hot-water or CIP network. Splitting those two on the RFQ avoids paying for an electropolished bore where SF1 does the job.",
+        "Wikipedia's state economy article also names Indore, Bhopal and Jabalpur as the three districts with the highest output, and describes the Gwalior industrial area, where Malanpur is the biggest zone, as strong in dairy, chemicals, manufacturing and textiles. An enquiry from Gwalior can therefore mix hygienic dairy lines with chemical service, and the two should be listed separately."
+      ]
+    },
+    {
+      "heading": "Milk and Soya: Where Polished Tube Is and Is Not Needed",
+      "paragraphs": [
+        "IBEF reports that milk production in Madhya Pradesh rose 5.95% to 225.95 lakh tonnes in FY 2024-25. Dairies processing that milk need 316L product lines, and SF4 is worth specifying for pasteurised, cultured and UHT product where bacterial hold-up is the main audit risk.",
+        "Wikipedia also notes the state's soybean oil-extraction industry. Solvent extraction plants need corrosion-resistant piping, but not an electropolished finish: hexane and oil service calls for sound welds and the right grade, not a low Ra. Refined edible oil filling, on the other hand, is food contact and suits 316L with an SF1 bore."
+      ]
+    },
+    {
+      "heading": "What a Madhya Pradesh Plant Should List in an RFQ",
+      "paragraphs": [
+        "Describe each line by service, temperature, size (OD and wall, or NPS and schedule), metres, ends and finish. Pithampur and Mandideep drug plants should mark the lines covered by their Schedule M qualification, because those take SF4 tube and an Ra report. Dairies should keep raw milk, product and cleaning lines apart on the list.",
+        "Madhya Pradesh buyers can upload that schedule on the contact page and receive prices within 30 minutes on any day. Delivered tube is backed by a 3.1 certificate under EN 10204 linked to heat number, positive material identification of every length and, for EP tube, an internal Ra report."
+      ],
+      "links": [
+        {
+          "label": "Request a quotation for Madhya Pradesh",
+          "href": "/contact-us/"
+        },
+        {
+          "label": "Pharmaceutical industry page",
+          "href": "/industries/pharmaceutical-electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished pipes",
+          "href": "/electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished tubes",
+          "href": "/electropolished-tubes/"
+        }
+      ]
+    },
+    {
+      "heading": "Madhya Pradesh City Pages",
+      "paragraphs": [
+        "Sakshi Forge, located in Mumbai, reaches Madhya Pradesh by road, and the quotation spells out dispatch and transit in writing. Pages for individual cities and estates:"
+      ],
+      "links": [
+        {
+          "label": "Pithampur",
+          "href": "/market-area/pithampur/"
+        },
+        {
+          "label": "Indore",
+          "href": "/market-area/indore/"
+        },
+        {
+          "label": "Mandideep",
+          "href": "/market-area/mandideep/"
+        },
+        {
+          "label": "Bhopal",
+          "href": "/market-area/bhopal/"
+        },
+        {
+          "label": "Gwalior",
+          "href": "/market-area/gwalior/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "IBEF: Madhya Pradesh state profile",
+      "url": "https://www.ibef.org/states/madhya-pradesh"
+    },
+    {
+      "title": "Wikipedia: Economy of Madhya Pradesh",
+      "url": "https://en.wikipedia.org/wiki/Economy_of_Madhya_Pradesh"
+    },
+    {
+      "title": "Wikipedia: Pithampur",
+      "url": "https://en.wikipedia.org/wiki/Pithampur"
+    }
+  ]
+}

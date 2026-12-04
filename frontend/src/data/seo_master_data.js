@@ -115,25 +115,98 @@ export const gradePages = {
 export const standardPages = {
   'asme-b16-11-forged-fittings': {
     slug: 'asme-b16-11-forged-fittings',
-    title: 'ASME B16.11 Forged Fittings: Classes & Dimensions',
+    title: 'ASME B16.11 Forged Fittings | SW & NPT Class 2000–9000',
     h1: 'ASME B16.11 Forged Fittings (Socket Weld & Threaded)',
-    standardCode: 'ASME B16.11 / BS 3799',
-    desc: 'Comprehensive engineering guide and commercial product catalog for ASME B16.11 socket weld and NPT threaded forged fittings in Class 2000, 3000, 6000, and 9000.',
+    standardCode: 'ASME B16.11',
+    desc: 'Socket weld and NPT threaded forged fittings to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L: which class exists for which end, the pipe wall each class matches, and which standard covers unions, olets and bull plugs.',
     pressureClasses: [
-      { class: 'Class 2000', desc: 'NPT Threaded fittings for medium pressure piping up to 2000 PSI.' },
-      { class: 'Class 3000', desc: 'Standard Socket Weld & Threaded fittings for heavy industrial plants.' },
-      { class: 'Class 6000', desc: 'Extra heavy pressure fittings for hydraulic systems and sour gas.' },
-      { class: 'Class 9000', desc: 'Extreme high-pressure forged fittings for critical power & subsea lines.' }
-    ],
-    dimensionSummary: [
-      { nps: '1/2"', od: '21.3 mm', c150: 'Sch 80 / Class 3000', c300: 'Class 3000 Socket Weld', c600: 'Class 6000 Socket Weld' },
-      { nps: '3/4"', od: '26.7 mm', c150: 'Sch 80 / Class 3000', c300: 'Class 3000 Socket Weld', c600: 'Class 6000 Socket Weld' },
-      { nps: '1"', od: '33.4 mm', c150: 'Sch 80 / Class 3000', c300: 'Class 3000 Socket Weld', c600: 'Class 6000 Socket Weld' },
-      { nps: '2"', od: '60.3 mm', c150: 'Sch 80 / Class 3000', c300: 'Class 3000 Socket Weld', c600: 'Class 6000 Socket Weld' }
+      { class: 'Class 2000', desc: 'Threaded (NPT) fittings only. The lightest B16.11 class.' },
+      { class: 'Class 3000', desc: 'Made with both ends: socket weld (matches Sch 80 pipe) and threaded. The default for small-bore process lines.' },
+      { class: 'Class 6000', desc: 'Socket weld (matches Sch 160 pipe, up to NPS 2) and threaded. For heavier wall and higher pressure.' },
+      { class: 'Class 9000', desc: 'Socket weld only, up to NPS 2, for XXS heavy-wall pipe.' }
     ],
     faqs: [
-      { q: 'What fittings are covered under ASME B16.11?', a: 'ASME B16.11 covers forged 90° elbows, 45° elbows, tees, crosses, full & half couplings, caps, plugs, bushings, street elbows, and boss fittings.' }
-    ]
+      { q: 'Which fittings does ASME B16.11 cover?', a: 'Forged 90° and 45° elbows, street elbows, tees, crosses, full and half couplings, caps, and threaded plugs and bushings, from NPS 1/8 to NPS 4. Unions are covered by MSS SP-83, swage nipples and bull plugs by MSS SP-95, and branch outlets (olets) by MSS SP-97.' },
+      { q: 'Is a Class 3000 fitting rated for 3000 psi?', a: 'No. The class is a designation tied to the pipe wall the fitting matches, not a pressure in psi. The allowable pressure comes from the matching pipe, the material and the temperature under the piping code.' },
+      { q: 'Which grades do you supply B16.11 fittings in?', a: 'ASTM A182 F304, F304L, F316 and F316L. For any other grade, name it in the enquiry and we confirm in writing before quoting.' }
+    ],
+    guide: {
+      updated: '2026-12-04',
+      sources: [
+        'https://webstore.ansi.org/standards/mss/msssp832025',
+        'https://webstore.ansi.org/standards/mss/msssp952024',
+        'https://store.accuristech.com/mss/products/2932051',
+      ],
+      sections: [
+        {
+          h2: 'Class, End Type and the Pipe Wall It Matches',
+          paragraphs: [
+            'A B16.11 class is only available with certain end types, and for socket weld fittings it is tied to the wall of the pipe the fitting will meet. Read the table across: pick the class your piping specification names, then check that the end type exists in it.',
+          ],
+          table: {
+            caption: 'ASME B16.11 classes by end type, with the pipe wall each socket weld class matches',
+            head: ['Class', 'Socket weld (SW)', 'Threaded (NPT)', 'SW matches pipe wall'],
+            rows: [
+              ['2000', 'Not made', 'Yes', '–'],
+              ['3000', 'Yes, NPS 1/8 to 4', 'Yes', 'Sch 80 / 80S'],
+              ['6000', 'Yes, up to NPS 2', 'Yes', 'Sch 160'],
+              ['9000', 'Yes, up to NPS 2', 'Not made', 'XXS'],
+            ],
+          },
+        },
+        {
+          h2: 'Why the Class Is Not a Pressure in psi',
+          paragraphs: [
+            'Supplier sheets often describe Class 3000 as "3000 psi". The standard does not work that way. A fitting is rated as if it were a piece of the straight pipe it matches, so its allowable pressure follows from that pipe wall, the A182 grade and the design temperature under ASME B31.3 or your plant code. Two Class 3000 elbows in F304 and F316L at different temperatures carry different ratings.',
+            'For threaded fittings the class-to-schedule pairing is printed in the B16.11 correlation table; published supplier guides do not agree on it, so take it from the standard and your piping class. Schedule walls are on our [pipe schedule chart](/pipe-schedule-chart/).',
+          ],
+        },
+        {
+          h2: 'Which Standard Covers Which Forged Fitting',
+          paragraphs: [
+            'Not every small forged fitting is a B16.11 part. Naming the right standard on the purchase order avoids a quotation for the wrong item.',
+          ],
+          table: {
+            caption: 'Forged fittings and the standard that governs each one',
+            head: ['Fitting', 'Standard', 'Our page'],
+            rows: [
+              ['Elbows 90° and 45°, tees, crosses', 'ASME B16.11 (SW and NPT)', '[90° elbow](/forged-fittings/90-degree-elbow/), [equal tee](/forged-fittings/equal-tee/), [cross](/forged-fittings/cross/)'],
+              ['Full and half couplings, caps', 'ASME B16.11 (SW and NPT)', '[Full coupling](/forged-fittings/full-coupling/), [half coupling](/forged-fittings/half-coupling/), [pipe cap](/forged-fittings/pipe-cap/)'],
+              ['Street elbows, plugs, bushings', 'ASME B16.11 (threaded)', '[Street elbow](/forged-fittings/street-elbow/), [square head plug](/forged-fittings/square-head-plug/), [hex bushing](/forged-fittings/hex-bushing/)'],
+              ['Unions', 'MSS SP-83, Class 3000 and 6000, SW and threaded', '[Union](/forged-fittings/union/)'],
+              ['Swage nipples, bull plugs', 'MSS SP-95, NPS 1/8 to 12', '[Swage nipple](/forged-fittings/swage-nipple-concentric/), [bull plug](/forged-fittings/bull-plug/)'],
+              ['Weldolet, sockolet, threadolet', 'MSS SP-97 branch outlets', '[Weldolet](/forged-fittings/weldolet/), [sockolet](/forged-fittings/sockolet/), [threadolet](/forged-fittings/threadolet/)'],
+            ],
+          },
+        },
+        {
+          h2: 'Socket Weld or Threaded?',
+          paragraphs: [
+            'A socket weld joint is sealed by a fillet weld, so there is no thread to loosen or leak; it needs a qualified welder and inspection of that weld. Threaded joints are made with a wrench, so they suit areas where hot work is barred and lines that are taken apart. Neither belongs in product contact on hygienic pharma or food piping, where crevices are not allowed; those lines use [electropolished fittings](/electropolished-pipe-fittings/). The full side-by-side comparison is in [socket weld vs threaded fittings](/blog/socket-weld-vs-threaded-fittings/).',
+          ],
+        },
+        {
+          h2: 'Grades for B16.11 Fittings',
+          paragraphs: [
+            'Stainless forged fittings are made to ASTM A182. Choose the grade of the pipe they join: F304L for welded 304L lines, F316L where chlorides or acids are present and the joint is welded, F304 or F316 for threaded, unwelded duty.',
+          ],
+        },
+        {
+          h2: 'Send These Details for a B16.11 Quote',
+          bullets: [
+            'Fitting type and size (NPS); both sizes for reducing tees, couplings and bushings.',
+            'End type and class written together, such as SW 3000 or NPT 6000.',
+            'For socket weld fittings, the pipe schedule, so the bore matches the pipe.',
+            'A182 grade: F304, F304L, F316 or F316L.',
+            'Quantity per item. Each lot ships with an EN 10204 3.1 certificate traced to heat number, and every piece is PMI tested.',
+          ],
+          paragraphs: [
+            'Background on every class and end is in our [ASME B16.11 forged fittings guide](/blog/asme-b16-11-forged-fittings-guide/). Browse all types on the [forged fittings](/forged-fittings/) page.',
+          ],
+          cta: { label: 'Request a B16.11 fittings quotation', href: '/contact-us/' },
+        },
+      ],
+    },
   },
   'asme-b16-5-flanges': {
     slug: 'asme-b16-5-flanges',

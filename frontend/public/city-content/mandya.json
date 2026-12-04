@@ -1,0 +1,90 @@
+{
+  "slug": "mandya",
+  "updated": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Mandya and the Manmul Mega Dairy at Gejjalagere",
+      "paragraphs": [
+        "Mandya's largest stainless-steel process plant is a cooperative dairy. Deccan Herald reported that the Union Home Minister inaugurated the mega dairy of Mandya Milk Union Limited, known as Manmul, at Gejjalagere in Maddur taluk in December 2022, a project of about Rs 260.9 crore. The Chief Minister called it the second largest dairy in Karnataka and said it would benefit one lakh dairy farmers.",
+        "Star of Mysore added that the Mandya District Cooperative Milk Producers' Union was formed in 1988 and now has more than 1,276 member societies, with over 500 women's cooperative societies among them. Deccan Herald gave the processing capacity as 10 lakh litres a day, to be raised to 14 lakh litres; Star of Mysore reported the 14 lakh figure and noted that Manmul earlier processed 10 lakh."
+      ]
+    },
+    {
+      "heading": "Milk Powder, UHT and Packing Lines at Maddur",
+      "paragraphs": [
+        "A note from Manmul quoted by Star of Mysore lists what the complex holds: a plant for 30 tonnes of milk powder, a packing unit for six lakh litres of pouch milk a day, and capacity for two lakh litres of ultra-high temperature milk. Deccan Herald said the dairy would turn out around 11 milk by-products.",
+        "Those three sections ask different things of the pipe. Pouch milk is pasteurised and kept cold, so the risk is a film left after CIP. Powder lines carry concentrate from the evaporator to the spray dryer, where deposits bake on. UHT is the strictest: after the sterilising heater the product goes to aseptic tanks and fillers with no second heat step, so the bore downstream must clean to nothing every time."
+      ]
+    },
+    {
+      "heading": "Grade and Finish for Each Gejjalagere Dairy Section",
+      "bullets": [
+        "Milk reception, raw-milk chilling and silo lines: 304 or 316L, SF1 mechanical polish.",
+        "Pasteuriser outlet to the pouch packing unit: 316L, SF1 or SF4, fully drainable.",
+        "UHT section after the sterilising heater, aseptic tank and aseptic filler feed: 316L, SF4 electropolished.",
+        "Evaporator concentrate and spray-dryer feed lines on the powder plant: 316L, SF4, because a smoother bore holds less burnt-on deposit between cleans.",
+        "CIP supply and return to the UHT and powder sections: 316L, the same finish as the product lines they clean."
+      ]
+    },
+    {
+      "heading": "What a Mandya Dairy Buyer Should Put in an RFQ",
+      "paragraphs": [
+        "Group the lines by section: reception, pouch milk, UHT and aseptic, powder, by-products, and CIP. For each give the product, temperature, OD and wall to ASTM A270, total metres, end preparation, and SF1 or SF4. Mark every line downstream of the UHT heater and every powder concentrate line, because they decide the electropolished share and what your FSSAI audit will look at first.",
+        "Send the list from the contact page; a quotation comes back within 30 minutes, 24x7. Each lot is supplied with an EN 10204 3.1 certificate traced to heat number, PMI on every length, and an internal Ra report for SF4 tube."
+      ],
+      "links": [
+        {
+          "label": "Request a quotation for Mandya",
+          "href": "/contact-us/"
+        },
+        {
+          "label": "Dairy industry page",
+          "href": "/industries/dairy-electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished tubes",
+          "href": "/electropolished-tubes/"
+        },
+        {
+          "label": "Electropolished pipes",
+          "href": "/electropolished-pipes/"
+        }
+      ]
+    },
+    {
+      "heading": "Delivery to Mandya and Maddur",
+      "paragraphs": [
+        "Mandya is a road delivery from Mumbai into southern Karnataka; dispatch and transit are confirmed in writing with each quotation, so a dairy shutdown can be planned around a written date.",
+        "Nearby Karnataka city pages:"
+      ],
+      "links": [
+        {
+          "label": "Mysuru",
+          "href": "/market-area/mysuru/"
+        },
+        {
+          "label": "Bengaluru",
+          "href": "/market-area/bengaluru/"
+        },
+        {
+          "label": "Hassan",
+          "href": "/market-area/hassan/"
+        },
+        {
+          "label": "Tumakuru",
+          "href": "/market-area/tumakuru/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deccan Herald: Home Minister Amit Shah inaugurates mega dairy in Karnataka's Maddur",
+      "url": "https://www.deccanherald.com/india/karnataka/home-minister-amit-shah-inaugurates-mega-dairy-in-karnatakas-maddur-1176524.html"
+    },
+    {
+      "title": "Star of Mysore: Amit Shah in Mandya",
+      "url": "https://starofmysore.com/amit-shah-in-mandya/"
+    }
+  ]
+}

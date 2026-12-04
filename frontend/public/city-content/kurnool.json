@@ -1,0 +1,94 @@
+{
+  "slug": "kurnool",
+  "updated": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Kurnool and the Orvakal Node Pharma Cluster",
+      "paragraphs": [
+        "Kurnool sits on the southern bank of the Tungabhadra, where the Hundri and Neeva also flow through the city, and Wikipedia notes it was the capital of Andhra State from October 1953 to October 1956. Today the district's process-industry story is being written a short drive away, at the Orvakal Node that APIIC is developing as a plug-and-play industrial area.",
+        "An Andhra Pradesh government release carried by Deccan Chronicle and NewsMeter in December 2025 said Hyderabad-based Virupaksha Organics had been approved for over 100 acres in the IP Guttapadu Cluster at Orvakal to make active pharmaceutical ingredients and organic chemicals, an investment of Rs 1,225 crore with about 1,500 direct jobs. The same release said Kurnool district is emerging as a pharmaceutical manufacturing destination in South India."
+      ]
+    },
+    {
+      "heading": "Excipients and Bulk Drugs at Orvakal",
+      "paragraphs": [
+        "The second named pharma investor is Sigachi Industries, also based in Hyderabad, which the release describes as a maker of pharmaceutical excipients, mainly microcrystalline cellulose used in pharmaceuticals, food and nutraceuticals. The Hans India quoted the Kurnool Collector saying Sigachi was setting up a unit on 25 acres with Rs 285 crore and 850 jobs, alongside non-pharma projects such as an integrated steel plant by Jairaj Ispat on 413 acres.",
+        "NewsMeter put Orvakal's pull down to its proximity to Hyderabad, road connectivity and large contiguous land parcels. For pipe buyers that means new greenfield blocks rather than retrofits: API reaction and isolation trains, solvent recovery, and purified water generation and distribution for the final crystallisation and drying rooms."
+      ]
+    },
+    {
+      "heading": "Which Orvakal Lines Need Electropolished 316L",
+      "bullets": [
+        "Purified water generation, storage tank outlet and distribution loop to the API final-isolation area: 316L, SF4 electropolished.",
+        "Mother liquor and product transfer between crystalliser, centrifuge and dryer feed in the clean bay: 316L, SF4, sloped and fully drainable.",
+        "Excipient slurry, wash water and spray-dryer feed lines on a cellulose line: 316L, SF1 is usually enough; ask for SF4 where the product is pharmacopoeial grade and swabbed.",
+        "Solvent distribution and solvent recovery headers in the plant utility block: 304L or 316L, SF1, because the finish there matters less than weld quality and a pressure-rated wall.",
+        "CIP and rinse return headers serving the clean bay: 316L, matching the finish of the lines they clean."
+      ]
+    },
+    {
+      "heading": "What an Orvakal API or Excipient Project Should Put in an RFQ",
+      "paragraphs": [
+        "List the lines by block: water system, reaction and isolation, drying and milling, solvent recovery, CIP. For each give the fluid, design pressure and temperature, OD and wall or NPS and schedule, the standard you want (ASTM A270 for hygienic tube, A312 for pressure pipe), total metres, end preparation, and SF1 or SF4. Say which lines fall inside the zone your CDSCO and Schedule M inspection file will cover, because those set the electropolished share.",
+        "Send it from the contact page and a quotation comes back within 30 minutes, 24x7. Every lot carries an EN 10204 3.1 certificate traced to heat number and PMI on every length, and SF4 tube ships with an internal Ra report for your validation dossier."
+      ],
+      "links": [
+        {
+          "label": "Request a quotation for Kurnool",
+          "href": "/contact-us/"
+        },
+        {
+          "label": "Electropolished pipes",
+          "href": "/electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished tubes",
+          "href": "/electropolished-tubes/"
+        }
+      ]
+    },
+    {
+      "heading": "Delivery to Kurnool and Orvakal",
+      "paragraphs": [
+        "Kurnool is a road delivery from Mumbai; dispatch and transit are confirmed in writing with each quotation, so a mechanical-completion date at Orvakal can be planned against a written promise.",
+        "Nearby city pages:"
+      ],
+      "links": [
+        {
+          "label": "Hyderabad",
+          "href": "/market-area/hyderabad/"
+        },
+        {
+          "label": "Raichur",
+          "href": "/market-area/raichur/"
+        },
+        {
+          "label": "Guntur",
+          "href": "/market-area/guntur/"
+        },
+        {
+          "label": "Vijayawada",
+          "href": "/market-area/vijayawada/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Kurnool",
+      "url": "https://en.wikipedia.org/wiki/Kurnool"
+    },
+    {
+      "title": "Deccan Chronicle: Orvakal in Kurnool Emerging as Pharma Hub: AP Govt",
+      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/orvakal-in-kurnool-emerging-as-pharma-hub-ap-govt-1924000"
+    },
+    {
+      "title": "NewsMeter: Virupaksha Organics to set up unit at Orvakal Node",
+      "url": "https://newsmeter.in/business/virupaksha-organics-to-set-up-unit-at-orvakal-node-to-invest-1225-cr-create-1500-jobs-in-andhra-759785"
+    },
+    {
+      "title": "The Hans India: Govt striving for industrial growth via Orvakal hub: Collector",
+      "url": "https://www.thehansindia.com/andhra-pradesh/govt-striving-for-industrial-growth-via-orvakal-hub-collector-993318"
+    }
+  ]
+}

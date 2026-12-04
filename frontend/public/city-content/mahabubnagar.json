@@ -1,0 +1,82 @@
+{
+  "slug": "mahabubnagar",
+  "updated": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Mahabubnagar and the Jadcherla Pharma SEZ",
+      "paragraphs": [
+        "Mahabubnagar's industry grew in layers. The Hans India traces it from the Kottur Industrial Development Area of the 1990s, then an industrial estate at Mahabubnagar and IDAs at Kottur, Jadcherla, Palem and Gadwal, to the green-field pharma SEZ at Jadcherla set up in 2008 as an exclusive pharmaceutical and allied industrial hub. The district industries department counted 60 large and medium units, with pharmaceutical formulations among the main sectors.",
+        "A Telangana Pollution Control Board report dated 9 June 2025, filed before the National Green Tribunal in Chennai, describes the TGIIC industrial park at Polepally village in Jadcherla mandal and Rajapur village in Balanagar mandal. It gives the project area as 397.3 hectares (981.72 acres), of which 101.17 hectares were notified as SEZ by the Union commerce ministry."
+      ]
+    },
+    {
+      "heading": "Formulation Plants at Polepally",
+      "paragraphs": [
+        "The board's table of units at Polepally lists a long run of pharmaceutical formulation plants in the Orange category, among them two Hetero Labs units, Hetero Biopharma, Amneal Oncology, two APL Healthcare units, Aurobindo Pharma Unit VII and Evertogen Life Sciences. Formulation is the part of pharma where stainless finish is easiest to defend in an audit, because the product touches the pipe after the last purification step.",
+        "In a tablet, capsule or injectable block the high-purity lines are the purified water and water-for-injection loops, the granulation and coating solution transfer, and for sterile products the bulk solution line from the compounding vessel to the filter and filling machine. An oncology formulation adds containment: lines are welded, drained and cleaned in place because nobody wants to open them."
+      ]
+    },
+    {
+      "heading": "SF1 or SF4 for Each Jadcherla Formulation Line",
+      "bullets": [
+        "Purified water and WFI generation, storage and distribution loops: 316L, SF4 electropolished, orbital welded, sloped to low points.",
+        "Compounding vessel outlet to sterilising filter and filler on injectable lines: 316L, SF4.",
+        "Coating and granulation binder solution transfer in oral solid dosage blocks: 316L, SF1 or SF4 depending on what your cleaning validation swabs.",
+        "Clean steam distribution and condensate from sterilisers and SIP points: 316L, SF1 with good drainage.",
+        "Plant cooling water, chilled water and utility headers: 304L, SF1 or A312 pipe; electropolish adds nothing there."
+      ]
+    },
+    {
+      "heading": "What a Polepally Formulation Buyer Should Put in an RFQ",
+      "paragraphs": [
+        "Split the enquiry by system: PW, WFI, clean steam, compounding and transfer, CIP and utilities. For each line give OD and wall, ASTM A270 or A269 for tube or A312 for pipe, grade, total metres, bends or straight lengths, end preparation for orbital welding, and SF1 or SF4. Flag the lines inside the area that your CDSCO, Schedule M or export-market inspection covers.",
+        "Send the list from the contact page and a quote returns within 30 minutes, any hour of the day. Each lot carries an EN 10204 3.1 certificate traced to heat number and PMI on every length, and SF4 material comes with an internal Ra report you can file with the IQ documents."
+      ],
+      "links": [
+        {
+          "label": "Request a quotation for Mahabubnagar",
+          "href": "/contact-us/"
+        },
+        {
+          "label": "Electropolished tubes",
+          "href": "/electropolished-tubes/"
+        },
+        {
+          "label": "Electropolished pipes",
+          "href": "/electropolished-pipes/"
+        }
+      ]
+    },
+    {
+      "heading": "Delivery to Jadcherla and Mahabubnagar",
+      "paragraphs": [
+        "Mahabubnagar is reached by road from Mumbai through Telangana; dispatch and transit are confirmed in writing with each quotation, so a shutdown at Polepally can be booked against a written date.",
+        "Nearby city pages:"
+      ],
+      "links": [
+        {
+          "label": "Hyderabad",
+          "href": "/market-area/hyderabad/"
+        },
+        {
+          "label": "Kurnool",
+          "href": "/market-area/kurnool/"
+        },
+        {
+          "label": "Raichur",
+          "href": "/market-area/raichur/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Hans India: Palamuru fast picking up industrially",
+      "url": "https://www.thehansindia.com/business/palamuru-fast-picking-up-industrially-672275"
+    },
+    {
+      "title": "National Green Tribunal (SZ), OA 24 of 2023: Report of the Telangana Pollution Control Board, 9 June 2025",
+      "url": "https://www.greentribunal.gov.in/sites/default/files/news_updates/OA%2024%20of%202023%20Report%20by%20R4_0.pdf"
+    }
+  ]
+}

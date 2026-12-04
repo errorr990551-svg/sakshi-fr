@@ -1,0 +1,86 @@
+{
+  "slug": "neemuch",
+  "updated": "2026-12-04",
+  "sections": [
+    {
+      "heading": "Neemuch and the Government Opium and Alkaloid Works",
+      "paragraphs": [
+        "Neemuch in western Madhya Pradesh is home to one of India's two state opium factories. Wikipedia lists the Government Opium and Alkaloid Works at Ghazipur in Uttar Pradesh and at Neemuch, both under the Government Opium and Alkaloid Factories, which come under the Department of Revenue in the Union finance ministry. The Neemuch factory was founded in 1933 and began extracting alkaloids in 1976, in addition to processing opium.",
+        "ThePrint explains the chain behind it. Poppy cultivation is prohibited under the NDPS Act except under a licence from the Central Bureau of Narcotics, which procures the crop from licensed farmers and transfers it to the factories at Ghazipur and Neemuch to extract alkaloids for medical use. Wikipedia adds that GOAF delivers finished products such as alkaloids to the pharmaceutical industry."
+      ]
+    },
+    {
+      "heading": "Alkaloid Extraction Around Neemuch",
+      "paragraphs": [
+        "ThePrint notes that opium latex contains up to 80 alkaloids, including morphine and codeine, long used for severe pain. In April 2022 the Union government invited tenders from licensed companies able to process 100 tonnes of opium gum and 500 tonnes of poppy capsules with straw a year, and Bajaj Healthcare became the first private firm awarded such a contract, to be run at its API unit in Savli, Gujarat. Wikipedia also records a trial contract for concentrated poppy straw extraction.",
+        "Alkaloid extraction is API chemistry: the raw material is leached with water or solvent, the extract is purified, and the alkaloid is crystallised, filtered and dried. The lines from the purified extract onwards decide product purity, and they are cleaned and inspected under narcotics control as well as GMP, so a bore that drains and cleans without residue is worth the cost of electropolish."
+      ]
+    },
+    {
+      "heading": "Which Alkaloid Plant Lines Need SF4 316L",
+      "bullets": [
+        "Purified water distribution to extraction, crystallisation and equipment wash: 316L, SF4 electropolished.",
+        "Purified extract and mother liquor transfer between crystalliser, filter-dryer and centrifuge: 316L, SF4, sloped to drain.",
+        "Raw extract and leaching liquor lines before purification: 316L, SF1, where solids load matters more than surface finish.",
+        "Solvent feed and solvent recovery headers: 304L or 316L, SF1, pressure-rated pipe to ASTM A312 where the line needs it.",
+        "CIP and rinse return lines from the final isolation room: 316L, matching the finish of the product lines."
+      ]
+    },
+    {
+      "heading": "What a Neemuch Alkaloid Project Should Put in an RFQ",
+      "paragraphs": [
+        "List each line by stage: leaching, purification, crystallisation and isolation, drying, solvent recovery, water and CIP. For each give the fluid, temperature, pressure, OD and wall to ASTM A270 or NPS and schedule to A312, grade, total metres, ends, and SF1 or SF4. State which lines sit inside the GMP area of the API block, because those are the ones the electropolished finish is for.",
+        "Send it from the contact page and the quotation comes back within 30 minutes, 24x7. Every lot ships with an EN 10204 3.1 certificate traced to heat number and PMI on every length, and SF4 tube includes an internal Ra report."
+      ],
+      "links": [
+        {
+          "label": "Request a quotation for Neemuch",
+          "href": "/contact-us/"
+        },
+        {
+          "label": "Electropolished pipes",
+          "href": "/electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished tubes",
+          "href": "/electropolished-tubes/"
+        }
+      ]
+    },
+    {
+      "heading": "Delivery to Neemuch",
+      "paragraphs": [
+        "Neemuch is a road delivery from Mumbai; dispatch and transit are confirmed in writing with each quotation, so a plant shutdown can be planned against a written date.",
+        "Nearby city pages:"
+      ],
+      "links": [
+        {
+          "label": "Ratlam",
+          "href": "/market-area/ratlam/"
+        },
+        {
+          "label": "Ujjain",
+          "href": "/market-area/ujjain/"
+        },
+        {
+          "label": "Indore",
+          "href": "/market-area/indore/"
+        },
+        {
+          "label": "Bhilwara",
+          "href": "/market-area/bhilwara/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Opium and Alkaloid Works",
+      "url": "https://en.wikipedia.org/wiki/Opium_and_Alkaloid_Works"
+    },
+    {
+      "title": "ThePrint: Bajaj Healthcare is first private entity to enter highly-regulated opium processing sector",
+      "url": "https://theprint.in/health/bajaj-healthcare-is-first-private-entity-to-enter-highly-regulated-opium-processing-sector/1038623/"
+    }
+  ]
+}

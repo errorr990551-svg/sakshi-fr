@@ -12,15 +12,15 @@ export const maharashtraCityData = {
     metaDescription: '316L & 304L electropolished SS pipes and tubes for Pune MIDC plants. ASTM A270, MTC EN 10204 3.1, PMI tested. Quote within 30 minutes.',
     h1: 'Electropolished Pipes & Tubes Manufacturer and Supplier in Pune',
     subHeadline: "We manufacture and electropolish SS 316L and 304L pipes and tubes at Mumbai and supply Pune's pharma, biotech, food and process plants directly. Every order ships with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report.",
-    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
+    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Ra Report per EP Lot', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Pune's Industrial Belts",
       description: "Pune's process industry is spread across several MIDC zones, and each asks something different of a pipe.",
       zones: [
-        { zone: 'Hadapsar / Manjri', endUse: 'Biotech, vaccine and pharma', application: 'WFI loops, purified water, clean steam, CIP', spec: '316L, internal Ra ≤0.4 µm, surface report' },
+        { zone: 'Hadapsar / Manjri', endUse: 'Biotech, vaccine and pharma', application: 'WFI loops, purified water, clean steam, CIP', spec: '316L, SF4 finish, Ra report' },
         { zone: 'Chakan MIDC', endUse: 'Auto, engineering, food, some pharma', application: 'Hygienic utility, process and CIP lines', spec: '304L or 316L by media' },
         { zone: 'Ranjangaon MIDC', endUse: 'FMCG, food, pharma, engineering', application: 'Product transfer, CIP, purified water', spec: '304L (food), 316L (pharma)' },
         { zone: 'Bhosari / Pimpri-Chinchwad', endUse: 'Engineering, equipment OEMs', application: 'Skids, headers, fabricated assemblies', spec: '304L / 316L, cut to drawing' },
@@ -31,7 +31,7 @@ export const maharashtraCityData = {
         { title: 'WFI and purified water loops', desc: '316L, smooth internal surface, passivated for vaccine and injectable formulations.' },
         { title: 'CIP and SIP lines', desc: 'Smooth bore cleans faster, drains completely, and eliminates cross-contamination.' },
         { title: 'Hygienic dairy and beverage transfer', desc: 'SS 304L surface, ultra-smooth and easy to sanitise for FMCG facilities.' },
-        { title: 'High-purity gas and UPW lines', desc: 'Electropolished tubing guaranteed to Ra ≤0.4 µm down to ASME BPE SF4 requirements.' }
+        { title: 'High-purity water lines', desc: 'Electropolished tubing to the ASME BPE SF4 finish, with an Ra report for each lot.' }
       ],
       localNotes: [
         'Inland process market: Pune has no coastal air chloride threat, so 304L is safe and economical for interior food lines, while 316L remains mandatory for pharma WFI loops.',
@@ -55,7 +55,7 @@ export const maharashtraCityData = {
       },
       {
         q: 'What documents do I get for an audit?',
-        a: 'MTC EN 10204 3.1 with heat-number traceability, a PMI certificate, a hydro test certificate, a QA inspection report and a surface report with measured Ra. Passivation verification and ferrite check records are included. Third-party inspection can be arranged on request.'
+        a: 'MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply.'
       }
     ]
   },
@@ -66,13 +66,13 @@ export const maharashtraCityData = {
     state: 'Maharashtra',
     country: 'India',
     pageUrl: '/market-area/mumbai',
-    pageTitle: 'Electropolished Pipe Manufacturer in Mumbai | Sakshi Forge',
-    metaDescription: '316L & 304L electropolished SS pipes for Mumbai pharma, chemical and food plants. ASTM A270, MTC EN 10204 3.1, PMI tested. Made in Mumbai.',
+    pageTitle: 'Electropolished Pipes, Flanges & Forged Fittings in Mumbai',
+    metaDescription: '316L & 304L electropolished pipes and tubes, plus ASME B16.5 flanges and B16.11 forged fittings, from Mumbai. EN 10204 3.1 traced to heat number.',
     h1: 'Electropolished Pipes & Tubes Manufacturer and Supplier in Mumbai',
-    subHeadline: "We manufacture and electropolish SS 316L and 304L pipes and tubes at our own Mumbai, inside the Mumbai Metropolitan Region, and supply Mumbai's pharma, chemical, food and laboratory customers directly. Every order ships with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report.",
-    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
+    subHeadline: "We manufacture and electropolish SS 316L and 304L pipes and tubes in Mumbai and supply Mumbai's pharma, chemical, food and laboratory customers directly. Every order ships with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report.",
+    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Ra Report per EP Lot', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Mumbai's Industrial Belts",
@@ -80,12 +80,12 @@ export const maharashtraCityData = {
       zones: [
         { zone: 'Andheri MIDC / Marol', endUse: 'Small and mid-size manufacturers, pharma and engineering units', application: 'Purified water, process utility, skid piping', spec: '316L / 304L, cut to drawing' },
         { zone: 'SEEPZ, Andheri East', endUse: 'Export-oriented units', application: 'Clean utility, audit-ready document packs', spec: '316L, full documentation' },
-        { zone: 'Vikhroli / Powai / Kanjurmarg', endUse: 'Pharma and consumer-products plants, research and laboratory facilities', application: 'WFI, purified water, CIP, lab utility', spec: '316L, internal Ra ≤0.4 µm, surface report' },
-        { zone: 'Chembur–Trombay–Mahul', endUse: 'Oil, fertiliser and chemical-terminal belt', application: 'Lab, sampling, DM-water and clean-utility lines', spec: '316L; duplex 2205 after a media check' },
+        { zone: 'Vikhroli / Powai / Kanjurmarg', endUse: 'Pharma and consumer-products plants, research and laboratory facilities', application: 'WFI, purified water, CIP, lab utility', spec: '316L, SF4 finish, Ra report' },
+        { zone: 'Chembur–Trombay–Mahul', endUse: 'Oil, fertiliser and chemical-terminal belt', application: 'Lab, sampling, DM-water and clean-utility lines', spec: '316L after a media check; other grades: ask in your RFQ' },
         { zone: 'Mahape (Navi Mumbai)', endUse: 'Pharma, electronics and light engineering', application: 'Process and utility lines', spec: '316L / 304L' }
       ],
       applications: [
-        { title: 'WFI and purified water loops', desc: '316L with a smooth internal surface and verified passivation, for pharma and biotech plants in the north-eastern suburbs.' },
+        { title: 'WFI and purified water loops', desc: '316L with an SF4 electropolished internal surface, for pharma and biotech plants in the north-eastern suburbs.' },
         { title: 'CIP and SIP lines', desc: 'A smooth bore cleans faster and drains better, which matters for food, beverage and personal-care plants.' },
         { title: 'Laboratory and R&D utility', desc: 'Clean, documented tubing for research and quality-control facilities.' },
         { title: 'Clean utility in the Chembur–Trombay belt', desc: 'DM-water, sampling and instrument lines where cleanliness matters.' },
@@ -113,7 +113,7 @@ export const maharashtraCityData = {
       },
       {
         q: 'Can I appoint third-party inspection before dispatch?',
-        a: 'Standard documents include MTC EN 10204 3.1, PMI, hydro and a surface report with measured Ra.'
+        a: 'MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply.'
       }
     ]
   },
@@ -128,30 +128,30 @@ export const maharashtraCityData = {
     metaDescription: '316L & 304L electropolished SS pipes for Thane, Ambernath and Wagle Estate plants. ASTM A270, MTC EN 10204 3.1, 100% PMI tested. Quote within 30 minutes.',
     h1: 'Electropolished Pipes & Tubes Manufacturer and Supplier in Thane',
     subHeadline: "Thane district is one of Maharashtra's densest chemical and pharma belts, and Mumbai is a short drive away. We manufacture and electropolish SS 316L and 304L pipes and tubes in-house and supply Thane's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
-    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
+    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Ra Report per EP Lot', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Thane's Industrial Belts",
       description: "Thane district is one of the most industrialised in Maharashtra, and the belts inside it do different work. Wagle Industrial Estate, the state's first MIDC estate, hosts pharma and life-science units. The Ambernath, Badlapur and Dombivli estates are the district's chemical belts, with pharma alongside. Further out, the Trans-Thane Creek (TTC) area and the Atgaon complex at Shahapur add more pharma and process plants. A pipe for a pharma purified-water loop and one for a chemical transfer line are different problems, and we supply both.",
       zones: [
-        { zone: 'Wagle Industrial Estate (Thane)', endUse: 'Pharma and life-science units, light engineering', application: 'WFI, purified water, CIP, lab utility', spec: '316L, internal Ra ≤0.4 µm, surface report' },
-        { zone: 'Ambernath and Additional Ambernath MIDC', endUse: 'Chemical and pharma', application: 'Process transfer, purified water, utility', spec: '316L; duplex 2205 for chloride duty after a media check' },
+        { zone: 'Wagle Industrial Estate (Thane)', endUse: 'Pharma and life-science units, light engineering', application: 'WFI, purified water, CIP, lab utility', spec: '316L, SF4 finish, Ra report' },
+        { zone: 'Ambernath and Additional Ambernath MIDC', endUse: 'Chemical and pharma', application: 'Process transfer, purified water, utility', spec: '316L after a media check; other grades: ask in your RFQ' },
         { zone: 'Badlapur MIDC', endUse: 'Chemical, engineering, food and pharma', application: 'Process and utility lines', spec: '316L / 304L' },
         { zone: 'Dombivli MIDC (Phase I and II)', endUse: 'Chemical and pharma', application: 'Process utility, purified water', spec: '316L' },
         { zone: 'TTC / Shiravane (Navi Mumbai)', endUse: 'Pharma and chemical', application: 'Process and purified-water lines', spec: '316L' },
         { zone: 'Atgaon, Shahapur', endUse: 'Pharma and mixed process', application: 'Utility and process', spec: '316L / 304L' }
       ],
       applications: [
-        { title: 'WFI and purified water loops', desc: '316L with a smooth internal surface and verified passivation, for pharma and life-science units.' },
-        { title: 'Chemical process transfer', desc: '316L for moderate chloride duty and duplex 2205 for chloride-heavy media, chosen after reviewing fluid and temperature.' },
+        { title: 'WFI and purified water loops', desc: '316L with an SF4 electropolished internal surface, for pharma and life-science units.' },
+        { title: 'Chemical process transfer', desc: '316L for moderate chloride duty, chosen after reviewing fluid and temperature. For chloride-heavy media, ask in your RFQ about other grades.' },
         { title: 'CIP and SIP lines', desc: 'A smooth bore cleans faster and drains better, which matters for food, beverage and personal-care plants.' },
         { title: 'Laboratory and quality-control utility', desc: 'Clean, documented tubing for in-plant quality labs.' },
         { title: 'Equipment and skid builders', desc: 'Cut-to-length pipe with heat-number traceability for fabricators serving Thane\'s plants.' }
       ],
       localNotes: [
-        'Regulated, closely watched belts: Chemical estates in Thane district operate under close regulatory scrutiny, so leak-tested, fully documented piping matters. Every order ships with hydro and PMI certificates.',
+        'Regulated, closely watched belts: Chemical estates in Thane district operate under close regulatory scrutiny, so fully documented piping matters. Every order ships with an EN 10204 3.1 certificate and PMI on every length.',
         'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
         'Mixed media: A Wagle pharma unit and an Ambernath chemical plant need different grades. We recommend by media, not habit, and flag the hard limits upfront: no hydrofluoric acid, and no abrasive slurries.'
       ]
@@ -163,12 +163,12 @@ export const maharashtraCityData = {
         a: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.'
       },
       {
-        q: 'Is 316L enough for Ambernath chemical lines, or do I need duplex?',
-        a: '316L suits many moderate-chloride duties, while duplex 2205 is the stronger choice for chloride-heavy media. Share the fluid, concentration and temperature and we will recommend a grade. Avoid hydrofluoric acid and abrasive slurries.'
+        q: 'Is 316L enough for Ambernath chemical lines?',
+        a: '316L suits many moderate-chloride duties; chloride-heavy media may need a higher-alloy grade, so ask in your RFQ. Share the fluid, concentration and temperature and we will recommend a grade. Avoid hydrofluoric acid and abrasive slurries.'
       },
       {
         q: 'What documents support a pharma audit at Wagle Estate?',
-        a: 'MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but do not replace your own validation documentation.'
+        a: 'MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply.'
       },
       {
         q: 'Can you cut to length for small plants?',
@@ -184,31 +184,30 @@ export const maharashtraCityData = {
     country: 'India',
     pageUrl: '/market-area/tarapur',
     pageTitle: 'Electropolished Pipe Manufacturer in Tarapur | Sakshi Forge',
-    metaDescription: 'Electropolished 316L & duplex pipes for Tarapur MIDC pharma and chemical plants. ASTM A270/A790, MTC EN 10204 3.1, PMI tested. Quote within 30 minutes.',
+    metaDescription: 'Electropolished 316L & 304L pipes for Tarapur MIDC pharma and chemical plants. ASTM A270, MTC EN 10204 3.1, PMI tested. Quote within 30 minutes.',
     h1: 'Electropolished Pipes & Tubes Manufacturer and Supplier in Tarapur',
-    subHeadline: 'Tarapur MIDC is a planned chemical hub with pharma and intermediates plants spread across more than a thousand hectares. We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and supply Tarapur\'s clean-utility and process lines, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.',
-    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270 / A790'],
+    subHeadline: 'Tarapur MIDC is a planned chemical hub with pharma and intermediates plants spread across more than a thousand hectares. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Tarapur\'s clean-utility and process lines, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.',
+    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Ra Report per EP Lot', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: 'Electropolished Pipe for Tarapur and Boisar',
       description: 'Tarapur MIDC sits on the Palghar coast north of Mumbai and is one of Maharashtra\'s main planned chemical estates. Pharma and API units, specialty-chemical plants and intermediates makers work side by side, and so do textile-processing units. They need different things. A pharma unit needs a measured surface finish and a document trail its auditors can follow. A chemical unit needs the right alloy for its media. We supply both from one factory, and we ask for your media before we quote.',
       zones: [
-        { zone: 'Tarapur MIDC, pharma and API units', endUse: 'Pharma formulation, APIs and intermediates', application: 'Purified water, WFI, clean utility', spec: '316L, internal Ra ≤0.4 µm, surface report' },
-        { zone: 'Tarapur MIDC, specialty chemical units', endUse: 'Specialty chemicals and intermediates', application: 'Process transfer, utility', spec: '316L; duplex 2205 after a media check' },
+        { zone: 'Tarapur MIDC, pharma and API units', endUse: 'Pharma formulation, APIs and intermediates', application: 'Purified water, WFI, clean utility', spec: '316L, SF4 finish, Ra report' },
+        { zone: 'Tarapur MIDC, specialty chemical units', endUse: 'Specialty chemicals and intermediates', application: 'Process transfer, utility', spec: '316L after a media check; other grades: ask in your RFQ' },
         { zone: 'Boisar / Salwad / Kolavade', endUse: 'Mixed chemical, pharma and textile-processing units', application: 'Process water, dosing and utility lines', spec: '316L / 304L' }
       ],
       applications: [
-        { title: 'Purified water and WFI for pharma and API units', desc: '316L with a smooth internal surface and verified passivation.' },
+        { title: 'Purified water and WFI for pharma and API units', desc: '316L with an SF4 electropolished internal surface.' },
         { title: 'Clean utility for chemical plants', desc: 'DM-water, sampling and instrument lines where cleanliness matters.' },
-        { title: 'Chloride-heavy process lines', desc: 'Duplex 2205, once we have seen your fluid, concentration and temperature.' },
         { title: 'Textile-processing water and dosing lines', desc: '316L where dye-house salts bring chlorides, 304L for plain utility.' },
         { title: 'Equipment and skid builders', desc: 'Cut-to-length pipe with heat-number traceability for fabricators serving Tarapur\'s plants.' }
       ],
       localNotes: [
-        'A planned chemical hub with a common effluent plant: Tarapur MIDC spans roughly 1,035 hectares. Plants here value leak-free, traceable piping, so every order ships with hydro and PMI certificates.',
-        'Pharma and chemical side by side: Pharma units need measured Ra and passivation records. Chemical units need the right alloy. We recommend by media, not habit.',
+        'A planned chemical hub with a common effluent plant: Tarapur MIDC spans roughly 1,035 hectares. Plants here value traceable piping, so every order ships with an EN 10204 3.1 certificate and PMI on every length.',
+        'Pharma and chemical side by side: Pharma units need a measured Ra report. Chemical units need the right alloy. We recommend by media, not habit.',
         'Honest fit: Many reactor-side chemical lines use glass-lined or specialty-alloy piping. Our electropolished stainless pipe fits purified-water, clean-utility and non-aggressive transfer lines, and we will say so before you order. Avoid hydrofluoric acid and abrasive slurries.'
       ]
     },
@@ -219,16 +218,12 @@ export const maharashtraCityData = {
         a: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.'
       },
       {
-        q: 'Which grade should I choose for Tarapur chemical plants, 316L or duplex?',
-        a: '316L suits pharma-grade water and moderate-chloride duties. Duplex 2205 is the stronger choice for chloride-heavy media. Send us the fluid, concentration and temperature and we will recommend a grade. Avoid hydrofluoric acid and abrasive slurries.'
+        q: 'Which grade should I choose for Tarapur chemical plants?',
+        a: '316L suits pharma-grade water and moderate-chloride duties; chloride-heavy media may need a higher-alloy grade, so ask in your RFQ. Send us the fluid, concentration and temperature and we will recommend a grade. Avoid hydrofluoric acid and abrasive slurries.'
       },
       {
         q: 'What documents do pharma units in Tarapur get?',
-        a: 'MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but do not replace your own validation documentation.'
-      },
-      {
-        q: 'Do you supply duplex electropolished pipe?',
-        a: 'Yes. Duplex 2205 (UNS S31803) is available welded and seamless, 1/2 inch to 8 inch, to ASTM A790. Super duplex on request.'
+        a: 'MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply.'
       }
     ]
   },
@@ -243,9 +238,9 @@ export const maharashtraCityData = {
     metaDescription: 'Electropolished 316L & 304L pipes for Nashik pharma, wine and beverage plants. ASTM A270, MTC EN 10204 3.1, PMI tested. Quote within 30 minutes.',
     h1: 'Electropolished Pipes & Tubes Manufacturer and Supplier in Nashik',
     subHeadline: 'Nashik combines automotive and engineering estates, a large wine and beverage sector, and growing food and pharma capacity. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Nashik\'s plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.',
-    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
+    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Ra Report per EP Lot', 'ASTM A269 / A270'],
     defaultFilter: { grade: '304L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Nashik's Industrial Belts",
@@ -259,7 +254,7 @@ export const maharashtraCityData = {
       ],
       applications: [
         { title: 'Wine and beverage transfer lines', desc: 'A smooth, passivated interior that cleans easily and does not hold residue or yeast buildup.' },
-        { title: 'Pharma and consumer-goods purified water', desc: '316L with a measured Ra and verified passivation for formulation facilities.' },
+        { title: 'Pharma and consumer-goods purified water', desc: '316L with an Ra report per electropolished lot for formulation facilities.' },
         { title: 'CIP and SIP lines', desc: 'A smooth bore cleans faster and drains better across process shifts.' },
         { title: 'Skid and equipment builders', desc: 'Cut-to-length pipe with heat-number traceability for fabricators serving Nashik\'s plants.' },
         { title: 'Food and agro processing', desc: 'Hygienic transfer for Igatpuri, Dindori and Vinchur food clusters.' }
@@ -282,7 +277,7 @@ export const maharashtraCityData = {
       },
       {
         q: 'What documents support audits at Satpur and Sinnar plants?',
-        a: 'MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but do not replace your own validation documentation.'
+        a: 'MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply.'
       },
       {
         q: 'Can you supply cut lengths and small lots for Ambad fabricators?',
@@ -301,22 +296,22 @@ export const maharashtraCityData = {
     metaDescription: 'Electropolished 316L & 304L pipes for Aurangabad Waluj, Chikalthana and Shendra plants. ASTM A270, MTC EN 10204 3.1, PMI tested. Quote within 30 minutes.',
     h1: 'Electropolished Pipes & Tubes Manufacturer and Supplier in Aurangabad (Chhatrapati Sambhajinagar)',
     subHeadline: 'Aurangabad pairs long-established MIDC estates with the new Shendra-Bidkin industrial city, where plants are being built from scratch. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Aurangabad\'s plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.',
-    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
+    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Ra Report per EP Lot', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Aurangabad's Industrial Belts",
       description: 'Aurangabad\'s industry is concentrated in a few large belts. Waluj MIDC is the biggest and most established, with a heavy engineering and automotive base. Chikalthana MIDC adds a mix of pharma and light engineering units. To the south, the Shendra-Bidkin Industrial Area (AURIC), developed under the Delhi–Mumbai Industrial Corridor, is a greenfield industrial city. Its published focus sectors include automobiles, pharmaceuticals and biotechnology, heavy engineering, food processing and electronics. Plants in an area like that specify their piping early, so we work from drawings as well as from stock.',
       zones: [
         { zone: 'Waluj MIDC', endUse: 'Heavy engineering and automotive', application: 'Clean utility, DM water, CIP, skid assemblies', spec: '304L / 316L, cut to drawing' },
-        { zone: 'Chikalthana MIDC', endUse: 'Pharma and light engineering', application: 'Purified water, process utility, lab lines', spec: '316L, internal Ra ≤0.4 µm, surface report' },
+        { zone: 'Chikalthana MIDC', endUse: 'Pharma and light engineering', application: 'Purified water, process utility, lab lines', spec: '316L, SF4 finish, Ra report' },
         { zone: 'Shendra Five Star area', endUse: 'Electronics, automotive and precision manufacturing', application: 'Ultra-pure and clean-water utility', spec: '316L / 304L' },
         { zone: 'Bidkin (AURIC)', endUse: 'EV, auto, pharma and biotech, food processing, new-build plants', application: 'Design-stage specs for WFI, CIP and clean utilities', spec: '316L / 304L, project quotes' },
         { zone: 'Paithan MIDC', endUse: 'Mixed manufacturing, including pharma', application: 'Process and purified-water lines', spec: '316L' }
       ],
       applications: [
-        { title: 'Pharma purified water and WFI', desc: '316L with a smooth internal surface and verified passivation, for Chikalthana and Paithan units.' },
+        { title: 'Pharma purified water and WFI', desc: '316L with an SF4 electropolished internal surface, for Chikalthana and Paithan units.' },
         { title: 'Clean utility in engineering and automotive plants', desc: 'DM-water, cooling and instrument lines where cleanliness matters, in Waluj.' },
         { title: 'New-build plants at Shendra-Bidkin', desc: 'Quotes against your drawings and specifications at design stage, with the document pack you will need for commissioning.' },
         { title: 'Food processing and CIP', desc: 'A smooth bore cleans faster and drains better without residue.' },
@@ -344,7 +339,7 @@ export const maharashtraCityData = {
       },
       {
         q: 'What documents support a pharma audit?',
-        a: 'MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but do not replace your own validation documentation.'
+        a: 'MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply.'
       }
     ]
   },
@@ -359,9 +354,9 @@ export const maharashtraCityData = {
     metaDescription: 'Electropolished 316L & 304L pipes for Amravati MIDC food, agro and process plants. ASTM A270, MTC EN 10204 3.1, PMI tested. Quote within 30 minutes.',
     h1: 'Electropolished Pipes & Tubes Manufacturer and Supplier in Amravati',
     subHeadline: "Amravati is building one of India's largest textile regions, and its MIDC estates also host food and agro-processing units that need clean, easy-to-sanitise pipe. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Amravati's plants directly, packed for the long haul, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
-    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
+    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Ra Report per EP Lot', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Amravati's Industrial Belts",

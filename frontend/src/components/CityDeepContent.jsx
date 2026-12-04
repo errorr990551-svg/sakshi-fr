@@ -78,3 +78,35 @@ export default function CityDeepContent({ slug }) {
     </article>
   );
 }
+
+// Old "industrial-pipe-flange-manufacturer-in-<city>" URLs now land on Indian city pages,
+// so those visitors get a short path to the flange and forged-fitting pages.
+const FLANGE_LINKS = [
+  ['Flanges', '/flanges/'],
+  ['Forged fittings', '/forged-fittings/'],
+  ['Stainless steel flanges', '/stainless-steel-flanges/'],
+  ['Industrial flanges guide', '/blog/industrial-flanges-guide-types-faces-classes/'],
+  ['ASME B16.11 fittings guide', '/blog/asme-b16-11-forged-fittings-guide/'],
+];
+
+export function CityFlangeLinks({ city }) {
+  return (
+    <section style={{ padding: '3rem 0', backgroundColor: 'var(--bg-dark-900)', borderTop: '1px solid var(--border-color)' }}>
+      <div className="container" style={{ maxWidth: '980px' }}>
+        <h2 style={{ ...h2Style, fontSize: '1.5rem' }}>Flanges and Forged Fittings for {city}</h2>
+        <p style={pStyle}>
+          Besides electropolished tube, Sakshi Forge supplies ASME B16.5 flanges and ASME B16.11 forged fittings
+          from Mumbai in 304, 304L, 316 and 316L; other grades: ask in your RFQ. For a quote within 30 minutes, send
+          the size, pressure class, facing or end type, grade and quantity.
+        </p>
+        <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexWrap: 'wrap', gap: '0.6rem' }}>
+          {FLANGE_LINKS.map(([label, href]) => (
+            <li key={href}>
+              <a href={href} onClick={(e) => handleLinkClick(e, href)} style={{ display: 'inline-block', padding: '0.45rem 0.9rem', border: '1px solid var(--border-color)', borderRadius: '4px', fontSize: '0.9rem' }}>{label}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}

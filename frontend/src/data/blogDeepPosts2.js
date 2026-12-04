@@ -75,6 +75,7 @@ ${cta('Supplying a WFI or purified water loop?', 'We supply 316L tube to ASME BP
 <h2>7. Rouge: Why It Forms and How Electropolishing Helps</h2>
 <p>Rouge is an iron-oxide film that forms on stainless steel in hot water and clean steam systems. It is commonly described in three classes: Class I, a migratory film of loose particles from upstream sources; Class II, formed in place on the surface by oxidation; and Class III, a dark, tenacious magnetite layer typical of high-temperature clean steam. Rouge is not a sign that the steel is failing, but it can shed particles, and an unexpected change in rouge is a deviation that has to be investigated.</p>
 <p>An electropolished bore slows rouge because its passive film is enriched in chromium and its surface has less area for the film to grow on. It does not stop rouge. Plan a monitoring programme, define action levels and schedule derouging and re-passivation with suitable chemistry when needed. Our article on <a href="/blog/passivation-after-electropolishing/">passivation after electropolishing</a> covers re-passivation chemistry.</p>
+<p>How to classify a finding, when it becomes a product risk and how to investigate it are covered in <a href="/blog/rouge-in-stainless-steel-pharma-systems/">rouge in stainless steel pharma systems</a>.</p>
 
 <h2>8. Welds, Joints and Instruments</h2>
 <p>A WFI loop is an orbitally welded system. Clamp joints are limited to equipment connections that must be opened. Product-contact welds are autogenous orbital GTAW with a high-purity argon purge, borescope inspected against ASME BPE acceptance criteria and recorded on a weld map with the heat numbers of both components. Field welds are not electropolished, which is why purge quality decides how close the weld bead comes to the performance of the tube. See our <a href="/blog/orbital-welding-ep-tube/">orbital welding guidelines</a> for the details.</p>
@@ -1473,6 +1474,181 @@ ${cta("Ordering EP tube?", "Tell us the size, grade and finish designation. Quot
       { q: "Does BA tube meet ASME BPE SF4?", a: "Not by itself. SF4 means mechanically polished and electropolished with Ra 0.38 µm maximum. Order SF4 and a Ra report if that is what your specification requires." },
       { q: "Why does bright annealing avoid pickling?", a: "The furnace atmosphere of hydrogen or cracked ammonia stops oxide scale forming, so there is no scale to remove with acid." },
       { q: "Which is better for pharma product contact?", a: "Pharma product-contact lines are commonly specified to an ASME BPE finish such as SF4, which is electropolished. Follow the finish named in your user requirement or piping class." }
+    ]
+  },
+  {
+    id: "316l-sulfur-content-orbital-welding",
+    slug: "316l-sulfur-content-orbital-welding",
+    seoTitle: "316L Sulfur Content for Orbital Welding: 0.005–0.017%",
+    title: "316L Sulfur Content for Orbital Welding: Why the 0.005–0.017% Band Exists",
+    category: "Welding & Installation",
+    date: "December 4, 2026",
+    readTime: "7 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "Why ASME BPE holds 316L sulfur at 0.005–0.017% for orbital welding: how sulfur steers the weld pool, what goes wrong between heats, what to put on the order.",
+    image: "",
+    tags: ["316L", "Sulfur", "Orbital Welding", "ASME BPE", "ASTM A270", "Weld Penetration"],
+    keyTakeaways: [
+      "ASME BPE asks for 0.005% to 0.017% sulfur in 316L tube and fittings that will be orbitally welded.",
+      "Sulfur changes how surface tension pulls heat through the molten pool, so it sets how deep and how wide a weld goes.",
+      "Below roughly 0.005–0.008% sulfur the pool spreads wide and shallow; one source reports beads up to 50% wider and up to 40% more heat needed.",
+      "The bigger risk is a mismatch: the arc pulls toward the low-sulfur side, which can leave the other side of the root unfused.",
+      "Order the band by name, keep heat numbers on the weld map, and check compatibility before production welds when heats change."
+    ],
+    content: `
+<h2>1. The Short Answer</h2>
+<p>For 316L tube and fittings that will be joined by orbital welding, ASME BPE calls for a sulfur content between <strong>0.005% and 0.017%</strong>. The general 316 grades allow up to 0.030% with no lower limit. The band is narrow on purpose: an orbital welder runs a fixed program, and sulfur is the element that most changes how the weld pool behaves under that program. Hold sulfur inside the band, on both sides of every joint, and one weld schedule gives the same penetration from joint to joint.</p>
+
+<h2>2. Why a Trace Element Matters So Much</h2>
+<p>Sulfur is an impurity in steel, yet a small amount helps the weld. It changes the way the surface tension of molten metal varies with temperature. That gradient drives flow inside the pool, an effect named after Marangoni. With moderate sulfur, the flow carries heat down into the joint, giving a deep, narrow bead. With very little sulfur, the flow reverses and carries heat outward, so the pool spreads sideways and penetrates less.</p>
+<table>
+<thead><tr><th>Sulfur level</th><th>What the weld pool does</th><th>What the welder sees</th></tr></thead>
+<tbody>
+<tr><td>Very low (published examples 0.001–0.003%)</td><td>Heat flows to the edges of the pool</td><td>Wide, shallow bead; more current needed for the same penetration; outside often concave and rougher</td></tr>
+<tr><td>Inside the BPE band (0.005–0.017%)</td><td>Heat flows toward the centre and down</td><td>Consistent penetration from a fixed program</td></tr>
+<tr><td>Ordinary 316L (one source: 0.015–0.025%)</td><td>Good penetration, but the extra sulfur is an impurity</td><td>Welds easily; above the BPE band's upper limit</td></tr>
+</tbody>
+</table>
+<p>The sources do not agree on an exact turning point. A 1999 article by Barbara Henon of Arc Machines places the change in pool behaviour below about 0.008% sulfur; a Swagelok distributor blog places it below 0.005%. Either way, the low end of the BPE band sits close to where welding starts to get harder.</p>
+
+<h2>3. What Low Sulfur Costs</h2>
+<p>The Swagelok blog gives two numbers that make the effect concrete. With low sulfur, the bead can be <strong>50% wider</strong>, and the weld heat may need to rise by <strong>as much as 40%</strong> to reach the same penetration. More heat is not free: it widens the heat-affected zone, encourages grain growth and can lower the corrosion resistance of the weld, which is exactly the zone where heat tint and rouge start. Our <a href="/blog/orbital-welding-ep-tube/">orbital welding guide for EP tube</a> covers purge, heat tint and the heat-affected zone in detail.</p>
+
+<h2>4. The Real Trap: Two Heats in One Joint</h2>
+<p>Welding very low-sulfur material to itself is manageable: the welder raises the current and the result is repeatable. The problem is a joint where one side has much less sulfur than the other. Henon describes it plainly: the arc deflects toward the low-sulfur side, penetration goes deeper there, and a bead can fully penetrate the low-sulfur part while leaving the other side unfused on the inside. On a hygienic line that is a rejected weld at best. At worst it is a crevice that nobody sees.</p>
+<p>Even inside the band, heats differ. The same article notes that one heat may need slightly less amperage and the next slightly more, and that a new heat usually needs only a small program change. The practical rules it gives:</p>
+<ul>
+<li>Keep track of which heats are on site and where each one goes.</li>
+<li>Check welding compatibility between heats before making production welds.</li>
+<li>Expect to adjust the program a little when a new heat arrives, and record the change.</li>
+</ul>
+
+${cta("Need 316L with controlled sulfur?", "Send the size, wall, finish and the sulfur band on your specification. Quote within 30 minutes, 24×7, with an EN 10204 3.1 certificate traced to each heat.")}
+
+<h2>5. Where the Number Appears in Specifications</h2>
+<p>Alfa Laval and Steel &amp; O'Brien both cite ASME BPE for the 0.005–0.017% range in tubes and fittings. Henon's article ties the same range to the pharmaceutical-quality supplementary requirement of ASTM A270, which is why the A270 order and the BPE requirement often carry the same limit. Some semiconductor bar specifications go the other way, with very low sulfur caps, and need their own weld development. The standard itself is sold by ASME; check the current edition named in your piping class before quoting a table number.</p>
+
+<h2>6. What to Put on the Order</h2>
+<ul>
+<li>Grade and standard: for example 316L to ASTM A270, ASME BPE.</li>
+<li>Sulfur: 0.005–0.017%, applied to tube <em>and</em> fittings, so both sides of each weld fall inside the band.</li>
+<li>Finish designation, such as SF4, and a Ra report per lot. See <a href="/blog/sf1-vs-sf4-surface-finish/">SF1 vs SF4</a>.</li>
+<li>An EN 10204 3.1 certificate per heat, showing the measured sulfur. Our page on the <a href="/en-10204-31-mtc/">EN 10204 3.1 certificate</a> shows where to find it.</li>
+<li>Heat numbers marked on every length, so the weld map can record which heats meet in each joint.</li>
+</ul>
+
+<h2>7. How to Read the Certificate</h2>
+<p>Find the chemical analysis row for the heat and read the S value. It should sit between 0.005 and 0.017. Then compare it with the certificate for the fittings that will be welded to it. Two values both inside the band are fine. A tube at the bottom of the band and a fitting at the top is still compliant, but tell the welding team, because that pair is where a test weld earns its time.</p>
+
+<h2>8. What We Supply</h2>
+<p>Sakshi Forge, Mumbai, supplies 316L and 304L electropolished tube and pipe to ASTM A270, A269, A249 and A312, in SF1 and SF4, with 904L supplied electropolished. Every heat carries an EN 10204 3.1 certificate traced to its heat number, PMI is done on every length, and each EP lot has an internal Ra report. Start with <a href="/asme-bpe-electropolished-tubes/">ASME BPE electropolished tubes</a> or <a href="/ss-316l-electropolished-pipes/">SS 316L electropolished pipes</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.chemicalonline.com/doc/considerations-for-orbital-welding-in-bioproc-0008" target="_blank" rel="noopener">Barbara K. Henon, Arc Machines: Considerations for orbital welding in bioprocess piping, Part II (1999)</a></li>
+<li><a href="https://northerncal.swagelok.com/blog/do-you-have-the-right-stuff-for-good-orbital-welding" target="_blank" rel="noopener">Swagelok Northern California: Do you have the right stuff for good orbital welding?</a></li>
+<li><a href="https://alfalaval.com/media/stories/pharmaceutical-production/how-to-choose-quality-tubes-and-fittings-for-pharmaceutical-processes-material-composition" target="_blank" rel="noopener">Alfa Laval: Tubes and fittings for pharmaceutical processes, material composition</a></li>
+<li><a href="https://www.steelobrien.com/resource-library/blog/why-is-controlled-sulfur-so-important/" target="_blank" rel="noopener">Steel &amp; O'Brien: Why controlled sulfur matters in ASME BPE fittings</a></li>
+</ul>
+`,
+    faqs: [
+      { q: "What sulfur content does ASME BPE require for 316L?", a: "0.005% to 0.017% for 316L tube and fittings that will be orbitally welded. The general 316L grade only sets a maximum of 0.030%." },
+      { q: "Why does low sulfur make orbital welding harder?", a: "Sulfur changes how surface tension moves heat through the molten pool. With very little sulfur, heat flows outward, so the bead is wide and shallow and more current is needed for full penetration." },
+      { q: "What happens when tubes of different sulfur are welded together?", a: "The arc deflects toward the low-sulfur side. Penetration is deeper there and the higher-sulfur side can be left unfused on the inside of the joint." },
+      { q: "Is higher sulfur better for welding?", a: "Up to a point. More sulfur helps penetration, but sulfur is an impurity, so ASME BPE caps it at 0.017% for orbital welded 316L." },
+      { q: "How do I check the sulfur of my tube?", a: "Read the S value in the chemical analysis on the EN 10204 3.1 certificate for that heat, and compare it with the certificates of the fittings it will be welded to." }
+    ]
+  },
+  {
+    id: "rouge-in-stainless-steel-pharma-systems",
+    slug: "rouge-in-stainless-steel-pharma-systems",
+    seoTitle: "Rouge in Pharma Stainless Systems: Classes, Causes, Control",
+    title: "Rouge in Stainless Steel Pharma Water and Steam Systems: Classes, Causes and Control",
+    category: "Pharma & Biotech",
+    date: "December 4, 2026",
+    readTime: "8 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "Rouge in PW, WFI and clean steam systems: Class I, II and III, why hot systems rouge more, when it is a product risk, how to investigate and what EP can do.",
+    image: "",
+    tags: ["Rouge", "Rouging", "WFI", "Clean Steam", "316L", "Electropolishing", "Derouging"],
+    keyTakeaways: [
+      "Rouge is a reddish-brown to black corrosion deposit on the wetted surfaces of stainless steel water and steam systems, including 316L.",
+      "Class I is wipeable and leaves the surface beneath unchanged; Class II adheres and is linked to poor passivation; Class III is blue-black magnetite from hot steam.",
+      "The hotter a system runs or is sanitised, the more it tends to rouge; in hot systems it cannot be fully prevented.",
+      "Rouge matters when particles or metal ions can reach the product. A wipe test, a check of filters and gaskets, and a look for pitting are the first steps.",
+      "Derouging removes it, but it returns. Electropolishing and passivation reduce the risk or delay the onset; they do not remove the need for monitoring."
+    ],
+    content: `
+<h2>1. What Rouge Is</h2>
+<p>Rouge is the name for reddish-brown to black deposits that appear on the inside walls of stainless steel systems carrying purified water (PW), water for injection (WFI) or pure steam. It is a form of surface corrosion. The ECA Academy summary links it to a weakening of the passive layer, and notes that it also occurs on high-quality grades such as 316L. In water systems it usually shows as a reddish film that rubs off. In steam systems it is more often a dark, firmly bonded layer, sometimes called blacking.</p>
+
+<h2>2. The Three Classes</h2>
+<table>
+<thead><tr><th>Class</th><th>Description (ECA Academy)</th><th>Where you tend to find it</th><th>First question to ask</th></tr></thead>
+<tbody>
+<tr><td>Class I</td><td>Wipeable deposited corrosion product; the surface beneath is not altered</td><td>Water systems, often downstream of where it formed</td><td>Where is it coming from?</td></tr>
+<tr><td>Class II</td><td>Adherent corrosion product, associated with surfaces that were not passivated well enough</td><td>Surfaces with a poor or damaged passive layer</td><td>Was this surface properly passivated, and is it intact?</td></tr>
+<tr><td>Class III</td><td>Blue-black corrosion product (magnetite)</td><td>Hot steam systems</td><td>Is the layer stable, or shedding?</td></tr>
+</tbody>
+</table>
+<p>Not every company uses these classes. A PharmTech article by John Anderson of Lonza notes that firms use many different classifications, and describes rouge seen as anything from a glazed purple or shiny black film to a powdery red deposit. Whatever scheme your site uses, write it into the SOP so that two inspectors give the same answer.</p>
+
+<h2>3. Why Some Systems Rouge More</h2>
+<ul>
+<li><strong>Temperature.</strong> ECA's summary says that the hotter a system is run or thermally sanitised, the more rouge it tends to show, and that in systems stored hot it is almost impossible to prevent completely. Temperatures above 65 °C are often cited.</li>
+<li><strong>Operation.</strong> Flow, standstill and the way the system is run change the rate.</li>
+<li><strong>Tank blanketing.</strong> A nitrogen overlay in tanks can make rouging worse. Ozonation can work against it.</li>
+<li><strong>Surface condition.</strong> Class II is associated with poorly passivated surfaces, so the state of the bore at hand-over matters.</li>
+</ul>
+<p>That last point is where tube and weld quality come in. Weld heat tint leaves a surface with less chromium, which is a weaker starting point; our <a href="/blog/orbital-welding-ep-tube/">orbital welding guide</a> explains why. The hot-versus-ambient loop choice is covered in our <a href="/blog/wfi-loop-piping-design/">WFI loop piping design</a> article.</p>
+
+<h2>4. When Rouge Becomes a Product Risk</h2>
+<p>Rouge is often first noticed by eye, and it does not necessarily push routine tests such as conductivity out of range. It becomes a concern when particles can reach the product, or when even small amounts of metal ions could affect a product's stability. Anderson's test is simple: if the rouge wipes off on a swab or glove, or turns up on downstream filters or gaskets, assume it can also be in the water or process stream. He points to 21 CFR 211.65(a), the US rule that equipment surfaces must not alter the product, as the requirement this touches.</p>
+
+<h2>5. How to Investigate a Finding</h2>
+<ol>
+<li><strong>Confirm it is rouge.</strong> Anderson advises first ruling out product residue. Where it is not clear, the deposit can be sent for FTIR analysis.</li>
+<li><strong>Classify it</strong> using the site SOP: visual criteria, a roughness measurement and a swab or wipe test.</li>
+<li><strong>Look for damage.</strong> Inspect closely for pitting or flaking in the affected area.</li>
+<li><strong>Judge cleanability.</strong> A spot that cannot be cleaned is a place where biofilm could develop.</li>
+<li><strong>Decide on risk.</strong> ECA describes a lifecycle approach: monitor, analyse the risk, then take targeted action.</li>
+</ol>
+
+${cta("Building or replacing a PW, WFI or steam line?", "Send the sizes, grade and finish. Quote within 30 minutes, 24×7, with an EN 10204 3.1 certificate per heat and an internal Ra report per EP lot.")}
+
+<h2>6. Derouging, Passivation and Electropolishing</h2>
+<p>Rouge is removed with derouging treatments, usually followed by restoring a suitable surface condition such as passivation. ECA's summary is candid: experience shows it comes back after a while. For that reason, derouging is a maintenance task with a schedule, not a one-off repair. ECA also notes a view from the literature that stainless water distribution systems may not need chemical passivation at all, because the oxygen in the water repassivates the surface within minutes. Sites differ on this, so follow your own validated procedure.</p>
+<p>On materials, the honest position is this: passivation and electropolishing can reduce the risk of rouge or delay its onset. They do not make a hot system rouge-free. An electropolished bore starts with a smoother, chromium-enriched surface and less area for a film to grow on; our <a href="/blog/passivation-after-electropolishing/">passivation after electropolishing</a> article covers the chemistry. Process control, mainly temperature, remains the strongest lever, and ECA notes that it always has to be balanced against microbial control.</p>
+
+<h2>7. What This Means for the Tube Order</h2>
+<table>
+<thead><tr><th>Decision</th><th>Why it matters for rouge</th></tr></thead>
+<tbody>
+<tr><td>316L, with 904L where specified</td><td>Rouge still forms on 316L, so the grade is a base line, not a cure</td></tr>
+<tr><td>Bore finish: SF4 (electropolished) where the specification names it</td><td>Electropolishing can reduce or delay rouge; see <a href="/blog/sf1-vs-sf4-surface-finish/">SF1 vs SF4</a></td></tr>
+<tr><td>Controlled sulfur for orbital welding</td><td>Consistent welds with full penetration leave fewer weak spots; see <a href="/blog/316l-sulfur-content-orbital-welding/">316L sulfur for orbital welding</a></td></tr>
+<tr><td>3.1 certificate per heat and a Ra report per lot</td><td>A recorded baseline for the surface you start with, useful when rouge is investigated later</td></tr>
+</tbody>
+</table>
+
+<h2>8. What We Supply</h2>
+<p>Sakshi Forge, Mumbai, supplies electropolished tube and pipe in 304L and 316L to ASTM A270, A269, A249 and A312, in SF1 and SF4, with 904L supplied electropolished. Every heat carries an EN 10204 3.1 certificate traced to its heat number, PMI is done on every length, and each EP lot has an internal Ra report. See <a href="/industries/pharmaceutical-electropolished-pipes/">EP pipes for pharmaceutical plants</a> or <a href="/asme-bpe-electropolished-tubes/">ASME BPE electropolished tubes</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.gmp-compliance.org/gmp-news/rouging-in-pharmaceutical-water-and-pure-steam-systems-causes-effects-and-control-measures" target="_blank" rel="noopener">ECA Academy: Rouging in pharmaceutical water and pure steam systems, causes, effects and control measures</a></li>
+<li><a href="https://www.pharmtech.com/view/classifying-rouge-helps-define-remediation-procedures" target="_blank" rel="noopener">John Anderson, Pharmaceutical Technology: Classifying rouge helps define remediation procedures</a></li>
+</ul>
+`,
+    faqs: [
+      { q: "What is rouge in pharmaceutical water systems?", a: "A reddish-brown to black corrosion deposit on the wetted stainless steel surfaces of PW, WFI and pure steam systems. It is linked to a weakening of the passive layer and also forms on 316L." },
+      { q: "What are Class I, II and III rouge?", a: "In the classes summarised by the ECA Academy, Class I is a wipeable deposit that leaves the surface beneath unchanged, Class II is an adherent product linked to poorly passivated surfaces, and Class III is blue-black magnetite typical of hot steam systems." },
+      { q: "Is rouge harmful to the product?", a: "It becomes a concern if particles can enter the product or if metal ions could affect product stability. If it wipes off on a swab or shows up on downstream filters or gaskets, assume it can reach the stream and investigate." },
+      { q: "Can electropolishing prevent rouge?", a: "No. Electropolishing and passivation can reduce the risk or delay the onset, but hot water and steam systems still need monitoring and periodic derouging." },
+      { q: "Why does rouge come back after derouging?", a: "The conditions that formed it, mainly high temperature, are still there. That is why derouging is planned as recurring maintenance with monitoring between treatments." },
+      { q: "Does rouge show up in conductivity results?", a: "Not necessarily. Rouge is often first noticed by eye and may not move routine parameters such as conductivity." }
     ]
   }
 ];

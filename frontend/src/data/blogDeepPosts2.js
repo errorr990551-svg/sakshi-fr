@@ -57,6 +57,7 @@ export const deepPosts2 = [
 <h2>4. Dead Legs: The 2D Rule</h2>
 <p>A dead leg is any branch where water stands when the point of use is closed. ASME BPE recommends that the branch length L, measured from the inside wall of the main run to the sealing point of the valve, be no more than twice the branch inside diameter D: an L/D of 2 or less. Older guidance used 6D measured from the centreline, which allowed far longer branches and is no longer the practice for high-purity water.</p>
 <p>Meeting the 2D rule in practice means zero-static or point-of-use diaphragm valves welded directly into the loop, short-outlet tees, and instruments mounted on short-branch fittings. Each additional fitting, reducer or gasket joint near a point of use adds a crevice and a possible dead zone, so the cleanest designs weld everything that does not need to be opened.</p>
+<p>Where the 2D figure came from, and why the older 3D and 6D figures measure from different points, is set out in <a href="/blog/dead-leg-ld-rule-hygienic-piping/">the dead leg L/D rule in hygienic piping</a>.</p>
 
 ${cta('Supplying a WFI or purified water loop?', 'We supply 316L tube to ASME BPE dimensions with SF4 electropolished bores, an EN 10204 3.1 certificate per heat and our internal Ra report for each electropolished lot.')}
 
@@ -1649,6 +1650,89 @@ ${cta("Building or replacing a PW, WFI or steam line?", "Send the sizes, grade a
       { q: "Can electropolishing prevent rouge?", a: "No. Electropolishing and passivation can reduce the risk or delay the onset, but hot water and steam systems still need monitoring and periodic derouging." },
       { q: "Why does rouge come back after derouging?", a: "The conditions that formed it, mainly high temperature, are still there. That is why derouging is planned as recurring maintenance with monitoring between treatments." },
       { q: "Does rouge show up in conductivity results?", a: "Not necessarily. Rouge is often first noticed by eye and may not move routine parameters such as conductivity." }
+    ]
+  },
+  {
+    id: "dead-leg-ld-rule-hygienic-piping",
+    slug: "dead-leg-ld-rule-hygienic-piping",
+    seoTitle: "Dead Leg L/D Rule: 6D, 3D, 2D and 1.5D in Hygienic Piping",
+    title: "The Dead Leg L/D Rule in Hygienic Piping: From 6D to 2D, and Where to Measure",
+    category: "Pharma & Biotech",
+    date: "December 4, 2026",
+    readTime: "7 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "Dead leg L/D in pharma piping: where the old 6D rule came from, why 3D and 6D measure from different points, what the ASME branch study found, design checks.",
+    image: "",
+    tags: ["Dead Legs", "L/D Ratio", "ASME BPE", "WFI", "Hygienic Piping", "Cleanability"],
+    keyTakeaways: [
+      "A dead leg is a branch or pocket where liquid is trapped when flow stops; L/D compares the branch length with the branch diameter.",
+      "The figures in use range from 6D (older FDA guidance) through 3D (ISPE, WHO) to 2D (ASME BPE) and 1.5D (described as state of the art for biotech).",
+      "6D was measured from the centre of the main pipe and 3D from its wall, so the two numbers are closer in real length than they look.",
+      "An ASME-commissioned branch study found upward branches trapped air and a downward branch with L/D above 4 did not clear dye in good time.",
+      "Write the rule and its reference point into the piping specification, then check it on the isometric drawings before anything is welded."
+    ],
+    content: `
+<h2>1. What a Dead Leg Is</h2>
+<p>A dead leg is an area where liquid is trapped in a vessel or a piping run, typically a branch off a circulating loop that holds still water when its valve is closed. Flow in the main run sweeps past the opening, but turbulence reaches only a short way into the branch. Beyond that point the water stands, cools or warms, and gives biofilm a place to settle. The L/D ratio is the length of that branch (L) divided by its diameter (D). The smaller the number, the more of the branch the main flow can reach.</p>
+
+<h2>2. The Numbers You Will Meet</h2>
+<p>Different guidelines give different figures, which is why the subject causes confusion on projects. The ECA Academy has traced where each one comes from:</p>
+<table>
+<thead><tr><th>Figure</th><th>Where it appears (as summarised by ECA)</th><th>Where L is measured from</th></tr></thead>
+<tbody>
+<tr><td>6D</td><td>A 1972 draft US regulation for large-volume parenterals (proposed 21 CFR 212.49); repeated in the FDA's 1993 guide to inspection of high-purity water systems</td><td>Centre of the main pipe</td></tr>
+<tr><td>3D</td><td>ISPE Baseline Guide (2001); WHO TRS 970</td><td>Wall of the main pipe</td></tr>
+<tr><td>1.5D</td><td>WHO TRS 929; described as state of the art for biotech</td><td>See the guideline cited</td></tr>
+<tr><td>2D</td><td>ASME BPE-2009</td><td>Inside wall of the main run to the valve seal (check the figure in the edition you work to)</td></tr>
+</tbody>
+</table>
+<p>In every case D is the diameter of the branch, not the main pipe. That matters on a reducing tee: a ½" branch off a 2" loop is judged on the ½" bore.</p>
+
+<h2>3. Why 6D and 3D Are Closer Than They Look</h2>
+<p>The two most quoted figures start from different places. 6D counts from the centreline of the main pipe, so part of the "allowed" length is inside the main pipe itself. 3D counts from the wall. On a branch from a large header, half the header diameter is a large share of a 6D allowance, so the actual stagnant length permitted by 6D is shorter than six branch diameters. The lesson for a specification writer is simple: a ratio without its reference point is not a requirement. Always say where L starts and where it ends, usually at the sealing face of the valve.</p>
+
+<h2>4. What the ASME Branch Study Tested</h2>
+<p>ASME STP-PT-065, the <em>Branch Leg Study for Bioprocessing Equipment</em> published in 2014, explains why the industry moved from 6D to 2D. Its abstract says the original L/D ≤ 6 limit was driven mostly by what fabrication could achieve at the time, and that L/D ≤ 2 became the standard as methods improved. The BPE Committee wanted more evidence, and commissioned a study carried out in 2011–2012.</p>
+<ul>
+<li>A test fixture carried branches at L/D of 1, 2, 3, 4 and 6.</li>
+<li>Branches were tested pointing 90° up, 45° up and 90° down.</li>
+<li>Water at ambient temperature flowed through the main run at 10 to 80 gpm.</li>
+<li>In upward branches, trapped air could not be fully expelled.</li>
+<li>In a downward branch with L/D above 4, the flow across the opening did not clear dye from the branch in a timely way.</li>
+</ul>
+<p>Two practical points follow. Length is not the only variable: orientation decides whether air or liquid gets trapped. And within the flow range tested, the long downward branches still did not clear in good time.</p>
+
+${cta("Building a PW or WFI loop?", "Send the loop and branch sizes, grade and finish. Quote within 30 minutes, 24×7, with an EN 10204 3.1 certificate per heat.")}
+
+<h2>5. Design Checks Before Welding</h2>
+<ol>
+<li><strong>Name the rule in the piping class.</strong> State the ratio, the edition of the guideline it comes from, and both reference points.</li>
+<li><strong>Check every branch on the isometrics.</strong> Measure L to the valve seal and divide by the branch bore, not its nominal size.</li>
+<li><strong>Watch orientation.</strong> Upward branches trap air; downward ones hold liquid. Where the layout allows, slope a branch so it drains back to the loop.</li>
+<li><strong>Keep valves close to the run.</strong> The shorter the distance from the main pipe to the valve seal, the smaller L. Our <a href="/blog/wfi-loop-piping-design/">WFI loop piping design</a> article covers valve choice, velocity and slope.</li>
+<li><strong>Do not forget instruments.</strong> Sensor tees, sample points and pressure gauge branches are dead legs too.</li>
+<li><strong>Record it.</strong> The as-built dead-leg survey belongs in the turnover package, next to the weld map and the material certificates.</li>
+</ol>
+
+<h2>6. Where the Tube Comes In</h2>
+<p>A short branch only helps if its bore can be cleaned. That is why dead-leg rules and bore finish are written together in hygienic specifications. A smooth, electropolished bore with fully penetrated welds leaves fewer places for residue to hold, even in the part of the branch that flow reaches least. See <a href="/blog/sf1-vs-sf4-surface-finish/">SF1 vs SF4</a> for the finish choice, <a href="/blog/316l-sulfur-content-orbital-welding/">316L sulfur for orbital welding</a> for consistent root penetration, and <a href="/blog/rouge-in-stainless-steel-pharma-systems/">rouge in pharma systems</a> for what stagnant hot water does to stainless steel over time.</p>
+
+<h2>7. What We Supply</h2>
+<p>Sakshi Forge, Mumbai, supplies electropolished tube and pipe in 304L and 316L to ASTM A270, A269, A249 and A312, in SF1 and SF4, with 904L supplied electropolished. Every heat carries an EN 10204 3.1 certificate traced to its heat number, PMI is done on every length, and each EP lot has an internal Ra report. See <a href="/asme-bpe-electropolished-tubes/">ASME BPE electropolished tubes</a> or <a href="/industries/pharmaceutical-electropolished-pipes/">EP pipes for pharmaceutical plants</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.gmp-compliance.org/gmp-news/the-truth-about-the-3d-6d-rule" target="_blank" rel="noopener">ECA Academy: The truth about the 3D/6D rule</a></li>
+<li><a href="https://online.standard.no/en/asme-stp-pt-065-2" target="_blank" rel="noopener">ASME STP-PT-065: Branch leg study for bioprocessing equipment (abstract)</a></li>
+</ul>
+`,
+    faqs: [
+      { q: "What is a dead leg in pharmaceutical piping?", a: "An area where liquid is trapped in a vessel or piping run, typically a branch off a circulating loop that holds still water when its valve is closed." },
+      { q: "What is the L/D ratio for dead legs?", a: "The branch length divided by the branch diameter. Guidelines range from 6D in older FDA guidance to 3D (ISPE, WHO TRS 970), 2D (ASME BPE) and 1.5D, described as state of the art for biotech." },
+      { q: "Is D the diameter of the main pipe or the branch?", a: "The branch. A small branch off a large loop is judged on the small branch bore." },
+      { q: "Why is the 6D rule no longer used?", a: "The ASME branch study abstract says the 6D limit was set mostly by what fabrication could achieve at the time. As methods improved, L/D of 2 or less became the standard, and testing showed long branches did not clear in good time." },
+      { q: "Where is the dead-leg length measured from?", a: "It depends on the guideline. The old 6D figure was measured from the centre of the main pipe and the 3D figure from its wall. State the reference point and the end point, usually the valve seal, in your specification." }
     ]
   }
 ];

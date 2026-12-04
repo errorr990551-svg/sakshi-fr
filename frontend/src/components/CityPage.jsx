@@ -495,7 +495,7 @@ export default function CityPage({ cityData, custom = null, onEnquireClick, hasU
                     <tr key={i} style={{ borderBottom: '1px solid var(--border-color)', backgroundColor: i % 2 === 1 ? 'rgba(255,255,255,0.02)' : 'transparent' }}>
                       <td style={{ padding: '0.85rem 1.25rem', fontWeight: '700', color: '#fff' }}>{row.feature}</td>
                       <td style={{ padding: '0.85rem 1.25rem', color: '#cbd5e1' }}>{row.col1}</td>
-                      <td style={{ padding: '0.85rem 1.25rem', color: '#cbd5e1' }}>{row.col2}</td>
+                      {row.col2 && <td style={{ padding: '0.85rem 1.25rem', color: '#cbd5e1' }}>{row.col2}</td>}
                       {row.col3 && <td style={{ padding: '0.85rem 1.25rem', color: '#cbd5e1' }}>{row.col3}</td>}
                     </tr>
                   ))}

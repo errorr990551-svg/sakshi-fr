@@ -34,7 +34,7 @@ export default function KarnatakaHubPage({ onEnquireClick, onShowContactDetails 
       slug: "mangaluru",
       path: "/market-area/mangaluru",
       clusters: "Baikampady, New Mangalore Port, Yeyyadi, Katipalla",
-      focus: "Duplex 2205 & SS 316L for Coastal Salt Air, Seafood Brine, Port & Refinery Utility",
+      focus: "SS 316L for Coastal Salt Air, Seafood Brine, Port & Refinery Utility",
       tag: "Deepwater Port & Coastal Hub"
     },
     {
@@ -92,7 +92,7 @@ export default function KarnatakaHubPage({ onEnquireClick, onShowContactDetails 
     document.title = "Electropolished Pipe Manufacturer Across Karnataka | Sakshi Forge";
     const meta = document.querySelector('meta[name="description"]');
     if (meta) {
-      meta.setAttribute("content", "Sakshi Forge manufactures and supplies electropolished SS 316L, 304L and duplex pipes to Karnataka industrial corridors: Bengaluru, Tumakuru, Mysuru, Mangaluru, Bidar, Hubballi-Dharwad, Belagavi, Hassan, Raichur and Mandya.");
+      meta.setAttribute("content", "Sakshi Forge manufactures and supplies electropolished SS 316L and 304L pipes to Karnataka industrial corridors: Bengaluru, Tumakuru, Mysuru, Mangaluru, Bidar, Hubballi-Dharwad, Belagavi, Hassan, Raichur and Mandya.");
     }
   }, []);
 
@@ -141,7 +141,7 @@ export default function KarnatakaHubPage({ onEnquireClick, onShowContactDetails 
             Electropolished Stainless Steel Pipe Manufacturer Across Karnataka
           </h1>
           <p style={{ fontSize: '1.15rem', color: '#cbd5e1', lineHeight: '1.7', marginBottom: '2rem' }}>
-            Sakshi Forge manufactures and electropolishes SS 316L, 304L, and Duplex 2205 pipes and tubes and supplies Karnataka’s biotech, pharmaceutical, food, dairy, coastal marine, and engineering belts directly with EN 10204 3.1 MTCs, 100% PMI testing, and guaranteed internal Ra ≤0.4 µm.
+            Sakshi Forge manufactures and electropolishes SS 316L and 304L pipes and tubes and supplies Karnataka’s biotech, pharmaceutical, food, dairy, coastal marine, and engineering belts directly with EN 10204 3.1 MTCs, 100% PMI testing, and guaranteed internal Ra ≤0.4 µm.
           </p>
 
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginBottom: '2rem' }}>
@@ -185,7 +185,7 @@ export default function KarnatakaHubPage({ onEnquireClick, onShowContactDetails 
             <span style={{ color: 'var(--text-muted)' }}>•</span>
             <span>Internal Ra ≤0.4 µm (ASME BPE SF4)</span>
             <span style={{ color: 'var(--text-muted)' }}>•</span>
-            <span>ASTM A269 / A270 / A790</span>
+            <span>ASTM A269 / A270</span>
           </div>
         </div>
       </section>

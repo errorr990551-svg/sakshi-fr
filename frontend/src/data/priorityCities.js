@@ -44,7 +44,7 @@ export const EP_PRODUCT_PILLARS = [
     title: 'Electropolished Stainless Steel Pipes',
     path: '/electropolished-pipes/',
     tag: 'Main Product Hub',
-    desc: 'ASME BPE SF1-SF4 and ASTM A270 compliant hygienic pipes with internal Ra ≤ 0.38 µm (15 µin). 100% PMI tested with EN 10204 3.1 MTC.'
+    desc: 'ASTM A270 hygienic pipes in ASME BPE SF4 (internal Ra ≤ 0.38 µm / 15 µin) or SF1 (Ra ≤ 0.51 µm / 20 µin). 100% PMI tested with EN 10204 3.1 MTC.'
   },
   {
     title: 'SS 316L Electropolished Pipes',

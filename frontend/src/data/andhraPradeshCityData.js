@@ -6,25 +6,25 @@ export const andhraPradeshCityData = {
     "country": "India",
     "pageUrl": "/market-area/visakhapatnam",
     "pageTitle": "Electropolished Pipe Supplier Visakhapatnam | Sakshi Forge",
-    "metaDescription": "Electropolished 316L & duplex SS pipes for Visakhapatnam SEZ pharma, port and coastal-plant clean utilities. ASTM A270/A790, MTC EN 10204 3.1.",
+    "metaDescription": "Electropolished 316L & 304L SS pipes for Visakhapatnam SEZ pharma, port and coastal-plant clean utilities. ASTM A270, MTC EN 10204 3.1.",
     "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Visakhapatnam",
-    "subHeadline": "Visakhapatnam is Andhra Pradesh's port and industrial capital, with a pharma SEZ at Duvvada, a coastal steel, refining and port belt, and the country's densest bulk-drug region south of the city. We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and supply Vizag's plants, contractors and fabricators directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
+    "subHeadline": "Visakhapatnam is Andhra Pradesh's port and industrial capital, with a pharma SEZ at Duvvada, a coastal steel, refining and port belt, and the country's densest bulk-drug region south of the city. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Vizag's plants, contractors and fabricators directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",
       "EN 10204 3.1 MTC",
       "100% PMI Tested",
       "Internal Ra ≤0.4 µm",
-      "ASTM A269 / A270 / A790"
+      "ASTM A269 / A270"
     ],
     "defaultFilter": {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Visakhapatnam's Industrial Belts",
-      "description": "Visakhapatnam is a deep-water port city on the Bay of Bengal, and its industry sits in several belts. The Visakhapatnam Special Economic Zone at Duvvada is one of India's older multi-product SEZs and hosts formulation plants for large pharma makers. The APIIC industrial park at Aganampudi lists pharma units, and a large pharma SEZ at Chippada village, north-east of the city, has been operating for years. The port, steel plant and refinery form the city's heavy-industry core, and the coastal location means salt-laden air and chloride-bearing water are part of every project. Further south, the Jawaharlal Nehru Pharma City at Parawada, the Atchutapuram SEZ and Nakkapalli have their own page.\n\nA word on fit. Steel-making, refining and port operations run on carbon steel and specialty alloy, and their main process piping isn't electropolished. Where we're useful is the pharma plants' purified water, WFI and clean utilities, DM-water and sampling lines inside the heavy plants, chloride-heavy duty where duplex outperforms standard stainless, and the contractors who maintain them.",
+      "description": "Visakhapatnam is a deep-water port city on the Bay of Bengal, and its industry sits in several belts. The Visakhapatnam Special Economic Zone at Duvvada is one of India's older multi-product SEZs and hosts formulation plants for large pharma makers. The APIIC industrial park at Aganampudi lists pharma units, and a large pharma SEZ at Chippada village, north-east of the city, has been operating for years. The port, steel plant and refinery form the city's heavy-industry core, and the coastal location means salt-laden air and chloride-bearing water are part of every project. Further south, the Jawaharlal Nehru Pharma City at Parawada, the Atchutapuram SEZ and Nakkapalli have their own page.\n\nA word on fit. Steel-making, refining and port operations run on carbon steel and specialty alloy, and their main process piping isn't electropolished. Where we're useful is the pharma plants' purified water, WFI and clean utilities, DM-water and sampling lines inside the heavy plants, and the contractors who maintain them.",
       "zones": [
         {
           "zone": "Visakhapatnam SEZ, Duvvada",
@@ -42,13 +42,13 @@ export const andhraPradeshCityData = {
           "zone": "Chippada pharma SEZ",
           "endUse": "Bulk-drug and API manufacturing",
           "application": "Clean-side purified water, WFI and utility lines; process lines after a media check",
-          "spec": "316L; duplex 2205 for chloride duty"
+          "spec": "316L after a media check; other grades: ask in your RFQ"
         },
         {
           "zone": "Port, steel plant and refinery belt",
           "endUse": "Heavy industry and energy",
           "application": "DM-water, sampling, instrument and laboratory lines; not main process",
-          "spec": "316L / 304L; duplex 2205 for chloride-heavy duty"
+          "spec": "316L / 304L; other grades: ask in your RFQ"
         },
         {
           "zone": "Contractors and fabricators (Gajuwaka and the city estates)",
@@ -66,11 +66,11 @@ export const andhraPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water for pharma plants",
-          "desc": "316L with a smooth internal surface and verified passivation, for formulation and API sites."
+          "desc": "316L with an SF4 electropolished internal surface, for formulation and API sites."
         },
         {
           "title": "Chloride-heavy coastal duty",
-          "desc": "Duplex 2205 and 316L, chosen for chloride resistance rather than finish alone."
+          "desc": "316L for moderate chloride; for heavier chloride duty, ask in your RFQ about other grades."
         },
         {
           "title": "DM-water and sampling lines in heavy plants",
@@ -90,10 +90,10 @@ export const andhraPradeshCityData = {
         }
       ],
       "localNotes": [
-        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L or duplex 2205, and suggest super duplex for the harshest seawater-linked duty. Electropolishing leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
+        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L; for the harshest seawater-linked duty, ask in your RFQ about other grades. Electropolishing leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
         "Pharma here is mostly API. Reactor-side solvent, acid and halide lines in bulk-drug plants can need other materials. Purified water, WFI and clean utility suit electropolished 316L very well. Send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
         "Pharma and heavy industry buy formally. Large plants generally purchase through tenders, approved-vendor lists and registered contractors, and many have procurement teams in Hyderabad or Mumbai. If yours does, send us the form or tender specification and the delivery site, and we'll respond with a technical and commercial offer and the document pack.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Plan around turnarounds. Shutdown windows are fixed. If you tell us the date when you enquire, we'll plan manufacture and dispatch against it, and we'll say plainly if the lead time doesn't fit.",
         "We're a long way from Vizag, and we'll say so. Freight is a large share of any small order, and Vizag has local stockists. For a few plain lengths, a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "Send the whole requirement at once. Consolidated orders spread freight better. If you also buy for the pharma estates at Parawada and Atchutapuram, or for Kakinada, send the requirements together and we'll quote one consolidated dispatch with one document format.",
@@ -136,12 +136,12 @@ export const andhraPradeshCityData = {
         "a": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey and for the humid, saline air, so the electropolished finish arrives undamaged. If your turnaround has a fixed date, tell us when you enquire and we'll say plainly whether it fits."
       },
       {
-        "q": "Which grade should I use on the Vizag coast: 316L, duplex 2205 or super duplex?",
-        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma, clean-utility, DM-water and laboratory lines. Duplex 2205 is the stronger choice for higher chloride levels and higher strength, and super duplex is for the harshest seawater-linked duty. Send us the media, chloride level and temperature and we'll recommend a grade."
+        "q": "Which grade should I use on the Vizag coast?",
+        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma, clean-utility, DM-water and laboratory lines. For higher chloride levels, a higher-alloy grade may be needed, so ask in your RFQ. Send us the media, chloride level and temperature and we'll recommend a grade."
       },
       {
         "q": "What documents will our auditors expect for a Vizag pharma plant, and is electropolished pipe suitable for API lines?",
-        "a": "MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but don't replace your own validation documentation. Electropolished 316L suits purified water, WFI and clean utility very well, but reactor-side solvent, acid and halide lines can need other materials, so send us the fluid, concentration and temperature and we'll tell you honestly whether it fits."
+        "a": "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation. Electropolished 316L suits purified water, WFI and clean utility very well, but reactor-side solvent, acid and halide lines can need other materials, so send us the fluid, concentration and temperature and we'll tell you honestly whether it fits."
       },
       {
         "q": "Our procurement team is in Hyderabad or Mumbai but the plant is in Vizag. Can you quote centrally and deliver to site?",
@@ -156,31 +156,31 @@ export const andhraPradeshCityData = {
     "country": "India",
     "pageUrl": "/market-area/anakapalle",
     "pageTitle": "Electropolished Pipe Manufacturer Anakapalle | Sakshi Forge",
-    "metaDescription": "Electropolished 316L & duplex SS pipes for Parawada Pharma City, Atchutapuram SEZ and Nakkapalli API and pharma plants. ASTM A270/A790, MTC 3.1.",
+    "metaDescription": "Electropolished 316L & 304L SS pipes for Parawada Pharma City, Atchutapuram SEZ and Nakkapalli API and pharma plants. ASTM A270, MTC 3.1.",
     "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Anakapalle",
-    "subHeadline": "Anakapalle district holds Andhra Pradesh's densest pharma and bulk-drug cluster: Jawaharlal Nehru Pharma City at Parawada, the Atchutapuram SEZ and the Nakkapalli industrial area, on the coast south of Visakhapatnam. We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and supply these plants and the contractors who build them directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
+    "subHeadline": "Anakapalle district holds Andhra Pradesh's densest pharma and bulk-drug cluster: Jawaharlal Nehru Pharma City at Parawada, the Atchutapuram SEZ and the Nakkapalli industrial area, on the coast south of Visakhapatnam. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply these plants and the contractors who build them directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",
       "EN 10204 3.1 MTC",
       "100% PMI Tested",
       "Internal Ra ≤0.4 µm",
-      "ASTM A269 / A270 / A790"
+      "ASTM A269 / A270"
     ],
     "defaultFilter": {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Parawada, Atchutapuram and Nakkapalli",
-      "description": "Anakapalle sits on the coast about 40 km south-west of Visakhapatnam, and the industry around it falls into three belts. Jawaharlal Nehru Pharma City at Parawada, about 33 km south of Vizag, is a theme-based pharma park of roughly 2,400 acres developed by the state's industrial infrastructure corporation with a private partner, built to host bulk drug, pharmaceutical and fine-chemical makers, with a sector-specific pharma SEZ inside it and shared utilities and effluent infrastructure. The Andhra Pradesh Special Economic Zone at Atchutapuram and Rambilli, a multi-product SEZ of about 5,595 acres, hosts further API and formulation plants alongside other sectors. Nakkapalli, in the Visakhapatnam–Kakinada petroleum, chemicals and petrochemicals investment region, is a larger industrial area planned for chemicals and related industry, and Lankelapalem also lists pharma units.\n\nA word on fit. Most plants here make bulk drugs and APIs by chemical synthesis, and their reactor-side solvent, acid and halide lines can need other materials. The coast adds salt air and chloride-bearing water. Where we're useful is the clean side of these plants (purified water, WFI, clean utilities, laboratory lines and formulation lines), chloride-heavy duty where duplex 2205 is the better answer, and the EPC contractors and fabricators who build them.",
+      "description": "Anakapalle sits on the coast about 40 km south-west of Visakhapatnam, and the industry around it falls into three belts. Jawaharlal Nehru Pharma City at Parawada, about 33 km south of Vizag, is a theme-based pharma park of roughly 2,400 acres developed by the state's industrial infrastructure corporation with a private partner, built to host bulk drug, pharmaceutical and fine-chemical makers, with a sector-specific pharma SEZ inside it and shared utilities and effluent infrastructure. The Andhra Pradesh Special Economic Zone at Atchutapuram and Rambilli, a multi-product SEZ of about 5,595 acres, hosts further API and formulation plants alongside other sectors. Nakkapalli, in the Visakhapatnam–Kakinada petroleum, chemicals and petrochemicals investment region, is a larger industrial area planned for chemicals and related industry, and Lankelapalem also lists pharma units.\n\nA word on fit. Most plants here make bulk drugs and APIs by chemical synthesis, and their reactor-side solvent, acid and halide lines can need other materials. The coast adds salt air and chloride-bearing water. Where we're useful is the clean side of these plants (purified water, WFI, clean utilities, laboratory lines and formulation lines), and the EPC contractors and fabricators who build them.",
       "zones": [
         {
           "zone": "Jawaharlal Nehru Pharma City, Parawada (about 2,400 acres)",
           "endUse": "Bulk drugs, APIs, formulations and fine chemicals",
           "application": "WFI, purified water, CIP, clean utility, laboratory lines",
-          "spec": "316L, internal Ra ≤0.4 µm, surface report; duplex 2205 for chloride duty"
+          "spec": "316L, SF4 finish, Ra report; other grades: ask in your RFQ"
         },
         {
           "zone": "Pharma SEZ inside Parawada",
@@ -192,13 +192,13 @@ export const andhraPradeshCityData = {
           "zone": "APSEZ Atchutapuram and Rambilli (about 5,595 acres)",
           "endUse": "Multi-product SEZ including API and formulation plants",
           "application": "Purified water, clean utility, laboratory lines; process lines after a media check",
-          "spec": "316L; duplex 2205 after a media check"
+          "spec": "316L after a media check; other grades: ask in your RFQ"
         },
         {
           "zone": "Nakkapalli industrial area",
           "endUse": "Chemicals, petrochemicals and mixed industry, partly planned",
           "application": "Clean utility, DM water, design-stage specs",
-          "spec": "316L / duplex 2205, project quotes"
+          "spec": "316L, project quotes; other grades: ask in your RFQ"
         },
         {
           "zone": "Lankelapalem and other APIIC pharma parks",
@@ -222,11 +222,11 @@ export const andhraPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water for API and pharma plants",
-          "desc": "316L with a smooth internal surface and verified passivation."
+          "desc": "316L with an SF4 electropolished internal surface."
         },
         {
           "title": "Chloride-heavy coastal duty",
-          "desc": "Duplex 2205 and 316L, chosen for chloride resistance rather than finish alone."
+          "desc": "316L for moderate chloride; for heavier chloride duty, ask in your RFQ about other grades."
         },
         {
           "title": "Clean-side lines in synthesis plants",
@@ -247,9 +247,9 @@ export const andhraPradeshCityData = {
       ],
       "localNotes": [
         "Most plants here are API plants, and we'll say plainly where electropolished pipe isn't the answer. Purified water, WFI and clean utility suit electropolished 316L very well. Reactor-side solvent, acid and halide lines can need other materials, so send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
-        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L or duplex 2205, and suggest super duplex for the harshest seawater-linked duty.",
+        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L; for the harshest seawater-linked duty, ask in your RFQ about other grades.",
         "Big plants buy through EPC contractors and approved-vendor lists. If you're an EPC or a fabricator, we supply with the document pack your client's inspector expects. If your plant has a vendor registration process, send us the form and we'll complete it.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "We're a long way from Parawada, and we'll say so. Freight is a large share of any small order. For a few plain lengths, a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits.",
         "Send the whole requirement at once. Consolidated orders spread freight better. If you also buy for Visakhapatnam city, Kakinada or Rajahmundry, send the requirements together and we'll quote one consolidated dispatch with one document format.",
@@ -298,8 +298,8 @@ export const andhraPradeshCityData = {
         "a": "It suits purified water, WFI, clean-utility, sampling and laboratory lines very well, with a measured internal Ra of 0.4 µm or better and a surface report. Reactor-side solvent, acid and halide lines can need other materials, so send us the fluid, concentration and temperature and we'll tell you honestly whether electropolished pipe is the right choice. Avoid hydrofluoric acid and abrasive slurries."
       },
       {
-        "q": "Which grade should I use on this coast: 316L, duplex 2205 or super duplex?",
-        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma and clean-utility lines. Duplex 2205 is the stronger choice for higher chloride levels and higher strength, and super duplex is for the harshest seawater-linked duty. Send us the media, chloride level and temperature and we'll recommend a grade."
+        "q": "Which grade should I use on this coast?",
+        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma and clean-utility lines. For higher chloride levels, a higher-alloy grade may be needed, so ask in your RFQ. Send us the media, chloride level and temperature and we'll recommend a grade."
       },
       {
         "q": "Our plant buys through an EPC contractor or an approved-vendor list. Can you supply that way, and combine our order with Visakhapatnam or Kakinada?",
@@ -384,7 +384,7 @@ export const andhraPradeshCityData = {
         },
         {
           "title": "Pharma purified water and WFI",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma units in Sri City and the APIIC parks."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma units in Sri City and the APIIC parks."
         },
         {
           "title": "DI water and clean utility in electronics plants",
@@ -408,7 +408,7 @@ export const andhraPradeshCityData = {
         "Food and FMCG is the strongest fit. Milk, beverage, snack and packaged-food lines are cleaned with caustic and acid cycles, and 304L is the standard grade. 316L is the safer choice where acidic or salted products, or chloride-bearing sanitisers, are involved. Send us your product and CIP chemistry. Our internal Ra of 0.4 µm or better sits well inside the usual food band of 0.8 µm.",
         "Electronics plants buy DI water systems, not usually EP stainless. Ultra-pure-water systems often use plastic piping. If your specification calls for stainless, send it and we'll say plainly what Ra and standards we can guarantee. Avoid hydrofluoric acid and abrasive slurries.",
         "Automotive and textiles aren't the target. Their main processes don't use electropolished pipe. We'd rather tell you than sell you something you don't need.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Sri City is on the Chennai corridor. It is about 55 km from Chennai, so a combined dispatch with Chennai or Hosur sites is natural. If you also buy for them, or for Chittoor or Nellore, send the requirements together and we'll quote one consolidated dispatch with one document format.",
         "Freight is a large share of any small order, and for a few plain lengths a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "Protect the finish. Humid, coastal-corridor air can mark an electropolished surface in storage. We cap the ends and sleeve every length, and we recommend keeping the sleeves on until installation."
@@ -463,7 +463,7 @@ export const andhraPradeshCityData = {
       },
       {
         "q": "Our plant works to a multinational's approved-vendor list. Can you comply, and can you combine our order with Chennai or Chittoor?",
-        "a": "Send us the specification and the vendor form, and we'll tell you what we can meet and complete the registration if we qualify. We supply with MTC EN 10204 3.1 and heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra. We can also combine your order with Chennai, Hosur, Chittoor or Nellore sites in one dispatch."
+        "a": "Send us the specification and the vendor form, and we'll tell you what we can meet and complete the registration if we qualify. We supply with MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. We can also combine your order with Chennai, Hosur, Chittoor or Nellore sites in one dispatch."
       }
     ]
   },
@@ -474,21 +474,21 @@ export const andhraPradeshCityData = {
     "country": "India",
     "pageUrl": "/market-area/kakinada",
     "pageTitle": "Electropolished Pipe Manufacturer Kakinada | Sakshi Forge",
-    "metaDescription": "Electropolished 316L & duplex SS pipes for Kakinada SEZ, port, fertiliser, chemical and seafood plants. ASTM A270/A790, MTC EN 10204 3.1.",
+    "metaDescription": "Electropolished 316L & 304L SS pipes for Kakinada SEZ, port, fertiliser, chemical and seafood plants. ASTM A270, MTC EN 10204 3.1.",
     "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Kakinada",
-    "subHeadline": "Kakinada is a deep-water port city on the Godavari delta, with a multi-product SEZ, a pharma SEZ, fertiliser and chemical plants, liquid-storage terminals and one of India's busiest seafood-processing coasts. We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and supply Kakinada's plants, contractors and fabricators directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
+    "subHeadline": "Kakinada is a deep-water port city on the Godavari delta, with a multi-product SEZ, a pharma SEZ, fertiliser and chemical plants, liquid-storage terminals and one of India's busiest seafood-processing coasts. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Kakinada's plants, contractors and fabricators directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",
       "EN 10204 3.1 MTC",
       "100% PMI Tested",
       "Internal Ra ≤0.4 µm",
-      "ASTM A269 / A270 / A790"
+      "ASTM A269 / A270"
     ],
     "defaultFilter": {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Kakinada's Industrial Belt",
@@ -498,7 +498,7 @@ export const andhraPradeshCityData = {
           "zone": "Kakinada SEZ (multi-product)",
           "endUse": "Agro-based industry, liquid storage and mixed manufacturing",
           "application": "Hygienic transfer, DM water, clean utility",
-          "spec": "316L / 304L; duplex 2205 for chloride duty"
+          "spec": "316L / 304L; other grades: ask in your RFQ"
         },
         {
           "zone": "Pharma SEZ at Kakinada Rural (formerly Ramky Pharma City)",
@@ -510,7 +510,7 @@ export const andhraPradeshCityData = {
           "zone": "Port and liquid-terminal belt",
           "endUse": "Liquid cargo, chemicals, LPG and petroleum handling",
           "application": "Chloride-heavy utility, DM water, sampling lines; not cargo or process service",
-          "spec": "Duplex 2205; 316L for clean utility"
+          "spec": "316L for clean utility; other grades: ask in your RFQ"
         },
         {
           "zone": "Fertiliser, chemical and gas plants",
@@ -540,11 +540,11 @@ export const andhraPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water for pharma plants",
-          "desc": "316L with a smooth internal surface and verified passivation."
+          "desc": "316L with an SF4 electropolished internal surface."
         },
         {
           "title": "Chloride-heavy coastal and port duty",
-          "desc": "Duplex 2205 and 316L, chosen for chloride resistance rather than finish alone."
+          "desc": "316L for moderate chloride; for heavier chloride duty, ask in your RFQ about other grades."
         },
         {
           "title": "Seafood, brine and wash lines",
@@ -564,11 +564,11 @@ export const andhraPradeshCityData = {
         }
       ],
       "localNotes": [
-        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting, and brine makes it worse. We steer exposed and wet runs towards 316L or duplex 2205, and suggest super duplex for the harshest seawater-linked duty. Electropolishing leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
+        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting, and brine makes it worse. We steer exposed and wet runs towards 316L; for the harshest seawater-linked duty, ask in your RFQ about other grades. Electropolishing leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
         "We'll say plainly where electropolished pipe isn't the answer. Main process lines in fertiliser, petrochemical and gas plants are carbon or alloy steel. Our pipe is for the clean side. Send us the line, the media and the temperature and we'll say honestly whether it fits. Avoid hydrofluoric acid and abrasive slurries.",
         "Seafood is a brine problem. Shrimp and fish processing uses brine, ice-water and chlorinated wash. 316L is usually the minimum, and a smooth electropolished interior is easier to clean and sanitise. Send us your cleaning chemistry and chloride levels.",
         "Large plants buy formally. Major plants generally purchase through tenders, approved-vendor lists and registered contractors. If yours does, send us the tender specification and we'll respond with a technical and commercial offer and the document pack, including 100% PMI results and a 3.1 MTC tied to heat numbers.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "For a few plain lengths, a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "If your turnaround has a fixed date, tell us when you enquire and we'll say plainly whether it fits.",
         "Send the whole requirement at once. Consolidated orders spread freight better. If you also buy for Rajahmundry, Anakapalle or Visakhapatnam, send the requirements together and we'll quote one consolidated dispatch with one document format.",
@@ -611,8 +611,8 @@ export const andhraPradeshCityData = {
         "a": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey and for the humid, saline air, so the electropolished finish arrives undamaged. If your turnaround has a fixed date, tell us when you enquire and we'll say plainly whether it fits."
       },
       {
-        "q": "Which grade should I use on the Kakinada coast: 316L, duplex 2205 or super duplex?",
-        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma, seafood, clean-utility and laboratory lines. Duplex 2205 is the stronger choice for higher chloride levels and higher strength, and super duplex is for the harshest seawater-linked duty. Send us the media, chloride level and temperature and we'll recommend a grade."
+        "q": "Which grade should I use on the Kakinada coast?",
+        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma, seafood, clean-utility and laboratory lines. For higher chloride levels, a higher-alloy grade may be needed, so ask in your RFQ. Send us the media, chloride level and temperature and we'll recommend a grade."
       },
       {
         "q": "Where does electropolished pipe fit in a fertiliser, chemical or gas plant?",
@@ -705,7 +705,7 @@ export const andhraPradeshCityData = {
         },
         {
           "title": "Pharma purified water and WFI",
-          "desc": "316L with a smooth internal surface and verified passivation."
+          "desc": "316L with an SF4 electropolished internal surface."
         },
         {
           "title": "CIP and SIP lines",
@@ -726,7 +726,7 @@ export const andhraPradeshCityData = {
         "Dairy is a 304L market, with exceptions. Milk lines are cleaned with caustic and acid cycles, and 304L is the standard grade. Curd, buttermilk and flavoured products can be acidic or salted, so 316L is the safer choice there. Our internal Ra of 0.4 µm or better sits well inside the usual dairy band of 0.8 µm.",
         "Rice and dal aren't the target. Those processes are dry. We'd rather tell you than sell you something you don't need.",
         "Vijayawada has many local stockists, and we're not one of them. At roughly 1,000-1,100 km, freight is a large share of any small order. For a few plain lengths, a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Send the whole requirement at once. Consolidated orders spread freight better. If you also buy for Guntur, Hyderabad or Kakinada, send the requirements together and we'll quote one consolidated dispatch with one document format.",
         "If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits."
       ]
@@ -874,7 +874,7 @@ export const andhraPradeshCityData = {
       "localNotes": [
         "Chilli pastes and pickles are hard on stainless. They are acidic and salty, and chlorides plus acid attack 304 by pitting. For paste, sauce and pickle lines, 316L is usually the safer grade, and 304L suits steam, wash water and dry-side lines. Tell us your product and CIP chemistry and we'll confirm the grade.",
         "Oleoresin and solvent extraction need other materials. If your plant extracts oleoresin with solvents, the extraction lines aren't a fit for electropolished pipe, but the clean utilities and finished-product lines can be. Send us the line and media and we'll say honestly which it is. Avoid hydrofluoric acid and abrasive slurries.",
-        "Exporters are audited. Spice and food exporters face hygiene and traceability audits from overseas buyers, so every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your own audit file but don't replace it.",
+        "Exporters are audited. Spice and food exporters face hygiene and traceability audits from overseas buyers, so every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your own audit file but don't replace it.",
         "Cotton, tobacco and dry chilli grinding aren't the target. Those are dry processes. We'd rather tell you than sell you something you don't need.",
         "Guntur has many local stockists, and we're not one of them. At roughly 1,030-1,130 km, freight is a large share of any small order. For a few plain lengths, a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "Send the whole requirement at once. Consolidated orders spread freight better. If you also buy for Vijayawada, Hyderabad or Nellore, send the requirements together and we'll quote one consolidated dispatch with one document format.",
@@ -927,7 +927,7 @@ export const andhraPradeshCityData = {
       },
       {
         "q": "We export spices and face overseas audits. What documents will you supply, and can you combine our order with Vijayawada or Hyderabad?",
-        "a": "MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your own audit file but don't replace it. We can also combine your order with Vijayawada, Hyderabad or Nellore sites in one dispatch with one document format."
+        "a": "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your own audit file but don't replace it. We can also combine your order with Vijayawada, Hyderabad or Nellore sites in one dispatch with one document format."
       }
     ]
   },
@@ -1180,7 +1180,7 @@ export const andhraPradeshCityData = {
         "Rice and granite aren't the target. Those are dry processes. We'd rather tell you than sell you something you don't need.",
         "Between Chennai and Bengaluru. Chittoor is roughly 160 km from Chennai and 180 km from Bengaluru. If you also buy for Tirupati, Hosur, Bengaluru or Chennai, send the requirements together and we'll quote one consolidated dispatch with one document format.",
         "For a few plain lengths, a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
-        "Exporters are audited. Pulp exporters face hygiene and traceability audits from overseas buyers, so every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your own audit file but don't replace it."
+        "Exporters are audited. Pulp exporters face hygiene and traceability audits from overseas buyers, so every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your own audit file but don't replace it."
       ]
     },
     "areas": [
@@ -1244,31 +1244,31 @@ export const andhraPradeshCityData = {
     "country": "India",
     "pageUrl": "/market-area/nellore",
     "pageTitle": "Electropolished Pipe Manufacturer Nellore | Sakshi Forge",
-    "metaDescription": "Electropolished 316L & duplex SS pipes for Nellore Krishnapatnam, IFFCO agro-SEZ, food and seafood projects. ASTM A270/A790, MTC EN 10204 3.1.",
+    "metaDescription": "Electropolished 316L & 304L SS pipes for Nellore Krishnapatnam, IFFCO agro-SEZ, food and seafood projects. ASTM A270, MTC EN 10204 3.1.",
     "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Nellore",
-    "subHeadline": "Nellore, on the Chennai–Kolkata highway about 26 km from Krishnapatnam Port, is the centre of a coast where a port-led industrial city, a large agro-processing SEZ and a planned refinery and petrochemical project are being built. We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and quote against your drawings from design stage, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
+    "subHeadline": "Nellore, on the Chennai–Kolkata highway about 26 km from Krishnapatnam Port, is the centre of a coast where a port-led industrial city, a large agro-processing SEZ and a planned refinery and petrochemical project are being built. We manufacture and electropolish SS 316L and 304L pipes and tubes and quote against your drawings from design stage, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",
       "EN 10204 3.1 MTC",
       "100% PMI Tested",
       "Internal Ra ≤0.4 µm",
-      "ASTM A269 / A270 / A790"
+      "ASTM A269 / A270"
     ],
     "defaultFilter": {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Nellore's Coastal Industrial Belt",
-      "description": "Nellore is a municipal corporation of about 6 lakh people on National Highway 16, with Krishnapatnam Port, India's largest private-sector deep-water port, about 26 km away. Three large projects shape its industrial future. Krishnapatnam Industrial Area (KRIS City), a Chennai–Bengaluru Industrial Corridor node, is planned as a port-led industrial city, with a first-phase area of about 2,500 acres and focus sectors that include auto components, electronics, agro and food processing, pharma and biotech, and textiles. The IFFCO Kisan SEZ, an agribusiness SEZ of about 2,776 acres, is designed as an integrated agro-park for food processing and global manufacturers. Further up the coast, a refinery and petrochemical project requiring about 6,000 acres, and the Ramayapatnam port, are in development stages in the Kavali area. The district's coast is also known for aquaculture and seafood processing.\n\nA word on fit. Large refinery and petrochemical plants run on carbon steel and specialty alloy, and their main process piping isn't electropolished. Where we're useful is the clean utilities and food, seafood and pharma lines in the new industrial city and agro-SEZ, chloride-heavy coastal duty where duplex outperforms standard stainless, and the EPC contractors who build all of it.",
+      "description": "Nellore is a municipal corporation of about 6 lakh people on National Highway 16, with Krishnapatnam Port, India's largest private-sector deep-water port, about 26 km away. Three large projects shape its industrial future. Krishnapatnam Industrial Area (KRIS City), a Chennai–Bengaluru Industrial Corridor node, is planned as a port-led industrial city, with a first-phase area of about 2,500 acres and focus sectors that include auto components, electronics, agro and food processing, pharma and biotech, and textiles. The IFFCO Kisan SEZ, an agribusiness SEZ of about 2,776 acres, is designed as an integrated agro-park for food processing and global manufacturers. Further up the coast, a refinery and petrochemical project requiring about 6,000 acres, and the Ramayapatnam port, are in development stages in the Kavali area. The district's coast is also known for aquaculture and seafood processing.\n\nA word on fit. Large refinery and petrochemical plants run on carbon steel and specialty alloy, and their main process piping isn't electropolished. Where we're useful is the clean utilities and food, seafood and pharma lines in the new industrial city and agro-SEZ, and the EPC contractors who build all of it.",
       "zones": [
         {
           "zone": "Krishnapatnam Industrial Area (KRIS City), CBIC node",
           "endUse": "Planned auto, electronics, agro-food, pharma and textile plants",
           "application": "Design-stage specs for clean utility, purified water, hygienic transfer",
-          "spec": "316L / 304L, project quotes; duplex 2205 for coastal duty"
+          "spec": "316L / 304L, project quotes; other grades: ask in your RFQ"
         },
         {
           "zone": "IFFCO Kisan SEZ (about 2,776 acres)",
@@ -1280,13 +1280,13 @@ export const andhraPradeshCityData = {
           "zone": "Krishnapatnam Port and port-linked industry",
           "endUse": "Port services, bulk and liquid handling",
           "application": "Chloride-heavy and salt-air duty, clean utility",
-          "spec": "Duplex 2205; 316L for clean utility"
+          "spec": "316L for clean utility; other grades: ask in your RFQ"
         },
         {
           "zone": "Kavali coast: planned refinery and petrochemical project, Ramayapatnam port",
           "endUse": "Planned energy and petrochemical complex",
           "application": "Design-stage clean utilities, DM water, sampling; not process service",
-          "spec": "316L / duplex 2205, project quotes"
+          "spec": "316L, project quotes; other grades: ask in your RFQ"
         },
         {
           "zone": "Aquaculture and seafood processing",
@@ -1303,10 +1303,6 @@ export const andhraPradeshCityData = {
       ],
       "applications": [
         {
-          "title": "Coastal and chloride-heavy duty",
-          "desc": "Duplex 2205 and 316L, chosen for chloride resistance rather than finish alone."
-        },
-        {
           "title": "Design-stage projects",
           "desc": "Quotes against your drawings and specification, with the document pack you'll need for commissioning."
         },
@@ -1316,7 +1312,7 @@ export const andhraPradeshCityData = {
         },
         {
           "title": "Pharma and clean utility for new plants",
-          "desc": "316L with a smooth internal surface and verified passivation."
+          "desc": "316L with an SF4 electropolished internal surface."
         },
         {
           "title": "DM-water and sampling lines in large complexes",
@@ -1329,7 +1325,7 @@ export const andhraPradeshCityData = {
       ],
       "localNotes": [
         "Don't plan around the projects' timelines. The industrial city, the agro-SEZ and the refinery project will take years, and individual plants will move at their own pace. Send your drawings or specification whenever your project is ready, and we'll quote against them, mark up the specification, flag anything that doesn't suit electropolished pipe, and prepare the document pack you'll need for commissioning.",
-        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L or duplex 2205, and suggest super duplex for the harshest seawater-linked duty. Electropolishing leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
+        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L; for the harshest seawater-linked duty, ask in your RFQ about other grades. Electropolishing leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
         "New plants usually buy through EPC contractors. If you're an EPC or a fabricator, we supply with the document pack your client's inspector expects. If your client has an approved-vendor process, send us the form and we'll complete it.",
         "We'll say plainly where electropolished pipe isn't the answer. Main process lines in refineries and petrochemical plants are carbon or alloy steel. Our pipe is for the clean side. Send us the line, the media and the temperature and we'll say honestly whether it fits. Avoid hydrofluoric acid and abrasive slurries.",
         "Seafood is a brine problem. Shrimp and fish processing uses brine, ice-water and chlorinated wash. 316L is usually the minimum, and a smooth electropolished interior is easier to clean and sanitise. Send us your cleaning chemistry and chloride levels.",
@@ -1377,8 +1373,8 @@ export const andhraPradeshCityData = {
         "a": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey and for the humid, saline air, so the electropolished finish arrives undamaged. If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits."
       },
       {
-        "q": "Which grade should I use on the Nellore coast: 316L, duplex 2205 or super duplex?",
-        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma, seafood, clean-utility and laboratory lines. Duplex 2205 is the stronger choice for higher chloride levels and higher strength, and super duplex is for the harshest seawater-linked duty. Send us the media, chloride level and temperature and we'll recommend a grade."
+        "q": "Which grade should I use on the Nellore coast?",
+        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma, seafood, clean-utility and laboratory lines. For higher chloride levels, a higher-alloy grade may be needed, so ask in your RFQ. Send us the media, chloride level and temperature and we'll recommend a grade."
       },
       {
         "q": "The industrial city and agro-SEZ are still being built. Can you quote my project now?",
@@ -1457,7 +1453,7 @@ export const andhraPradeshCityData = {
       "applications": [
         {
           "title": "Purified water and WFI for bulk-drug plants",
-          "desc": "316L with a smooth internal surface and verified passivation, specified at design stage."
+          "desc": "316L with an SF4 electropolished internal surface, specified at design stage."
         },
         {
           "title": "DM and DI water in large plants",
@@ -1485,7 +1481,7 @@ export const andhraPradeshCityData = {
         "New plants usually buy through EPC contractors. If you're an EPC or a fabricator, we supply with the document pack your client's inspector expects. If your client has an approved-vendor process, send us the form and we'll complete it.",
         "Bulk-drug plants have mixed lines. Purified water, WFI and clean utility suit electropolished 316L very well. Reactor-side solvent, acid and halide lines can need other materials, and we'll tell you honestly which are which. Send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
         "EV and electrical plants aren't the target. Assembly and machining don't use electropolished pipe, and most DI-water systems use other materials. If your specification calls for stainless, send it and we'll say plainly what we can guarantee.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Freight is a large share of any small order, and a local dealer will usually be cheaper for a few plain lengths. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "Send the whole requirement at once. Kurnool is about three hours from Hyderabad. If you also buy for Hyderabad, Mahabubnagar or Guntur, send the requirements together and we'll quote one consolidated dispatch with one document format."
       ]
@@ -1546,25 +1542,25 @@ export const andhraPradeshCityData = {
     "country": "India",
     "pageUrl": "/market-area/visakhapatnam",
     "pageTitle": "Electropolished Pipe Supplier Visakhapatnam | Sakshi Forge",
-    "metaDescription": "Electropolished 316L & duplex SS pipes for Visakhapatnam SEZ pharma, port and coastal-plant clean utilities. ASTM A270/A790, MTC EN 10204 3.1.",
+    "metaDescription": "Electropolished 316L & 304L SS pipes for Visakhapatnam SEZ pharma, port and coastal-plant clean utilities. ASTM A270, MTC EN 10204 3.1.",
     "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Visakhapatnam",
-    "subHeadline": "Visakhapatnam is Andhra Pradesh's port and industrial capital, with a pharma SEZ at Duvvada, a coastal steel, refining and port belt, and the country's densest bulk-drug region south of the city. We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and supply Vizag's plants, contractors and fabricators directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
+    "subHeadline": "Visakhapatnam is Andhra Pradesh's port and industrial capital, with a pharma SEZ at Duvvada, a coastal steel, refining and port belt, and the country's densest bulk-drug region south of the city. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Vizag's plants, contractors and fabricators directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",
       "EN 10204 3.1 MTC",
       "100% PMI Tested",
       "Internal Ra ≤0.4 µm",
-      "ASTM A269 / A270 / A790"
+      "ASTM A269 / A270"
     ],
     "defaultFilter": {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Visakhapatnam's Industrial Belts",
-      "description": "Visakhapatnam is a deep-water port city on the Bay of Bengal, and its industry sits in several belts. The Visakhapatnam Special Economic Zone at Duvvada is one of India's older multi-product SEZs and hosts formulation plants for large pharma makers. The APIIC industrial park at Aganampudi lists pharma units, and a large pharma SEZ at Chippada village, north-east of the city, has been operating for years. The port, steel plant and refinery form the city's heavy-industry core, and the coastal location means salt-laden air and chloride-bearing water are part of every project. Further south, the Jawaharlal Nehru Pharma City at Parawada, the Atchutapuram SEZ and Nakkapalli have their own page.\n\nA word on fit. Steel-making, refining and port operations run on carbon steel and specialty alloy, and their main process piping isn't electropolished. Where we're useful is the pharma plants' purified water, WFI and clean utilities, DM-water and sampling lines inside the heavy plants, chloride-heavy duty where duplex outperforms standard stainless, and the contractors who maintain them.",
+      "description": "Visakhapatnam is a deep-water port city on the Bay of Bengal, and its industry sits in several belts. The Visakhapatnam Special Economic Zone at Duvvada is one of India's older multi-product SEZs and hosts formulation plants for large pharma makers. The APIIC industrial park at Aganampudi lists pharma units, and a large pharma SEZ at Chippada village, north-east of the city, has been operating for years. The port, steel plant and refinery form the city's heavy-industry core, and the coastal location means salt-laden air and chloride-bearing water are part of every project. Further south, the Jawaharlal Nehru Pharma City at Parawada, the Atchutapuram SEZ and Nakkapalli have their own page.\n\nA word on fit. Steel-making, refining and port operations run on carbon steel and specialty alloy, and their main process piping isn't electropolished. Where we're useful is the pharma plants' purified water, WFI and clean utilities, DM-water and sampling lines inside the heavy plants, and the contractors who maintain them.",
       "zones": [
         {
           "zone": "Visakhapatnam SEZ, Duvvada",
@@ -1582,13 +1578,13 @@ export const andhraPradeshCityData = {
           "zone": "Chippada pharma SEZ",
           "endUse": "Bulk-drug and API manufacturing",
           "application": "Clean-side purified water, WFI and utility lines; process lines after a media check",
-          "spec": "316L; duplex 2205 for chloride duty"
+          "spec": "316L after a media check; other grades: ask in your RFQ"
         },
         {
           "zone": "Port, steel plant and refinery belt",
           "endUse": "Heavy industry and energy",
           "application": "DM-water, sampling, instrument and laboratory lines; not main process",
-          "spec": "316L / 304L; duplex 2205 for chloride-heavy duty"
+          "spec": "316L / 304L; other grades: ask in your RFQ"
         },
         {
           "zone": "Contractors and fabricators (Gajuwaka and the city estates)",
@@ -1606,11 +1602,11 @@ export const andhraPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water for pharma plants",
-          "desc": "316L with a smooth internal surface and verified passivation, for formulation and API sites."
+          "desc": "316L with an SF4 electropolished internal surface, for formulation and API sites."
         },
         {
           "title": "Chloride-heavy coastal duty",
-          "desc": "Duplex 2205 and 316L, chosen for chloride resistance rather than finish alone."
+          "desc": "316L for moderate chloride; for heavier chloride duty, ask in your RFQ about other grades."
         },
         {
           "title": "DM-water and sampling lines in heavy plants",
@@ -1630,10 +1626,10 @@ export const andhraPradeshCityData = {
         }
       ],
       "localNotes": [
-        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L or duplex 2205, and suggest super duplex for the harshest seawater-linked duty. Electropolishing leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
+        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L; for the harshest seawater-linked duty, ask in your RFQ about other grades. Electropolishing leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
         "Pharma here is mostly API. Reactor-side solvent, acid and halide lines in bulk-drug plants can need other materials. Purified water, WFI and clean utility suit electropolished 316L very well. Send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
         "Pharma and heavy industry buy formally. Large plants generally purchase through tenders, approved-vendor lists and registered contractors, and many have procurement teams in Hyderabad or Mumbai. If yours does, send us the form or tender specification and the delivery site, and we'll respond with a technical and commercial offer and the document pack.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Plan around turnarounds. Shutdown windows are fixed. If you tell us the date when you enquire, we'll plan manufacture and dispatch against it, and we'll say plainly if the lead time doesn't fit.",
         "We're a long way from Vizag, and we'll say so. Freight is a large share of any small order, and Vizag has local stockists. For a few plain lengths, a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "Send the whole requirement at once. Consolidated orders spread freight better. If you also buy for the pharma estates at Parawada and Atchutapuram, or for Kakinada, send the requirements together and we'll quote one consolidated dispatch with one document format.",
@@ -1676,12 +1672,12 @@ export const andhraPradeshCityData = {
         "a": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey and for the humid, saline air, so the electropolished finish arrives undamaged. If your turnaround has a fixed date, tell us when you enquire and we'll say plainly whether it fits."
       },
       {
-        "q": "Which grade should I use on the Vizag coast: 316L, duplex 2205 or super duplex?",
-        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma, clean-utility, DM-water and laboratory lines. Duplex 2205 is the stronger choice for higher chloride levels and higher strength, and super duplex is for the harshest seawater-linked duty. Send us the media, chloride level and temperature and we'll recommend a grade."
+        "q": "Which grade should I use on the Vizag coast?",
+        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma, clean-utility, DM-water and laboratory lines. For higher chloride levels, a higher-alloy grade may be needed, so ask in your RFQ. Send us the media, chloride level and temperature and we'll recommend a grade."
       },
       {
         "q": "What documents will our auditors expect for a Vizag pharma plant, and is electropolished pipe suitable for API lines?",
-        "a": "MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but don't replace your own validation documentation. Electropolished 316L suits purified water, WFI and clean utility very well, but reactor-side solvent, acid and halide lines can need other materials, so send us the fluid, concentration and temperature and we'll tell you honestly whether it fits."
+        "a": "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation. Electropolished 316L suits purified water, WFI and clean utility very well, but reactor-side solvent, acid and halide lines can need other materials, so send us the fluid, concentration and temperature and we'll tell you honestly whether it fits."
       },
       {
         "q": "Our procurement team is in Hyderabad or Mumbai but the plant is in Vizag. Can you quote centrally and deliver to site?",
@@ -1696,31 +1692,31 @@ export const andhraPradeshCityData = {
     "country": "India",
     "pageUrl": "/market-area/anakapalle",
     "pageTitle": "Electropolished Pipe Manufacturer Anakapalle | Sakshi Forge",
-    "metaDescription": "Electropolished 316L & duplex SS pipes for Parawada Pharma City, Atchutapuram SEZ and Nakkapalli API and pharma plants. ASTM A270/A790, MTC 3.1.",
+    "metaDescription": "Electropolished 316L & 304L SS pipes for Parawada Pharma City, Atchutapuram SEZ and Nakkapalli API and pharma plants. ASTM A270, MTC 3.1.",
     "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Anakapalle",
-    "subHeadline": "Anakapalle district holds Andhra Pradesh's densest pharma and bulk-drug cluster: Jawaharlal Nehru Pharma City at Parawada, the Atchutapuram SEZ and the Nakkapalli industrial area, on the coast south of Visakhapatnam. We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and supply these plants and the contractors who build them directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
+    "subHeadline": "Anakapalle district holds Andhra Pradesh's densest pharma and bulk-drug cluster: Jawaharlal Nehru Pharma City at Parawada, the Atchutapuram SEZ and the Nakkapalli industrial area, on the coast south of Visakhapatnam. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply these plants and the contractors who build them directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",
       "EN 10204 3.1 MTC",
       "100% PMI Tested",
       "Internal Ra ≤0.4 µm",
-      "ASTM A269 / A270 / A790"
+      "ASTM A269 / A270"
     ],
     "defaultFilter": {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Parawada, Atchutapuram and Nakkapalli",
-      "description": "Anakapalle sits on the coast about 40 km south-west of Visakhapatnam, and the industry around it falls into three belts. Jawaharlal Nehru Pharma City at Parawada, about 33 km south of Vizag, is a theme-based pharma park of roughly 2,400 acres developed by the state's industrial infrastructure corporation with a private partner, built to host bulk drug, pharmaceutical and fine-chemical makers, with a sector-specific pharma SEZ inside it and shared utilities and effluent infrastructure. The Andhra Pradesh Special Economic Zone at Atchutapuram and Rambilli, a multi-product SEZ of about 5,595 acres, hosts further API and formulation plants alongside other sectors. Nakkapalli, in the Visakhapatnam–Kakinada petroleum, chemicals and petrochemicals investment region, is a larger industrial area planned for chemicals and related industry, and Lankelapalem also lists pharma units.\n\nA word on fit. Most plants here make bulk drugs and APIs by chemical synthesis, and their reactor-side solvent, acid and halide lines can need other materials. The coast adds salt air and chloride-bearing water. Where we're useful is the clean side of these plants (purified water, WFI, clean utilities, laboratory lines and formulation lines), chloride-heavy duty where duplex 2205 is the better answer, and the EPC contractors and fabricators who build them.",
+      "description": "Anakapalle sits on the coast about 40 km south-west of Visakhapatnam, and the industry around it falls into three belts. Jawaharlal Nehru Pharma City at Parawada, about 33 km south of Vizag, is a theme-based pharma park of roughly 2,400 acres developed by the state's industrial infrastructure corporation with a private partner, built to host bulk drug, pharmaceutical and fine-chemical makers, with a sector-specific pharma SEZ inside it and shared utilities and effluent infrastructure. The Andhra Pradesh Special Economic Zone at Atchutapuram and Rambilli, a multi-product SEZ of about 5,595 acres, hosts further API and formulation plants alongside other sectors. Nakkapalli, in the Visakhapatnam–Kakinada petroleum, chemicals and petrochemicals investment region, is a larger industrial area planned for chemicals and related industry, and Lankelapalem also lists pharma units.\n\nA word on fit. Most plants here make bulk drugs and APIs by chemical synthesis, and their reactor-side solvent, acid and halide lines can need other materials. The coast adds salt air and chloride-bearing water. Where we're useful is the clean side of these plants (purified water, WFI, clean utilities, laboratory lines and formulation lines), and the EPC contractors and fabricators who build them.",
       "zones": [
         {
           "zone": "Jawaharlal Nehru Pharma City, Parawada (about 2,400 acres)",
           "endUse": "Bulk drugs, APIs, formulations and fine chemicals",
           "application": "WFI, purified water, CIP, clean utility, laboratory lines",
-          "spec": "316L, internal Ra ≤0.4 µm, surface report; duplex 2205 for chloride duty"
+          "spec": "316L, SF4 finish, Ra report; other grades: ask in your RFQ"
         },
         {
           "zone": "Pharma SEZ inside Parawada",
@@ -1732,13 +1728,13 @@ export const andhraPradeshCityData = {
           "zone": "APSEZ Atchutapuram and Rambilli (about 5,595 acres)",
           "endUse": "Multi-product SEZ including API and formulation plants",
           "application": "Purified water, clean utility, laboratory lines; process lines after a media check",
-          "spec": "316L; duplex 2205 after a media check"
+          "spec": "316L after a media check; other grades: ask in your RFQ"
         },
         {
           "zone": "Nakkapalli industrial area",
           "endUse": "Chemicals, petrochemicals and mixed industry, partly planned",
           "application": "Clean utility, DM water, design-stage specs",
-          "spec": "316L / duplex 2205, project quotes"
+          "spec": "316L, project quotes; other grades: ask in your RFQ"
         },
         {
           "zone": "Lankelapalem and other APIIC pharma parks",
@@ -1762,11 +1758,11 @@ export const andhraPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water for API and pharma plants",
-          "desc": "316L with a smooth internal surface and verified passivation."
+          "desc": "316L with an SF4 electropolished internal surface."
         },
         {
           "title": "Chloride-heavy coastal duty",
-          "desc": "Duplex 2205 and 316L, chosen for chloride resistance rather than finish alone."
+          "desc": "316L for moderate chloride; for heavier chloride duty, ask in your RFQ about other grades."
         },
         {
           "title": "Clean-side lines in synthesis plants",
@@ -1787,9 +1783,9 @@ export const andhraPradeshCityData = {
       ],
       "localNotes": [
         "Most plants here are API plants, and we'll say plainly where electropolished pipe isn't the answer. Purified water, WFI and clean utility suit electropolished 316L very well. Reactor-side solvent, acid and halide lines can need other materials, so send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
-        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L or duplex 2205, and suggest super duplex for the harshest seawater-linked duty.",
+        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L; for the harshest seawater-linked duty, ask in your RFQ about other grades.",
         "Big plants buy through EPC contractors and approved-vendor lists. If you're an EPC or a fabricator, we supply with the document pack your client's inspector expects. If your plant has a vendor registration process, send us the form and we'll complete it.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "We're a long way from Parawada, and we'll say so. Freight is a large share of any small order. For a few plain lengths, a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits.",
         "Send the whole requirement at once. Consolidated orders spread freight better. If you also buy for Visakhapatnam city, Kakinada or Rajahmundry, send the requirements together and we'll quote one consolidated dispatch with one document format.",
@@ -1838,8 +1834,8 @@ export const andhraPradeshCityData = {
         "a": "It suits purified water, WFI, clean-utility, sampling and laboratory lines very well, with a measured internal Ra of 0.4 µm or better and a surface report. Reactor-side solvent, acid and halide lines can need other materials, so send us the fluid, concentration and temperature and we'll tell you honestly whether electropolished pipe is the right choice. Avoid hydrofluoric acid and abrasive slurries."
       },
       {
-        "q": "Which grade should I use on this coast: 316L, duplex 2205 or super duplex?",
-        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma and clean-utility lines. Duplex 2205 is the stronger choice for higher chloride levels and higher strength, and super duplex is for the harshest seawater-linked duty. Send us the media, chloride level and temperature and we'll recommend a grade."
+        "q": "Which grade should I use on this coast?",
+        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma and clean-utility lines. For higher chloride levels, a higher-alloy grade may be needed, so ask in your RFQ. Send us the media, chloride level and temperature and we'll recommend a grade."
       },
       {
         "q": "Our plant buys through an EPC contractor or an approved-vendor list. Can you supply that way, and combine our order with Visakhapatnam or Kakinada?",
@@ -1854,31 +1850,31 @@ export const andhraPradeshCityData = {
     "country": "India",
     "pageUrl": "/market-area/anakapalle",
     "pageTitle": "Electropolished Pipe Manufacturer Anakapalle | Sakshi Forge",
-    "metaDescription": "Electropolished 316L & duplex SS pipes for Parawada Pharma City, Atchutapuram SEZ and Nakkapalli API and pharma plants. ASTM A270/A790, MTC 3.1.",
+    "metaDescription": "Electropolished 316L & 304L SS pipes for Parawada Pharma City, Atchutapuram SEZ and Nakkapalli API and pharma plants. ASTM A270, MTC 3.1.",
     "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Anakapalle",
-    "subHeadline": "Anakapalle district holds Andhra Pradesh's densest pharma and bulk-drug cluster: Jawaharlal Nehru Pharma City at Parawada, the Atchutapuram SEZ and the Nakkapalli industrial area, on the coast south of Visakhapatnam. We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and supply these plants and the contractors who build them directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
+    "subHeadline": "Anakapalle district holds Andhra Pradesh's densest pharma and bulk-drug cluster: Jawaharlal Nehru Pharma City at Parawada, the Atchutapuram SEZ and the Nakkapalli industrial area, on the coast south of Visakhapatnam. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply these plants and the contractors who build them directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",
       "EN 10204 3.1 MTC",
       "100% PMI Tested",
       "Internal Ra ≤0.4 µm",
-      "ASTM A269 / A270 / A790"
+      "ASTM A269 / A270"
     ],
     "defaultFilter": {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Parawada, Atchutapuram and Nakkapalli",
-      "description": "Anakapalle sits on the coast about 40 km south-west of Visakhapatnam, and the industry around it falls into three belts. Jawaharlal Nehru Pharma City at Parawada, about 33 km south of Vizag, is a theme-based pharma park of roughly 2,400 acres developed by the state's industrial infrastructure corporation with a private partner, built to host bulk drug, pharmaceutical and fine-chemical makers, with a sector-specific pharma SEZ inside it and shared utilities and effluent infrastructure. The Andhra Pradesh Special Economic Zone at Atchutapuram and Rambilli, a multi-product SEZ of about 5,595 acres, hosts further API and formulation plants alongside other sectors. Nakkapalli, in the Visakhapatnam–Kakinada petroleum, chemicals and petrochemicals investment region, is a larger industrial area planned for chemicals and related industry, and Lankelapalem also lists pharma units.\n\nA word on fit. Most plants here make bulk drugs and APIs by chemical synthesis, and their reactor-side solvent, acid and halide lines can need other materials. The coast adds salt air and chloride-bearing water. Where we're useful is the clean side of these plants (purified water, WFI, clean utilities, laboratory lines and formulation lines), chloride-heavy duty where duplex 2205 is the better answer, and the EPC contractors and fabricators who build them.",
+      "description": "Anakapalle sits on the coast about 40 km south-west of Visakhapatnam, and the industry around it falls into three belts. Jawaharlal Nehru Pharma City at Parawada, about 33 km south of Vizag, is a theme-based pharma park of roughly 2,400 acres developed by the state's industrial infrastructure corporation with a private partner, built to host bulk drug, pharmaceutical and fine-chemical makers, with a sector-specific pharma SEZ inside it and shared utilities and effluent infrastructure. The Andhra Pradesh Special Economic Zone at Atchutapuram and Rambilli, a multi-product SEZ of about 5,595 acres, hosts further API and formulation plants alongside other sectors. Nakkapalli, in the Visakhapatnam–Kakinada petroleum, chemicals and petrochemicals investment region, is a larger industrial area planned for chemicals and related industry, and Lankelapalem also lists pharma units.\n\nA word on fit. Most plants here make bulk drugs and APIs by chemical synthesis, and their reactor-side solvent, acid and halide lines can need other materials. The coast adds salt air and chloride-bearing water. Where we're useful is the clean side of these plants (purified water, WFI, clean utilities, laboratory lines and formulation lines), and the EPC contractors and fabricators who build them.",
       "zones": [
         {
           "zone": "Jawaharlal Nehru Pharma City, Parawada (about 2,400 acres)",
           "endUse": "Bulk drugs, APIs, formulations and fine chemicals",
           "application": "WFI, purified water, CIP, clean utility, laboratory lines",
-          "spec": "316L, internal Ra ≤0.4 µm, surface report; duplex 2205 for chloride duty"
+          "spec": "316L, SF4 finish, Ra report; other grades: ask in your RFQ"
         },
         {
           "zone": "Pharma SEZ inside Parawada",
@@ -1890,13 +1886,13 @@ export const andhraPradeshCityData = {
           "zone": "APSEZ Atchutapuram and Rambilli (about 5,595 acres)",
           "endUse": "Multi-product SEZ including API and formulation plants",
           "application": "Purified water, clean utility, laboratory lines; process lines after a media check",
-          "spec": "316L; duplex 2205 after a media check"
+          "spec": "316L after a media check; other grades: ask in your RFQ"
         },
         {
           "zone": "Nakkapalli industrial area",
           "endUse": "Chemicals, petrochemicals and mixed industry, partly planned",
           "application": "Clean utility, DM water, design-stage specs",
-          "spec": "316L / duplex 2205, project quotes"
+          "spec": "316L, project quotes; other grades: ask in your RFQ"
         },
         {
           "zone": "Lankelapalem and other APIIC pharma parks",
@@ -1920,11 +1916,11 @@ export const andhraPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water for API and pharma plants",
-          "desc": "316L with a smooth internal surface and verified passivation."
+          "desc": "316L with an SF4 electropolished internal surface."
         },
         {
           "title": "Chloride-heavy coastal duty",
-          "desc": "Duplex 2205 and 316L, chosen for chloride resistance rather than finish alone."
+          "desc": "316L for moderate chloride; for heavier chloride duty, ask in your RFQ about other grades."
         },
         {
           "title": "Clean-side lines in synthesis plants",
@@ -1945,9 +1941,9 @@ export const andhraPradeshCityData = {
       ],
       "localNotes": [
         "Most plants here are API plants, and we'll say plainly where electropolished pipe isn't the answer. Purified water, WFI and clean utility suit electropolished 316L very well. Reactor-side solvent, acid and halide lines can need other materials, so send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
-        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L or duplex 2205, and suggest super duplex for the harshest seawater-linked duty.",
+        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L; for the harshest seawater-linked duty, ask in your RFQ about other grades.",
         "Big plants buy through EPC contractors and approved-vendor lists. If you're an EPC or a fabricator, we supply with the document pack your client's inspector expects. If your plant has a vendor registration process, send us the form and we'll complete it.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "We're a long way from Parawada, and we'll say so. Freight is a large share of any small order. For a few plain lengths, a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits.",
         "Send the whole requirement at once. Consolidated orders spread freight better. If you also buy for Visakhapatnam city, Kakinada or Rajahmundry, send the requirements together and we'll quote one consolidated dispatch with one document format.",
@@ -1996,8 +1992,8 @@ export const andhraPradeshCityData = {
         "a": "It suits purified water, WFI, clean-utility, sampling and laboratory lines very well, with a measured internal Ra of 0.4 µm or better and a surface report. Reactor-side solvent, acid and halide lines can need other materials, so send us the fluid, concentration and temperature and we'll tell you honestly whether electropolished pipe is the right choice. Avoid hydrofluoric acid and abrasive slurries."
       },
       {
-        "q": "Which grade should I use on this coast: 316L, duplex 2205 or super duplex?",
-        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma and clean-utility lines. Duplex 2205 is the stronger choice for higher chloride levels and higher strength, and super duplex is for the harshest seawater-linked duty. Send us the media, chloride level and temperature and we'll recommend a grade."
+        "q": "Which grade should I use on this coast?",
+        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma and clean-utility lines. For higher chloride levels, a higher-alloy grade may be needed, so ask in your RFQ. Send us the media, chloride level and temperature and we'll recommend a grade."
       },
       {
         "q": "Our plant buys through an EPC contractor or an approved-vendor list. Can you supply that way, and combine our order with Visakhapatnam or Kakinada?",
@@ -2082,7 +2078,7 @@ export const andhraPradeshCityData = {
         },
         {
           "title": "Pharma purified water and WFI",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma units in Sri City and the APIIC parks."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma units in Sri City and the APIIC parks."
         },
         {
           "title": "DI water and clean utility in electronics plants",
@@ -2106,7 +2102,7 @@ export const andhraPradeshCityData = {
         "Food and FMCG is the strongest fit. Milk, beverage, snack and packaged-food lines are cleaned with caustic and acid cycles, and 304L is the standard grade. 316L is the safer choice where acidic or salted products, or chloride-bearing sanitisers, are involved. Send us your product and CIP chemistry. Our internal Ra of 0.4 µm or better sits well inside the usual food band of 0.8 µm.",
         "Electronics plants buy DI water systems, not usually EP stainless. Ultra-pure-water systems often use plastic piping. If your specification calls for stainless, send it and we'll say plainly what Ra and standards we can guarantee. Avoid hydrofluoric acid and abrasive slurries.",
         "Automotive and textiles aren't the target. Their main processes don't use electropolished pipe. We'd rather tell you than sell you something you don't need.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Sri City is on the Chennai corridor. It is about 55 km from Chennai, so a combined dispatch with Chennai or Hosur sites is natural. If you also buy for them, or for Chittoor or Nellore, send the requirements together and we'll quote one consolidated dispatch with one document format.",
         "Freight is a large share of any small order, and for a few plain lengths a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "Protect the finish. Humid, coastal-corridor air can mark an electropolished surface in storage. We cap the ends and sleeve every length, and we recommend keeping the sleeves on until installation."
@@ -2161,7 +2157,7 @@ export const andhraPradeshCityData = {
       },
       {
         "q": "Our plant works to a multinational's approved-vendor list. Can you comply, and can you combine our order with Chennai or Chittoor?",
-        "a": "Send us the specification and the vendor form, and we'll tell you what we can meet and complete the registration if we qualify. We supply with MTC EN 10204 3.1 and heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra. We can also combine your order with Chennai, Hosur, Chittoor or Nellore sites in one dispatch."
+        "a": "Send us the specification and the vendor form, and we'll tell you what we can meet and complete the registration if we qualify. We supply with MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. We can also combine your order with Chennai, Hosur, Chittoor or Nellore sites in one dispatch."
       }
     ]
   },
@@ -2242,7 +2238,7 @@ export const andhraPradeshCityData = {
         },
         {
           "title": "Pharma purified water and WFI",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma units in Sri City and the APIIC parks."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma units in Sri City and the APIIC parks."
         },
         {
           "title": "DI water and clean utility in electronics plants",
@@ -2266,7 +2262,7 @@ export const andhraPradeshCityData = {
         "Food and FMCG is the strongest fit. Milk, beverage, snack and packaged-food lines are cleaned with caustic and acid cycles, and 304L is the standard grade. 316L is the safer choice where acidic or salted products, or chloride-bearing sanitisers, are involved. Send us your product and CIP chemistry. Our internal Ra of 0.4 µm or better sits well inside the usual food band of 0.8 µm.",
         "Electronics plants buy DI water systems, not usually EP stainless. Ultra-pure-water systems often use plastic piping. If your specification calls for stainless, send it and we'll say plainly what Ra and standards we can guarantee. Avoid hydrofluoric acid and abrasive slurries.",
         "Automotive and textiles aren't the target. Their main processes don't use electropolished pipe. We'd rather tell you than sell you something you don't need.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Sri City is on the Chennai corridor. It is about 55 km from Chennai, so a combined dispatch with Chennai or Hosur sites is natural. If you also buy for them, or for Chittoor or Nellore, send the requirements together and we'll quote one consolidated dispatch with one document format.",
         "Freight is a large share of any small order, and for a few plain lengths a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "Protect the finish. Humid, coastal-corridor air can mark an electropolished surface in storage. We cap the ends and sleeve every length, and we recommend keeping the sleeves on until installation."
@@ -2321,7 +2317,7 @@ export const andhraPradeshCityData = {
       },
       {
         "q": "Our plant works to a multinational's approved-vendor list. Can you comply, and can you combine our order with Chennai or Chittoor?",
-        "a": "Send us the specification and the vendor form, and we'll tell you what we can meet and complete the registration if we qualify. We supply with MTC EN 10204 3.1 and heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra. We can also combine your order with Chennai, Hosur, Chittoor or Nellore sites in one dispatch."
+        "a": "Send us the specification and the vendor form, and we'll tell you what we can meet and complete the registration if we qualify. We supply with MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. We can also combine your order with Chennai, Hosur, Chittoor or Nellore sites in one dispatch."
       }
     ]
   },
@@ -2406,7 +2402,7 @@ export const andhraPradeshCityData = {
         },
         {
           "title": "Pharma purified water and WFI",
-          "desc": "316L with a smooth internal surface and verified passivation."
+          "desc": "316L with an SF4 electropolished internal surface."
         },
         {
           "title": "CIP and SIP lines",
@@ -2427,7 +2423,7 @@ export const andhraPradeshCityData = {
         "Dairy is a 304L market, with exceptions. Milk lines are cleaned with caustic and acid cycles, and 304L is the standard grade. Curd, buttermilk and flavoured products can be acidic or salted, so 316L is the safer choice there. Our internal Ra of 0.4 µm or better sits well inside the usual dairy band of 0.8 µm.",
         "Rice and dal aren't the target. Those processes are dry. We'd rather tell you than sell you something you don't need.",
         "Vijayawada has many local stockists, and we're not one of them. At roughly 1,000-1,100 km, freight is a large share of any small order. For a few plain lengths, a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Send the whole requirement at once. Consolidated orders spread freight better. If you also buy for Guntur, Hyderabad or Kakinada, send the requirements together and we'll quote one consolidated dispatch with one document format.",
         "If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits."
       ]
@@ -2641,31 +2637,31 @@ export const andhraPradeshCityData = {
     "country": "India",
     "pageUrl": "/market-area/nellore",
     "pageTitle": "Electropolished Pipe Manufacturer Nellore | Sakshi Forge",
-    "metaDescription": "Electropolished 316L & duplex SS pipes for Nellore Krishnapatnam, IFFCO agro-SEZ, food and seafood projects. ASTM A270/A790, MTC EN 10204 3.1.",
+    "metaDescription": "Electropolished 316L & 304L SS pipes for Nellore Krishnapatnam, IFFCO agro-SEZ, food and seafood projects. ASTM A270, MTC EN 10204 3.1.",
     "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Nellore",
-    "subHeadline": "Nellore, on the Chennai–Kolkata highway about 26 km from Krishnapatnam Port, is the centre of a coast where a port-led industrial city, a large agro-processing SEZ and a planned refinery and petrochemical project are being built. We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and quote against your drawings from design stage, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
+    "subHeadline": "Nellore, on the Chennai–Kolkata highway about 26 km from Krishnapatnam Port, is the centre of a coast where a port-led industrial city, a large agro-processing SEZ and a planned refinery and petrochemical project are being built. We manufacture and electropolish SS 316L and 304L pipes and tubes and quote against your drawings from design stage, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",
       "EN 10204 3.1 MTC",
       "100% PMI Tested",
       "Internal Ra ≤0.4 µm",
-      "ASTM A269 / A270 / A790"
+      "ASTM A269 / A270"
     ],
     "defaultFilter": {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Nellore's Coastal Industrial Belt",
-      "description": "Nellore is a municipal corporation of about 6 lakh people on National Highway 16, with Krishnapatnam Port, India's largest private-sector deep-water port, about 26 km away. Three large projects shape its industrial future. Krishnapatnam Industrial Area (KRIS City), a Chennai–Bengaluru Industrial Corridor node, is planned as a port-led industrial city, with a first-phase area of about 2,500 acres and focus sectors that include auto components, electronics, agro and food processing, pharma and biotech, and textiles. The IFFCO Kisan SEZ, an agribusiness SEZ of about 2,776 acres, is designed as an integrated agro-park for food processing and global manufacturers. Further up the coast, a refinery and petrochemical project requiring about 6,000 acres, and the Ramayapatnam port, are in development stages in the Kavali area. The district's coast is also known for aquaculture and seafood processing.\n\nA word on fit. Large refinery and petrochemical plants run on carbon steel and specialty alloy, and their main process piping isn't electropolished. Where we're useful is the clean utilities and food, seafood and pharma lines in the new industrial city and agro-SEZ, chloride-heavy coastal duty where duplex outperforms standard stainless, and the EPC contractors who build all of it.",
+      "description": "Nellore is a municipal corporation of about 6 lakh people on National Highway 16, with Krishnapatnam Port, India's largest private-sector deep-water port, about 26 km away. Three large projects shape its industrial future. Krishnapatnam Industrial Area (KRIS City), a Chennai–Bengaluru Industrial Corridor node, is planned as a port-led industrial city, with a first-phase area of about 2,500 acres and focus sectors that include auto components, electronics, agro and food processing, pharma and biotech, and textiles. The IFFCO Kisan SEZ, an agribusiness SEZ of about 2,776 acres, is designed as an integrated agro-park for food processing and global manufacturers. Further up the coast, a refinery and petrochemical project requiring about 6,000 acres, and the Ramayapatnam port, are in development stages in the Kavali area. The district's coast is also known for aquaculture and seafood processing.\n\nA word on fit. Large refinery and petrochemical plants run on carbon steel and specialty alloy, and their main process piping isn't electropolished. Where we're useful is the clean utilities and food, seafood and pharma lines in the new industrial city and agro-SEZ, and the EPC contractors who build all of it.",
       "zones": [
         {
           "zone": "Krishnapatnam Industrial Area (KRIS City), CBIC node",
           "endUse": "Planned auto, electronics, agro-food, pharma and textile plants",
           "application": "Design-stage specs for clean utility, purified water, hygienic transfer",
-          "spec": "316L / 304L, project quotes; duplex 2205 for coastal duty"
+          "spec": "316L / 304L, project quotes; other grades: ask in your RFQ"
         },
         {
           "zone": "IFFCO Kisan SEZ (about 2,776 acres)",
@@ -2677,13 +2673,13 @@ export const andhraPradeshCityData = {
           "zone": "Krishnapatnam Port and port-linked industry",
           "endUse": "Port services, bulk and liquid handling",
           "application": "Chloride-heavy and salt-air duty, clean utility",
-          "spec": "Duplex 2205; 316L for clean utility"
+          "spec": "316L for clean utility; other grades: ask in your RFQ"
         },
         {
           "zone": "Kavali coast: planned refinery and petrochemical project, Ramayapatnam port",
           "endUse": "Planned energy and petrochemical complex",
           "application": "Design-stage clean utilities, DM water, sampling; not process service",
-          "spec": "316L / duplex 2205, project quotes"
+          "spec": "316L, project quotes; other grades: ask in your RFQ"
         },
         {
           "zone": "Aquaculture and seafood processing",
@@ -2700,10 +2696,6 @@ export const andhraPradeshCityData = {
       ],
       "applications": [
         {
-          "title": "Coastal and chloride-heavy duty",
-          "desc": "Duplex 2205 and 316L, chosen for chloride resistance rather than finish alone."
-        },
-        {
           "title": "Design-stage projects",
           "desc": "Quotes against your drawings and specification, with the document pack you'll need for commissioning."
         },
@@ -2713,7 +2705,7 @@ export const andhraPradeshCityData = {
         },
         {
           "title": "Pharma and clean utility for new plants",
-          "desc": "316L with a smooth internal surface and verified passivation."
+          "desc": "316L with an SF4 electropolished internal surface."
         },
         {
           "title": "DM-water and sampling lines in large complexes",
@@ -2726,7 +2718,7 @@ export const andhraPradeshCityData = {
       ],
       "localNotes": [
         "Don't plan around the projects' timelines. The industrial city, the agro-SEZ and the refinery project will take years, and individual plants will move at their own pace. Send your drawings or specification whenever your project is ready, and we'll quote against them, mark up the specification, flag anything that doesn't suit electropolished pipe, and prepare the document pack you'll need for commissioning.",
-        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L or duplex 2205, and suggest super duplex for the harshest seawater-linked duty. Electropolishing leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
+        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L; for the harshest seawater-linked duty, ask in your RFQ about other grades. Electropolishing leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
         "New plants usually buy through EPC contractors. If you're an EPC or a fabricator, we supply with the document pack your client's inspector expects. If your client has an approved-vendor process, send us the form and we'll complete it.",
         "We'll say plainly where electropolished pipe isn't the answer. Main process lines in refineries and petrochemical plants are carbon or alloy steel. Our pipe is for the clean side. Send us the line, the media and the temperature and we'll say honestly whether it fits. Avoid hydrofluoric acid and abrasive slurries.",
         "Seafood is a brine problem. Shrimp and fish processing uses brine, ice-water and chlorinated wash. 316L is usually the minimum, and a smooth electropolished interior is easier to clean and sanitise. Send us your cleaning chemistry and chloride levels.",
@@ -2774,8 +2766,8 @@ export const andhraPradeshCityData = {
         "a": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey and for the humid, saline air, so the electropolished finish arrives undamaged. If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits."
       },
       {
-        "q": "Which grade should I use on the Nellore coast: 316L, duplex 2205 or super duplex?",
-        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma, seafood, clean-utility and laboratory lines. Duplex 2205 is the stronger choice for higher chloride levels and higher strength, and super duplex is for the harshest seawater-linked duty. Send us the media, chloride level and temperature and we'll recommend a grade."
+        "q": "Which grade should I use on the Nellore coast?",
+        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most pharma, seafood, clean-utility and laboratory lines. For higher chloride levels, a higher-alloy grade may be needed, so ask in your RFQ. Send us the media, chloride level and temperature and we'll recommend a grade."
       },
       {
         "q": "The industrial city and agro-SEZ are still being built. Can you quote my project now?",
@@ -2854,7 +2846,7 @@ export const andhraPradeshCityData = {
       "applications": [
         {
           "title": "Purified water and WFI for bulk-drug plants",
-          "desc": "316L with a smooth internal surface and verified passivation, specified at design stage."
+          "desc": "316L with an SF4 electropolished internal surface, specified at design stage."
         },
         {
           "title": "DM and DI water in large plants",
@@ -2882,7 +2874,7 @@ export const andhraPradeshCityData = {
         "New plants usually buy through EPC contractors. If you're an EPC or a fabricator, we supply with the document pack your client's inspector expects. If your client has an approved-vendor process, send us the form and we'll complete it.",
         "Bulk-drug plants have mixed lines. Purified water, WFI and clean utility suit electropolished 316L very well. Reactor-side solvent, acid and halide lines can need other materials, and we'll tell you honestly which are which. Send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
         "EV and electrical plants aren't the target. Assembly and machining don't use electropolished pipe, and most DI-water systems use other materials. If your specification calls for stainless, send it and we'll say plainly what we can guarantee.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Freight is a large share of any small order, and a local dealer will usually be cheaper for a few plain lengths. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "Send the whole requirement at once. Kurnool is about three hours from Hyderabad. If you also buy for Hyderabad, Mahabubnagar or Guntur, send the requirements together and we'll quote one consolidated dispatch with one document format."
       ]
@@ -3017,7 +3009,7 @@ export const andhraPradeshCityData = {
         },
         {
           "title": "Pharma purified water and WFI",
-          "desc": "316L with a smooth internal surface and verified passivation."
+          "desc": "316L with an SF4 electropolished internal surface."
         },
         {
           "title": "CIP and SIP lines",
@@ -3038,7 +3030,7 @@ export const andhraPradeshCityData = {
         "Dairy is a 304L market, with exceptions. Milk lines are cleaned with caustic and acid cycles, and 304L is the standard grade. Curd, buttermilk and flavoured products can be acidic or salted, so 316L is the safer choice there. Our internal Ra of 0.4 µm or better sits well inside the usual dairy band of 0.8 µm.",
         "Rice and dal aren't the target. Those processes are dry. We'd rather tell you than sell you something you don't need.",
         "Vijayawada has many local stockists, and we're not one of them. At roughly 1,000-1,100 km, freight is a large share of any small order. For a few plain lengths, a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Send the whole requirement at once. Consolidated orders spread freight better. If you also buy for Guntur, Hyderabad or Kakinada, send the requirements together and we'll quote one consolidated dispatch with one document format.",
         "If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits."
       ]
@@ -3170,7 +3162,7 @@ export const andhraPradeshCityData = {
         },
         {
           "title": "Pharma purified water and WFI",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma units in Sri City and the APIIC parks."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma units in Sri City and the APIIC parks."
         },
         {
           "title": "DI water and clean utility in electronics plants",
@@ -3194,7 +3186,7 @@ export const andhraPradeshCityData = {
         "Food and FMCG is the strongest fit. Milk, beverage, snack and packaged-food lines are cleaned with caustic and acid cycles, and 304L is the standard grade. 316L is the safer choice where acidic or salted products, or chloride-bearing sanitisers, are involved. Send us your product and CIP chemistry. Our internal Ra of 0.4 µm or better sits well inside the usual food band of 0.8 µm.",
         "Electronics plants buy DI water systems, not usually EP stainless. Ultra-pure-water systems often use plastic piping. If your specification calls for stainless, send it and we'll say plainly what Ra and standards we can guarantee. Avoid hydrofluoric acid and abrasive slurries.",
         "Automotive and textiles aren't the target. Their main processes don't use electropolished pipe. We'd rather tell you than sell you something you don't need.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Sri City is on the Chennai corridor. It is about 55 km from Chennai, so a combined dispatch with Chennai or Hosur sites is natural. If you also buy for them, or for Chittoor or Nellore, send the requirements together and we'll quote one consolidated dispatch with one document format.",
         "Freight is a large share of any small order, and for a few plain lengths a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "Protect the finish. Humid, coastal-corridor air can mark an electropolished surface in storage. We cap the ends and sleeve every length, and we recommend keeping the sleeves on until installation."
@@ -3249,7 +3241,7 @@ export const andhraPradeshCityData = {
       },
       {
         "q": "Our plant works to a multinational's approved-vendor list. Can you comply, and can you combine our order with Chennai or Chittoor?",
-        "a": "Send us the specification and the vendor form, and we'll tell you what we can meet and complete the registration if we qualify. We supply with MTC EN 10204 3.1 and heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra. We can also combine your order with Chennai, Hosur, Chittoor or Nellore sites in one dispatch."
+        "a": "Send us the specification and the vendor form, and we'll tell you what we can meet and complete the registration if we qualify. We supply with MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. We can also combine your order with Chennai, Hosur, Chittoor or Nellore sites in one dispatch."
       }
     ]
   }

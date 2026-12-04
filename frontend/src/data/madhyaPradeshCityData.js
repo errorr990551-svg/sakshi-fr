@@ -20,7 +20,7 @@ export const madhyaPradeshCityData = {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Indore's Industrial Belts",
@@ -72,7 +72,7 @@ export const madhyaPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water loops",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma and formulation plants."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma and formulation plants."
         },
         {
           "title": "Laboratory and quality-control utility",
@@ -97,9 +97,9 @@ export const madhyaPradeshCityData = {
       ],
       "localNotes": [
         "If your plant needs a few lengths this week, tell us.",
-        "Pharma and food side by side. Sanwer Road and Rau have both. Pharma lines need measured Ra, passivation records and a document trail. Food and snack lines need cleanability and hot-oil or brine resistance. We recommend by media, not habit.",
+        "Pharma and food side by side. Sanwer Road and Rau have both. Pharma lines need a measured Ra report and a document trail. Food and snack lines need cleanability and hot-oil or brine resistance. We recommend by media, not habit.",
         "Namkeen and snack lines. Frying oil lines are cleaned with hot caustic, and brine or acidic products can attack 304 by pitting. 304L suits most oil and dry-side lines, and 316L is the safer choice for brine, pickle and acidic products. Send us your product and cleaning chemistry.",
-        "Many plants supply regulated markets. Pharma and food exporters are audited, so every order ships with heat-number traceability, a surface report and passivation records.",
+        "Many plants supply regulated markets. Pharma and food exporters are audited, so every order ships with an EN 10204 3.1 certificate traced to heat number and an Ra report for each electropolished lot.",
         "Indore has local stockists, and we're not one of them. Our strength is made-to-drawing pipe, measured Ra, in-house electropolishing and the full document pack. We're the better fit when you need a specific size, finish or paperwork, and a stockist is better when you need a standard length tomorrow.",
         "Buy for the whole belt together. Indore, Pithampur, Dewas and Ujjain sit within about 100 km of each other. If you run plants in more than one, send the requirements together and we'll quote one consolidated dispatch with one document format."
       ]
@@ -148,7 +148,7 @@ export const madhyaPradeshCityData = {
       },
       {
         "q": "Our plant supplies regulated markets. What documents will our auditors expect?",
-        "a": "MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but don't replace your own validation documentation."
+        "a": "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation."
       },
       {
         "q": "Can you combine an Indore order with Pithampur, Dewas or Ujjain?",
@@ -177,7 +177,7 @@ export const madhyaPradeshCityData = {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Pithampur's Industrial Belt",
@@ -223,7 +223,7 @@ export const madhyaPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water for pharma plants",
-          "desc": "316L with a smooth internal surface and verified passivation, for the SEZ pharma zone and the estates around it."
+          "desc": "316L with an SF4 electropolished internal surface, for the SEZ pharma zone and the estates around it."
         },
         {
           "title": "Laboratory and quality-control lines",
@@ -248,7 +248,7 @@ export const madhyaPradeshCityData = {
       ],
       "localNotes": [
         "Supplying an SEZ unit. If your order is for a unit inside the Indore SEZ, tick the box on the quote form. We'll prepare the commercial and material documents your SEZ procedure asks for, and you should confirm the invoicing and tax treatment with your own adviser.",
-        "Export-oriented pharma is audited. Plants supplying regulated overseas markets are audited on documents as much as on steel. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records.",
+        "Export-oriented pharma is audited. Plants supplying regulated overseas markets are audited on documents as much as on steel. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot.",
         "Auto plants are utility buyers. Assembly and machining don't need electropolished pipe. For DM or DI water, the right grade and finish depend on the purity you need. Send us your specification and we'll say plainly what we can guarantee.",
         "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
         "Pithampur has local stockists, and we're not one of them. Our strength is made-to-drawing pipe, measured Ra, in-house electropolishing and the full document pack.",
@@ -293,11 +293,11 @@ export const madhyaPradeshCityData = {
       },
       {
         "q": "Which grade should I use for pharma lines in the Indore SEZ, and what documents will our auditors expect?",
-        "a": "316L for WFI, purified water, clean steam and any line exposed to chlorides or aggressive cleaning chemicals, with a measured internal Ra of 0.4 µm or better and a surface report. Auditors typically expect MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation."
+        "a": "316L for WFI, purified water, clean steam and any line exposed to chlorides or aggressive cleaning chemicals, with a measured internal Ra of 0.4 µm or better and a surface report. Auditors typically expect MTC EN 10204 3.1 with heat numbers and PMI records; we supply both, plus an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation."
       },
       {
         "q": "Our order is for a unit inside the SEZ. Can you support the paperwork?",
-        "a": "Tell us when you place the enquiry. We'll prepare the commercial and material documents your SEZ procedure asks for, including MTC EN 10204 3.1, PMI and hydro certificates. Please confirm invoicing and tax treatment with your own adviser."
+        "a": "Tell us when you place the enquiry. We'll prepare the commercial and material documents your SEZ procedure asks for, including MTC EN 10204 3.1 and PMI records. Please confirm invoicing and tax treatment with your own adviser."
       },
       {
         "q": "Where does electropolished pipe fit in an auto plant, and can you combine our order with Indore or Dewas?",
@@ -326,7 +326,7 @@ export const madhyaPradeshCityData = {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Dewas's Industrial Belt",
@@ -366,7 +366,7 @@ export const madhyaPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water loops",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma and healthcare plants."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma and healthcare plants."
         },
         {
           "title": "Laboratory and quality-control utility",
@@ -393,7 +393,7 @@ export const madhyaPradeshCityData = {
         "Established plants mean maintenance and expansion orders. Many Dewas plants have run for decades. If you're replacing or extending a line, send the outside diameter, wall thickness and standard of your existing pipe and we'll tell you honestly what we can match, and flag anything that doesn't suit electropolished pipe.",
         "Engine and automotive plants are utility buyers. Assembly and machining don't need electropolished pipe. For DM or DI water, the right grade and finish depend on the purity you need. Send us your specification and we'll say plainly what we can guarantee.",
         "Many Dewas plants belong to companies with sites in Indore or Pithampur. If you buy for more than one, send the requirements together and we'll quote one consolidated dispatch with one document format.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot.",
         "Dewas has local stockists, and we're not one of them. Our strength is made-to-drawing pipe, measured Ra, in-house electropolishing and the full document pack.",
         "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation."
       ]
@@ -433,7 +433,7 @@ export const madhyaPradeshCityData = {
       },
       {
         "q": "Which grade should I use for pharma lines in Dewas, and what documents will our auditors expect?",
-        "a": "316L for WFI, purified water, clean steam and any line exposed to chlorides or aggressive cleaning chemicals, with a measured internal Ra of 0.4 µm or better and a surface report. Auditors typically expect MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation."
+        "a": "316L for WFI, purified water, clean steam and any line exposed to chlorides or aggressive cleaning chemicals, with a measured internal Ra of 0.4 µm or better and a surface report. Auditors typically expect MTC EN 10204 3.1 with heat numbers and PMI records; we supply both, plus an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation."
       },
       {
         "q": "Is electropolished pipe used in the engine, tractor and gear plants in Dewas?",
@@ -466,7 +466,7 @@ export const madhyaPradeshCityData = {
       "grade": "304L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Ujjain's Industrial Belt",
@@ -512,7 +512,7 @@ export const madhyaPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water for new pharma plants",
-          "desc": "316L with a smooth internal surface and verified passivation, specified at design stage."
+          "desc": "316L with an SF4 electropolished internal surface, specified at design stage."
         },
         {
           "title": "Milk and dairy lines",
@@ -539,7 +539,7 @@ export const madhyaPradeshCityData = {
         "Don't plan around the township's timeline. Plants here come up unit by unit over several years. Send your drawings or specification whenever your project is ready, and we'll quote against them, mark up the specification, flag anything that doesn't suit electropolished pipe, and prepare the document pack you'll need for commissioning.",
         "New plants usually buy through EPC contractors. If you're an EPC or a fabricator, we supply with the document pack your client's inspector expects. If your client has an approved-vendor process, send us the form and we'll complete it.",
         "Dairy is a 304L market, with exceptions. Milk lines are cleaned with caustic and acid cycles, and 304L is the standard grade. Curd, buttermilk and flavoured products can be acidic or salted, so 316L is the safer choice where acidity or chlorides are higher. Send us your product and CIP chemistry.",
-        "Pharma buyers want paperwork. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Pharma buyers want paperwork. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Plastics and chemicals aren't the target. Their main processes don't use electropolished pipe. We'd rather tell you than sell you something you don't need.",
         "Part of one belt. Vikram Udyogpuri is about 15 km from Dewas and 45 km from Indore. If you also buy for Dewas, Indore or Pithampur, send the requirements together and we'll quote one consolidated dispatch with one document format.",
         "We cap the pipe ends, sleeve every length and pack for the journey."
@@ -590,7 +590,7 @@ export const madhyaPradeshCityData = {
       },
       {
         "q": "We are a medical-device or pharma start-up building in the township. Can you supply small lots, and combine our order with Dewas or Indore?",
-        "a": "Yes. We supply cut lengths and custom sizes to drawing in small lots, with the same document pack as large orders: MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra. We can also combine your order with Dewas, Indore or Pithampur sites in one dispatch. If your DI-water or gas purity specification goes beyond what we guarantee, we'll tell you plainly."
+        "a": "Yes. We supply cut lengths and custom sizes to drawing in small lots, with the same documents as large orders: MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. We can also combine your order with Dewas, Indore or Pithampur sites in one dispatch. If your DI-water or gas purity specification goes beyond what we guarantee, we'll tell you plainly."
       }
     ]
   },
@@ -615,7 +615,7 @@ export const madhyaPradeshCityData = {
       "grade": "304L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Bhopal's Industry and Institutions",
@@ -671,7 +671,7 @@ export const madhyaPradeshCityData = {
         },
         {
           "title": "Clean steam and purified water",
-          "desc": "316L with a smooth internal surface and verified passivation, where an institution or plant needs it."
+          "desc": "316L with an SF4 electropolished internal surface, where an institution or plant needs it."
         },
         {
           "title": "Food and beverage lines",
@@ -737,7 +737,7 @@ export const madhyaPradeshCityData = {
       },
       {
         "q": "We are a hospital, university or state laboratory. Can you respond to a tender, and what documents will you supply?",
-        "a": "Yes. Send us the tender specification, quantities and delivery schedule, and we'll respond with a technical and commercial offer and the document pack: MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra. We supply cut lengths and small lots as well as large ones."
+        "a": "Yes. Send us the tender specification, quantities and delivery schedule, and we'll respond with a technical and commercial offer and the documents: MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. We supply cut lengths and small lots as well as large ones."
       },
       {
         "q": "Is electropolished pipe used for hospital medical-gas lines?",
@@ -770,7 +770,7 @@ export const madhyaPradeshCityData = {
       "grade": "304L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Ratlam's Industrial Belt",
@@ -919,7 +919,7 @@ export const madhyaPradeshCityData = {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Gwalior and the Malanpur Industrial Area",
@@ -947,7 +947,7 @@ export const madhyaPradeshCityData = {
           "zone": "Chemical and fertiliser plants on the outskirts",
           "endUse": "Industrial chemicals and fertilisers",
           "application": "Clean utility and DM water; process lines only after a media check",
-          "spec": "316L; duplex 2205 after a media check"
+          "spec": "316L after a media check; other grades: ask in your RFQ"
         },
         {
           "zone": "Gwalior city industrial areas",
@@ -971,7 +971,7 @@ export const madhyaPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water loops",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma and formulation plants at Malanpur."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma and formulation plants at Malanpur."
         },
         {
           "title": "Milk, dairy and packaged food",
@@ -997,7 +997,7 @@ export const madhyaPradeshCityData = {
       "localNotes": [
         "Malanpur is where the demand is. Most of the electropolished-pipe demand here is at Malanpur, about 30 km north of Gwalior. If your plant is there, say so when you enquire.",
         "Mixed estate, mixed lines. A pharma purified-water line and a chemical-transfer line can be next door to each other. We recommend by media, not habit, and say plainly where electropolished pipe doesn't suit. Reactor-side solvent, acid and halide lines can need other materials. Send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Dairy is a 304L market, with exceptions. Milk lines are cleaned with caustic and acid cycles, and 304L is the standard grade. Curd, buttermilk and flavoured products can be acidic or salted, so 316L is the safer choice there. Send us your product and CIP chemistry.",
         "Gwalior has local stockists, and we're not one of them. At roughly 1,150-1,250 km, freight is a large share of any small order. For a few plain lengths, a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "Send the whole requirement at once. Consolidated orders spread freight better. If you also buy for Bhopal or Mandideep, send the requirements together and we'll quote one consolidated dispatch with one document format.",
@@ -1046,7 +1046,7 @@ export const madhyaPradeshCityData = {
       },
       {
         "q": "Our plant exports through the Malanpur dry port. What documents will you supply?",
-        "a": "MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation and export file but don't replace your own documentation. If your buyer or auditor specifies a particular format, send it and we'll tell you what we can meet."
+        "a": "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation and export file but don't replace your own documentation. If your buyer or auditor specifies a particular format, send it and we'll tell you what we can meet."
       },
       {
         "q": "Is it worth ordering from Mumbai when Gwalior has local dealers, and can you combine our order with Bhopal or Mandideep?",
@@ -1075,7 +1075,7 @@ export const madhyaPradeshCityData = {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Jabalpur's Industrial Belt",
@@ -1121,7 +1121,7 @@ export const madhyaPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water loops",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma and healthcare plants."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma and healthcare plants."
         },
         {
           "title": "Milk, dairy and grain-processing lines",
@@ -1224,7 +1224,7 @@ export const madhyaPradeshCityData = {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Neemuch's Industrial Belt",
@@ -1338,7 +1338,7 @@ export const madhyaPradeshCityData = {
       },
       {
         "q": "We are a regulated government facility or herbal exporter. What documents will you supply?",
-        "a": "MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. For government units, we support formal procurement, tender documentation and third-party inspection."
+        "a": "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. For government units, send the tender's document list with your enquiry; the quotation states which documents are included."
       },
       {
         "q": "Can you combine a Neemuch order with Ratlam or Indore?",
@@ -1367,7 +1367,7 @@ export const madhyaPradeshCityData = {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for the Mandideep Industrial Area",
@@ -1389,7 +1389,7 @@ export const madhyaPradeshCityData = {
           "zone": "Chemical plants",
           "endUse": "Industrial and specialty chemicals",
           "application": "Clean utility and DM water; process lines only after a media check",
-          "spec": "316L; duplex 2205 after a media check"
+          "spec": "316L after a media check; other grades: ask in your RFQ"
         },
         {
           "zone": "Food-processing units",
@@ -1413,7 +1413,7 @@ export const madhyaPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water loops",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma and formulation plants."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma and formulation plants."
         },
         {
           "title": "Clean utility in chemical plants",
@@ -1438,7 +1438,7 @@ export const madhyaPradeshCityData = {
       ],
       "localNotes": [
         "A mixed estate means mixed lines. A pharma purified-water line and a chemical-transfer line can be a few hundred metres apart. We recommend by media, not habit, and say plainly where electropolished pipe doesn't suit. Reactor-side solvent, acid and halide lines can need other materials. Send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Fabricators are a big part of the market here. Hundreds of small vendors supply the estate and the large works around Bhopal. If you build equipment, you need repeatable wall thickness, clean cut ends and a document pack your customer can audit. We supply to drawing and in cut lengths, in small lots as well as large ones.",
         "Large plants may buy formally. Multinational and large Indian plants often purchase through approved-vendor lists. If yours does, send us the form and we'll complete it.",
         "Mandideep has local stockists, and we're not one of them. Our strength is made-to-drawing pipe, measured Ra, in-house electropolishing and the full document pack.",
@@ -1481,12 +1481,12 @@ export const madhyaPradeshCityData = {
         "a": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends and sleeve each length so the electropolished finish arrives undamaged."
       },
       {
-        "q": "Which grade should I use in a Mandideep pharma or chemical plant, 316L or duplex 2205?",
-        "a": "316L suits pharma-grade water, WFI, clean utilities and moderate-chloride duties. Duplex 2205 is the stronger choice for chloride-heavy media. Reactor-side solvent, acid and halide lines can need other materials, so send us the fluid, concentration and temperature and we'll tell you honestly whether electropolished pipe is the right choice. Avoid hydrofluoric acid and abrasive slurries."
+        "q": "Which grade should I use in a Mandideep pharma or chemical plant?",
+        "a": "316L suits pharma-grade water, WFI, clean utilities and moderate-chloride duties. Chloride-heavy media may need a higher-alloy grade, so ask in your RFQ. Reactor-side solvent, acid and halide lines can need other materials, so send us the fluid, concentration and temperature and we'll tell you honestly whether electropolished pipe is the right choice. Avoid hydrofluoric acid and abrasive slurries."
       },
       {
         "q": "What documents will our auditors expect for a Mandideep plant?",
-        "a": "MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but don't replace your own validation documentation."
+        "a": "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation."
       },
       {
         "q": "We build skids and equipment for plants in Mandideep and Bhopal. Can you supply cut lengths with traceability and combine our order?",
@@ -1515,7 +1515,7 @@ export const madhyaPradeshCityData = {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Indore's Industrial Belts",
@@ -1567,7 +1567,7 @@ export const madhyaPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water loops",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma and formulation plants."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma and formulation plants."
         },
         {
           "title": "Laboratory and quality-control utility",
@@ -1592,9 +1592,9 @@ export const madhyaPradeshCityData = {
       ],
       "localNotes": [
         "If your plant needs a few lengths this week, tell us.",
-        "Pharma and food side by side. Sanwer Road and Rau have both. Pharma lines need measured Ra, passivation records and a document trail. Food and snack lines need cleanability and hot-oil or brine resistance. We recommend by media, not habit.",
+        "Pharma and food side by side. Sanwer Road and Rau have both. Pharma lines need a measured Ra report and a document trail. Food and snack lines need cleanability and hot-oil or brine resistance. We recommend by media, not habit.",
         "Namkeen and snack lines. Frying oil lines are cleaned with hot caustic, and brine or acidic products can attack 304 by pitting. 304L suits most oil and dry-side lines, and 316L is the safer choice for brine, pickle and acidic products. Send us your product and cleaning chemistry.",
-        "Many plants supply regulated markets. Pharma and food exporters are audited, so every order ships with heat-number traceability, a surface report and passivation records.",
+        "Many plants supply regulated markets. Pharma and food exporters are audited, so every order ships with an EN 10204 3.1 certificate traced to heat number and an Ra report for each electropolished lot.",
         "Indore has local stockists, and we're not one of them. Our strength is made-to-drawing pipe, measured Ra, in-house electropolishing and the full document pack. We're the better fit when you need a specific size, finish or paperwork, and a stockist is better when you need a standard length tomorrow.",
         "Buy for the whole belt together. Indore, Pithampur, Dewas and Ujjain sit within about 100 km of each other. If you run plants in more than one, send the requirements together and we'll quote one consolidated dispatch with one document format."
       ]
@@ -1643,7 +1643,7 @@ export const madhyaPradeshCityData = {
       },
       {
         "q": "Our plant supplies regulated markets. What documents will our auditors expect?",
-        "a": "MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but don't replace your own validation documentation."
+        "a": "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation."
       },
       {
         "q": "Can you combine an Indore order with Pithampur, Dewas or Ujjain?",
@@ -1672,7 +1672,7 @@ export const madhyaPradeshCityData = {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Pithampur's Industrial Belt",
@@ -1718,7 +1718,7 @@ export const madhyaPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water for pharma plants",
-          "desc": "316L with a smooth internal surface and verified passivation, for the SEZ pharma zone and the estates around it."
+          "desc": "316L with an SF4 electropolished internal surface, for the SEZ pharma zone and the estates around it."
         },
         {
           "title": "Laboratory and quality-control lines",
@@ -1743,7 +1743,7 @@ export const madhyaPradeshCityData = {
       ],
       "localNotes": [
         "Supplying an SEZ unit. If your order is for a unit inside the Indore SEZ, tick the box on the quote form. We'll prepare the commercial and material documents your SEZ procedure asks for, and you should confirm the invoicing and tax treatment with your own adviser.",
-        "Export-oriented pharma is audited. Plants supplying regulated overseas markets are audited on documents as much as on steel. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records.",
+        "Export-oriented pharma is audited. Plants supplying regulated overseas markets are audited on documents as much as on steel. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot.",
         "Auto plants are utility buyers. Assembly and machining don't need electropolished pipe. For DM or DI water, the right grade and finish depend on the purity you need. Send us your specification and we'll say plainly what we can guarantee.",
         "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
         "Pithampur has local stockists, and we're not one of them. Our strength is made-to-drawing pipe, measured Ra, in-house electropolishing and the full document pack.",
@@ -1788,11 +1788,11 @@ export const madhyaPradeshCityData = {
       },
       {
         "q": "Which grade should I use for pharma lines in the Indore SEZ, and what documents will our auditors expect?",
-        "a": "316L for WFI, purified water, clean steam and any line exposed to chlorides or aggressive cleaning chemicals, with a measured internal Ra of 0.4 µm or better and a surface report. Auditors typically expect MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation."
+        "a": "316L for WFI, purified water, clean steam and any line exposed to chlorides or aggressive cleaning chemicals, with a measured internal Ra of 0.4 µm or better and a surface report. Auditors typically expect MTC EN 10204 3.1 with heat numbers and PMI records; we supply both, plus an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation."
       },
       {
         "q": "Our order is for a unit inside the SEZ. Can you support the paperwork?",
-        "a": "Tell us when you place the enquiry. We'll prepare the commercial and material documents your SEZ procedure asks for, including MTC EN 10204 3.1, PMI and hydro certificates. Please confirm invoicing and tax treatment with your own adviser."
+        "a": "Tell us when you place the enquiry. We'll prepare the commercial and material documents your SEZ procedure asks for, including MTC EN 10204 3.1 and PMI records. Please confirm invoicing and tax treatment with your own adviser."
       },
       {
         "q": "Where does electropolished pipe fit in an auto plant, and can you combine our order with Indore or Dewas?",
@@ -1821,7 +1821,7 @@ export const madhyaPradeshCityData = {
       "grade": "304L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Ujjain's Industrial Belt",
@@ -1867,7 +1867,7 @@ export const madhyaPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water for new pharma plants",
-          "desc": "316L with a smooth internal surface and verified passivation, specified at design stage."
+          "desc": "316L with an SF4 electropolished internal surface, specified at design stage."
         },
         {
           "title": "Milk and dairy lines",
@@ -1894,7 +1894,7 @@ export const madhyaPradeshCityData = {
         "Don't plan around the township's timeline. Plants here come up unit by unit over several years. Send your drawings or specification whenever your project is ready, and we'll quote against them, mark up the specification, flag anything that doesn't suit electropolished pipe, and prepare the document pack you'll need for commissioning.",
         "New plants usually buy through EPC contractors. If you're an EPC or a fabricator, we supply with the document pack your client's inspector expects. If your client has an approved-vendor process, send us the form and we'll complete it.",
         "Dairy is a 304L market, with exceptions. Milk lines are cleaned with caustic and acid cycles, and 304L is the standard grade. Curd, buttermilk and flavoured products can be acidic or salted, so 316L is the safer choice where acidity or chlorides are higher. Send us your product and CIP chemistry.",
-        "Pharma buyers want paperwork. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Pharma buyers want paperwork. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Plastics and chemicals aren't the target. Their main processes don't use electropolished pipe. We'd rather tell you than sell you something you don't need.",
         "Part of one belt. Vikram Udyogpuri is about 15 km from Dewas and 45 km from Indore. If you also buy for Dewas, Indore or Pithampur, send the requirements together and we'll quote one consolidated dispatch with one document format.",
         "We cap the pipe ends, sleeve every length and pack for the journey."
@@ -1945,7 +1945,7 @@ export const madhyaPradeshCityData = {
       },
       {
         "q": "We are a medical-device or pharma start-up building in the township. Can you supply small lots, and combine our order with Dewas or Indore?",
-        "a": "Yes. We supply cut lengths and custom sizes to drawing in small lots, with the same document pack as large orders: MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra. We can also combine your order with Dewas, Indore or Pithampur sites in one dispatch. If your DI-water or gas purity specification goes beyond what we guarantee, we'll tell you plainly."
+        "a": "Yes. We supply cut lengths and custom sizes to drawing in small lots, with the same documents as large orders: MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. We can also combine your order with Dewas, Indore or Pithampur sites in one dispatch. If your DI-water or gas purity specification goes beyond what we guarantee, we'll tell you plainly."
       }
     ]
   },
@@ -1970,7 +1970,7 @@ export const madhyaPradeshCityData = {
       "grade": "304L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Bhopal's Industry and Institutions",
@@ -2026,7 +2026,7 @@ export const madhyaPradeshCityData = {
         },
         {
           "title": "Clean steam and purified water",
-          "desc": "316L with a smooth internal surface and verified passivation, where an institution or plant needs it."
+          "desc": "316L with an SF4 electropolished internal surface, where an institution or plant needs it."
         },
         {
           "title": "Food and beverage lines",
@@ -2092,7 +2092,7 @@ export const madhyaPradeshCityData = {
       },
       {
         "q": "We are a hospital, university or state laboratory. Can you respond to a tender, and what documents will you supply?",
-        "a": "Yes. Send us the tender specification, quantities and delivery schedule, and we'll respond with a technical and commercial offer and the document pack: MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra. We supply cut lengths and small lots as well as large ones."
+        "a": "Yes. Send us the tender specification, quantities and delivery schedule, and we'll respond with a technical and commercial offer and the documents: MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. We supply cut lengths and small lots as well as large ones."
       },
       {
         "q": "Is electropolished pipe used for hospital medical-gas lines?",
@@ -2125,7 +2125,7 @@ export const madhyaPradeshCityData = {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Gwalior and the Malanpur Industrial Area",
@@ -2153,7 +2153,7 @@ export const madhyaPradeshCityData = {
           "zone": "Chemical and fertiliser plants on the outskirts",
           "endUse": "Industrial chemicals and fertilisers",
           "application": "Clean utility and DM water; process lines only after a media check",
-          "spec": "316L; duplex 2205 after a media check"
+          "spec": "316L after a media check; other grades: ask in your RFQ"
         },
         {
           "zone": "Gwalior city industrial areas",
@@ -2177,7 +2177,7 @@ export const madhyaPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water loops",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma and formulation plants at Malanpur."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma and formulation plants at Malanpur."
         },
         {
           "title": "Milk, dairy and packaged food",
@@ -2203,7 +2203,7 @@ export const madhyaPradeshCityData = {
       "localNotes": [
         "Malanpur is where the demand is. Most of the electropolished-pipe demand here is at Malanpur, about 30 km north of Gwalior. If your plant is there, say so when you enquire.",
         "Mixed estate, mixed lines. A pharma purified-water line and a chemical-transfer line can be next door to each other. We recommend by media, not habit, and say plainly where electropolished pipe doesn't suit. Reactor-side solvent, acid and halide lines can need other materials. Send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Dairy is a 304L market, with exceptions. Milk lines are cleaned with caustic and acid cycles, and 304L is the standard grade. Curd, buttermilk and flavoured products can be acidic or salted, so 316L is the safer choice there. Send us your product and CIP chemistry.",
         "Gwalior has local stockists, and we're not one of them. At roughly 1,150-1,250 km, freight is a large share of any small order. For a few plain lengths, a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "Send the whole requirement at once. Consolidated orders spread freight better. If you also buy for Bhopal or Mandideep, send the requirements together and we'll quote one consolidated dispatch with one document format.",
@@ -2252,7 +2252,7 @@ export const madhyaPradeshCityData = {
       },
       {
         "q": "Our plant exports through the Malanpur dry port. What documents will you supply?",
-        "a": "MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation and export file but don't replace your own documentation. If your buyer or auditor specifies a particular format, send it and we'll tell you what we can meet."
+        "a": "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation and export file but don't replace your own documentation. If your buyer or auditor specifies a particular format, send it and we'll tell you what we can meet."
       },
       {
         "q": "Is it worth ordering from Mumbai when Gwalior has local dealers, and can you combine our order with Bhopal or Mandideep?",
@@ -2281,7 +2281,7 @@ export const madhyaPradeshCityData = {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for the Mandideep Industrial Area",
@@ -2303,7 +2303,7 @@ export const madhyaPradeshCityData = {
           "zone": "Chemical plants",
           "endUse": "Industrial and specialty chemicals",
           "application": "Clean utility and DM water; process lines only after a media check",
-          "spec": "316L; duplex 2205 after a media check"
+          "spec": "316L after a media check; other grades: ask in your RFQ"
         },
         {
           "zone": "Food-processing units",
@@ -2327,7 +2327,7 @@ export const madhyaPradeshCityData = {
       "applications": [
         {
           "title": "WFI and purified water loops",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma and formulation plants."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma and formulation plants."
         },
         {
           "title": "Clean utility in chemical plants",
@@ -2352,7 +2352,7 @@ export const madhyaPradeshCityData = {
       ],
       "localNotes": [
         "A mixed estate means mixed lines. A pharma purified-water line and a chemical-transfer line can be a few hundred metres apart. We recommend by media, not habit, and say plainly where electropolished pipe doesn't suit. Reactor-side solvent, acid and halide lines can need other materials. Send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
-        "Regulated pharma is audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Regulated pharma is audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Fabricators are a big part of the market here. Hundreds of small vendors supply the estate and the large works around Bhopal. If you build equipment, you need repeatable wall thickness, clean cut ends and a document pack your customer can audit. We supply to drawing and in cut lengths, in small lots as well as large ones.",
         "Large plants may buy formally. Multinational and large Indian plants often purchase through approved-vendor lists. If yours does, send us the form and we'll complete it.",
         "Mandideep has local stockists, and we're not one of them. Our strength is made-to-drawing pipe, measured Ra, in-house electropolishing and the full document pack.",
@@ -2395,12 +2395,12 @@ export const madhyaPradeshCityData = {
         "a": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends and sleeve each length so the electropolished finish arrives undamaged."
       },
       {
-        "q": "Which grade should I use in a Mandideep pharma or chemical plant, 316L or duplex 2205?",
-        "a": "316L suits pharma-grade water, WFI, clean utilities and moderate-chloride duties. Duplex 2205 is the stronger choice for chloride-heavy media. Reactor-side solvent, acid and halide lines can need other materials, so send us the fluid, concentration and temperature and we'll tell you honestly whether electropolished pipe is the right choice. Avoid hydrofluoric acid and abrasive slurries."
+        "q": "Which grade should I use in a Mandideep pharma or chemical plant?",
+        "a": "316L suits pharma-grade water, WFI, clean utilities and moderate-chloride duties. Chloride-heavy media may need a higher-alloy grade, so ask in your RFQ. Reactor-side solvent, acid and halide lines can need other materials, so send us the fluid, concentration and temperature and we'll tell you honestly whether electropolished pipe is the right choice. Avoid hydrofluoric acid and abrasive slurries."
       },
       {
         "q": "What documents will our auditors expect for a Mandideep plant?",
-        "a": "MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but don't replace your own validation documentation."
+        "a": "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation."
       },
       {
         "q": "We build skids and equipment for plants in Mandideep and Bhopal. Can you supply cut lengths with traceability and combine our order?",

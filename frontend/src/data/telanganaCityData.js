@@ -24,7 +24,7 @@ export const telanganaCityData = {
       "grade": "316L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Hyderabad's Industrial Belts",
@@ -76,7 +76,7 @@ export const telanganaCityData = {
       "applications": [
         {
           "title": "WFI and purified water loops",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma and formulation plants."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma and formulation plants."
         },
         {
           "title": "Biotech and laboratory utility",
@@ -101,7 +101,7 @@ export const telanganaCityData = {
       ],
       "localNotes": [
         "The bulk-drug capital has mixed lines. Purified water, WFI and clean utility suit electropolished 316L very well. Reactor-side solvent, acid and halide lines can need other materials, and we'll tell you honestly which are which. Send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
-        "Many plants supply regulated overseas markets. Surface reports, heat-number traceability and passivation records matter at audit time. We supply a 3.1 certificate per heat, PMI on every length and an Ra report per electropolished lot.",
+        "Many plants supply regulated overseas markets. Heat-number traceability and Ra reports matter at audit time. We supply a 3.1 certificate per heat, PMI on every length and an Ra report per electropolished lot.",
         "Hyderabad has local stockists, and we're not one of them. Our strength is made-to-drawing pipe, measured Ra, in-house electropolishing and the full document pack. We're the better fit when you need a specific size, finish or paperwork.",
         "Inland and hot. Hyderabad has no coastal chloride problem, so choose the grade by media and cleaning chemistry. 304L suits most food and utility lines, and 316L suits pharma and chloride-bearing cleaning agents.",
         "Buy for the whole region together. Hyderabad, its Genome Valley and Pharma City estates and the Patancheru belt (our Sangareddy page) sit within about 60 km of each other. If you run plants in more than one, send the requirements together and we'll quote one consolidated dispatch with one document format.",
@@ -163,7 +163,7 @@ export const telanganaCityData = {
       },
       {
         "q": "Our plant supplies regulated overseas markets. What documents will our auditors expect?",
-        "a": "MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but don't replace your own validation documentation. We can also combine your Hyderabad order with Sangareddy-district sites such as Patancheru and Pashamylaram in one dispatch."
+        "a": "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation. We can also combine your Hyderabad order with Sangareddy-district sites such as Patancheru and Pashamylaram in one dispatch."
       }
     ]
   },
@@ -188,7 +188,7 @@ export const telanganaCityData = {
       "grade": "316L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Sangareddy District's Industrial Belts",
@@ -210,7 +210,7 @@ export const telanganaCityData = {
           "zone": "IDA Bollaram (Jinnaram mandal)",
           "endUse": "Pharma (formulation and bulk drugs) and other manufacturing",
           "application": "Purified water, utility; process lines after a media check",
-          "spec": "316L; duplex 2205 after a media check"
+          "spec": "316L after a media check; other grades: ask in your RFQ"
         },
         {
           "zone": "Gaddapotharam, Gummadidala, Bonthapally and Khazipally",
@@ -240,7 +240,7 @@ export const telanganaCityData = {
       "applications": [
         {
           "title": "WFI and purified water loops",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma and formulation plants."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma and formulation plants."
         },
         {
           "title": "Clean-side lines in bulk-drug plants",
@@ -264,9 +264,9 @@ export const telanganaCityData = {
         }
       ],
       "localNotes": [
-        "The Patancheru–Bollaram belt has a long history of close regulatory attention. Effluent has been under scrutiny there for years, so leak-tested, fully documented piping is part of the compliance picture. Every order ships with hydro and PMI certificates.",
+        "The Patancheru–Bollaram belt has a long history of close regulatory attention. Effluent has been under scrutiny there for years, so leak-tested, fully documented piping is part of the compliance picture. Every order ships with an EN 10204 3.1 certificate and PMI on every length.",
         "Synthesis plants have mixed lines. Purified water, WFI and clean utility suit electropolished 316L very well. Reactor-side solvent, acid and halide lines can need other materials, and we'll tell you honestly which are which. Send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
-        "Many plants supply regulated overseas markets. Surface reports, heat-number traceability and passivation records matter at audit time. We supply a 3.1 certificate per heat, PMI on every length and an Ra report per electropolished lot.",
+        "Many plants supply regulated overseas markets. Heat-number traceability and Ra reports matter at audit time. We supply a 3.1 certificate per heat, PMI on every length and an Ra report per electropolished lot.",
         "Medical-device makers need small lots and exact sizes. At Sultanpur, many units are small or new. We supply cut lengths and custom sizes to drawing, with the same document pack as large orders.",
         "Zaheerabad is a new-build market. Don't plan around the estate's timeline. Send your drawings whenever your project is ready, and we'll mark up the specification and flag anything that doesn't suit electropolished pipe.",
         "We're on your way in. Sangareddy district is the first industrial belt on the Pune highway as it enters Hyderabad, so it is natural for us to make it the first drop on a consolidated run to Hyderabad.",
@@ -318,7 +318,7 @@ export const telanganaCityData = {
       },
       {
         "q": "We are setting up a unit at the Medical Devices Park in Sultanpur. Can you supply small lots?",
-        "a": "Yes. We supply cut lengths and custom sizes to drawing in small lots, with the same document pack as large orders: MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra. These support your validation file but don't replace your own validation documentation."
+        "a": "Yes. We supply cut lengths and custom sizes to drawing in small lots, with the same documents as large orders: MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation."
       }
     ]
   },
@@ -343,7 +343,7 @@ export const telanganaCityData = {
       "grade": "304L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Karimnagar's Industrial Belts",
@@ -481,7 +481,7 @@ export const telanganaCityData = {
       "grade": "304L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Mahabubnagar's Industrial Belts",
@@ -527,7 +527,7 @@ export const telanganaCityData = {
       "applications": [
         {
           "title": "Pharma purified water and clean utility",
-          "desc": "316L with a smooth internal surface and verified passivation, for pharma and formulation units."
+          "desc": "316L with an SF4 electropolished internal surface, for pharma and formulation units."
         },
         {
           "title": "Wet food and dairy-style lines",
@@ -554,7 +554,7 @@ export const telanganaCityData = {
         "On the National Highway 44 corridor. Mahabubnagar is the next major stretch south of Hyderabad on the same highway, so it makes sense to supply it together with Hyderabad and Sangareddy. If you buy for more than one, send the requirements together and we'll quote one consolidated dispatch with one document format.",
         "Dry processing isn't the target. Rice, groundnut and cotton handling are mostly dry. We'd rather tell you than sell you something you don't need.",
         "Large new plants specify early and exactly. If you're building at Divitipally or a similar site, send your specification with your enquiry. For DI or DM water, the right grade and finish depend on the purity you need, and we'll tell you what we can guarantee and what we can't.",
-        "Food-park and pharma buyers need paperwork. Auditors expect heat-number traceability, a measured Ra report and passivation records. We supply the 3.1 certificate per heat, PMI on every length and the Ra report for each electropolished lot; ask in the enquiry for anything further.",
+        "Food-park and pharma buyers need paperwork. Auditors expect heat-number traceability and a measured Ra report; we supply both. We supply the 3.1 certificate per heat, PMI on every length and the Ra report for each electropolished lot; ask in the enquiry for anything further.",
         "We cap the pipe ends, sleeve every length and pack for the journey."
       ]
     },
@@ -622,7 +622,7 @@ export const telanganaCityData = {
       "grade": "316L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Warangal's Industrial Belts",
@@ -760,7 +760,7 @@ export const telanganaCityData = {
       "grade": "304L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Nizamabad's Industrial Belts",
@@ -899,7 +899,7 @@ export const telanganaCityData = {
       "grade": "316L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Siddipet District's Industrial Belts",
@@ -939,7 +939,7 @@ export const telanganaCityData = {
       "applications": [
         {
           "title": "WFI and clean-steam loops for vaccine and biologics plants",
-          "desc": "316L with a smooth internal surface, verified passivation and full traceability."
+          "desc": "316L with an SF4 electropolished internal surface and heat-number traceability."
         },
         {
           "title": "Bioprocess transfer and buffer lines",
@@ -964,7 +964,7 @@ export const telanganaCityData = {
       ],
       "localNotes": [
         "Karkapatla buyers specify precisely. Vaccine and biologics plants usually work to their own specifications, often built on ASME BPE. Send your specification with your enquiry. We'll tell you what we can meet and what we can't, and we won't claim a standard we don't certify.",
-        "Documentation is half the product. Auditors expect heat-number traceability, a measured Ra surface report, and passivation and ferrite records. Each heat we supply has a 3.1 certificate, every length is PMI tested and each electropolished lot has an Ra report; list any further records in the enquiry and the quotation will confirm them.",
+        "Documentation is half the product. Auditors expect heat-number traceability and a measured Ra report; we supply both. Each heat we supply has a 3.1 certificate, every length is PMI tested and each electropolished lot has an Ra report; list any further records in the enquiry and the quotation will confirm them.",
         "We supply the tube, not the validation. We provide material and finish documentation that supports your validation file. Orbital welding, installation and validation stay with your contractors.",
         "Don't plan around the park's timeline. Plants here will come up unit by unit over several years. Send your drawings whenever your project is ready, and we'll mark up the specification and flag anything that doesn't suit electropolished pipe. New plants usually buy through EPC contractors, and we supply them with the document pack their client's inspector expects.",
         "Handloom and agro aren't the target. Those are craft or dry processes. We'd rather tell you than sell you something you don't need.",
@@ -1040,7 +1040,7 @@ export const telanganaCityData = {
       "grade": "304L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Ramagundam's Industrial Belt",
@@ -1183,7 +1183,7 @@ export const telanganaCityData = {
       "grade": "304L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Khammam's Industrial Belts",

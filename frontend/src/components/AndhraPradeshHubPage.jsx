@@ -11,7 +11,7 @@ export default function AndhraPradeshHubPage({ onEnquireClick, onShowContactDeta
       slug: "visakhapatnam",
       path: "/market-area/visakhapatnam",
       clusters: "Visakhapatnam SEZ (Duvvada), Aganampudi APIIC Park, Chippada Pharma SEZ, Port, Steel & Refinery Belt, Gajuwaka",
-      focus: "Formulation Pharma, WFI Loops, Port & Seawater Utility, High-Chloride Coastal Duty (Duplex 2205 & 316L, Ra ≤0.4 µm)",
+      focus: "Formulation Pharma, WFI Loops, Port & Seawater Utility, High-Chloride Coastal Duty (316L, Ra ≤0.4 µm)",
       tag: "Port & Industrial Capital"
     },
     {
@@ -19,7 +19,7 @@ export default function AndhraPradeshHubPage({ onEnquireClick, onShowContactDeta
       slug: "anakapalle",
       path: "/market-area/anakapalle",
       clusters: "Jawaharlal Nehru Pharma City (Parawada 2,400 acres), APSEZ Atchutapuram & Rambilli (5,595 acres), Nakkapalli, Lankelapalem",
-      focus: "India's Densest Bulk-Drug Cluster: API Synthesis Clean Utilities, WFI Systems, Coastal Duplex 2205 & EPC Contractor Packs",
+      focus: "India's Densest Bulk-Drug Cluster: API Synthesis Clean Utilities, WFI Systems, Coastal 316L & EPC Contractor Packs",
       tag: "JN Pharma City & Mega APSEZ"
     },
     {
@@ -35,7 +35,7 @@ export default function AndhraPradeshHubPage({ onEnquireClick, onShowContactDeta
       slug: "kakinada",
       path: "/market-area/kakinada",
       clusters: "Kakinada SEZ, Pharma SEZ (Kakinada Rural), Deep-Water Port & Liquid Terminals, Fertiliser & Chemical Belt, Peddapuram",
-      focus: "Seafood Brine & Processing Lines, Liquid Terminal Utilities, Chemical DM Water & Coastal Duplex 2205",
+      focus: "Seafood Brine & Processing Lines, Liquid Terminal Utilities, Chemical DM Water & Coastal 316L Duty",
       tag: "Deep-Water Port & Marine Processing"
     },
     {
@@ -75,7 +75,7 @@ export default function AndhraPradeshHubPage({ onEnquireClick, onShowContactDeta
       slug: "nellore",
       path: "/market-area/nellore",
       clusters: "Krishnapatnam Industrial Area (KRIS City 2,500 acres), IFFCO Kisan Agro-SEZ (2,776 acres), Krishnapatnam Deep-Water Port, Kavali Coastal Belt",
-      focus: "Duplex 2205 High-Chloride Coastal Duty, Food & Seafood Brine Lines, Agro-Park Clean Utilities & Design-Stage EPC Project Supply",
+      focus: "316L for High-Chloride Coastal Duty, Food & Seafood Brine Lines, Agro-Park Clean Utilities & Design-Stage EPC Project Supply",
       tag: "Deep-Water Port & Agro-SEZ Hub"
     },
     {
@@ -93,7 +93,7 @@ export default function AndhraPradeshHubPage({ onEnquireClick, onShowContactDeta
     document.title = "Electropolished Stainless Steel Pipe Manufacturer Across Andhra Pradesh | Sakshi Forge";
     const meta = document.querySelector('meta[name="description"]');
     if (meta) {
-      meta.setAttribute("content", "Sakshi Forge supplies electropolished SS 316L, 304L and duplex 2205 pipes across Andhra Pradesh industrial corridors: Visakhapatnam Vizag SEZ, Anakapalle Parawada Pharma City, Tirupati Sri City, Kakinada Port SEZ, Vijayawada Autonagar, Guntur Spices Park, Rajahmundry, Chittoor, Nellore Krishnapatnam and Kurnool Orvakal.");
+      meta.setAttribute("content", "Sakshi Forge supplies electropolished SS 316L and 304L pipes across Andhra Pradesh industrial corridors: Visakhapatnam Vizag SEZ, Anakapalle Parawada Pharma City, Tirupati Sri City, Kakinada Port SEZ, Vijayawada Autonagar, Guntur Spices Park, Rajahmundry, Chittoor, Nellore Krishnapatnam and Kurnool Orvakal.");
     }
   }, []);
 
@@ -148,7 +148,7 @@ export default function AndhraPradeshHubPage({ onEnquireClick, onShowContactDeta
             </h1>
 
             <p style={{ color: '#cbd5e1', fontSize: '1.15rem', lineHeight: '1.75', marginBottom: '2rem', maxWidth: '880px' }}>
-              Direct manufacturer supply of electropolished SS 316L, 304L and duplex 2205 pipes and tubes (Ra ≤0.4 µm) dispatched from Mumbai. Serving Jawaharlal Nehru Pharma City at Parawada, Visakhapatnam SEZ, Sri City, Kakinada Port SEZ, Krishna Delta food processing, Guntur Spices Park and Autonagar fabricators with 100% PMI testing and EN 10204 3.1 MTC.
+              Direct manufacturer supply of electropolished SS 316L and 304L pipes and tubes (Ra ≤0.4 µm) dispatched from Mumbai. Serving Jawaharlal Nehru Pharma City at Parawada, Visakhapatnam SEZ, Sri City, Kakinada Port SEZ, Krishna Delta food processing, Guntur Spices Park and Autonagar fabricators with 100% PMI testing and EN 10204 3.1 MTC.
             </p>
 
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
@@ -200,7 +200,7 @@ export default function AndhraPradeshHubPage({ onEnquireClick, onShowContactDeta
           <span>•</span>
           <span>Internal Ra ≤0.4 µm (SF4)</span>
           <span>•</span>
-          <span>ASTM A269 / A270 / A790 (Duplex)</span>
+          <span>ASTM A269 / A270</span>
           <span>•</span>
           <span>Coastal Sea-Salt Barrier Packaging</span>
         </div>
@@ -309,7 +309,7 @@ export default function AndhraPradeshHubPage({ onEnquireClick, onShowContactDeta
               <div style={{ color: 'var(--primary-yellow)', marginBottom: '1rem' }}><CheckCircle2 size={28} /></div>
               <h3 style={{ fontSize: '1.15rem', fontWeight: '700', marginBottom: '0.5rem', color: '#ffffff' }}>Coastal & Marine Duty Alloys</h3>
               <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: '1.6' }}>
-                On the Bay of Bengal coast (Vizag, Parawada, Kakinada), salt spray and chloride water cause pitting in plain 304. We manufacture electropolished 316L and duplex 2205 tubing specifically engineered for marine atmosphere and brine resistance.
+                On the Bay of Bengal coast (Vizag, Parawada, Kakinada), salt spray and chloride water cause pitting in plain 304. We manufacture electropolished 316L tubing specifically engineered for marine atmosphere and brine resistance.
               </p>
             </div>
 

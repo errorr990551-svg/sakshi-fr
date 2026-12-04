@@ -14,7 +14,7 @@ export const karnatakaCityData = {
     subHeadline: "Bengaluru is Karnataka's pharma and biotech centre, with industrial belts running from Peenya in the north-west to Bommasandra and Harohalli in the south. We manufacture and electropolish SS 316L and 304L pipes and tubes, built to your drawing, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', standard: 'ASME BPE' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Bengaluru's Industrial Belts",
@@ -29,12 +29,12 @@ export const karnatakaCityData = {
         { zone: 'Devanahalli Aerospace and Hardware Parks', endUse: 'Aerospace, defence and electronics', application: 'Clean utility, DM water', spec: '304L / 316L' }
       ],
       applications: [
-        { title: 'WFI and purified water loops', desc: '316L with a smooth internal surface and verified passivation, for pharma and biotech plants in Bommasandra, Jigani and Harohalli.' },
+        { title: 'WFI and purified water loops', desc: '316L with an SF4 electropolished internal surface, for pharma and biotech plants in Bommasandra, Jigani and Harohalli.' },
         { title: 'Biotech and laboratory utility', desc: 'Clean, documented tubing for R&D and quality-control facilities.' },
         { title: 'CIP and SIP lines', desc: 'A smooth bore cleans faster and drains better, which matters for food, beverage and personal-care plants.' },
         { title: 'Equipment and skid builders', desc: 'Cut-to-length pipe with heat-number traceability, for the fabricators around Peenya.' },
         { title: 'Electronics and clean utility', desc: 'DM-water and clean-utility lines for electronics and precision plants.' },
-        { title: 'High-purity gas and UPW lines', desc: 'Electropolished tubing guaranteed to Ra ≤0.4 µm down to ASME BPE SF4 requirements.' }
+        { title: 'High-purity water lines', desc: 'Electropolished tubing guaranteed to Ra ≤0.4 µm down to ASME BPE SF4 requirements.' }
       ],
       localNotes: [
         "Bengaluru has stockists for standard sizes, and we're not one of them. Our strength is made-to-drawing pipe, measured Ra, in-house electropolishing and the full document pack. We're the better fit when you need a specific size, finish or paperwork, and a stockist is better when you need a standard length tomorrow.",
@@ -60,7 +60,7 @@ export const karnatakaCityData = {
       },
       {
         q: 'What documents support a pharma or biotech audit in Bengaluru?',
-        a: 'MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but don\'t replace your own validation documentation.'
+        a: 'MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don\'t replace your own validation documentation.'
       },
       {
         q: 'Can one order cover several sites, for example Peenya, Bommasandra and Hosur?',
@@ -81,7 +81,7 @@ export const karnatakaCityData = {
     subHeadline: "Tumakuru is the first node on Karnataka's stretch of the Chennai–Bengaluru industrial corridor, with a large industrial area at Vasanthanarasapura that hosts pharma and bulk-drug units. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Tumakuru's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', type: 'ALL' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Tumakuru's Industrial Belts",
@@ -93,7 +93,7 @@ export const karnatakaCityData = {
         { zone: 'Tiptur, Sira, Madhugiri (district towns)', endUse: 'Coconut and agro processing', application: 'Hygienic transfer, CIP', spec: '304L' }
       ],
       applications: [
-        { title: 'Purified water and WFI for pharma and bulk-drug units', desc: '316L with a smooth internal surface and verified passivation.' },
+        { title: 'Purified water and WFI for pharma and bulk-drug units', desc: '316L with an SF4 electropolished internal surface.' },
         { title: 'Clean utility for new-build plants', desc: 'Quotes against your drawings and specification at design stage, with the document pack you\'ll need for commissioning.' },
         { title: 'CIP and SIP lines', desc: 'A smooth bore cleans faster and drains better, which matters for food and beverage.' },
         { title: 'Equipment and skid builders', desc: 'Cut-to-length pipe with heat-number traceability for fabricators serving Tumakuru\'s plants.' },
@@ -123,7 +123,7 @@ export const karnatakaCityData = {
       },
       {
         q: 'What documents support a pharma audit in Tumakuru?',
-        a: 'MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but don\'t replace your own validation documentation.'
+        a: 'MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don\'t replace your own validation documentation.'
       },
       {
         q: 'Can you combine a Tumakuru order with a Bengaluru one?',
@@ -144,7 +144,7 @@ export const karnatakaCityData = {
     subHeadline: "Mysuru is a food, FMCG and precision-manufacturing district, with a pharma and distillery belt around Nanjangud and a growing medical-device cluster. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Mysuru's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '304L', type: 'ALL' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Mysuru's Industrial Belts",
@@ -158,7 +158,7 @@ export const karnatakaCityData = {
       ],
       applications: [
         { title: 'Food, FMCG and beverage lines', desc: 'A smooth, passivated interior that cleans easily and doesn\'t hold residue, for plants at Kadakola and Nanjangud.' },
-        { title: 'Pharma purified water', desc: '316L with a measured Ra and verified passivation, for pharma and healthcare units.' },
+        { title: 'Pharma purified water', desc: '316L with an Ra report per electropolished lot, for pharma and healthcare units.' },
         { title: 'Medical-device and precision manufacturing', desc: 'Clean-utility, DM-water and laboratory lines for Hebbal plants.' },
         { title: 'CIP and SIP lines', desc: 'A smooth bore cleans faster and drains better.' },
         { title: 'Equipment and skid builders', desc: 'Cut-to-length pipe with heat-number traceability for Mysuru\'s fabricators.' }
@@ -205,33 +205,33 @@ export const karnatakaCityData = {
     country: 'India',
     pageUrl: '/market-area/mangaluru',
     pageTitle: 'Electropolished Pipe Manufacturer Mangaluru | Sakshi Forge',
-    metaDescription: 'Electropolished 316L & duplex SS pipes for Mangaluru coastal, pharma and food plants. ASTM A270/A790, MTC EN 10204 3.1, PMI tested. Quote within 30 minutes.',
+    metaDescription: 'Electropolished 316L & 304L SS pipes for Mangaluru coastal, pharma and food plants. ASTM A270, MTC EN 10204 3.1, PMI tested. Quote within 30 minutes.',
     h1: 'Electropolished Pipes & Tubes Manufacturer and Supplier in Mangaluru',
-    subHeadline: "Mangaluru is a coastal industrial city, with a refinery, a fertiliser plant, a major port and a cashew and seafood processing sector, all working in salt air. We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and supply Mangaluru's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
-    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270 / A790'],
-    defaultFilter: { grade: '316L', hasDuplex: true },
-    hasDuplex: true,
+    subHeadline: "Mangaluru is a coastal industrial city, with a refinery, a fertiliser plant, a major port and a cashew and seafood processing sector, all working in salt air. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Mangaluru's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
+    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
+    defaultFilter: { grade: '316L', hasDuplex: false },
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Mangaluru's Industrial Belts",
-      description: "Mangaluru's industry clusters around the port. The Baikampady Industrial Area, near New Mangalore Port, hosts electrical, engineering and pharma units and serves the nearby fertiliser and refinery operations. Further south, the Yeyyadi industrial estate holds small and mid-size manufacturers. The refinery at Katipalla, a large fertiliser unit and the Mangalore SEZ make up the heavy-industry belt, and cashew and seafood processing, with the port's role in coffee and timber exports, give the district a food-processing base. All of it sits on the coast, so the first decision here is chloride resistance, not finish. That's why this page leads with 316L and duplex 2205.",
+      description: "Mangaluru's industry clusters around the port. The Baikampady Industrial Area, near New Mangalore Port, hosts electrical, engineering and pharma units and serves the nearby fertiliser and refinery operations. Further south, the Yeyyadi industrial estate holds small and mid-size manufacturers. The refinery at Katipalla, a large fertiliser unit and the Mangalore SEZ make up the heavy-industry belt, and cashew and seafood processing, with the port's role in coffee and timber exports, give the district a food-processing base. All of it sits on the coast, so the first decision here is chloride resistance, not finish. That's why this page leads with 316L.",
       zones: [
-        { zone: 'Baikampady Industrial Area / New Mangalore', endUse: 'Electrical, engineering and pharma units; port and process support', application: 'Clean utility, DM water, purified water, skid assemblies', spec: '316L, duplex 2205 for exposed runs' },
+        { zone: 'Baikampady Industrial Area / New Mangalore', endUse: 'Electrical, engineering and pharma units; port and process support', application: 'Clean utility, DM water, purified water, skid assemblies', spec: '316L; other grades for exposed runs: ask in your RFQ' },
         { zone: 'Yeyyadi Industrial Estate', endUse: 'Small and mid-size manufacturers, engineering, food', application: 'Hygienic transfer, clean utility', spec: '304L (interior), 316L (exposed)' },
-        { zone: 'Refinery, petrochemical and fertiliser belt (Katipalla, Panambur)', endUse: 'Refining, petrochemical and fertiliser operations', application: 'Laboratory, sampling, instrument, DM-water and clean-utility lines', spec: '316L; duplex 2205 after a media check' },
-        { zone: 'Mangalore SEZ and port-side units', endUse: 'Export processing, multi-product units, seafood', application: 'Process water, hygienic transfer, export-grade documents', spec: '316L / duplex 2205' },
+        { zone: 'Refinery, petrochemical and fertiliser belt (Katipalla, Panambur)', endUse: 'Refining, petrochemical and fertiliser operations', application: 'Laboratory, sampling, instrument, DM-water and clean-utility lines', spec: '316L after a media check; other grades: ask in your RFQ' },
+        { zone: 'Mangalore SEZ and port-side units', endUse: 'Export processing, multi-product units, seafood', application: 'Process water, hygienic transfer, export-grade documents', spec: '316L; other grades: ask in your RFQ' },
         { zone: 'Cashew and seafood processing (Baikampady and port-side units)', endUse: 'Cashew, seafood and agro processing', application: 'Hygienic transfer, wash-water and brine lines, CIP', spec: '316L for chlorinated wash water and brine; 304L dry-side' },
         { zone: 'Balkunje and the planned pharma park (Canara Industrial Area)', endUse: 'New and planned industrial and pharma plants', application: 'Design-stage specs for purified water and clean utility', spec: '316L, project quotes' }
       ],
       applications: [
-        { title: 'Coastal and exposed process lines', desc: 'Duplex 2205 and 316L, chosen for chloride resistance rather than finish alone.' },
+        { title: 'Coastal and exposed process lines', desc: '316L for moderate chloride; for heavier chloride duty, ask in your RFQ about other grades.' },
         { title: 'Cashew and seafood processing', desc: 'A smooth, passivated interior for wash-water, brine and product lines that cleans fast and doesn\'t hold residue.' },
-        { title: 'Pharma purified water', desc: '316L with a measured Ra and verified passivation, for Baikampady pharma units.' },
+        { title: 'Pharma purified water', desc: '316L with an Ra report per electropolished lot, for Baikampady pharma units.' },
         { title: 'Clean utility around the refinery and fertiliser belt', desc: 'DM-water, sampling, instrument and laboratory lines.' },
         { title: 'CIP and SIP lines', desc: 'A smooth bore cleans faster and drains better.' }
       ],
       localNotes: [
-        "Plain 304 is a poor bet on this coast. Salt-laden, humid air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L or duplex 2205. Electropolishing inside and out leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
+        "Plain 304 is a poor bet on this coast. Salt-laden, humid air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L. Electropolishing inside and out leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
         "Seafood and cashew lines. Chlorinated wash water and brine are tough on stainless. 316L is the usual choice, and we'll confirm after seeing your media. Dry-side product lines can often use 304L.",
         "Honest fit. Main process piping inside refinery and petrochemical units is mostly carbon or alloy steel. Our electropolished pipe suits clean utilities, laboratories, pharma, food and seafood lines, and we'll say so before you order. Avoid hydrofluoric acid and abrasive slurries.",
         "Protect the pipe before it's installed. Humid coastal storage can spoil an electropolished surface. We cap the ends and sleeve every length, and we recommend keeping the sleeves on until installation.",
@@ -250,8 +250,8 @@ export const karnatakaCityData = {
         a: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey so the electropolished finish arrives undamaged. We recommend keeping the sleeves on until installation, as humid coastal storage can spoil the surface.'
       },
       {
-        q: 'Which grade should I use on the Mangaluru coast, 316L or duplex 2205?',
-        a: 'Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most coastal, pharma and seafood lines. Duplex 2205 is the stronger choice for severe chloride exposure or higher-strength duty. Send us the media, chloride level and temperature and we\'ll recommend a grade.'
+        q: 'Which grade should I use on the Mangaluru coast?',
+        a: 'Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most coastal, pharma and seafood lines. Chloride-heavy media may need a higher-alloy grade, so ask in your RFQ. Send us the media, chloride level and temperature and we\'ll recommend a grade.'
       },
       {
         q: 'Can electropolished pipe be used in cashew and seafood processing?',
@@ -276,7 +276,7 @@ export const karnatakaCityData = {
     subHeadline: "Bidar's Kolhar Industrial Area holds one of Karnataka's densest clusters of pharma, bulk-drug and intermediates plants. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Bidar's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', standard: 'ASME BPE' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Bidar's Industrial Belts",
@@ -288,7 +288,7 @@ export const karnatakaCityData = {
         { zone: 'Balki, Imampur and other Bidar-taluk estates', endUse: 'Small pharma, agro and manufacturing units', application: 'Hygienic and clean-utility lines', spec: '304L / 316L' }
       ],
       applications: [
-        { title: 'Purified water and clean utility for pharma and API plants', desc: '316L with a smooth internal surface and verified passivation.' },
+        { title: 'Purified water and clean utility for pharma and API plants', desc: '316L with an SF4 electropolished internal surface.' },
         { title: 'Laboratory and quality-control lines', desc: 'Clean, documented tubing for in-plant QC and R&D labs.' },
         { title: 'Expansion and new-build plants', desc: 'Quotes against your drawings at design stage, with the document pack you\'ll need for commissioning.' },
         { title: 'CIP and SIP lines', desc: 'A smooth bore cleans faster and drains better.' },
@@ -318,7 +318,7 @@ export const karnatakaCityData = {
       },
       {
         q: 'What documents support a pharma audit in Bidar?',
-        a: 'MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but don\'t replace your own validation documentation.'
+        a: 'MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don\'t replace your own validation documentation.'
       },
       {
         q: 'We are expanding a unit at Humnabad. Can you quote at design stage?',
@@ -339,7 +339,7 @@ export const karnatakaCityData = {
     subHeadline: "Hubballi is north Karnataka's trading and manufacturing centre, and Dharwad's Belur estate adds automotive, engineering and food plants. We manufacture and electropolish SS 304L and 316L pipes and tubes and supply Hubballi–Dharwad's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '304L', type: 'ALL' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Hubballi–Dharwad's Industrial Belts",
@@ -403,7 +403,7 @@ export const karnatakaCityData = {
     subHeadline: "Belagavi is a foundry, aerospace-components and sugar district on the Maharashtra border. We manufacture and electropolish SS 304L and 316L pipes and tubes and supply Belagavi's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '304L', type: 'ALL' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Belagavi's Industrial Belts",
@@ -419,7 +419,7 @@ export const karnatakaCityData = {
       applications: [
         { title: 'Wet food and beverage lines', desc: 'A smooth, passivated interior that cleans easily and doesn\'t hold residue, for plants that wash, blend or heat their product.' },
         { title: 'Sugar and ethanol clean-side lines', desc: 'Process water, condensate and ethanol-handling lines, once we\'ve checked your media.' },
-        { title: 'Pharma purified water', desc: '316L with a measured Ra and verified passivation, for small pharma units.' },
+        { title: 'Pharma purified water', desc: '316L with an Ra report per electropolished lot, for small pharma units.' },
         { title: 'Clean utility for engineering and aerospace plants', desc: 'DM-water, cooling and laboratory lines where cleanliness matters.' },
         { title: 'Fabricators and skid builders', desc: 'Cut-to-length pipe with heat-number traceability for the Udyambag cluster\'s engineering shops.' }
       ],
@@ -469,7 +469,7 @@ export const karnatakaCityData = {
     subHeadline: "Hassan hosts a dedicated pharmaceutical SEZ and a food-processing SEZ, set in a spice, coconut and coffee district. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Hassan's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', type: 'ALL' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Hassan's Industrial Belts",
@@ -483,14 +483,14 @@ export const karnatakaCityData = {
         { zone: 'Dairy and milk handling', endUse: 'Milk reception and processing', application: 'Milk transfer, pasteurisation-side lines, CIP', spec: '304L, internal Ra ≤0.4 µm' }
       ],
       applications: [
-        { title: 'Pharma purified water and WFI', desc: '316L with a smooth internal surface and verified passivation, for the pharma SEZ.' },
+        { title: 'Pharma purified water and WFI', desc: '316L with an SF4 electropolished internal surface, for the pharma SEZ.' },
         { title: 'Wet food and export-oriented processing', desc: 'A smooth, passivated interior that cleans easily and doesn\'t hold residue, for plants that wash, blend or heat their product.' },
         { title: 'Dairy and milk handling', desc: 'Hygienic tubing for milk transfer and CIP.' },
         { title: 'CIP and SIP lines', desc: 'A smooth bore cleans faster and drains better.' },
         { title: 'Expansion and new-build plants', desc: 'Quotes against your drawings at design stage, with the document pack you\'ll need for commissioning.' }
       ],
       localNotes: [
-        "Two SEZs, two buyer types. Pharma units want measured Ra, passivation records and a document trail for validation. Export-oriented food plants want cleanable lines and traceable material for their own customers' audits. We serve both from one document system.",
+        "Two SEZs, two buyer types. Pharma units want a measured Ra report and a document trail for validation. Export-oriented food plants want cleanable lines and traceable material for their own customers' audits. We serve both from one document system.",
         "Supplying an SEZ unit. If your order is for a unit inside an SEZ, tick the box on the quote form. We'll prepare the commercial and material documents your SEZ procedure asks for.",
         "Dry spice and coffee aren't the target. Spice, coconut and coffee handling is mostly dry, so electropolished pipe isn't needed there. We'd rather tell you than sell you something you don't need.",
         "Smaller zones, early decisions. If you're building or expanding in either SEZ, send drawings early and we'll mark up the specification and flag anything that doesn't suit electropolished pipe.",
@@ -515,7 +515,7 @@ export const karnatakaCityData = {
       },
       {
         q: 'Our order is for a unit inside an SEZ. Can you support the paperwork?',
-        a: 'Tell us when you place the enquiry. We\'ll prepare the commercial and material documents your SEZ procedure asks for, including MTC EN 10204 3.1, PMI and hydro certificates. Please confirm invoicing and tax treatment with your own adviser.'
+        a: 'Tell us when you place the enquiry. We\'ll prepare the commercial and material documents your SEZ procedure asks for, including MTC EN 10204 3.1 and PMI records. Please confirm invoicing and tax treatment with your own adviser.'
       },
       {
         q: 'Can you combine a Hassan order with Tumakuru, Mysuru or Mangaluru?',
@@ -536,7 +536,7 @@ export const karnatakaCityData = {
     subHeadline: "Raichur and Yadgir sit on Karnataka's north-eastern edge, with pharma units in the Raichur Growth Centre, Deosugur and Kadechur estates and a bulk-drug park planned near Kadechur. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply plants here directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', type: 'ALL' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Raichur and Yadgir's Industrial Belts",
@@ -550,7 +550,7 @@ export const karnatakaCityData = {
         { zone: 'Sugar, ethanol and distillery units', endUse: 'Sugar, ethanol and distillery', application: 'Clean-side process water, condensate and ethanol-handling lines', spec: '316L / 304L after a media check' }
       ],
       applications: [
-        { title: 'Purified water and clean utility for pharma units', desc: '316L with a smooth internal surface and verified passivation.' },
+        { title: 'Purified water and clean utility for pharma units', desc: '316L with an SF4 electropolished internal surface.' },
         { title: 'Laboratory and quality-control lines', desc: 'Clean, documented tubing for in-plant QC and R&D labs.' },
         { title: 'Expansion and new-build plants', desc: 'Quotes against your drawings at design stage, with the document pack you\'ll need for commissioning.' },
         { title: 'Wet food and dairy-style lines', desc: 'A smooth, passivated interior that cleans easily and doesn\'t hold residue.' },
@@ -602,7 +602,7 @@ export const karnatakaCityData = {
     subHeadline: "Mandya is a sugar, ethanol, dairy and food-processing district between Bengaluru and Mysuru. We manufacture and electropolish SS 304L and 316L pipes and tubes and supply Mandya's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '304L', type: 'ALL' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Mandya's Industrial Belts",

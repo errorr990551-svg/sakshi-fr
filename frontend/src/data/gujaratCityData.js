@@ -22,20 +22,20 @@ export const gujaratCityData = {
     subHeadline: "Ahmedabad is the centre of Gujarat's pharma, biotech and dye-and-chemical industry, with industrial estates ringing the city. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Ahmedabad's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Ahmedabad's Industrial Belts",
       description: "Ahmedabad's industry sits in several estates, and each asks something different of a pipe. Naroda and Vatva, in the north-east and south-east, are the city's long-established GIDC estates, with chemical, dye, pharma and engineering units. Odhav, in the east, is a dense engineering and manufacturing belt. To the south and south-west, Narol, Sarkhej, Matoda and Moraiya add more pharma and manufacturing units, and the Thaltej area hosts pharma research and development. Newer estates further out, such as Sanand and Changodar, have their own page. A word on fit: Dye and chemical units make up much of the older estates, and their reactor-side process lines often use glass-lined or specialty-alloy piping. Where we're useful is the clean side: purified water, WFI, clean utilities, laboratory lines and food lines.",
       zones: [
         { zone: 'Naroda GIDC', endUse: 'Pharma, chemical, dye and engineering units', application: 'Purified water, process utility, laboratory lines', spec: '316L, internal Ra ≤0.4 µm, surface report' },
-        { zone: 'Vatva GIDC', endUse: 'Dye, chemical and pharma units', application: 'Clean utility, purified water; process lines after a media check', spec: '316L; duplex 2205 after a media check' },
+        { zone: 'Vatva GIDC', endUse: 'Dye, chemical and pharma units', application: 'Clean utility, purified water; process lines after a media check', spec: '316L after a media check; other grades: ask in your RFQ' },
         { zone: 'Odhav GIDC', endUse: 'Engineering and general manufacturing', application: 'Clean utility, DM water, skid assemblies', spec: '304L, cut to drawing' },
         { zone: 'Narol, Sarkhej, Matoda and Moraiya', endUse: 'Pharma and manufacturing units', application: 'Purified water, process utility, CIP', spec: '316L / 304L' },
         { zone: 'Thaltej and research facilities', endUse: 'Pharma R&D and laboratories', application: 'Laboratory and clean-utility lines', spec: '316L, internal Ra ≤0.4 µm' }
       ],
       applications: [
-        { title: 'WFI and purified water loops', desc: '316L with a smooth internal surface and verified passivation, for pharma and biotech plants.' },
+        { title: 'WFI and purified water loops', desc: '316L with an SF4 electropolished internal surface, for pharma and biotech plants.' },
         { title: 'Dye and chemical clean-utility lines', desc: 'DM-water, sampling, instrument and laboratory lines, with process lines checked against your media.' },
         { title: 'Laboratory and quality-control utility', desc: 'Clean, documented tubing for in-plant QC and R&D labs.' },
         { title: 'CIP and SIP lines', desc: 'A smooth bore cleans faster and drains better, which matters for food, beverage and personal-care plants.' },
@@ -45,7 +45,7 @@ export const gujaratCityData = {
       localNotes: [
         "Ahmedabad has many stainless stockists, and we're not one of them. Our strength is made-to-drawing pipe, measured Ra, in-house electropolishing and the full document pack. We're the better fit when you need a specific size, finish or paperwork, and a stockist is better when you need a standard length tomorrow.",
         "Pharma and dye units sit side by side. In Vatva and Naroda, a pharma purified-water line and a dye-intermediate line can be a few hundred metres apart. We recommend by media, not habit, and say plainly where electropolished pipe doesn't suit. Avoid hydrofluoric acid and abrasive slurries.",
-        "Many plants supply regulated overseas markets. That means surface reports, heat-number traceability and passivation records matter at audit time. We supply a 3.1 certificate per heat, PMI on every length and an Ra report per electropolished lot.",
+        "Many plants supply regulated overseas markets. Heat-number traceability and Ra reports matter at audit time. We supply a 3.1 certificate per heat, PMI on every length and an Ra report per electropolished lot.",
         "Inland site, so choose by media. Ahmedabad has no coastal chloride problem. 304L suits most food and utility lines, and 316L suits pharma and chloride-bearing cleaning agents.",
         "We cap the pipe ends, sleeve every length and pack for the journey. If you also buy for Sanand, Vadodara or Anand, send the requirements together and we'll quote one consolidated dispatch."
       ]
@@ -64,11 +64,11 @@ export const gujaratCityData = {
       },
       {
         q: 'Should I choose 316L or 304L for Naroda, Vatva or Odhav plants?',
-        a: '316L for pharma, biotech, WFI and any line exposed to chlorides or aggressive cleaning chemicals, such as in Vatva and Naroda. 304L for most food, beverage and general clean-utility lines, such as DM-water and CIP in engineering plants at Odhav. For chloride-heavy process media, duplex 2205 may be the better choice. Tell us the media and we will confirm the grade.'
+        a: '316L for pharma, biotech, WFI and any line exposed to chlorides or aggressive cleaning chemicals, such as in Vatva and Naroda. 304L for most food, beverage and general clean-utility lines, such as DM-water and CIP in engineering plants at Odhav. For chloride-heavy process media, ask in your RFQ about other grades. Tell us the media and we will confirm the grade.'
       },
       {
         q: 'Our plant supplies regulated overseas markets. What documents will our auditors expect?',
-        a: 'MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but do not replace your own validation documentation.'
+        a: 'MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply.'
       },
       {
         q: 'Can you combine an Ahmedabad order with Sanand or Vadodara?',
@@ -89,22 +89,22 @@ export const gujaratCityData = {
     subHeadline: "Vadodara is an engineering, machinery, chemical and pharma city on the Ahmedabad–Mumbai corridor. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Vadodara's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Vadodara's Industrial Belts",
       description: "Vadodara's industry is spread across the city and the estates around it. The Makarpura GIDC estate, set up in 1970, is the city's oldest, with engineering, machinery and auto-component units. Nandesari, to the north-east, is a chemical and pharma estate. To the east and north, the Waghodia, Por–Ramangamdi and Savli estates are larger and newer, and Halol, across the district border in Panchmahal, adds engineering, automotive and chemical plants. Savli and Halol together form a Special Investment Region. West of the city, the Koyali–Padra belt holds the refinery and its fertiliser, alkali and petrochemical neighbours. A word on fit: Plants have been moving out of the older city estates towards Waghodia, Savli, Por and Halol, so check where your customers are now. Refinery and petrochemical main process piping is mostly carbon or alloy steel. Where we're useful is the clean side: purified water, utilities, laboratory lines, food lines and the equipment builders who make machinery for these plants.",
       zones: [
         { zone: 'Makarpura GIDC', endUse: 'Engineering, machinery, auto components, some pharma', application: 'Clean utility, DM water, skid assemblies, equipment manufacture', spec: '304L / 316L, cut to drawing' },
-        { zone: 'Nandesari GIDC', endUse: 'Chemical and pharma', application: 'Purified water, process utility; process lines after a media check', spec: '316L; duplex 2205 after a media check' },
+        { zone: 'Nandesari GIDC', endUse: 'Chemical and pharma', application: 'Purified water, process utility; process lines after a media check', spec: '316L after a media check; other grades: ask in your RFQ' },
         { zone: 'Waghodia GIDC', endUse: 'Engineering and mixed manufacturing', application: 'Clean utility, hygienic transfer', spec: '304L / 316L' },
         { zone: 'Por–Ramangamdi', endUse: 'Mixed light industry on the highway', application: 'Clean utility, small-lot fabrication', spec: '304L' },
         { zone: 'Savli (Halol–Savli SIR)', endUse: 'Pharma, engineering and chemical plants', application: 'Purified water, WFI, clean utility, CIP', spec: '316L, internal Ra ≤0.4 µm, surface report' },
         { zone: 'Halol (Panchmahal)', endUse: 'Engineering, automotive, chemical', application: 'Clean utility, DM water, process water', spec: '304L / 316L' },
-        { zone: 'Koyali–Padra refinery and chemical belt', endUse: 'Refining, fertiliser, alkali, petrochemical', application: 'Laboratory, sampling, instrument, DM-water and clean-utility lines', spec: '316L; duplex 2205 after a media check' }
+        { zone: 'Koyali–Padra refinery and chemical belt', endUse: 'Refining, fertiliser, alkali, petrochemical', application: 'Laboratory, sampling, instrument, DM-water and clean-utility lines', spec: '316L after a media check; other grades: ask in your RFQ' }
       ],
       applications: [
-        { title: 'Pharma purified water and WFI', desc: '316L with a smooth internal surface and verified passivation, for plants at Savli and Nandesari.' },
+        { title: 'Pharma purified water and WFI', desc: '316L with an SF4 electropolished internal surface, for plants at Savli and Nandesari.' },
         { title: 'Equipment and machinery builders', desc: 'Cut-to-length pipe with heat-number traceability, for the engineering shops that build for Vadodara\'s industries.' },
         { title: 'Clean utility around the refinery and chemical belt', desc: 'DM-water, sampling, instrument and laboratory lines.' },
         { title: 'CIP and SIP lines', desc: 'A smooth bore cleans faster and drains better, which matters for food and beverage plants.' },
@@ -153,35 +153,34 @@ export const gujaratCityData = {
     country: 'India',
     pageUrl: '/market-area/vapi',
     pageTitle: 'Electropolished Pipe Manufacturer in Vapi | Sakshi Forge',
-    metaDescription: 'Electropolished 316L & duplex SS pipes for Vapi, Sarigam and Umbergaon chemical and pharma plants. ASTM A270/A790, MTC EN 10204 3.1, PMI tested.',
+    metaDescription: 'Electropolished 316L & 304L SS pipes for Vapi, Sarigam and Umbergaon chemical and pharma plants. ASTM A270, MTC EN 10204 3.1, PMI tested.',
     h1: 'Electropolished Pipes & Tubes Manufacturer and Supplier in Vapi',
-    subHeadline: "Vapi is Gujarat's chemical, dye and pharma hub. We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and supply Vapi's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
-    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270 / A790'],
+    subHeadline: "Vapi is Gujarat's chemical, dye and pharma hub. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Vapi's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
+    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Vapi's Industrial Belts",
-      description: "Vapi sits in Valsad district on the Mumbai–Surat highway, on the Gujarat side of the Maharashtra border. Its GIDC estate, about 1,135 hectares, is one of the largest chemical estates in the country, with specialty chemicals, dyes and intermediates, pesticides, pharma, paper and textile units. Sarigam GIDC, about 395 hectares to the south, and the Umbergaon area add more chemical, pharma and engineering plants, and Valsad itself has a smaller GIDC estate. Effluent from the Vapi estate is handled through a dedicated common effluent company, so plants here operate under close regulatory scrutiny. A word on fit: Much of the reactor-side piping in dye and chemical plants uses glass-lined or specialty-alloy materials, and paper and pulp lines carry aggressive chemistry. Where we're useful is the clean side: purified water, WFI, clean utilities, laboratory lines and food lines, plus chloride-bearing duties where duplex 2205 is the better answer.",
+      description: "Vapi sits in Valsad district on the Mumbai–Surat highway, on the Gujarat side of the Maharashtra border. Its GIDC estate, about 1,135 hectares, is one of the largest chemical estates in the country, with specialty chemicals, dyes and intermediates, pesticides, pharma, paper and textile units. Sarigam GIDC, about 395 hectares to the south, and the Umbergaon area add more chemical, pharma and engineering plants, and Valsad itself has a smaller GIDC estate. Effluent from the Vapi estate is handled through a dedicated common effluent company, so plants here operate under close regulatory scrutiny. A word on fit: Much of the reactor-side piping in dye and chemical plants uses glass-lined or specialty-alloy materials, and paper and pulp lines carry aggressive chemistry. Where we're useful is the clean side: purified water, WFI, clean utilities, laboratory lines and food lines.",
       zones: [
-        { zone: 'Vapi GIDC (Phases I-IV)', endUse: 'Specialty chemicals, dyes and intermediates, pesticides, pharma, paper', application: 'Purified water, clean utility, laboratory lines; process lines after a media check', spec: '316L; duplex 2205 for chloride duty' },
-        { zone: 'Sarigam GIDC', endUse: 'Chemicals, petrochemical-linked, pharma and polyester units', application: 'Process and clean-utility lines, purified water', spec: '316L / duplex 2205' },
+        { zone: 'Vapi GIDC (Phases I-IV)', endUse: 'Specialty chemicals, dyes and intermediates, pesticides, pharma, paper', application: 'Purified water, clean utility, laboratory lines; process lines after a media check', spec: '316L after a media check; other grades: ask in your RFQ' },
+        { zone: 'Sarigam GIDC', endUse: 'Chemicals, petrochemical-linked, pharma and polyester units', application: 'Process and clean-utility lines, purified water', spec: '316L; other grades: ask in your RFQ' },
         { zone: 'Umbergaon area', endUse: 'Chemicals, steel and engineering', application: 'Clean utility, DM water, process water', spec: '304L / 316L' },
         { zone: 'Valsad and Atul belt', endUse: 'Chemicals, bioscience and pharma', application: 'Purified water, clean utility', spec: '316L, internal Ra ≤0.4 µm, surface report' },
         { zone: 'Paper, pulp and textile units', endUse: 'Paper mills and textile processing', application: 'Clean-side water and dosing lines only', spec: '316L; avoid aggressive process streams' },
         { zone: 'Bhilad and the border belt', endUse: 'Mixed light industry', application: 'Clean utility, small-lot fabrication', spec: '304L' }
       ],
       applications: [
-        { title: 'Purified water and WFI for pharma units', desc: '316L with a smooth internal surface and verified passivation.' },
+        { title: 'Purified water and WFI for pharma units', desc: '316L with an SF4 electropolished internal surface.' },
         { title: 'Clean utility for dye and chemical plants', desc: 'DM-water, sampling, instrument and laboratory lines.' },
-        { title: 'Chloride-bearing duties', desc: 'Duplex 2205, once we have checked your fluid, concentration and temperature.' },
         { title: 'CIP and SIP lines', desc: 'A smooth bore cleans faster and drains better.' },
         { title: 'Equipment and skid builders', desc: 'Cut-to-length pipe with heat-number traceability, for fabricators serving Vapi\'s plants.' },
         { title: 'High-purity gas and ultra-pure water lines', desc: 'Guaranteed Ra roughness to SF4 standards with complete profilometer logs.' }
       ],
       localNotes: [
         "If your plant needs a few lengths this week, tell us.",
-        "Plants here operate under close scrutiny. The estate's effluent system and its regulators make leak-tested, fully documented piping part of the compliance picture. Every order ships with hydro and PMI certificates.",
+        "Plants here operate under close scrutiny. The estate's effluent system and its regulators make fully documented piping part of the compliance picture. Every order ships with an EN 10204 3.1 certificate and PMI on every length.",
         "Chemical hub honesty. Reactor-side solvent, acid and halide lines can need other materials, and we'll tell you which are which. Send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
         "Next door to the Union Territories. Daman and Silvassa, just across the border, have large pharma and manufacturing clusters. We supply those on the same route.",
         "Protect the finish. Humid air near the coast can spoil an electropolished surface in storage. We cap the ends and sleeve every length, and we recommend keeping the sleeves on until installation."
@@ -200,12 +199,12 @@ export const gujaratCityData = {
         a: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. If you need a few lengths urgently, tell us when you enquire. We cap the pipe ends and sleeve each length so the finish arrives undamaged.'
       },
       {
-        q: 'Which grade should I use in a Vapi chemical, dye or pharma plant, 316L or duplex 2205?',
-        a: '316L suits pharma-grade water, clean utilities and moderate-chloride duties. Duplex 2205 is the stronger choice for chloride-heavy media. Reactor-side solvent, acid and halide lines can need other materials. Send us the fluid, concentration and temperature and we will tell you honestly whether electropolished pipe fits. Avoid hydrofluoric acid and abrasive slurries.'
+        q: 'Which grade should I use in a Vapi chemical, dye or pharma plant?',
+        a: '316L suits pharma-grade water, clean utilities and moderate-chloride duties. Chloride-heavy media may need a higher-alloy grade, so ask in your RFQ. Reactor-side solvent, acid and halide lines can need other materials. Send us the fluid, concentration and temperature and we will tell you honestly whether electropolished pipe fits. Avoid hydrofluoric acid and abrasive slurries.'
       },
       {
         q: 'What documents support a regulated-plant audit in Vapi?',
-        a: 'MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but do not replace your own validation documentation.'
+        a: 'MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply.'
       },
       {
         q: 'Do you also supply units in Daman and Silvassa, or combine a Vapi order with Surat or Ankleshwar?',
@@ -226,7 +225,7 @@ export const gujaratCityData = {
     subHeadline: "Sanand and the estates around it are where Ahmedabad's newer industry sits, with pharma, electronics, engineering and the state's automobile cluster. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Sanand's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Sanand's Industrial Belts",
@@ -240,7 +239,7 @@ export const gujaratCityData = {
         { zone: 'Santej and the Kalol belt', endUse: 'Pharma and engineering', application: 'Process utility, clean utility', spec: '316L / 304L' }
       ],
       applications: [
-        { title: 'Purified water and WFI for pharma units', desc: '316L with a smooth internal surface and verified passivation, for plants at Changodar, Bavla and Dholka.' },
+        { title: 'Purified water and WFI for pharma units', desc: '316L with an SF4 electropolished internal surface, for plants at Changodar, Bavla and Dholka.' },
         { title: 'New-build plants at Khoraj and Sanand', desc: 'Quotes against your drawings and specification at design stage, with the document pack you will need for commissioning.' },
         { title: 'Clean and DM-water utility for auto and electronics plants', desc: 'Smooth, passivated lines where cleanliness matters.' },
         { title: 'CIP and SIP lines', desc: 'A smooth bore cleans faster and drains better, which matters for food and beverage plants.' },
@@ -290,35 +289,34 @@ export const gujaratCityData = {
     country: 'India',
     pageUrl: '/market-area/ankleshwar',
     pageTitle: 'Electropolished Pipe Manufacturer Ankleshwar | Sakshi Forge',
-    metaDescription: 'Electropolished 316L & duplex SS pipes for Ankleshwar, Panoli and Jhagadia pharma and chemical plants. ASTM A270/A790, MTC EN 10204 3.1, PMI tested.',
+    metaDescription: 'Electropolished 316L & 304L SS pipes for Ankleshwar, Panoli and Jhagadia pharma and chemical plants. ASTM A270, MTC EN 10204 3.1, PMI tested.',
     h1: 'Electropolished Pipes & Tubes Manufacturer and Supplier in Ankleshwar',
-    subHeadline: "Ankleshwar, Panoli and Jhagadia form the core of Bharuch district's chemical and pharma belt, which the state government calls the \"Chemical Capital of India\". We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and supply these plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
-    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270 / A790'],
+    subHeadline: "Ankleshwar, Panoli and Jhagadia form the core of Bharuch district's chemical and pharma belt, which the state government calls the \"Chemical Capital of India\". We manufacture and electropolish SS 316L and 304L pipes and tubes and supply these plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
+    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Ankleshwar, Panoli and Jhagadia",
-      description: "Bharuch district holds one of India's densest concentrations of chemical and pharma plants, and three of its largest GIDC estates are on this page. Ankleshwar GIDC, about 1,072 hectares with a later expansion, is the oldest and best known, with pharma, API, dye, pesticide and specialty-chemical units. Panoli GIDC, about 1,053 hectares, sits to the south-west with chemical, pharma and intermediates plants. Jhagadia GIDC, about 1,839 hectares, is a newer mega estate, with the Valia–Jhagadia belt around the fertiliser and chemical complex. Treated effluent from these estates is discharged deep into the sea through a designated pipeline, and plants here operate under close regulatory scrutiny. Dahej, Vilayat and Saykha, the district's other chemical belt, have their own page. A word on fit: Much of the reactor-side piping in chemical and API plants uses glass-lined or specialty-alloy materials. Where we're useful is the clean side: purified water, WFI, clean utilities, laboratory and QC lines, and chloride-bearing duties where duplex 2205 is the better answer.",
+      description: "Bharuch district holds one of India's densest concentrations of chemical and pharma plants, and three of its largest GIDC estates are on this page. Ankleshwar GIDC, about 1,072 hectares with a later expansion, is the oldest and best known, with pharma, API, dye, pesticide and specialty-chemical units. Panoli GIDC, about 1,053 hectares, sits to the south-west with chemical, pharma and intermediates plants. Jhagadia GIDC, about 1,839 hectares, is a newer mega estate, with the Valia–Jhagadia belt around the fertiliser and chemical complex. Treated effluent from these estates is discharged deep into the sea through a designated pipeline, and plants here operate under close regulatory scrutiny. Dahej, Vilayat and Saykha, the district's other chemical belt, have their own page. A word on fit: Much of the reactor-side piping in chemical and API plants uses glass-lined or specialty-alloy materials. Where we're useful is the clean side: purified water, WFI, clean utilities, laboratory and QC lines.",
       zones: [
-        { zone: 'Ankleshwar GIDC and expansion', endUse: 'Pharma, API, dyes, pesticides, specialty chemicals, distillery', application: 'Purified water, WFI, clean utility, laboratory lines; process lines after a media check', spec: '316L, internal Ra ≤0.4 µm, surface report; duplex 2205 for chloride duty' },
-        { zone: 'Panoli GIDC', endUse: 'Chemicals, pharma, pesticides, intermediates', application: 'Purified water, clean utility, laboratory lines', spec: '316L; duplex 2205 after a media check' },
+        { zone: 'Ankleshwar GIDC and expansion', endUse: 'Pharma, API, dyes, pesticides, specialty chemicals, distillery', application: 'Purified water, WFI, clean utility, laboratory lines; process lines after a media check', spec: '316L, SF4 finish, Ra report; other grades: ask in your RFQ' },
+        { zone: 'Panoli GIDC', endUse: 'Chemicals, pharma, pesticides, intermediates', application: 'Purified water, clean utility, laboratory lines', spec: '316L after a media check; other grades: ask in your RFQ' },
         { zone: 'Jhagadia GIDC (mega estate)', endUse: 'Chemicals, pharma and fibre units, new-build plants', application: 'Clean utility, process water, design-stage specs', spec: '316L / 304L, project quotes' },
         { zone: 'Valia and the Valia–Jhagadia belt', endUse: 'Fertiliser, chemicals and related industry', application: 'DM water, clean utility, instrument lines', spec: '316L / 304L' },
         { zone: 'Equipment builders and fabricators serving these estates', endUse: 'Chemical and process-equipment manufacture', application: 'Skids, headers, vessels\' clean-side piping', spec: '304L / 316L, cut to drawing' }
       ],
       applications: [
-        { title: 'Purified water and WFI for pharma and API units', desc: '316L with a smooth internal surface and verified passivation.' },
+        { title: 'Purified water and WFI for pharma and API units', desc: '316L with an SF4 electropolished internal surface.' },
         { title: 'Clean utility for chemical and dye plants', desc: 'DM-water, sampling, instrument and laboratory lines.' },
-        { title: 'Chloride-bearing duties', desc: 'Duplex 2205, once we have inspected your fluid, concentration and temperature.' },
         { title: 'Laboratory and quality-control lines', desc: 'Clean, documented tubing for in-plant QC and R&D labs.' },
         { title: 'New-build and expansion plants', desc: 'Quotes against your drawings at design stage, with the document pack you will need for commissioning.' },
         { title: 'High-purity gas and ultra-pure water lines', desc: 'Ra inspected electropolished tubing with complete boroscopic records.' }
       ],
       localNotes: [
-        "A dense, regulated chemical belt. Plants here operate under close regulatory scrutiny, and effluent handling is a central compliance issue. Leak-tested, fully documented piping is part of that picture, so every order ships with hydro and PMI certificates.",
+        "A dense, regulated chemical belt. Plants here operate under close regulatory scrutiny, and effluent handling is a central compliance issue. Fully documented piping is part of that picture, so every order ships with a 3.1 MTC and PMI on every length.",
         "Chemical-hub honesty. Reactor-side solvent, acid and halide lines can need other materials, and we'll tell you which are which. Send us the fluid, concentration and temperature before you order. Avoid hydrofluoric acid and abrasive slurries.",
-        "Many pharma plants here supply regulated overseas markets. Surface reports, heat-number traceability and passivation records matter at audit time.",
+        "Many pharma plants here supply regulated overseas markets. Heat-number traceability and Ra reports matter at audit time.",
         "Protect the finish. Humid, chemical-laden air can mark an electropolished surface in storage. We cap the ends and sleeve every length, and we recommend keeping the sleeves on until installation.",
         "Several sites in the belt. If your company has plants in Ankleshwar, Panoli, Jhagadia and Dahej, or also buys for Vadodara or Surat, send all the requirements together and we'll quote one consolidated dispatch with one document format.",
         "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation."
@@ -337,12 +335,12 @@ export const gujaratCityData = {
         a: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends and sleeve each length so the electropolished finish arrives undamaged.'
       },
       {
-        q: 'Which grade should I use in an Ankleshwar chemical or pharma plant, 316L or duplex 2205?',
-        a: '316L suits pharma-grade water, clean utilities and moderate-chloride duties. Duplex 2205 is the stronger choice for chloride-heavy media. Reactor-side solvent, acid and halide lines can need other materials. Send us the fluid, concentration and temperature and we will tell you honestly whether electropolished pipe fits. Avoid hydrofluoric acid and abrasive slurries.'
+        q: 'Which grade should I use in an Ankleshwar chemical or pharma plant?',
+        a: '316L suits pharma-grade water, clean utilities and moderate-chloride duties. Chloride-heavy media may need a higher-alloy grade, so ask in your RFQ. Reactor-side solvent, acid and halide lines can need other materials. Send us the fluid, concentration and temperature and we will tell you honestly whether electropolished pipe fits. Avoid hydrofluoric acid and abrasive slurries.'
       },
       {
         q: 'What documents support a pharma audit for a plant in Ankleshwar, Panoli or Jhagadia?',
-        a: 'MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra, plus passivation and ferrite records. These support your validation file but do not replace your own validation documentation.'
+        a: 'MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply.'
       },
       {
         q: 'We build equipment for chemical plants in this belt. Can you supply cut lengths with traceability?',
@@ -361,9 +359,9 @@ export const gujaratCityData = {
     metaDescription: 'Electropolished 316L & 304L SS pipes for Surat Sachin, Pandesara and Hazira plants. ASTM A270, MTC EN 10204 3.1, PMI tested. Quote within 30 minutes.',
     h1: 'Electropolished Pipes & Tubes Manufacturer and Supplier in Surat',
     subHeadline: "Surat combines textile processing, chemical and pharma estates, and a heavy-industry coast at Hazira. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Surat's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
-    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270 / A790'],
+    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Surat's Industrial Belts",
@@ -371,23 +369,23 @@ export const gujaratCityData = {
       zones: [
         { zone: 'Sachin GIDC', endUse: 'Textile processing, chemicals, pharma, engineering, packaging; textile-machinery makers', application: 'Process water, dosing, purified water, clean utility, equipment manufacture', spec: '316L / 304L, internal Ra ≤0.4 µm' },
         { zone: 'Pandesara GIDC', endUse: 'Dyeing, printing, weaving and garment units; dye and chemical makers', application: 'Process water, dosing and steam-condensate lines, clean utility', spec: '316L for salt-bearing lines; 304L for plain utility' },
-        { zone: 'Hazira (coastal heavy industry)', endUse: 'Energy, steel, engineering and process plants', application: 'Clean utility, DM water, laboratory and instrument lines', spec: '316L; duplex 2205 for chloride duty' },
+        { zone: 'Hazira (coastal heavy industry)', endUse: 'Energy, steel, engineering and process plants', application: 'Clean utility, DM water, laboratory and instrument lines', spec: '316L after a media check; other grades: ask in your RFQ' },
         { zone: 'Kosamba, Olpad and Palsana belts', endUse: 'Textile processing, chemicals and mixed units', application: 'Process water, dosing and clean-utility lines', spec: '316L / 304L' },
         { zone: 'Equipment and machine builders (Sachin and city estates)', endUse: 'Textile-processing machinery, process equipment', application: 'Machine piping, headers, skids', spec: '304L / 316L, cut to drawing' }
       ],
       applications: [
         { title: 'Dye-house process water and dosing lines', desc: 'A smooth, passivated interior that rinses clean and does not hold dye or chemical residue, chosen by media and temperature.' },
         { title: 'Steam condensate and clean utility', desc: 'DM-water, condensate and instrument lines for processing and chemical plants.' },
-        { title: 'Pharma purified water and WFI', desc: '316L with a measured Ra and verified passivation, for pharma units at Sachin.' },
+        { title: 'Pharma purified water and WFI', desc: '316L with an Ra report per electropolished lot, for pharma units at Sachin.' },
         { title: 'Textile-machinery and equipment builders', desc: 'Cut-to-length pipe with heat-number traceability, for the machine makers around Sachin.' },
-        { title: 'Coastal clean utilities at Hazira', desc: '316L and duplex 2205 for chloride-heavy, salt-air duty.' },
+        { title: 'Coastal clean utilities at Hazira', desc: '316L for salt-air duty; for chloride-heavy media, ask in your RFQ about other grades.' },
         { title: 'High-purity gas and ultra-pure water lines', desc: 'ASME BPE compliant EP pipes for specialized process units.' }
       ],
       localNotes: [
         "Dye-house salts are the real issue. Salt in dyeing liquor attacks 304 by pitting. For lines carrying it, 316L is usually the safer grade. Tell us the media and the temperature, and we'll confirm the grade, or tell you honestly if it isn't a fit. Avoid hydrofluoric acid and abrasive slurries.",
         "Weaving, embroidery and diamonds aren't the target. Those processes are mostly dry. We'd rather tell you than sell you something you don't need.",
         "Surat has local stockists, and we're not one of them. Our strength is made-to-drawing pipe, measured Ra, in-house electropolishing and the full document pack.",
-        "Hazira is coastal. Salt air and chloride-bearing water attack plain 304, so we steer coastal runs towards 316L or duplex 2205.",
+        "Hazira is coastal. Salt air and chloride-bearing water attack plain 304, so we steer coastal runs towards 316L.",
         "If you also buy for either, send the requirements together and we'll quote one consolidated dispatch.",
         "Protect the finish. Humid air near the coast can mark an electropolished surface in storage. We cap the ends and sleeve every length, and we recommend keeping the sleeves on until installation."
       ]
@@ -410,7 +408,7 @@ export const gujaratCityData = {
       },
       {
         q: 'Which grade should I use at Hazira or any coastal Surat site?',
-        a: 'Plain 304 is a poor choice because salt air and chloride-bearing water cause pitting. 316L suits most coastal and pharma lines, and duplex 2205 is the stronger choice for severe chloride exposure. Send us the media, chloride level and temperature and we will recommend a grade.'
+        a: 'Plain 304 is a poor choice because salt air and chloride-bearing water cause pitting. 316L suits most coastal and pharma lines; for severe chloride exposure, ask in your RFQ about other grades. Send us the media, chloride level and temperature and we will recommend a grade.'
       },
       {
         q: 'We build textile-processing machinery in Sachin. Can you supply cut lengths with traceability?',
@@ -426,34 +424,33 @@ export const gujaratCityData = {
     country: 'India',
     pageUrl: '/market-area/dahej',
     pageTitle: 'Electropolished Pipe Manufacturer in Dahej | Sakshi Forge',
-    metaDescription: 'Electropolished 316L & duplex SS pipes for Dahej, Bharuch, Vilayat and Saykha chemical and pharma plants. ASTM A270/A790, MTC EN 10204 3.1, PMI tested.',
+    metaDescription: 'Electropolished 316L & 304L SS pipes for Dahej, Bharuch, Vilayat and Saykha chemical and pharma plants. ASTM A270, MTC EN 10204 3.1, PMI tested.',
     h1: 'Electropolished Pipes & Tubes Manufacturer and Supplier in Dahej',
-    subHeadline: "Dahej is the heart of Gujarat's petroleum, chemicals and petrochemicals investment region, on a salt-air coast with its own port. We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and supply plants, fabricators and EPC contractors here directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
-    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270 / A790'],
-    defaultFilter: { grade: 'Duplex 2205', ra: '0.4' },
-    hasDuplex: true,
+    subHeadline: "Dahej is the heart of Gujarat's petroleum, chemicals and petrochemicals investment region, on a salt-air coast with its own port. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply plants, fabricators and EPC contractors here directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
+    trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
+    defaultFilter: { grade: '316L', ra: '0.4' },
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Dahej, Bharuch, Vilayat and Saykha",
       description: "The Gujarat PCPIR, the first operational petroleum, chemicals and petrochemicals investment region in India, spans about 11,158 hectares around Dahej, Vilayat and Saykha. It includes five GIDC estates (Dahej I, II and III, Vilayat and Saykha), a port with a liquid-chemical terminal, a Dahej SEZ, a multi-modal logistics park and a large desalination plant. Treated effluent from Dahej and Vilayat is discharged into the sea through a designated outfall. Bharuch, about 44 km inland, has its own GIDC estate and the engineering and fabrication shops that serve the whole district. A word on fit: Dahej is dominated by large chemical and petrochemical plants, and their main process piping is mostly carbon or alloy steel, often procured through EPC contractors. Where we're useful is the clean side: purified water, DM water, laboratory and sampling lines, pharma units, and the fabricators and EPC firms who build clean utilities for these plants. On a coast with a desalination plant and heavy salt air, grade selection matters more than finish.",
       zones: [
-        { zone: 'Dahej I, II and III GIDC (PCPIR core)', endUse: 'Chemicals, petrochemicals, pharma, engineering', application: 'Clean utility, DM water, laboratory, sampling and instrument lines', spec: '316L; duplex 2205 for chloride duty' },
+        { zone: 'Dahej I, II and III GIDC (PCPIR core)', endUse: 'Chemicals, petrochemicals, pharma, engineering', application: 'Clean utility, DM water, laboratory, sampling and instrument lines', spec: '316L after a media check; other grades: ask in your RFQ' },
         { zone: 'Dahej SEZ', endUse: 'Export-oriented multi-product units', application: 'Clean utility, export-audit documentation', spec: '316L, full document pack' },
-        { zone: 'Vilayat GIDC', endUse: 'Chemicals', application: 'Clean utility; process lines after a media check', spec: '316L; duplex 2205 after a media check' },
+        { zone: 'Vilayat GIDC', endUse: 'Chemicals', application: 'Clean utility; process lines after a media check', spec: '316L after a media check; other grades: ask in your RFQ' },
         { zone: 'Saykha GIDC', endUse: 'Chemicals and mixed units', application: 'Clean utility, DM water', spec: '316L / 304L' },
-        { zone: 'Port, terminal and desalination-linked duty', endUse: 'Port services, liquid terminals, seawater-linked systems', application: 'Chloride-heavy, salt-air and brine duty', spec: 'Duplex 2205; super duplex for severe cases' },
+        { zone: 'Port, terminal and desalination-linked duty', endUse: 'Port services, liquid terminals, seawater-linked systems', application: 'Chloride-heavy, salt-air and brine duty', spec: 'Grade after a media check: ask in your RFQ' },
         { zone: 'Bharuch GIDC and city', endUse: 'Engineering, fabrication, mixed manufacturing, equipment builders', application: 'Skids, headers, clean utility', spec: '304L / 316L, cut to drawing' }
       ],
       applications: [
-        { title: 'Coastal and chloride-heavy duty', desc: 'Duplex 2205 and super duplex, chosen for chloride resistance rather than finish alone.' },
         { title: 'Clean utility for chemical and petrochemical plants', desc: 'DM-water, sampling, instrument and laboratory lines.' },
-        { title: 'Pharma purified water', desc: '316L with a measured Ra and verified passivation, for pharma units at Dahej.' },
+        { title: 'Pharma purified water', desc: '316L with an Ra report per electropolished lot, for pharma units at Dahej.' },
         { title: 'Supply to EPC contractors and fabricators', desc: 'Cut-to-length pipe with heat-number traceability and a document pack your client\'s inspector will accept.' },
         { title: 'CIP and SIP lines', desc: 'A smooth bore cleans faster and drains better.' },
         { title: 'High-purity gas and ultra-pure water lines', desc: 'Electropolished tubing guaranteed to Ra ≤0.4 µm with full 3.1 certification.' }
       ],
       localNotes: [
-        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L or duplex 2205, and suggest super duplex for the harshest seawater-linked duty. Electropolishing leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
+        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L; for the harshest seawater-linked duty, ask in your RFQ about other grades. Electropolishing leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
         "Many plants here buy through EPC contractors and approved-vendor lists. If you're an EPC or a fabricator, we supply with the document pack your client's inspector expects. If your plant has a vendor registration process, send us the form and we'll complete it.",
         "Honest fit. Main process piping in large petrochemical units is mostly carbon or alloy steel. Our electropolished pipe suits clean utilities, laboratories, pharma and instrument lines, and we'll say so before you order. Avoid hydrofluoric acid and abrasive slurries.",
         "Protect the finish. Humid coastal air can mark an electropolished surface in storage. We cap the ends and sleeve every length, and we recommend keeping the sleeves on until installation.",
@@ -474,8 +471,8 @@ export const gujaratCityData = {
         a: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends and sleeve each length so the electropolished finish arrives undamaged, and we recommend keeping the sleeves on until installation, as humid coastal air can mark the surface.'
       },
       {
-        q: 'Which grade should I use on the Dahej coast, 316L, duplex 2205 or super duplex?',
-        a: 'Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most clean-utility and pharma lines. Duplex 2205 is the stronger choice for higher chloride levels and higher strength, and super duplex is for the harshest seawater-linked duty. Send us the media, chloride level and temperature and we will recommend a grade.'
+        q: 'Which grade should I use on the Dahej coast?',
+        a: 'Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most clean-utility and pharma lines. For higher chloride levels, a higher-alloy grade may be needed, so ask in your RFQ. Send us the media, chloride level and temperature and we will recommend a grade.'
       },
       {
         q: 'Our plant buys through an EPC contractor or an approved-vendor list. Can you supply that way?',
@@ -500,7 +497,7 @@ export const gujaratCityData = {
     subHeadline: "Anand is India's dairy capital, and Vitthal Udyognagar next door is home to the engineering shops that build dairy equipment. We manufacture and electropolish SS 304L and 316L sanitary pipes and tubes and supply Anand's dairies, food plants and equipment makers directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '304L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Anand's Dairy and Equipment Belts",
@@ -569,7 +566,7 @@ export const gujaratCityData = {
     subHeadline: "Mehsana is North Gujarat's dairy capital, home to one of Asia's largest dairy cooperatives and a ring of processing plants around it. We manufacture and electropolish SS 304L and 316L sanitary pipes and tubes and supply Mehsana's dairies, food plants and equipment makers directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Internal Ra ≤0.4 µm', 'ASTM A269 / A270'],
     defaultFilter: { grade: '304L', ra: '0.4' },
-    hasDuplex: true,
+    hasDuplex: false,
     transitInfo: 'We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.',
     regionalCapability: {
       title: "Electropolished Pipe for Mehsana's Dairy Belt",

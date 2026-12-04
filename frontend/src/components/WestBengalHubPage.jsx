@@ -19,7 +19,7 @@ export default function WestBengalHubPage({ onEnquireClick, onShowContactDetails
       slug: "haldia",
       path: "/market-area/haldia",
       clusters: "Haldia Petrochemical Complex, Refinery Belt, Haldia Industrial Park (Durga Chawk), Dock Terminals",
-      focus: "Petrochemical DM Water, Sampling & Analytical Stations, Coastal Estuary Chloride Resistance (Duplex 2205 & SS 316L)",
+      focus: "Petrochemical DM Water, Sampling & Analytical Stations, Coastal Estuary Chloride Resistance (SS 316L)",
       tag: "Petrochemical & Coastal Port Belt"
     },
     {
@@ -93,7 +93,7 @@ export default function WestBengalHubPage({ onEnquireClick, onShowContactDetails
     document.title = "Electropolished Pipe Manufacturer Across West Bengal | Sakshi Forge";
     const meta = document.querySelector('meta[name="description"]');
     if (meta) {
-      meta.setAttribute("content", "Sakshi Forge supplies electropolished SS 316L, 304L and duplex 2205 pipes across West Bengal industrial corridors: Kolkata, Haldia, Kalyani, Howrah, Dankuni, Durgapur, Siliguri, Kharagpur, Asansol and Bardhaman.");
+      meta.setAttribute("content", "Sakshi Forge supplies electropolished SS 316L and 304L pipes across West Bengal industrial corridors: Kolkata, Haldia, Kalyani, Howrah, Dankuni, Durgapur, Siliguri, Kharagpur, Asansol and Bardhaman.");
     }
   }, []);
 
@@ -140,7 +140,7 @@ export default function WestBengalHubPage({ onEnquireClick, onShowContactDetails
             </h1>
 
             <p style={{ fontSize: '1.08rem', color: 'var(--text-secondary)', lineHeight: '1.7', marginBottom: '2rem', maxWidth: '880px' }}>
-              West Bengal is eastern India's industrial backbone and gateway to the North-East, spanning Kolkata's business & pharma headquarters, the Falta Pharma SEZ, Haldia's coastal petrochemical complex, Nadia's dairy belt, Sankrail's food parks, Purba Bardhaman's rice and potato processing belt, and the Durgapur–Asansol steel corridor. We manufacture and electropolish SS 316L, 304L and duplex 2205 pipes and supply engineering buyers, EPC contractors and manufacturing plants across West Bengal with EN 10204 3.1 MTC, 100% PMI testing and certified Ra ≤0.4 µm surface reports.
+              West Bengal is eastern India's industrial backbone and gateway to the North-East, spanning Kolkata's business & pharma headquarters, the Falta Pharma SEZ, Haldia's coastal petrochemical complex, Nadia's dairy belt, Sankrail's food parks, Purba Bardhaman's rice and potato processing belt, and the Durgapur–Asansol steel corridor. We manufacture and electropolish SS 316L and 304L pipes and supply engineering buyers, EPC contractors and manufacturing plants across West Bengal with EN 10204 3.1 MTC, 100% PMI testing and certified Ra ≤0.4 µm surface reports.
             </p>
 
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
@@ -183,7 +183,7 @@ export default function WestBengalHubPage({ onEnquireClick, onShowContactDetails
               <Factory size={16} color="var(--primary-yellow)" /> Internal Ra ≤0.4 µm (SF4)
             </span>
             <span style={{ fontSize: '0.85rem', fontWeight: '600', color: 'var(--text-secondary)', display: 'inline-flex', alignItems: 'center', gap: '0.4rem' }}>
-              <CheckCircle2 size={16} color="var(--primary-yellow)" /> ASTM A269 / A270 / A790
+              <CheckCircle2 size={16} color="var(--primary-yellow)" /> ASTM A269 / A270
             </span>
           </div>
         </div>
@@ -197,7 +197,7 @@ export default function WestBengalHubPage({ onEnquireClick, onShowContactDetails
               West Bengal Industrial Corridors We Serve
             </h2>
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.98rem', lineHeight: '1.6' }}>
-              Select your industrial zone below to inspect local application fit, technical grade recommendations (316L, 304L, Duplex 2205), dispatch details, and live dimensional calculators.
+              Select your industrial zone below to inspect local application fit, technical grade recommendations (316L, 304L), dispatch details, and live dimensional calculators.
             </p>
           </div>
 

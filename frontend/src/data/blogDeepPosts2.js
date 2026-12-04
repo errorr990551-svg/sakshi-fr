@@ -531,5 +531,776 @@ ${cta('Not sure which standard your line list needs?', 'Send the service, sizes 
       { q: "Does ASTM A270 mean the tube is electropolished?", a: "No. A270 includes polished finishes, but electropolishing must be specified separately, usually as an ASME BPE surface designation such as SF4 or as a maximum Ra with electropolishing." },
       { q: "Which standard should I use for pharmaceutical WFI piping?", a: "Tube to ASTM A270 with supplement S2 and ASME BPE, in 316L with an SF4 electropolished bore, is the common specification." }
     ]
+  },
+  // Recovery guides (4 Dec 2026). Same search intent as old guide URLs that ranked before the rebuild;
+  // .htaccess sends each old URL here with one 301. Numbers come from pages opened on 4 Dec 2026
+  // (asme.org scope pages, projectmaterials.com, htpipe.com, twi-global.com, wermac.org, Wikipedia,
+  // walmaystainless.com, sakysteel.com, tedametal.com, chinawqsteel.com) and the site's own B36.19M chart.
+  {
+    id: "industrial-flanges-guide-types-faces-classes",
+    slug: "industrial-flanges-guide-types-faces-classes",
+    seoTitle: "Industrial Flanges Guide: Types, Faces, Classes & Standards",
+    title: "Industrial Flanges Guide: Types, Facings, Pressure Classes, Standards and How to Choose",
+    category: "Standards & Specifications",
+    date: "December 4, 2026",
+    readTime: "10 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "Industrial flanges explained: 10 flange types and where each fits, RF vs FF vs RTJ faces, B16.5 vs B16.47 classes, A182 stainless grades and an RFQ checklist.",
+    image: "",
+    tags: ["Flanges", "ASME B16.5", "ASME B16.47", "Flange Types", "ASTM A182"],
+    keyTakeaways: [
+      "A flanged joint is three parts: two flanges, a gasket and the bolting. All three must follow the same standard and class.",
+      "Weld neck flanges suit high pressure, high temperature and cyclic service; slip-on and socket weld flanges suit lighter duty.",
+      "ASME B16.5 covers NPS 1/2 to 24 in seven classes (150 to 2500); ASME B16.47 covers NPS 26 to 60 in Series A and B.",
+      "A class number is not a pressure. The allowed pressure falls as temperature rises and depends on the material group.",
+      "For welded stainless lines, F304L and F316L forgings are the usual choice because of their low carbon."
+    ],
+    content: `
+<h2>1. What a Flanged Joint Is</h2>
+<p>A flange is a forged or plate ring that lets two lengths of pipe, or a pipe and a valve, be bolted together and taken apart again. The joint has three parts: the two flanges, a gasket between them, and the studs and nuts that squeeze the gasket. A leak-free joint needs all three to match: the same dimensional standard, the same pressure class, a facing that suits the gasket, and bolts of the right size and material. Most flange problems on site come from one of these four not matching, not from the flange itself.</p>
+<p>This guide covers the flange types, the facings, the pressure classes of ASME B16.5 and B16.47, the forged stainless grades, and the details to put in an enquiry. If you are comparing ASME with European or Japanese flanges, read our separate guide on <a href="/blog/asme-b16-5-vs-en-1092-1-vs-jis-b2220-flanges/">ASME B16.5 vs EN 1092-1 vs JIS B2220</a>.</p>
+
+<h2>2. The Ten Common Flange Types</h2>
+<p>Flange types differ in how they attach to the pipe. That decides the strength of the joint, how it is welded and inspected, and where it belongs in a plant.</p>
+<table>
+<thead><tr><th>Type</th><th>How it attaches</th><th>Where it fits</th><th>Standard</th></tr></thead>
+<tbody>
+<tr><td><a href="/flanges/weld-neck-flanges/">Weld neck</a></td><td>Butt weld to the pipe; tapered hub</td><td>High pressure, high temperature, cyclic or vibrating lines. The butt weld can be radiographed</td><td>ASME B16.5 / B16.47</td></tr>
+<tr><td><a href="/flanges/slip-on-flanges/">Slip-on</a></td><td>Pipe slides in; fillet welds inside and outside</td><td>Utility and lower-pressure process lines where easy alignment matters</td><td>ASME B16.5</td></tr>
+<tr><td><a href="/flanges/socket-weld-flanges/">Socket weld</a></td><td>Pipe enters a socket; one outside fillet weld</td><td>Small-bore lines. Not for services where the gap behind the pipe can trap fluid</td><td>ASME B16.5</td></tr>
+<tr><td><a href="/flanges/threaded-flanges/">Threaded</a></td><td>NPT taper thread, no welding</td><td>Where welding is not allowed or not practical, at low pressure and without vibration</td><td>ASME B16.5, threads to B1.20.1</td></tr>
+<tr><td><a href="/flanges/lap-joint-flanges/">Lap joint</a></td><td>Loose ring behind a stub end welded to the pipe</td><td>Lines that are taken apart often; bolt holes can be turned to line up</td><td>ASME B16.5 with B16.9 or MSS SP-43 stub ends</td></tr>
+<tr><td><a href="/flanges/blind-flanges/">Blind</a></td><td>No bore; bolts over an open end</td><td>Closing pipe ends, nozzles and test points</td><td>ASME B16.5</td></tr>
+<tr><td><a href="/flanges/long-weld-neck-flanges/">Long weld neck</a></td><td>Extended neck welded into a vessel or line</td><td>Vessel and column nozzles</td><td>Project drawing, B16.5 facing and drilling</td></tr>
+<tr><td><a href="/flanges/orifice-flanges/">Orifice</a></td><td>Weld neck or slip-on pair with pressure tap holes</td><td>Flow measurement across an orifice plate</td><td>ASME B16.36</td></tr>
+<tr><td><a href="/flanges/spectacle-blind-flanges/">Spectacle blind</a></td><td>Plate held between two flanges</td><td>Positive isolation that is swung between open and closed</td><td>ASME B16.48</td></tr>
+<tr><td><a href="/flanges/paddle-blind-spacer-flanges/">Paddle blind and spacer</a></td><td>Separate plates held between two flanges</td><td>Isolation in larger sizes where a spectacle is too heavy</td><td>ASME B16.48</td></tr>
+</tbody>
+</table>
+<p>A simple rule covers most choices. Use weld neck flanges wherever the line is in pressure or temperature cycling, or where the piping specification asks for full radiography. Use slip-on flanges for utility water, air and low-pressure service. Keep socket weld and threaded flanges to small bores, and keep threaded joints away from vibration.</p>
+
+${cta('Need flanges to a piping class?', 'Send the flange type, size, class, facing and grade. We reply with a quotation within 30 minutes of a complete enquiry.')}
+
+<h2>3. Flange Facings: RF, FF and RTJ</h2>
+<p>The facing is the part of the flange the gasket sits on. It must suit the gasket.</p>
+<ul>
+<li><strong>Raised face (RF).</strong> The most common facing. The gasket sits on a raised ring inside the bolt circle, which concentrates the bolt load on the gasket. It is used with spiral wound and sheet gaskets. On a 6-inch Class 150 flange the raised face is 1.6 mm high.</li>
+<li><strong>Flat face (FF).</strong> The face is flat across its full width. It is used against flat-faced equipment flanges, with a full-face gasket, so the mating flange is not bent when the bolts are tightened.</li>
+<li><strong>Ring type joint (RTJ).</strong> A machined groove holds a solid metal ring gasket. It is used at high pressure and temperature, typically Class 600 and above.</li>
+</ul>
+<p>Never bolt a raised face flange to a flat-faced cast flange without checking with the equipment maker, and never fit an RTJ ring into a raised face. State the facing and the gasket type on the order, because the facing finish is machined to suit the gasket.</p>
+
+<h2>4. Pressure Classes: ASME B16.5 vs ASME B16.47</h2>
+<p>ASME B16.5 is the standard for pipe flanges and flanged fittings up to NPS 24. Larger flanges are covered by ASME B16.47, which has two series that do not bolt to each other.</p>
+<table>
+<thead><tr><th></th><th>ASME B16.5</th><th>ASME B16.47</th></tr></thead>
+<tbody>
+<tr><td>Sizes</td><td>NPS 1/2 to NPS 24</td><td>NPS 26 to NPS 60</td></tr>
+<tr><td>Classes</td><td>150, 300, 400, 600, 900, 1500, 2500</td><td>75 (Series B only), 150, 300, 400, 600, 900</td></tr>
+<tr><td>Series</td><td>One</td><td>Series A and Series B, with different dimensions and drilling</td></tr>
+<tr><td>What the order must say</td><td>Type, NPS, class, facing, bore or schedule, grade</td><td>The same, plus Series A or B</td></tr>
+</tbody>
+</table>
+<p>A class is a label, not a working pressure. Each class has a pressure–temperature table for each material group, and the allowed pressure falls as the temperature rises. A Class 150 flange in stainless steel at room temperature can hold more than the same flange at 300 °C. Always read the table for your material and design temperature.</p>
+<p>Do not confuse flange classes with forged fitting classes. A Class 3000 socket weld fitting to ASME B16.11 has nothing to do with a Class 300 flange; the B16.11 number comes from the matching pipe wall. Our <a href="/blog/asme-b16-11-forged-fittings-guide/">ASME B16.11 guide</a> explains those classes, and the <a href="/flange-dimension-chart/">flange dimension chart</a> and <a href="/flange-bolt-chart/">flange bolt chart</a> give the B16.5 sizes.</p>
+
+<h2>5. Forged Stainless Grades: ASTM A182</h2>
+<p>Stainless steel flanges are forged to ASTM A182. The grades we supply are F304, F304L, F316 and F316L.</p>
+<table>
+<thead><tr><th>A182 grade</th><th>UNS</th><th>EN number</th><th>Tensile min (MPa)</th><th>Yield min (MPa)</th><th>Use it for</th></tr></thead>
+<tbody>
+<tr><td>F304</td><td>S30400</td><td>1.4301</td><td>515</td><td>205</td><td>General corrosion service</td></tr>
+<tr><td>F304L</td><td>S30403</td><td>1.4307</td><td>485</td><td>170</td><td>Welded 304L lines</td></tr>
+<tr><td>F316</td><td>S31600</td><td>1.4401</td><td>515</td><td>205</td><td>Chloride service, non-welded parts</td></tr>
+<tr><td>F316L</td><td>S31603</td><td>1.4404</td><td>485</td><td>170</td><td>Welded 316L lines, pharma and chemical service</td></tr>
+</tbody>
+</table>
+<p>The "L" grades have a lower carbon limit, which reduces the risk of corrosion along the weld after welding. That is why welded stainless systems usually call for F304L or F316L. Match the flange grade to the pipe grade: a 316L line needs F316L flanges, not F304. For any other grade, name it in your enquiry and we confirm before quoting.</p>
+
+<h2>6. How to Choose: Five Questions</h2>
+<ol>
+<li><strong>What pressure and temperature?</strong> These set the class, using the B16.5 table for the material group.</li>
+<li><strong>Is the line welded, and how is it inspected?</strong> Full radiography points to weld neck flanges.</li>
+<li><strong>Does it vibrate or cycle?</strong> Choose weld neck; avoid threaded.</li>
+<li><strong>Is it taken apart often?</strong> Lap joint flanges with stub ends make alignment easy.</li>
+<li><strong>What is it bolting to?</strong> A valve or vessel nozzle fixes the facing and drilling. Check the equipment drawing.</li>
+</ol>
+
+<h2>7. RFQ Checklist for Flanges</h2>
+<ul>
+<li>Flange type (weld neck, slip-on, blind and so on) and standard: ASME B16.5, or B16.47 with Series A or B.</li>
+<li>Size (NPS) and class.</li>
+<li>Facing (RF, FF or RTJ) and facing finish if your specification names one.</li>
+<li>For weld neck flanges: the pipe schedule or bore, so the bore matches the pipe.</li>
+<li>Material grade: A182 F304, F304L, F316 or F316L.</li>
+<li>Quantity per size, and the inspection certificate needed (EN 10204 3.1).</li>
+</ul>
+
+<h2>8. Supply and Documents</h2>
+<p>Sakshi Forge, Mumbai, supplies stainless steel flanges in A182 F304, F304L, F316 and F316L. Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemistry from a NABL-accredited laboratory, and every piece is PMI tested. Our quality system is certified to ISO 9001:2015. Browse the <a href="/flanges/">flanges range</a> or <a href="/stainless-steel-flanges/">stainless steel flanges</a>, then send your list through the <a href="/contact-us/">contact page</a>; we quote within 30 minutes of a complete enquiry.</p>
+`,
+    faqs: [
+      { q: "What are the main types of flanges?", a: "Weld neck, slip-on, socket weld, threaded, lap joint and blind flanges are the six basic types in ASME B16.5. Long weld neck, orifice (ASME B16.36) and line blanks such as spectacle blinds, paddle blinds and spacers (ASME B16.48) are used for special duties." },
+      { q: "What is the difference between ASME B16.5 and B16.47?", a: "B16.5 covers flanges from NPS 1/2 to NPS 24 in Classes 150 to 2500. B16.47 covers NPS 26 to NPS 60 in two series, A and B, with different dimensions, so the series must be named on the order." },
+      { q: "Does Class 150 mean 150 psi?", a: "No. The class is a rating label. The allowed pressure for each class depends on the material group and falls as temperature rises; the pressure-temperature tables in ASME B16.5 give the actual values." },
+      { q: "When should I use a raised face or an RTJ flange?", a: "Raised face flanges with spiral wound or sheet gaskets are used for most service up to about Class 600. Ring type joint flanges, with a metal ring in a machined groove, are used for high pressure and high temperature, typically Class 600 and above." },
+      { q: "Should I order F316 or F316L flanges?", a: "For welded 316L piping, order F316L. Its low carbon limit reduces the risk of corrosion next to the weld, and it matches the pipe grade." }
+    ]
+  },
+  {
+    id: "asme-b16-11-forged-fittings-guide",
+    slug: "asme-b16-11-forged-fittings-guide",
+    seoTitle: "ASME B16.11 Forged Fittings: Classes 2000–9000, SW and NPT",
+    title: "ASME B16.11 Forged Fittings Guide: Pressure Classes, Socket Weld and Threaded Ends, Schedules and Ordering",
+    category: "Standards & Specifications",
+    date: "December 4, 2026",
+    readTime: "9 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "ASME B16.11 explained: which classes exist for socket weld and threaded ends, class vs pipe schedule, sizes NPS 1/8 to 4, the 1.6 mm gap and an RFQ list.",
+    image: "",
+    tags: ["ASME B16.11", "Forged Fittings", "Socket Weld", "Threaded Fittings", "ASTM A182"],
+    keyTakeaways: [
+      "ASME B16.11 covers forged socket weld and threaded fittings from NPS 1/8 to NPS 4.",
+      "Socket weld fittings come in Class 3000, 6000 and 9000; threaded fittings in Class 2000, 3000 and 6000.",
+      "The class follows the wall of the matching pipe. For socket weld, Class 3000 suits Schedule 80 and Class 6000 suits Schedule 160.",
+      "Leave about 1.6 mm (1/16 in) between the pipe end and the socket bottom before welding.",
+      "Socket weld and threaded fittings have crevices, so they are not used in hygienic pharma or food lines."
+    ],
+    content: `
+<h2>1. What ASME B16.11 Covers</h2>
+<p>ASME B16.11, "Forged Fittings, Socket-Welding and Threaded", sets the ratings, dimensions, tolerances, marking and material rules for small-bore forged fittings. The current edition is B16.11-2021. It covers NPS 1/8 to NPS 4 (DN 6 to DN 100). The fittings include 90° and 45° elbows, tees, crosses, full and half couplings, caps, and threaded plugs and bushings.</p>
+<p>These fittings are forged from bar or forging stock and machined. They are used on small process lines, drains, vents and instrument connections, where buttweld fittings would be too small to handle. For larger lines, buttweld fittings to ASME B16.9 take over; our <a href="/blog/butt-weld-vs-forged-fittings-guide/">buttweld vs forged fittings guide</a> compares the two.</p>
+
+<h2>2. Which Classes Exist for Each End Type</h2>
+<p>The class you can buy depends on the end type. This is the first thing to check on a piping specification.</p>
+<table>
+<thead><tr><th>End type</th><th>Classes</th><th>Size limits</th><th>Joint made by</th></tr></thead>
+<tbody>
+<tr><td>Socket weld (SW)</td><td>3000, 6000, 9000</td><td>Class 6000 and 9000 stop at NPS 2</td><td>Fillet weld around the pipe</td></tr>
+<tr><td>Threaded (NPT)</td><td>2000, 3000, 6000</td><td>Higher classes in the smaller sizes</td><td>NPT taper thread to ASME B1.20.1</td></tr>
+</tbody>
+</table>
+<p>A B16.11 class is not a flange class. A Class 3000 coupling and a Class 300 flange share nothing but the digits.</p>
+
+<h2>3. Class vs Pipe Schedule</h2>
+<p>The class of a forged fitting is based on the wall thickness of the pipe it is meant to join. The fitting bore must match the pipe bore; a 6000 fitting on Schedule 80 pipe, or a 3000 fitting on Schedule 160 pipe, leaves a step in the bore that weakens the joint and disturbs flow.</p>
+<table>
+<thead><tr><th>Fitting</th><th>Matching pipe wall</th><th>Note</th></tr></thead>
+<tbody>
+<tr><td>Socket weld Class 3000</td><td>Schedule 80 (80S for stainless)</td><td>Sources agree</td></tr>
+<tr><td>Socket weld Class 6000</td><td>Schedule 160</td><td>Sources agree</td></tr>
+<tr><td>Threaded Class 3000 and 6000</td><td>Check the B16.11 table</td><td>Supplier guides disagree; some pair 3000 with Sch 80, others with Sch 160</td></tr>
+</tbody>
+</table>
+<p>For threaded fittings, published guides do not agree, so take the pairing from the correlation table in your copy of B16.11 and from your piping class, not from a supplier blog, including this one. The <a href="/pipe-schedule-chart/">pipe schedule chart</a> gives the B36.19M walls for Schedules 5S to XXS.</p>
+
+${cta('Ordering forged fittings?', 'Send the fitting type, NPS, class, end type and grade. We reply with a quotation within 30 minutes of a complete enquiry.')}
+
+<h2>4. When Class 6000 Is Worth It</h2>
+<p>Class 3000 is the default for most small-bore process and utility piping. Choose Class 6000 when:</p>
+<ul>
+<li>the design pressure at design temperature is above what Class 3000 allows;</li>
+<li>the piping specification calls for Schedule 160 pipe;</li>
+<li>the line is high-pressure instrumentation or hydraulic service;</li>
+<li>extra corrosion allowance is wanted, since the thicker wall gives more metal to lose.</li>
+</ul>
+<p>Class 9000 is used only with very heavy-wall pipe and only up to NPS 2.</p>
+
+<h2>5. Socket Weld Ends: Mind the Gap</h2>
+<p>A socket weld fitting has a recess the pipe slides into. Before welding, pull the pipe back so that about 1.6 mm (1/16 in) is left between the pipe end and the bottom of the socket. The gap lets the pipe expand with the heat of welding. Without it, the weld can crack as it cools. The joint is then closed with a fillet weld around the outside of the pipe, which can be checked by visual and surface examination (MT or PT).</p>
+<p>The gap and the space between pipe and socket wall form a crevice. TWI notes that these areas are hard to clean, which makes socket weld fittings unsuitable for food and other hygienic service, and for fluids that could build up in the crevice.</p>
+
+<h2>6. Threaded Ends</h2>
+<p>Threaded B16.11 fittings use NPT taper threads to ASME B1.20.1. The thread seals as it is tightened, helped by a sealant or tape. Threaded joints are quick to make and need no welding, so they suit lines that are broken for maintenance or areas where hot work is not allowed. They are weaker under vibration and thermal cycling, where threads can loosen. For more on the trade-offs, read <a href="/blog/socket-weld-vs-threaded-fittings/">socket weld vs threaded fittings</a>.</p>
+
+<h2>7. Materials</h2>
+<p>Stainless forged fittings are made to ASTM A182. We supply F304, F304L, F316 and F316L; for welded systems the L grades are usual because of their low carbon. Match the fitting grade to the pipe grade. For any other grade, name it in your enquiry and we confirm before quoting.</p>
+
+<h2>8. Not for Hygienic Lines</h2>
+<p>Pharma, biotech, dairy and food plants avoid socket weld and threaded fittings in product contact, because of the crevices. Those lines use orbital-welded tube and tube fittings with a polished or electropolished bore. See our <a href="/electropolished-pipe-fittings/">electropolished fittings</a> and <a href="/electropolished-tubes/">electropolished tubes</a>.</p>
+
+<h2>9. RFQ Checklist for B16.11 Fittings</h2>
+<ul>
+<li>Fitting type: elbow, tee, cross, coupling, cap, plug or bushing, with links such as <a href="/forged-fittings/socket-weld-fittings/">socket weld fittings</a>, <a href="/forged-fittings/threaded-fittings/">threaded fittings</a> or <a href="/forged-fittings/bull-plug/">bull plugs</a>.</li>
+<li>Size (NPS); for reducing fittings, both sizes.</li>
+<li>End type and class: SW 3000, SW 6000, NPT 3000 and so on.</li>
+<li>The pipe schedule, so the bore matches.</li>
+<li>Material grade: A182 F304, F304L, F316 or F316L.</li>
+<li>Quantity, and the inspection certificate needed (EN 10204 3.1).</li>
+</ul>
+
+<h2>10. Supply and Documents</h2>
+<p>Sakshi Forge, Mumbai, supplies ASME B16.11 forged fittings in A182 F304, F304L, F316 and F316L. Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemistry from a NABL-accredited laboratory, and every piece is PMI tested. Our quality system is certified to ISO 9001:2015. See the <a href="/asme-b16-11-forged-fittings/">B16.11 fittings page</a> and the <a href="/forged-fittings/">forged fittings range</a>, or send your list through the <a href="/contact-us/">contact page</a>.</p>
+`,
+    faqs: [
+      { q: "What sizes does ASME B16.11 cover?", a: "NPS 1/8 to NPS 4 (DN 6 to DN 100). Socket weld Class 6000 and Class 9000 fittings stop at NPS 2." },
+      { q: "What is the difference between Class 3000 and Class 6000 fittings?", a: "Class 6000 fittings have a thicker wall and match heavier pipe. For socket weld fittings, Class 3000 matches Schedule 80 pipe and Class 6000 matches Schedule 160 pipe." },
+      { q: "Which classes are available for threaded fittings?", a: "Threaded B16.11 fittings are made in Class 2000, 3000 and 6000. Socket weld fittings are made in Class 3000, 6000 and 9000." },
+      { q: "Why leave a gap in a socket weld joint?", a: "A gap of about 1.6 mm (1/16 in) between the pipe end and the socket bottom lets the pipe expand during welding. Without it, the fillet weld can crack as it cools." },
+      { q: "Can B16.11 fittings be used in pharmaceutical piping?", a: "Not in product contact. The socket gap and threads form crevices that are hard to clean, so hygienic lines use orbital-welded tube and polished or electropolished tube fittings." }
+    ]
+  },
+  {
+    id: "socket-weld-vs-threaded-fittings",
+    slug: "socket-weld-vs-threaded-fittings",
+    seoTitle: "Socket Weld vs Threaded Fittings: Which to Use and When",
+    title: "Socket Weld vs Threaded Fittings: Leak Path, Vibration, Inspection, Hygiene and How to Choose",
+    category: "Fabrication & QA",
+    date: "December 4, 2026",
+    readTime: "8 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "Socket weld vs threaded fittings compared: leak path, crevice, vibration, inspection, maintenance and hygiene, with B16.11 classes and a decision table.",
+    image: "",
+    tags: ["Socket Weld Fittings", "Threaded Fittings", "ASME B16.11", "NPT", "Small Bore Piping"],
+    keyTakeaways: [
+      "Both are forged small-bore fittings to ASME B16.11; the difference is how the joint is made.",
+      "Socket weld joints are sealed by a fillet weld and hold up better to vibration and thermal cycling.",
+      "Threaded joints need no welding and come apart easily, but the thread is a leak path under vibration.",
+      "Both have crevices, so neither is used in hygienic pharma or food lines.",
+      "NPT and BSP threads look alike but do not seal together. Name the thread standard on the order."
+    ],
+    content: `
+<h2>1. The Short Answer</h2>
+<p>Use socket weld fittings on small-bore process lines that see pressure, heat cycles or vibration, and that are not taken apart. Use threaded fittings where welding is not allowed or not practical, where the line must come apart for maintenance, and where the service is mild. Use neither in hygienic product lines; those need orbital-welded tube.</p>
+
+<h2>2. How Each Joint Is Made</h2>
+<p><strong>Socket weld.</strong> The pipe slides into a recess in the fitting. The fitter pulls it back to leave a gap of about 1.6 mm (1/16 in) at the bottom of the socket, so the pipe can expand with the heat of welding, then closes the joint with a fillet weld around the outside of the pipe.</p>
+<p><strong>Threaded.</strong> The pipe end and the fitting carry matching taper threads, NPT to ASME B1.20.1 in most plants. The joint seals as the taper is tightened, helped by thread sealant or tape. No welding, no hot-work permit.</p>
+<p>Both types are made to ASME B16.11 in sizes from NPS 1/8 to NPS 4. Socket weld fittings come in Class 3000, 6000 and 9000; threaded fittings in Class 2000, 3000 and 6000. Our <a href="/blog/asme-b16-11-forged-fittings-guide/">ASME B16.11 guide</a> explains the classes.</p>
+
+<h2>3. Side-by-Side Comparison</h2>
+<table>
+<thead><tr><th></th><th>Socket weld</th><th>Threaded</th></tr></thead>
+<tbody>
+<tr><td>Joint made by</td><td>Fillet weld around the pipe</td><td>Taper thread plus sealant</td></tr>
+<tr><td>Welding</td><td>Yes; needs a welder and often a hot-work permit</td><td>No</td></tr>
+<tr><td>Leak path</td><td>Sealed by the weld</td><td>Along the thread; depends on make-up and sealant</td></tr>
+<tr><td>Vibration and thermal cycling</td><td>Good</td><td>Poor; threads can loosen</td></tr>
+<tr><td>Crevice</td><td>Gap at the socket bottom</td><td>At the thread root</td></tr>
+<tr><td>Inspection after fitting</td><td>Visual plus MT or PT on the fillet weld</td><td>Visual only</td></tr>
+<tr><td>Taking apart</td><td>Cut the weld</td><td>Unscrew</td></tr>
+<tr><td>Classes (B16.11)</td><td>3000, 6000, 9000</td><td>2000, 3000, 6000</td></tr>
+<tr><td>Hygienic service</td><td>No</td><td>No</td></tr>
+</tbody>
+</table>
+<p>Many piping specifications limit socket weld fittings to NPS 2 and threaded fittings to about NPS 1 1/2. Your project specification decides; follow it rather than any general rule.</p>
+
+${cta('Need SW or threaded fittings?', 'Send the fitting list with NPS, class, end type and grade. We quote within 30 minutes of a complete enquiry.')}
+
+<h2>4. When Threaded Is the Right Choice</h2>
+<ul>
+<li>Areas where hot work is not allowed or is costly to permit.</li>
+<li>Instrument hook-ups, drains and vents that are opened for maintenance.</li>
+<li>Low-pressure utility service such as air and water, without vibration.</li>
+<li>Galvanised or other coated pipe that should not be welded.</li>
+</ul>
+
+<h2>5. When Socket Weld Is the Right Choice</h2>
+<ul>
+<li>Small-bore process lines in pressure service.</li>
+<li>Lines near pumps and compressors, where vibration would loosen threads.</li>
+<li>Hot lines with thermal cycles.</li>
+<li>Services where a thread leak would be a safety risk, and where the joint must be examined after welding.</li>
+</ul>
+
+<h2>6. When Neither Fits</h2>
+<p>For lines above NPS 2 or so, buttweld fittings to ASME B16.9 are usual; they give a full-penetration weld that can be radiographed. For hygienic service, TWI notes that the crevices of socket weld joints are hard to clean, which is why food and pharma plants avoid them. Threads have the same problem. Hygienic lines use tube joined by orbital butt welds, with a polished or electropolished bore; see our <a href="/electropolished-tubes/">electropolished tubes</a> and <a href="/electropolished-pipe-fittings/">electropolished fittings</a>.</p>
+
+<h2>7. Common Mistakes</h2>
+<ul>
+<li><strong>No gap in the socket.</strong> Bottoming the pipe in the socket before welding can crack the fillet weld as it cools.</li>
+<li><strong>Mixing thread standards.</strong> NPT (ASME B1.20.1) and BSP taper threads (ISO 7-1) have different thread angles and pitches. They may start together but will not seal. Name the thread standard on the order.</li>
+<li><strong>Mismatched class and schedule.</strong> A socket weld Class 3000 fitting matches Schedule 80 pipe; a Class 6000 matches Schedule 160. The wrong pair leaves a step in the bore.</li>
+<li><strong>Grade mismatch.</strong> A 316L line needs F316L fittings. Mixing grades weakens corrosion resistance at the joint.</li>
+</ul>
+
+<h2>8. RFQ Checklist</h2>
+<ul>
+<li>Fitting type and size (NPS); both sizes for reducing fittings.</li>
+<li>End type: socket weld, or threaded with the thread standard (NPT).</li>
+<li>Class: SW 3000, 6000 or 9000; threaded 2000, 3000 or 6000.</li>
+<li>Pipe schedule, for socket weld bore matching.</li>
+<li>Grade: A182 F304, F304L, F316 or F316L.</li>
+<li>Quantity and the inspection certificate needed (EN 10204 3.1).</li>
+</ul>
+
+<h2>9. Supply and Documents</h2>
+<p>Sakshi Forge, Mumbai, supplies <a href="/forged-fittings/socket-weld-fittings/">socket weld fittings</a> and <a href="/forged-fittings/threaded-fittings/">threaded fittings</a> to ASME B16.11 in A182 F304, F304L, F316 and F316L. Each heat carries an EN 10204 3.1 certificate traced to its heat number, and every piece is PMI tested. Send your list through the <a href="/contact-us/">contact page</a> and we quote within 30 minutes of a complete enquiry.</p>
+`,
+    faqs: [
+      { q: "Which is stronger, socket weld or threaded?", a: "A socket weld joint is sealed by a fillet weld and handles vibration and thermal cycling better. A threaded joint relies on the thread and sealant, so it is more likely to leak or loosen under vibration." },
+      { q: "Why are socket weld fittings not used in food or pharma lines?", a: "The gap at the bottom of the socket and the space around the pipe form a crevice that is hard to clean. Hygienic lines use orbital-welded tube with a polished or electropolished bore instead." },
+      { q: "What size limit applies to socket weld and threaded fittings?", a: "ASME B16.11 covers NPS 1/8 to NPS 4, but many piping specifications limit socket weld fittings to NPS 2 and threaded fittings to about NPS 1 1/2. Follow your project specification." },
+      { q: "Can I use BSP fittings on NPT pipe?", a: "No. NPT and BSP taper threads have different thread angles and pitches. They may engage for a turn or two but will not seal properly." },
+      { q: "How are socket weld joints inspected?", a: "By visual examination and surface methods such as magnetic particle (MT) or liquid penetrant (PT) testing on the fillet weld. Threaded joints can only be checked visually." }
+    ]
+  },
+  {
+    id: "asme-b16-5-vs-en-1092-1-vs-jis-b2220-flanges",
+    slug: "asme-b16-5-vs-en-1092-1-vs-jis-b2220-flanges",
+    seoTitle: "ASME B16.5 vs EN 1092-1 vs JIS B2220 Flanges Compared",
+    title: "ASME vs DIN (EN 1092-1) vs JIS Flanges: Sizes, Pressure Ratings, Dimensions and Why They Do Not Mix",
+    category: "Standards & Specifications",
+    date: "December 4, 2026",
+    readTime: "7 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "ASME, EN (DIN) and JIS flanges compared: NPS vs DN vs A sizes, Class vs PN vs K ratings, a 6-inch dimension table and why they do not bolt together.",
+    image: "",
+    tags: ["Flange Standards", "ASME B16.5", "EN 1092-1", "JIS B2220", "DIN Flanges"],
+    keyTakeaways: [
+      "ASME B16.5 sizes flanges by NPS and rates them by Class; EN 1092-1 uses DN and PN; JIS B2220 uses A sizes and K ratings.",
+      "EN 1092-1 replaced the older national DIN flange standards, though many drawings still say DIN.",
+      "Near 6 inch / DN 150 the three look alike, but bolt circles, bolt threads and face heights differ.",
+      "Class, PN and K ratings line up only roughly; actual ratings depend on the material group and temperature.",
+      "Never mix standards in one joint. Match the flange to the valve or equipment it bolts to."
+    ],
+    content: `
+<h2>1. Three Flange Systems</h2>
+<p>Most industrial flanges follow one of three families. ASME B16.5 is used across the Americas and on international oil, gas and chemical projects. EN 1092-1 is the European standard; it replaced the older national DIN flange standards, which is why European drawings and older equipment often still say "DIN". JIS B2220 is used on Japanese-designed plant across Asia. Each family has its own size system, rating system and bolting, and they are not interchangeable.</p>
+<p>We supply flanges to ASME B16.5. The European and Japanese standards are shown here so you can tell them apart and avoid ordering the wrong one. For the ASME flange types and classes, see our <a href="/blog/industrial-flanges-guide-types-faces-classes/">industrial flanges guide</a>.</p>
+
+<h2>2. How Each System Works</h2>
+<table>
+<thead><tr><th></th><th>ASME B16.5</th><th>EN 1092-1 (formerly DIN)</th><th>JIS B2220</th></tr></thead>
+<tbody>
+<tr><td>Size system</td><td>NPS, in inches</td><td>DN, in millimetres</td><td>A (mm) or B (inch) sizes</td></tr>
+<tr><td>Rating system</td><td>Class 150 to 2500</td><td>PN 6 to PN 400</td><td>5K to 63K</td></tr>
+<tr><td>Bolts</td><td>Inch (UNC)</td><td>Metric (ISO)</td><td>Metric (ISO)</td></tr>
+<tr><td>Where you meet it</td><td>Americas, international projects</td><td>Europe, European-designed plant</td><td>Japan, Japanese-designed plant in Asia</td></tr>
+</tbody>
+</table>
+<p>The rating names mean different things. An ASME class is a label tied to a pressure–temperature table. A PN number is close to the pressure in bar at reference temperature. A JIS K number refers to a pressure in kgf/cm². None of them is a working pressure without the table for your material and temperature.</p>
+
+<h2>3. Same Size, Different Flange: 6-inch / DN 150 / 150A</h2>
+<p>The danger is greatest around 6 inch, where the three look almost the same. The table compares weld neck flanges at the common low-pressure rating of each standard.</p>
+<table>
+<thead><tr><th></th><th>ASME Class 150</th><th>EN PN 16</th><th>JIS 10K</th></tr></thead>
+<tbody>
+<tr><td>Flange OD</td><td>279.4 mm</td><td>285 mm</td><td>280 mm</td></tr>
+<tr><td>Bolt circle</td><td>241.3 mm</td><td>240 mm</td><td>240 mm</td></tr>
+<tr><td>Number of bolts</td><td>8</td><td>8</td><td>8</td></tr>
+<tr><td>Bolt size</td><td>3/4 in UNC</td><td>M20</td><td>M20</td></tr>
+<tr><td>Bolt hole diameter</td><td>22.4 mm</td><td>22 mm</td><td>23 mm</td></tr>
+<tr><td>Flange thickness</td><td>22.4 mm</td><td>22 mm</td><td>22 mm</td></tr>
+<tr><td>Raised face height</td><td>1.6 mm</td><td>2.0 mm</td><td>2.0 mm</td></tr>
+</tbody>
+</table>
+<p class="source-note">Values as published by projectmaterials.com in its ASME vs DIN vs JIS comparison. Check the current edition of each standard before design use.</p>
+<p>A 1.3 mm difference in bolt circle and a switch from inch to metric threads is enough to make a joint impossible to bolt properly, or worse, possible to force. Bolts forced through mismatched holes load the flange unevenly and the gasket does not seat.</p>
+
+${cta('Bolting to an ASME valve or nozzle?', 'Send the flange type, NPS, class, facing and grade. We quote ASME B16.5 flanges within 30 minutes of a complete enquiry.')}
+
+<h2>4. Ratings Line Up Only Roughly</h2>
+<table>
+<thead><tr><th>Service level</th><th>ASME B16.5</th><th>EN 1092-1</th><th>JIS B2220</th></tr></thead>
+<tbody>
+<tr><td>Low-pressure utility</td><td>Class 150</td><td>PN 10 / PN 16</td><td>10K</td></tr>
+<tr><td>Medium-pressure process</td><td>Class 300</td><td>PN 40</td><td>20K / 30K</td></tr>
+<tr><td>High-pressure process</td><td>Class 600</td><td>PN 100</td><td>63K</td></tr>
+<tr><td>Very high pressure</td><td>Class 1500</td><td>PN 250</td><td>No equivalent</td></tr>
+<tr><td>Extreme pressure</td><td>Class 2500</td><td>PN 400</td><td>No equivalent</td></tr>
+</tbody>
+</table>
+<p>These pairs are approximate service levels, not equivalences. The actual pressure each flange can hold depends on its material group and temperature, so a Class 150 flange and a PN 16 flange can be rated differently at the same temperature.</p>
+
+<h2>5. Rules That Prevent Mistakes</h2>
+<ul>
+<li><strong>Match the equipment.</strong> The flange standard is set by the valve, pump or vessel nozzle it bolts to. Read the equipment data sheet before ordering pipe flanges.</li>
+<li><strong>Never mix standards in one joint.</strong> Even when holes almost line up, the bolting and face height differ.</li>
+<li><strong>Write the full standard.</strong> "6 in Class 150 RF weld neck, ASME B16.5, Sch 40S bore" leaves no room for doubt. "6 in flange" does.</li>
+<li><strong>Watch "DIN" on old drawings.</strong> If a drawing calls up a DIN flange number, the current standard is EN 1092-1. Agree the standard with your engineer before you buy.</li>
+<li><strong>Use adapter spools, not forced bolts.</strong> Where an ASME line must meet EN equipment, an engineered adapter piece with one flange of each standard is the safe answer.</li>
+</ul>
+
+<h2>6. What to Put in the RFQ</h2>
+<ul>
+<li>Standard: ASME B16.5.</li>
+<li>Flange type, NPS and class.</li>
+<li>Facing (RF, FF or RTJ) and bore or pipe schedule for weld neck flanges.</li>
+<li>Grade: A182 F304, F304L, F316 or F316L.</li>
+<li>Quantity and the inspection certificate needed (EN 10204 3.1).</li>
+</ul>
+
+<h2>7. Supply and Documents</h2>
+<p>Sakshi Forge, Mumbai, supplies <a href="/asme-b16-5-flanges/">ASME B16.5 flanges</a> in A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number and PMI on every piece. The <a href="/flange-dimension-chart/">flange dimension chart</a> and <a href="/flange-bolt-chart/">bolt chart</a> give B16.5 sizes. Send your list through the <a href="/contact-us/">contact page</a>.</p>
+`,
+    faqs: [
+      { q: "Are DIN and EN 1092-1 flanges the same?", a: "EN 1092-1 is the European standard that replaced the older national DIN flange standards. Many drawings still say DIN, but the current standard for European steel flanges is EN 1092-1." },
+      { q: "Can an ASME Class 150 flange bolt to a PN 16 flange?", a: "Not safely. At 6 inch / DN 150 the bolt circles are 241.3 mm and 240 mm, and the bolts are 3/4 in UNC versus M20. The holes nearly line up, but the joint cannot be bolted correctly." },
+      { q: "What does 10K mean on a JIS flange?", a: "K is the JIS B2220 rating. 10K is a common low-pressure rating, roughly the service level of ASME Class 150 or EN PN 10/16, but the ratings are not equivalent." },
+      { q: "Is PN the pressure in bar?", a: "A PN number is close to the pressure in bar at the reference temperature, but the allowed pressure depends on the material group and falls at higher temperature. Check the EN 1092-1 tables." },
+      { q: "Which flange standard do you supply?", a: "We supply flanges to ASME B16.5 in A182 F304, F304L, F316 and F316L. EN and JIS flanges are described here only so buyers can tell the standards apart." }
+    ]
+  },
+  {
+    id: "stainless-steel-pipe-vs-tube",
+    slug: "stainless-steel-pipe-vs-tube",
+    seoTitle: "Stainless Steel Pipe vs Tube: Sizes, Standards, Tolerances",
+    title: "Stainless Steel Pipe vs Tube: How They Are Sized, Which Standards Apply, and Why the Difference Matters",
+    category: "Standards & Specifications",
+    date: "December 4, 2026",
+    readTime: "8 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "Stainless pipe vs tube: NPS and schedule vs exact OD and wall, worked size examples, A312 vs A269/A270, wall tolerance and how to order each.",
+    image: "",
+    tags: ["Pipe vs Tube", "NPS", "ASME B36.19M", "ASTM A312", "ASTM A270"],
+    keyTakeaways: [
+      "Pipe is ordered by nominal size (NPS) and schedule; tube is ordered by exact outside diameter and wall.",
+      "The OD of a pipe is fixed for each NPS: NPS 1/2 is 21.34 mm, while a 1/2 in tube is 12.70 mm OD.",
+      "Stainless pipe is usually ASTM A312; process and hygienic tube is ASTM A269 or A270.",
+      "Tube standards hold tighter OD and wall tolerances, which compression fittings and orbital welding need.",
+      "Mixing the two systems on one order is a common and costly mistake. Always state which one you mean."
+    ],
+    content: `
+<h2>1. The Short Answer</h2>
+<p>A pipe is a pressure conduit sized by a nominal number and a schedule. A tube is a conduit sized by its exact outside diameter and wall thickness. The two look the same on a rack, but they are ordered, toleranced and joined differently, and a "1-inch pipe" and a "1-inch tube" are not the same size.</p>
+
+<h2>2. Two Sizing Systems</h2>
+<p><strong>Pipe</strong> follows ASME B36.19M for stainless steel. The nominal pipe size (NPS) is a label, not a measurement. For each NPS the outside diameter is fixed, and the wall changes with the schedule (5S, 10S, 40S, 80S and so on). So an NPS 2 pipe always has a 60.33 mm OD; only the bore changes when you go from Schedule 10S to 40S.</p>
+<p><strong>Tube</strong> is sized by what you measure. A 1 in tube has a 25.40 mm OD; a 2 in tube has a 50.80 mm OD. The wall is stated separately, in millimetres, inches or gauge.</p>
+
+<h2>3. Worked Size Examples</h2>
+<p>This table puts the two systems side by side. Pipe OD values come from ASME B36.19M, as given in our <a href="/pipe-schedule-chart/">pipe schedule chart</a>; tube OD is the stated inch size converted to millimetres.</p>
+<table>
+<thead><tr><th>Called</th><th>Pipe OD (NPS)</th><th>Tube OD (inch size)</th><th>Difference</th></tr></thead>
+<tbody>
+<tr><td>1/2"</td><td>21.34 mm</td><td>12.70 mm</td><td>8.64 mm</td></tr>
+<tr><td>1"</td><td>33.40 mm</td><td>25.40 mm</td><td>8.00 mm</td></tr>
+<tr><td>2"</td><td>60.33 mm</td><td>50.80 mm</td><td>9.53 mm</td></tr>
+<tr><td>4"</td><td>114.30 mm</td><td>101.60 mm</td><td>12.70 mm</td></tr>
+</tbody>
+</table>
+<p>If a drawing says "2 inch" and the buyer orders pipe while the designer meant tube, the parts will not fit the ferrules, compression fittings or weld fittings on site. Always write the OD in millimetres next to the nominal size.</p>
+<p>The walls change with schedule too. An NPS 2 pipe has a 2.77 mm wall in Schedule 10S and 3.91 mm in Schedule 40S, so the same pipe size can carry very different pressures.</p>
+
+${cta('Not sure if you need pipe or tube?', 'Send the drawing line or the OD × wall you measured. We confirm the standard and quote within 30 minutes of a complete enquiry.')}
+
+<h2>4. Which Standards Apply</h2>
+<table>
+<thead><tr><th>Product</th><th>Usual ASTM standard</th><th>Sized by</th><th>Typical use</th></tr></thead>
+<tbody>
+<tr><td>Stainless pipe</td><td>A312 (seamless, welded and heavily cold-worked welded)</td><td>NPS × schedule</td><td>Process piping, utilities, pressure systems</td></tr>
+<tr><td>General-service tube</td><td>A269 (seamless and welded)</td><td>OD × wall</td><td>Instrument and process tubing, compression fittings</td></tr>
+<tr><td>Sanitary tube</td><td>A270 (seamless and welded)</td><td>OD × wall</td><td>Dairy, food and pharma lines, with polished or electropolished finishes</td></tr>
+<tr><td>Heat-exchanger tube</td><td>A249 (welded)</td><td>OD × wall</td><td>Boiler, superheater, heat-exchanger and condenser tube</td></tr>
+</tbody>
+</table>
+<p>Our guide to <a href="/blog/astm-a270-vs-a269-vs-a249-vs-a312/">A270 vs A269 vs A249 vs A312</a> compares their scope and tests in more detail.</p>
+
+<h2>5. Tolerances: Why Tube Is "Tighter"</h2>
+<p>Pipe is made for pressure. ASME B36.19M walls are nominal, and pipe specifications allow the wall to run up to 12.5% under nominal. The designer allows for that when choosing the schedule.</p>
+<p>Tube is made to fit. Tube standards hold the OD and wall much closer, because compression fittings, ferrules and orbital weld heads need a predictable outside diameter. A tube that is slightly oval or oversize will not seal in a compression fitting or will give an uneven orbital weld.</p>
+
+<h2>6. Which Is Stronger?</h2>
+<p>Supplier guides disagree on this, and the honest answer is that neither is "stronger" by itself. Strength comes from the grade, the wall thickness and the diameter. A heavy-schedule pipe holds more pressure than a thin-wall tube of similar size; a thick-wall tube can outperform a light-schedule pipe. Compare the actual OD and wall, not the label.</p>
+
+<h2>7. Where Each Belongs</h2>
+<ul>
+<li><strong>Pipe:</strong> process and utility lines, pressure piping to a piping class, larger sizes, lines joined with flanges and buttweld fittings.</li>
+<li><strong>Tube:</strong> instrument lines, heat exchangers, and hygienic lines in pharma, biotech, dairy and food, where an exact OD and a smooth bore matter.</li>
+<li><strong>Electropolished:</strong> both exist. See <a href="/astm-a312-electropolished-pipes/">A312 electropolished pipes</a> and <a href="/astm-a270-electropolished-tubes/">A270 electropolished tubes</a>.</li>
+</ul>
+
+<h2>8. How to Order Each</h2>
+<ul>
+<li><strong>Pipe:</strong> "ASTM A312 TP316L, NPS 2, Schedule 10S, seamless (or welded), length, finish."</li>
+<li><strong>Tube:</strong> "ASTM A270 316L, 50.80 mm OD × 1.65 mm wall, finish SF1 or SF4, length."</li>
+<li>Name the inspection certificate needed (EN 10204 3.1) and the quantity in metres.</li>
+</ul>
+
+<h2>9. Supply and Documents</h2>
+<p>Sakshi Forge, Mumbai, supplies stainless pipe to ASTM A312 and tube to A269, A270 and A249 in 304, 304L, 316 and 316L, with 904L supplied electropolished. Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemistry from a NABL-accredited laboratory, and every length is PMI tested. See <a href="/stainless-steel-pipes/">stainless steel pipes</a>, <a href="/electropolished-tubes/">electropolished tubes</a> and the <a href="/resources/ep-pipe-size-chart/">EP pipe size chart</a>, or send your list through the <a href="/contact-us/">contact page</a>.</p>
+`,
+    faqs: [
+      { q: "What is the main difference between pipe and tube?", a: "Pipe is sized by nominal pipe size (NPS) and schedule, with a fixed OD for each NPS. Tube is sized by its exact outside diameter and wall thickness." },
+      { q: "Is a 1 inch pipe the same as a 1 inch tube?", a: "No. An NPS 1 pipe has a 33.40 mm OD; a 1 inch tube has a 25.40 mm OD. Always state the OD in millimetres on the order." },
+      { q: "Which ASTM standard covers stainless pipe and which covers tube?", a: "Stainless pipe is usually ordered to ASTM A312. General-service tube is A269, sanitary tube is A270, and welded heat-exchanger tube is A249." },
+      { q: "Why do tubes have tighter tolerances than pipes?", a: "Tubes are joined with compression fittings, ferrules and orbital welds, which need a predictable OD and wall. Pipe walls are nominal, and pipe specifications allow the wall to run up to 12.5% under nominal." },
+      { q: "Is pipe stronger than tube?", a: "Not by definition. Pressure capacity depends on grade, OD and wall thickness. Compare the actual dimensions rather than the name." }
+    ]
+  },
+  {
+    id: "stainless-steel-pipe-price-per-kg-explained",
+    slug: "stainless-steel-pipe-price-per-kg-explained",
+    seoTitle: "Stainless Steel Pipe Price per Kg: How It Is Built Up",
+    title: "Stainless Steel Pipe Price per Kg: The Weight Formula, What Moves the Rate, and How to Compare Quotes",
+    category: "Standards & Specifications",
+    date: "December 4, 2026",
+    readTime: "8 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "How a stainless pipe price per kg is built: the kg/m formula with worked examples, the cost drivers from nickel to EP, and how to compare quotes.",
+    image: "",
+    tags: ["SS Pipe Price", "Price per Kg", "Pipe Weight Formula", "Stainless Steel", "RFQ"],
+    keyTakeaways: [
+      "Weight per metre = (OD − wall) × wall × 0.02491, with OD and wall in millimetres, for austenitic stainless at 7.93 g/cm³.",
+      "An NPS 2 Schedule 10S pipe weighs about 3.97 kg/m; the same size in Schedule 40S is about 5.50 kg/m.",
+      "Grade sets most of the metal cost: nickel and molybdenum make 316L dearer than 304L.",
+      "Seamless vs welded, finish, electropolishing, tests and documents all add to the rate.",
+      "Compare quotes on the same basis: grade, standard, route, size, finish, tests, theoretical or actual weight."
+    ],
+    content: `
+<h2>1. Why Pipe Is Priced per Kilogram</h2>
+<p>Stainless pipe is often quoted per kilogram because the metal is the largest part of its cost. A rate per kg lets a supplier quote one figure for many sizes of the same grade and route. The buyer then needs two things to compare offers: the weight per metre of each size, and a clear view of what is and is not included in the rate.</p>
+<p>This guide does not give prices. Rates change with the metal market and with each specification. It shows how the price is built so you can read a quotation and compare offers fairly.</p>
+
+<h2>2. The Weight Formula</h2>
+<p>For austenitic stainless steel (304, 304L, 316, 316L), the weight of round pipe per metre is:</p>
+<p><strong>kg/m = (OD − WT) × WT × 0.02491</strong></p>
+<p>OD and WT (wall thickness) are in millimetres. The constant 0.02491 is π × 7.93 ÷ 1000, where 7.93 g/cm³ is the density used for these grades. The same formula is used by several published calculators; our <a href="/resources/ss-pipe-weight-calculator/">SS pipe weight calculator</a> does the arithmetic for any size.</p>
+
+<h2>3. Worked Examples</h2>
+<p>OD and wall come from ASME B36.19M, as listed in our <a href="/pipe-schedule-chart/">pipe schedule chart</a>. Weights are calculated with the formula above and rounded.</p>
+<table>
+<thead><tr><th>Size</th><th>OD (mm)</th><th>Wall (mm)</th><th>kg/m</th><th>kg per 6 m length</th></tr></thead>
+<tbody>
+<tr><td>NPS 1/2, Sch 40S</td><td>21.34</td><td>2.77</td><td>1.28</td><td>7.7</td></tr>
+<tr><td>NPS 1, Sch 10S</td><td>33.40</td><td>2.77</td><td>2.11</td><td>12.7</td></tr>
+<tr><td>NPS 2, Sch 10S</td><td>60.33</td><td>2.77</td><td>3.97</td><td>23.8</td></tr>
+<tr><td>NPS 2, Sch 40S</td><td>60.33</td><td>3.91</td><td>5.50</td><td>33.0</td></tr>
+<tr><td>NPS 4, Sch 10S</td><td>114.30</td><td>3.05</td><td>8.45</td><td>50.7</td></tr>
+<tr><td>NPS 4, Sch 40S</td><td>114.30</td><td>6.02</td><td>16.24</td><td>97.4</td></tr>
+</tbody>
+</table>
+<p>Two lessons follow. First, moving from Schedule 10S to 40S on NPS 2 adds almost 40% more metal, so the price per metre rises even if the price per kg does not. Second, a buyer comparing a per-metre offer with a per-kg offer must convert one into the other with these weights before deciding which is cheaper.</p>
+
+${cta('Comparing pipe offers?', 'Send the grade, standard, size and length list. We quote within 30 minutes of a complete enquiry and state what the rate includes.')}
+
+<h2>4. What Moves the Rate per Kg</h2>
+<table>
+<thead><tr><th>Driver</th><th>Why it changes the price</th></tr></thead>
+<tbody>
+<tr><td>Grade</td><td>Nickel and molybdenum are costly alloying elements. 316L carries molybdenum that 304L does not, and 904L carries far more nickel and molybdenum again</td></tr>
+<tr><td>Metal market</td><td>Mill prices follow the nickel market and alloy surcharges, so the same grade costs different amounts in different months</td></tr>
+<tr><td>Route</td><td>Seamless pipe goes through more forming steps than welded pipe of the same size</td></tr>
+<tr><td>Size and wall</td><td>Very small, very large and very thin or heavy walls carry more processing per kg</td></tr>
+<tr><td>Finish</td><td>Mechanical polishing to SF1, and electropolishing to SF4, add processing and inspection</td></tr>
+<tr><td>Tests and documents</td><td>Extra tests named in the order, third-party inspection and specific certificates add cost</td></tr>
+<tr><td>Quantity and cut lengths</td><td>Small quantities and many cut lengths raise handling per kg</td></tr>
+<tr><td>Packing</td><td>End caps, sleeves, wooden boxes and export packing are often priced separately</td></tr>
+</tbody>
+</table>
+
+<h2>5. Theoretical vs Actual Weight</h2>
+<p>The formula gives the theoretical weight at nominal wall. Real pipe can be lighter, because pipe specifications allow the wall to run under nominal. If one supplier bills on theoretical weight and another on weighed (actual) weight, the totals differ even at the same rate. Agree the basis in the quotation, and for per-metre comparisons ask for the weight used.</p>
+
+<h2>6. How to Compare Quotes Fairly</h2>
+<ul>
+<li>Same grade and standard: "A312 TP316L" is not the same as "316L, standard not stated".</li>
+<li>Same route: seamless vs welded.</li>
+<li>Same sizes and schedules, and the same lengths (random or cut).</li>
+<li>Same finish: mill, SF1 or SF4 electropolished.</li>
+<li>Same tests and documents: EN 10204 3.1, PMI, and any extra tests.</li>
+<li>Same weight basis: theoretical or actual.</li>
+<li>Same packing and delivery terms.</li>
+</ul>
+<p>For electropolished pipe, our <a href="/blog/ep-pipe-price-india/">EP pipe price guide</a> lists the extra items that make up an EP quotation.</p>
+
+<h2>7. What to Send for a Quotation</h2>
+<ul>
+<li>Grade and standard (for example ASTM A312 TP316L).</li>
+<li>Seamless or welded.</li>
+<li>Each size as NPS × schedule (or OD × wall for tube) with the metres needed.</li>
+<li>Finish, and the Ra limit if electropolished.</li>
+<li>Certificate needed (EN 10204 3.1) and any extra tests.</li>
+<li>Delivery city.</li>
+</ul>
+
+<h2>8. Supply and Documents</h2>
+<p>Sakshi Forge, Mumbai, supplies stainless pipe in 304, 304L, 316 and 316L, with 904L supplied electropolished. Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemistry from a NABL-accredited laboratory, and every length is PMI tested. Send your list through the <a href="/contact-us/">contact page</a>; we quote within 30 minutes of a complete enquiry.</p>
+`,
+    faqs: [
+      { q: "How do I calculate the weight of a stainless steel pipe?", a: "Use kg/m = (OD − wall) × wall × 0.02491, with OD and wall in millimetres. For example, NPS 2 Schedule 10S (60.33 × 2.77 mm) weighs about 3.97 kg/m." },
+      { q: "Why is 316L pipe dearer than 304L?", a: "316L contains molybdenum, and both grades contain nickel. These are costly alloying elements, so the higher alloy content of 316L raises its metal cost." },
+      { q: "Is seamless pipe more expensive than welded?", a: "Usually, because seamless pipe goes through more forming steps. Choose by the standard and service your design calls for, not by price alone." },
+      { q: "What is the difference between theoretical and actual weight?", a: "Theoretical weight is calculated at nominal wall. Actual weight is what the pipe weighs. Because the wall can be under nominal within tolerance, the two can differ, so agree the basis in the quotation." },
+      { q: "Do you publish a price list?", a: "No. Rates depend on the metal market and the full specification. Send your grade, standard, sizes and finish and we quote within 30 minutes of a complete enquiry." }
+    ]
+  },
+  {
+    id: "pren-corrosion-resistance-stainless-grades",
+    slug: "pren-corrosion-resistance-stainless-grades",
+    seoTitle: "PREN Explained: Corrosion Resistance of 304, 316L and 904L",
+    title: "PREN Explained: Pitting Resistance of 304, 316L and 904L Stainless Steel, With Worked Calculations",
+    category: "Pharma & Biotech",
+    date: "December 4, 2026",
+    readTime: "7 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "PREN explained: the Cr + 3.3Mo + 16N formula, worked values for 304, 316L and 904L, why chemistry range moves the number, and what PREN can and cannot tell you.",
+    image: "",
+    tags: ["PREN", "Pitting Corrosion", "316L", "904L", "Corrosion Resistance"],
+    keyTakeaways: [
+      "PREN (pitting resistance equivalent number) ranks stainless grades by their resistance to chloride pitting.",
+      "The common formula is PREN = %Cr + 3.3 × %Mo + 16 × %N; some sources use 30 for nitrogen.",
+      "Typical values: 304 about 18, 316 about 24, 904L about 34.",
+      "Within one grade, PREN can vary by several points across the allowed chemistry range.",
+      "PREN ranks grades. It is not a service rating; temperature, chloride level and surface condition matter too."
+    ],
+    content: `
+<h2>1. What PREN Is</h2>
+<p>Pitting is local corrosion that eats small, deep holes into stainless steel, usually where chlorides are present. The pitting resistance equivalent number, PREN, is a quick way to rank grades by how well their chemistry resists it. A higher PREN means better resistance to pitting in chloride service, all else being equal.</p>
+<p>The ranking is linked to laboratory tests such as ASTM G48, which measures pitting in a ferric chloride solution. A PREN above about 32 is often quoted as the level for seawater resistance.</p>
+
+<h2>2. The Formula</h2>
+<p>The most common form is:</p>
+<p><strong>PREN = %Cr + 3.3 × %Mo + 16 × %N</strong></p>
+<p>Chromium forms the passive film; molybdenum strengthens it against chlorides; nitrogen adds further resistance. Some sources use 30 instead of 16 for nitrogen, and a variant adds tungsten for grades that contain it. Always state which formula a PREN value uses when you compare two numbers.</p>
+
+<h2>3. Typical Values for Our Grades</h2>
+<table>
+<thead><tr><th>Grade</th><th>Typical PREN</th><th>What drives it</th></tr></thead>
+<tbody>
+<tr><td>304 / 304L</td><td>about 18</td><td>Chromium only; no molybdenum</td></tr>
+<tr><td>316 / 316L</td><td>about 24</td><td>Chromium plus 2–3% molybdenum</td></tr>
+<tr><td>904L</td><td>about 34</td><td>Higher chromium, about 4–5% molybdenum and copper</td></tr>
+</tbody>
+</table>
+<p class="source-note">Typical values as published by wermac.org (304: 18.1, 316: 24.1, 904L: 34.2). Values for a given heat come from its actual chemistry.</p>
+
+<h2>4. Worked Calculation: 316L Across Its Range</h2>
+<p>A grade's chemistry is a range, so its PREN is a range too. Taking chromium 16–18% and molybdenum 2–3% for 316L, with nitrogen up to 0.10%:</p>
+<table>
+<thead><tr><th>Case</th><th>Cr</th><th>Mo</th><th>N</th><th>PREN (16N)</th><th>PREN (30N)</th></tr></thead>
+<tbody>
+<tr><td>Minimum chemistry</td><td>16</td><td>2.0</td><td>0</td><td>22.6</td><td>22.6</td></tr>
+<tr><td>Maximum chemistry</td><td>18</td><td>3.0</td><td>0.10</td><td>29.5</td><td>30.9</td></tr>
+</tbody>
+</table>
+<p>That spread of about 7 points inside one grade is why a buyer with a demanding chloride service should look at the heat's actual chemistry on the EN 10204 3.1 certificate, not only at the grade name. Two 316L heats can sit at opposite ends of the range.</p>
+
+${cta('Chloride service on your line?', 'Send the grade, size and service conditions. We quote within 30 minutes of a complete enquiry, with a 3.1 certificate showing the heat chemistry.')}
+
+<h2>5. What PREN Does Not Tell You</h2>
+<ul>
+<li><strong>Temperature.</strong> Pitting risk rises with temperature. A grade that is fine in cold water can pit in hot chloride solutions.</li>
+<li><strong>Other corrosion types.</strong> PREN says nothing about stress corrosion cracking, crevice corrosion under deposits, or general corrosion in acids.</li>
+<li><strong>Surface condition.</strong> Heat tint, scratches, embedded iron and rough surfaces lower real resistance. A clean, passive, smooth surface helps every grade.</li>
+<li><strong>Different grades, similar PREN.</strong> Wermac notes that grades with very different structures can share a similar PREN. The number alone does not make them interchangeable.</li>
+</ul>
+
+<h2>6. PREN in Pharma, Food and Chemical Lines</h2>
+<p>In pharma and food plants, chlorides come from cleaning chemicals, process fluids and water. 316L is the usual choice for product-contact lines because its molybdenum lifts PREN above 304L. Electropolishing does not change PREN, which depends only on chemistry, but it removes surface defects and leaves a smooth, chromium-rich passive surface. That helps the grade perform closer to its potential. Our posts on <a href="/blog/304-vs-316l-ep-pipes-india/">304 vs 316L EP pipes</a> and <a href="/blog/electropolished-pipes-aggressive-chemical-service/">EP pipes in aggressive chemical service</a> go further.</p>
+
+<h2>7. Choosing a Grade With PREN</h2>
+<ol>
+<li>Start with the service: chloride level, temperature and cleaning regime.</li>
+<li>Use PREN to shortlist grades: 304L for mild service, 316L where chlorides are present, 904L where 316L is not enough.</li>
+<li>Check the heat chemistry on the 3.1 certificate for critical service.</li>
+<li>Specify the surface: a finish such as SF1 or SF4 for hygienic lines.</li>
+<li>For severe or unusual service, confirm with a corrosion engineer and test data.</li>
+</ol>
+
+<h2>8. Supply and Documents</h2>
+<p>Sakshi Forge, Mumbai, supplies pipe and tube in 304, 304L, 316 and 316L, with 904L supplied electropolished. Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemistry from a NABL-accredited laboratory, so the PREN of the heat can be calculated from the certificate. Every length is PMI tested. See <a href="/ss-316l-electropolished-pipes/">SS 316L electropolished pipes</a> or send your list through the <a href="/contact-us/">contact page</a>.</p>
+`,
+    faqs: [
+      { q: "What is PREN in stainless steel?", a: "PREN is the pitting resistance equivalent number. It ranks stainless grades by their chemistry's resistance to chloride pitting, using a formula such as %Cr + 3.3 × %Mo + 16 × %N." },
+      { q: "What is the PREN of 316L?", a: "Typically about 24. Across the allowed 316L chemistry it ranges from about 22.6 at minimum chromium and molybdenum to about 29.5 at maximum, using the 16N formula." },
+      { q: "Is 904L better than 316L for corrosion?", a: "For chloride pitting, yes: 904L has a typical PREN of about 34 against about 24 for 316. It carries much more nickel and molybdenum, so it costs more." },
+      { q: "Does electropolishing change PREN?", a: "No. PREN depends only on chemistry. Electropolishing improves the surface by removing defects and leaving a smooth, chromium-rich passive layer, which helps the grade perform closer to its potential." },
+      { q: "What PREN is needed for seawater?", a: "A PREN above about 32 is often quoted for seawater resistance. Service temperature and crevices also matter, so confirm with a corrosion engineer." }
+    ]
+  },
+  {
+    id: "seamless-vs-welded-stainless-steel-pipe",
+    slug: "seamless-vs-welded-stainless-steel-pipe",
+    seoTitle: "Seamless vs Welded Stainless Steel Pipe: How to Choose",
+    title: "Seamless vs Welded Stainless Steel Pipe and Tube: How Each Is Made, Which Standards Allow Each, and How to Choose",
+    category: "Fabrication & QA",
+    date: "December 4, 2026",
+    readTime: "8 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "Seamless vs welded stainless pipe: how each is made, which ASTM standards allow each, weld joint factors, hygienic weld beads, what to check on the 3.1 and RFQ.",
+    image: "",
+    tags: ["Seamless Pipe", "Welded Pipe", "ASTM A312", "ASTM A270", "Pipe Selection"],
+    keyTakeaways: [
+      "Start with the governing standard and design code: they decide whether welded pipe is allowed.",
+      "Seamless pipe has no longitudinal seam; welded pipe is formed from strip or plate and joined along its length.",
+      "ASTM A312 covers both seamless and welded pipe; A269 and A270 cover both for tube; A249 covers welded tube.",
+      "Where the code applies a weld joint factor, a thicker schedule is not an automatic fix.",
+      "For hygienic welded tube, ask how the internal weld bead is finished and judge the bore by the lot's Ra report."
+    ],
+    content: `
+<h2>1. Start With the Standard</h2>
+<p>The choice between seamless and welded is usually made for you by the design code and the piping specification. Before comparing cost or availability, check what the governing standard allows. If the specification says seamless, welded pipe is not an option, however good it is.</p>
+
+<h2>2. How Each Is Made</h2>
+<p><strong>Seamless</strong> pipe is made from a solid round billet that is pierced and worked into a hollow, then sized to its final dimensions. It has no longitudinal seam.</p>
+<p><strong>Welded</strong> pipe and tube are formed from strip, coil or plate, rolled into a round shape and joined along their length by a longitudinal weld. Depending on the standard, the weld may then be cold worked, heat treated and tested.</p>
+
+<h2>3. Which Standards Allow Which</h2>
+<table>
+<thead><tr><th>Standard</th><th>Product</th><th>Seamless</th><th>Welded</th></tr></thead>
+<tbody>
+<tr><td>ASTM A312</td><td>Pipe</td><td>Yes</td><td>Yes, including heavily cold-worked welded</td></tr>
+<tr><td>ASTM A269</td><td>General-service tube</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>ASTM A270</td><td>Sanitary tube</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>ASTM A249</td><td>Heat-exchanger tube</td><td>No</td><td>Yes</td></tr>
+</tbody>
+</table>
+<p>So "A312 TP316L" alone does not tell you the route. The order must say "seamless" or "welded". Our <a href="/blog/astm-a270-vs-a269-vs-a249-vs-a312/">A270 vs A269 vs A249 vs A312 guide</a> compares the standards in more depth.</p>
+
+<h2>4. Side-by-Side Comparison</h2>
+<table>
+<thead><tr><th></th><th>Seamless</th><th>Welded</th></tr></thead>
+<tbody>
+<tr><td>Longitudinal seam</td><td>None</td><td>One weld along the length</td></tr>
+<tr><td>Starting material</td><td>Solid billet</td><td>Strip, coil or plate</td></tr>
+<tr><td>Design codes</td><td>No weld joint factor</td><td>The code may apply a weld joint factor to the allowed stress</td></tr>
+<tr><td>Wall uniformity</td><td>Wall can vary more around the circumference</td><td>Wall follows the strip, so it is usually more even</td></tr>
+<tr><td>Bore surface</td><td>No seam to finish</td><td>The internal weld bead must be finished for hygienic use</td></tr>
+<tr><td>Typical use</td><td>High pressure, high temperature, cyclic service, specs that call for seamless</td><td>Utility and process lines, hygienic tube, heat exchangers</td></tr>
+</tbody>
+</table>
+
+${cta('Seamless or welded on your spec?', 'Send the standard, grade, size and route. We quote within 30 minutes of a complete enquiry.')}
+
+<h2>5. Weld Joint Factor: Do Not Assume a Thicker Wall Fixes It</h2>
+<p>Where a design code applies a weld joint factor, the allowed stress of welded pipe is reduced compared with seamless. Some buyers assume that going up one schedule makes up the difference. That may or may not be true for a given size, pressure and temperature, and it does not change what the specification allows. The pipe designer must check it against the code.</p>
+
+<h2>6. Welded Tube in Hygienic Service</h2>
+<p>Most sanitary tube for dairy, food and pharma lines is welded, because welded tube has an even wall and a consistent OD that suit orbital welding. The question to ask is not "seamless or welded" but "how is the internal weld bead finished?" A welded tube's bore must be smooth across the weld after polishing or electropolishing.</p>
+<p>Judge the result by the measured bore roughness. For electropolished tube, the lot's Ra report shows whether the bore, weld zone included, meets the Ra limit on the order. See <a href="/electropolished-welded-erw-pipes/">electropolished welded pipes</a> and <a href="/electropolished-seamless-pipes/">electropolished seamless pipes</a>.</p>
+
+<h2>7. When to Choose Each</h2>
+<ul>
+<li><strong>Seamless:</strong> when the specification calls for it; high pressure or high temperature; cyclic or severe service; heavy walls.</li>
+<li><strong>Welded:</strong> when the specification allows it; utility and process lines; hygienic tube; thin walls where an even wall matters.</li>
+</ul>
+
+<h2>8. What to Check on the 3.1 Certificate</h2>
+<ul>
+<li>Standard and grade, for example A312 TP316L.</li>
+<li>Route: seamless or welded.</li>
+<li>Heat number, matching the marking on the pipe.</li>
+<li>Chemistry and mechanical properties against the standard.</li>
+<li>Tests named by the standard and by your order.</li>
+</ul>
+<p>Our <a href="/en-10204-31-mtc/">EN 10204 3.1 page</a> explains the certificate.</p>
+
+<h2>9. RFQ Lines That Leave No Doubt</h2>
+<ul>
+<li>"ASTM A312 TP316L seamless, NPS 2 Sch 40S, 6 m random lengths."</li>
+<li>"ASTM A312 TP304L welded, NPS 4 Sch 10S."</li>
+<li>"ASTM A270 316L welded tube, 50.80 × 1.65 mm, SF4, Ra report per lot."</li>
+</ul>
+
+<h2>10. Supply and Documents</h2>
+<p>Sakshi Forge, Mumbai, supplies seamless and welded stainless pipe and tube to ASTM A312, A269, A270 and A249 in 304, 304L, 316 and 316L, with 904L supplied electropolished. Each heat carries an EN 10204 3.1 certificate traced to its heat number, every length is PMI tested, and each electropolished lot has an internal Ra report. See <a href="/seamless-pipes/">seamless pipes</a> and <a href="/stainless-steel-pipes/">stainless steel pipes</a>, or send your list through the <a href="/contact-us/">contact page</a>.</p>
+`,
+    faqs: [
+      { q: "Is seamless pipe better than welded pipe?", a: "Not in every case. Seamless has no longitudinal seam and suits high pressure, high temperature and specs that require it. Welded pipe has a more even wall and suits utility, process and hygienic service where the specification allows it." },
+      { q: "Does ASTM A312 cover welded pipe?", a: "Yes. ASTM A312 covers seamless, welded and heavily cold-worked welded stainless pipe, so the order must state the route." },
+      { q: "Can I use a thicker welded pipe instead of seamless?", a: "Only if the specification allows welded pipe and the designer confirms it against the code. Where a weld joint factor applies, a thicker schedule is not an automatic substitute." },
+      { q: "Why is most sanitary tube welded?", a: "Welded tube has an even wall and a consistent OD, which suit orbital welding. The internal weld bead is finished so the bore is smooth, and the Ra report confirms it." },
+      { q: "How do I know if a pipe is seamless or welded?", a: "The EN 10204 3.1 certificate and the pipe marking state the route. On welded pipe, the weld line may also be visible on the outside or in the bore." }
+    ]
   }
 ];

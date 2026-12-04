@@ -1,0 +1,92 @@
+{
+  "slug": "telangana",
+  "updated": "2026-12-03",
+  "sections": [
+    {
+      "heading": "Telangana: Bulk Drugs and Vaccines Around Hyderabad",
+      "paragraphs": [
+        "Wikipedia's article on Hyderabad Pharma City says Hyderabad contributes more than 40% of India's bulk drug production and has been called both the Bulk Drug Capital of India and the Vaccine Capital of the World. IBEF lists drugs and pharmaceuticals first among Telangana's exports and says Hyderabad accounts for about 20% of India's pharma exports.",
+        "Vaccines and biologics set a higher bar for piping than tablets do. WFI, pure steam, buffer and media lines run hot, are sanitised often and are inspected closely, so this is the part of Indian industry where SF4 electropolished 316L tube is the normal specification rather than an upgrade."
+      ]
+    },
+    {
+      "heading": "Genome Valley and the Pharma City at Mucherla",
+      "paragraphs": [
+        "Genome Valley is a life-sciences district of about 2,000 acres spread across Turakapally, Shamirpet, Medchal, Uppal, Patancheru, Jeedimetla, Gachibowli and Keesara, now in its third phase. Wikipedia describes it as a cluster for biomedical research, training and manufacturing, with biopharma units of Bharat Biotech and Shantha Biotechnics and an API unit of Granules India at Jeedimetla. IBEF reports that Ferring Pharmaceuticals has started operations from a manufacturing facility at Genome Valley.",
+        "Hyderabad Pharma City is a planned pharmaceutical park of about 19,000 acres at Mucherla, announced in March 2018, which Wikipedia says received National Investment Manufacturing Zone status in December 2019. Wikipedia also records that the project is controversial because of pollution concerns around existing pharmaceutical units near Hyderabad."
+      ]
+    },
+    {
+      "heading": "Matching the Finish to a Telangana Line",
+      "bullets": [
+        "Vaccine and biologics suites in Genome Valley: 316L, SF4 electropolished for WFI generation and storage, pure steam, media and buffer preparation, and product transfer.",
+        "API plants in Jeedimetla, Patancheru and Bollaram: 316L, SF1 for reaction and solvent lines; SF4 for PW distribution and for final isolation and drying train.",
+        "Oral solid formulation units: 316L, SF4 for purified water distribution; SF1 for granulation solution and CIP.",
+        "Utility networks such as chilled water, cooling and plant steam: 304 or 316L with a mill or SF1 finish."
+      ]
+    },
+    {
+      "heading": "Preparing a Telangana RFQ for Water, Steam and Process Lines",
+      "paragraphs": [
+        "Split the enquiry into water for injection, purified water, clean steam, process and utilities, and state for each line the fluid, operating temperature, OD and wall, metres needed, end connections and surface finish. Biologics buyers should mark the lines in their qualification scope and state any surface roughness limit from the user requirement specification, so the quote can match it. Vaccine plants should also say whether each loop is sanitised with clean steam or hot water, because that decides the weld, slope and drain details.",
+        "Telangana enquiries entered on the contact page are quoted within 30 minutes, day or night. Each supply includes its EN 10204 3.1 certificate with heat-number traceability, PMI across all lengths and an internal Ra report covering electropolished tube."
+      ],
+      "links": [
+        {
+          "label": "Request a quotation for Telangana",
+          "href": "/contact-us/"
+        },
+        {
+          "label": "Biotech industry page",
+          "href": "/industries/biotech-electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished pipes",
+          "href": "/electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished tubes",
+          "href": "/electropolished-tubes/"
+        }
+      ]
+    },
+    {
+      "heading": "Telangana City Pages",
+      "paragraphs": [
+        "Sakshi Forge ships to Telangana from Mumbai by road; the quotation sets out the dispatch and transit arrangement on paper. Pages for individual Telangana cities:"
+      ],
+      "links": [
+        {
+          "label": "Hyderabad",
+          "href": "/market-area/hyderabad/"
+        },
+        {
+          "label": "Sangareddy",
+          "href": "/market-area/sangareddy/"
+        },
+        {
+          "label": "Karimnagar",
+          "href": "/market-area/karimnagar/"
+        },
+        {
+          "label": "Nizamabad",
+          "href": "/market-area/nizamabad/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Genome Valley",
+      "url": "https://en.wikipedia.org/wiki/Genome_Valley"
+    },
+    {
+      "title": "Wikipedia: Hyderabad Pharma City",
+      "url": "https://en.wikipedia.org/wiki/Hyderabad_Pharma_City"
+    },
+    {
+      "title": "IBEF: Telangana state profile",
+      "url": "https://www.ibef.org/states/telangana"
+    }
+  ]
+}

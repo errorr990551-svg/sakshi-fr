@@ -1,0 +1,94 @@
+{
+  "slug": "andhra-pradesh",
+  "updated": "2026-12-03",
+  "sections": [
+    {
+      "heading": "Andhra Pradesh: Bulk Drugs on the Coast, Shrimp in the Deltas",
+      "paragraphs": [
+        "Andhra Pradesh sells two things to the world in volume: medicines and seafood. IBEF puts the state's pharmaceutical exports at Rs 14,847 crore in FY26, and lists engineering goods, marine products and pharmaceuticals as the sectors it leads in. Wikipedia's article on the state economy names bulk drugs and pharmaceuticals among its main industries and calls Andhra Pradesh the largest producer of shrimp in India.",
+        "For a buyer of electropolished pipe and tube that split is useful. Bulk drug and formulation plants along the Visakhapatnam–Anakapalli coast need 316L with a controlled bore for purified water and solvent recovery. Shrimp and fish processors in the delta districts need plenty of 316L for wash water, brine and chilling, but rarely need an electropolished finish. Knowing which kind of plant you are, and which lines inside it, decides how much SF4 tube belongs on the order."
+      ]
+    },
+    {
+      "heading": "Parawada, Nakkapalli and Rambilli: the Anakapalli Pharma Belt",
+      "paragraphs": [
+        "Jawaharlal Nehru Pharma City at Parawada, near Visakhapatnam, is described by Wikipedia as the state's largest pharma SEZ, spread over roughly 2,100 to 2,400 acres, with units of companies such as Hetero, Natco, Eisai, Biocon and Gland Pharma.",
+        "Further south, IBEF reports that the Nakkapalli Bulk Drug Park covers 2,001 acres at a cost of about Rs 1,877 crore, with phase one scheduled for completion by March 2026. The park aims to draw Rs 11,542 crore of investment and 54,000 jobs through shared infrastructure for bulk-drug manufacture. IBEF also reports that Blue Jet Healthcare announced a Rs 2,300 crore greenfield pharmaceutical plant at Rambilli Industrial Park in February 2026.",
+        "Common infrastructure in a bulk drug park usually covers effluent, steam and utilities, while each unit still builds its own process, water and clean-utility piping. That in-plant piping is where an order for polished 316L tube is written, one plant at a time."
+      ]
+    },
+    {
+      "heading": "SF1 or SF4 for Andhra Pradesh API and Seafood Lines",
+      "bullets": [
+        "API reaction and solvent recovery lines in a Parawada or Nakkapalli block: 316L, SF1 is usually enough; specify SF4 only where the line feeds the final crystallisation or drying step.",
+        "Purified water loop and the final API wash: 316L, SF4 electropolished, orbital welded and sloped to drain.",
+        "Sterile or injectable formulation suites: 316L, SF4 for water for injection, clean steam and product transfer.",
+        "Shrimp and fish processing in the delta districts: 316L, SF1 for wash water, brine and chilled water; a polished bore adds little where ice and shell grit scour the wall.",
+        "CIP supply and return in any food or drug plant: 316L, SF1, with SF4 where an export audit asks for it."
+      ]
+    },
+    {
+      "heading": "What an Andhra Pradesh Plant Should Send With an RFQ",
+      "paragraphs": [
+        "Group the enquiry by system: process, purified water, clean steam, CIP and utilities. For each line give the medium, temperature, OD and wall or NPS and schedule, total length, end type and finish. Bulk drug buyers should say which lines are in solvent duty, because that decides 316L against 304L, and formulation buyers should name the lines that need SF4 for an audit file.",
+        "Post the list through the contact page; the quotation is returned within 30 minutes, at any hour. Material arrives with an EN 10204 3.1 certificate tied to its heat number, a PMI check on each length and, for electropolished tube, our internal Ra report."
+      ],
+      "links": [
+        {
+          "label": "Request a quotation for Andhra Pradesh",
+          "href": "/contact-us/"
+        },
+        {
+          "label": "Pharmaceutical industry page",
+          "href": "/industries/pharmaceutical-electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished pipes",
+          "href": "/electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished tubes",
+          "href": "/electropolished-tubes/"
+        }
+      ]
+    },
+    {
+      "heading": "Andhra Pradesh City Pages",
+      "paragraphs": [
+        "Sakshi Forge works from Mumbai and sends material to Andhra Pradesh by road or freight; each quotation states dispatch and transit in writing. These pages cover individual towns in more detail:"
+      ],
+      "links": [
+        {
+          "label": "Anakapalle",
+          "href": "/market-area/anakapalle/"
+        },
+        {
+          "label": "Visakhapatnam",
+          "href": "/market-area/visakhapatnam/"
+        },
+        {
+          "label": "Kakinada",
+          "href": "/market-area/kakinada/"
+        },
+        {
+          "label": "Nellore",
+          "href": "/market-area/nellore/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "IBEF: Andhra Pradesh state profile",
+      "url": "https://www.ibef.org/states/andhra-pradesh"
+    },
+    {
+      "title": "Wikipedia: Economy of Andhra Pradesh",
+      "url": "https://en.wikipedia.org/wiki/Economy_of_Andhra_Pradesh"
+    },
+    {
+      "title": "Wikipedia: Jawaharlal Nehru Pharma City",
+      "url": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Pharma_City"
+    }
+  ]
+}

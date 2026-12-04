@@ -261,3 +261,8 @@ date	path	type	status	nearest_overlap_before	nearest_overlap_after	words_before	
 2026-11-29	/market-area/hassan/	city-in	keep	0.486	0.375	2034	2799	Wikipedia Hassan, Dairy News 7x7 (HAMUL mega dairy), Deccan Herald x2 (HAMUL 2024-25 turnover, ice cream plant 2017)
 2026-11-29	/market-area/jabalpur/	city-in	keep	0.512	0.368	2337	3049	Wikipedia Jabalpur, Superior Group (Udaipur Beverages, Richhai), Dairy News 7x7 (milk union revival)
 2026-11-29	/market-area/karimnagar/	city-in	keep	0.468	0.360	2129	2939	Telangana Today x3, The Hans India (curd plant), Dairy News 7x7 (Mancherial BMCU), Wikipedia Karimnagar
+2026-12-03	/market-area/andhra-pradesh/	state-hub	keep	0.017	0.014	806	1442	IBEF Andhra Pradesh, Wikipedia Economy of Andhra Pradesh, Wikipedia Jawaharlal Nehru Pharma City; App.jsx now renders city-content on state hubs
+2026-12-03	/market-area/gujarat/	state-hub	keep	0.198	0.112	773	1328	Wikipedia Economy of Gujarat, IBEF Gujarat (183 new drug units FY25, milk 2024), Wikipedia Amul
+2026-12-03	/market-area/madhya-pradesh/	state-hub	keep	0.032	0.023	673	1225	IBEF Madhya Pradesh (pharma exports FY26, milk FY25), Wikipedia Economy of Madhya Pradesh, Wikipedia Pithampur; removed unconfirmed '1-2 Day' transit line from hub
+2026-12-03	/market-area/telangana/	state-hub	keep	0.198	0.112	712	1242	Wikipedia Genome Valley, Wikipedia Hyderabad Pharma City, IBEF Telangana
+2026-12-03	/market-area/west-bengal/	state-hub	keep	0.015	0.014	803	1309	IBEF West Bengal, Wikipedia Economy of West Bengal, Wikipedia Haldia Petrochemicals; removed unconfirmed packing claim from hub

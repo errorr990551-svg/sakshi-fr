@@ -305,7 +305,7 @@ export default function WestBengalHubPage({ onEnquireClick, onShowContactDetails
             </p>
             <p style={{ margin: 0 }}>
               <strong style={{ color: '#fff' }}>Packaging & Transit Protection: </strong> 
-              Delivery time depends on size, quantity and stock, and is confirmed in writing with each quotation. Every single pipe length is capped at both ends with heavy-duty PE push caps, individually wrapped in protective poly-sleeves to guard against humid estuarine air, and packed into reinforced wooden crates or rigid steel cages for damage-free delivery via direct national freight corridors.
+              Delivery time depends on size, quantity and stock, and is confirmed in writing with each quotation.
             </p>
           </div>
         </div>

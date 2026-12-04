@@ -365,7 +365,7 @@ function App({ path, route, Page }) {
         </section>
       )}
 
-      {(resolvedRoute.type === 'market-city' || resolvedRoute.type === 'maharashtra-city') && currentPath.startsWith('/market-area/') && (
+      {(resolvedRoute.type === 'market-city' || resolvedRoute.type === 'maharashtra-city' || resolvedRoute.type.endsWith('-hub')) && currentPath.startsWith('/market-area/') && (
         <CityDeepContent slug={currentPath.replace(/^\/market-area\/|\/$/g, '')} />
       )}
       {resolvedRoute.type !== '404' && <EPRelatedLinks groups={resolvedRoute.related} />}

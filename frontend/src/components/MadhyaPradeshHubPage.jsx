@@ -276,7 +276,7 @@ export default function MadhyaPradeshHubPage({ onEnquireClick, onShowContactDeta
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '1.5rem' }}>
             <div style={{ backgroundColor: 'var(--bg-dark-900)', padding: '1.75rem', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
               <div style={{ color: 'var(--primary-yellow)', fontWeight: '800', fontSize: '1.1rem', marginBottom: '0.5rem' }}>
-                1–2 Day Express Road Transit
+                Direct Road Transit from Mumbai
               </div>
               <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: '1.6', margin: 0 }}>
                 We supply the Indore–Pithampur–Dewas–Ujjain belt directly by road from Mumbai. Top-up lots and replacement spools are quoted like any order, with delivery time confirmed in writing with each quotation.

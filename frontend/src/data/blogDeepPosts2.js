@@ -1302,5 +1302,177 @@ ${cta('Seamless or welded on your spec?', 'Send the standard, grade, size and ro
       { q: "Why is most sanitary tube welded?", a: "Welded tube has an even wall and a consistent OD, which suit orbital welding. The internal weld bead is finished so the bore is smooth, and the Ra report confirms it." },
       { q: "How do I know if a pipe is seamless or welded?", a: "The EN 10204 3.1 certificate and the pipe marking state the route. On welded pipe, the weld line may also be visible on the outside or in the bore." }
     ]
+  },
+  {
+    id: "sf1-vs-sf4-surface-finish",
+    slug: "sf1-vs-sf4-surface-finish",
+    seoTitle: "SF1 vs SF4 Surface Finish: Which ASME BPE Grade to Specify",
+    title: "SF1 vs SF4: Choosing Between Mechanically Polished and Electropolished ASME BPE Finishes",
+    category: "Surface Finish & EP",
+    date: "December 4, 2026",
+    readTime: "7 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "SF1 vs SF4: Ra 0.51 vs 0.38 µm, mechanical polish vs electropolish, why Ra alone misleads, a decision table and RFQ lines for the right ASME BPE finish.",
+    image: "",
+    tags: ["SF1", "SF4", "ASME BPE", "Surface Finish", "Electropolishing", "Ra"],
+    keyTakeaways: [
+      "SF1 is a mechanically polished bore with a maximum Ra of 0.51 µm (20 µin); SF4 is mechanically polished and then electropolished, with a maximum Ra of 0.38 µm (15 µin).",
+      "The gap in Ra is small. The real difference is the electropolishing step and the surface it leaves.",
+      "Two surfaces with the same Ra can have very different peaks and valleys, so Ra is a pass mark, not a full description.",
+      "If the user requirement or piping class names SF4, an SF1 part does not qualify, however good its Ra reading.",
+      "Write the designation, the BPE edition and the Ra report on the order, and give fittings the same designation as the tube."
+    ],
+    content: `
+<h2>1. The Short Answer</h2>
+<p>SF1 and SF4 are product-contact surface designations in ASME BPE. <strong>SF1</strong> means the bore was mechanically polished to a maximum Ra of 0.51 µm (20 µin). <strong>SF4</strong> means the bore was mechanically polished and then electropolished, to a maximum Ra of 0.38 µm (15 µin). Pick SF4 when your specification names it, or when residue left after cleaning is the risk you are designing against. Pick SF1 when the specification accepts a mechanically polished bore and names SF1.</p>
+
+<h2>2. Side by Side</h2>
+<table>
+<thead><tr><th>Point</th><th>SF1</th><th>SF4</th></tr></thead>
+<tbody>
+<tr><td>Ra, maximum</td><td>0.51 µm (20 µin)</td><td>0.38 µm (15 µin)</td></tr>
+<tr><td>How the bore is finished</td><td>Mechanical polishing only</td><td>Mechanical polishing, then electropolishing</td></tr>
+<tr><td>What the last step does</td><td>Abrasive cuts the peaks down</td><td>Current dissolves metal from the high points and leaves a chromium-enriched surface layer</td></tr>
+<tr><td>What you check on delivery</td><td>Ra reading against 0.51 µm</td><td>Ra reading against 0.38 µm, plus the electropolished appearance of the bore</td></tr>
+<tr><td>Typical wording on an order</td><td>"ASME BPE SF1, Ra 0.51 µm max"</td><td>"ASME BPE SF4, Ra 0.38 µm max, electropolished"</td></tr>
+</tbody>
+</table>
+<p>The full SF0 to SF6 list, in µm and µin, is in our <a href="/blog/ra-value-ep-pipes-surface-finish/">ASME BPE surface finish chart</a>. This article is only about the choice between the two finishes we supply.</p>
+
+<h2>3. Why the Ra Number Does Not Settle It</h2>
+<p>Ra is an average of the height of the surface profile. Two surfaces can share one Ra and still look very different under magnification. Alfa Laval gives two examples: a cold-rolled and pickled surface and a 240-grit polished surface both measured Ra 0.55 µm with very different topography, and a cold-drawn surface at Ra 0.12 µm showed a maximum deviation almost three times that of an electropolished surface at Ra 0.32 µm.</p>
+<p>The same source reports that, for residues left after cleaning, electropolished surfaces did far better than mechanically polished ones at both Ra 0.8 and Ra 0.4 µm. That is the practical case for SF4: the electropolished surface does not just meet a lower Ra, it holds less soil after the cleaning cycle.</p>
+<p>So a mechanically polished tube that happens to read 0.35 µm is still SF1, not SF4. The designation names the process as well as the number.</p>
+
+<h2>4. Which One to Specify</h2>
+<table>
+<thead><tr><th>Your situation</th><th>Choose</th><th>Reason</th></tr></thead>
+<tbody>
+<tr><td>The user requirement, piping class or customer drawing names SF4</td><td>SF4</td><td>Nothing else is compliant, whatever its Ra</td></tr>
+<tr><td>The specification names SF1 and accepts a mechanically polished bore</td><td>SF1</td><td>It meets the requirement; SF4 adds a process step you have not asked for</td></tr>
+<tr><td>Residue after CIP is the failure you are trying to prevent</td><td>SF4</td><td>Electropolished surfaces held less residue in the Alfa Laval comparison</td></tr>
+<tr><td>Tube is SF4 but fittings are quoted SF1</td><td>Match them</td><td>The weakest surface in the line sets the cleaning result</td></tr>
+<tr><td>Drawing gives only "Ra 0.4 µm" with no designation</td><td>Ask the designer</td><td>A bare Ra does not say whether electropolishing is required</td></tr>
+</tbody>
+</table>
+
+<h2>5. Mixing Finishes in One System</h2>
+<p>Most mistakes happen at the boundaries: an SF4 tube run with SF1 tees, a spool welded on site from tube of one finish and bends of another, or a replacement length bought years later to a different line on the order. Put the designation on every line of the bill of materials, not just the tube line, and repeat it on the fitting enquiries. If a section of the plant is SF1 by design, mark where it begins on the isometric.</p>
+
+<h2>6. What the Documents Should Show</h2>
+<ul>
+<li>The EN 10204 3.1 certificate with the heat number, standard and grade, for example ASTM A270 316L.</li>
+<li>An internal Ra report for the lot, with the measured values against the limit of the designation ordered.</li>
+<li>The designation itself, SF1 or SF4, written on the documents so the receiving inspector does not have to infer it.</li>
+</ul>
+<p>Our <a href="/blog/ep-pipe-inspection-checklist/">EP pipe inspection checklist</a> covers the receiving checks in detail, and the <a href="/resources/ra-surface-finish-converter/">Ra converter</a> shows which designation a measured value falls under.</p>
+
+${cta("Need SF1 or SF4 tube?", "Send the size, grade and designation. We quote within 30 minutes, 24×7, with the 3.1 certificate and Ra report per lot.")}
+
+<h2>7. RFQ Lines</h2>
+<ul>
+<li>"ASTM A270 316L welded tube, 38.10 × 1.65 mm, ASME BPE SF4 (Ra 0.38 µm max, electropolished), Ra report per lot."</li>
+<li>"ASTM A270 316L tube, 25.40 × 1.65 mm, ASME BPE SF1 (Ra 0.51 µm max), Ra report per lot."</li>
+<li>"State the ASME BPE edition the project applies."</li>
+</ul>
+
+<h2>8. What We Supply</h2>
+<p>Sakshi Forge, Mumbai, supplies electropolished tube and pipe in 304L and 316L, with 904L supplied electropolished, in SF1 and SF4. Each heat carries an EN 10204 3.1 certificate traced to its heat number, chemistry is checked in a NABL-accredited lab, PMI is done on every length, and each EP lot has an internal Ra report. See <a href="/electropolished-tubes/">electropolished tubes</a>, <a href="/low-ra-electropolished-pipes/">low Ra electropolished pipes</a> and <a href="/asme-bpe-electropolished-tubes/">ASME BPE tubes</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.alfalaval.com/media/stories/pharmaceutical-production/how-to-choose-quality-tubes-and-fittings-for-pharmaceutical-processes-surface-finish/" target="_blank" rel="noopener">Alfa Laval: How to choose quality tubes and fittings for pharmaceutical processes, part 2: surface finish</a></li>
+<li><a href="https://www.asme.org/codes-standards/find-codes-standards/bpe-bioprocessing-equipment" target="_blank" rel="noopener">ASME BPE: Bioprocessing Equipment (ASME)</a></li>
+</ul>
+`,
+    faqs: [
+      { q: "What is the difference between SF1 and SF4?", a: "SF1 is a mechanically polished product-contact surface with a maximum Ra of 0.51 µm (20 µin). SF4 is mechanically polished and then electropolished, with a maximum Ra of 0.38 µm (15 µin)." },
+      { q: "Is a mechanically polished tube with Ra 0.35 µm the same as SF4?", a: "No. SF4 requires electropolishing as well as the Ra limit. A mechanically polished bore stays SF1 even when its Ra reading is lower than 0.38 µm." },
+      { q: "Why is SF4 preferred for pharma product contact?", a: "The electropolished surface has fewer sharp peaks and a chromium-enriched layer, and in a published comparison it held less residue after cleaning than mechanically polished surfaces at similar Ra." },
+      { q: "Should fittings have the same finish as the tube?", a: "Yes. Give every component in the product-contact line the same designation. A single SF1 fitting in an SF4 line becomes the hardest point to clean." },
+      { q: "What documents come with SF1 or SF4 tube?", a: "An EN 10204 3.1 certificate traced to heat number and an internal Ra report for each EP lot, with the designation ordered written on them." }
+    ]
+  },
+  {
+    id: "electropolished-vs-bright-annealed-tubes",
+    slug: "electropolished-vs-bright-annealed-tubes",
+    seoTitle: "Electropolished vs Bright Annealed Tube: BA vs EP Explained",
+    title: "Electropolished vs Bright Annealed (BA) Stainless Tube: What Each Term Means and Which to Order",
+    category: "Surface Finish & EP",
+    date: "December 4, 2026",
+    readTime: "7 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "BA vs EP tube: bright annealing is a heat treatment, electropolishing removes metal from the bore. How each is made, Ra figures and what to put on the order.",
+    image: "",
+    tags: ["Bright Annealed", "Electropolished", "BA Tube", "EP Tube", "Surface Finish"],
+    keyTakeaways: [
+      "Bright annealing (BA) is a heat treatment done in a hydrogen-rich protective atmosphere, so the tube leaves the furnace bright and free of scale.",
+      "Electropolishing (EP) is an electrochemical step that dissolves metal from the high points of the bore.",
+      "The two are not points on one scale: BA describes how the tube was annealed, EP describes how the bore was finished.",
+      "Published Ra figures for BA tube disagree, so 'BA' on an order does not guarantee any ASME BPE finish.",
+      "If a Ra limit matters, order an SF designation and a Ra report, not a process name alone."
+    ],
+    content: `
+<h2>1. The Short Answer</h2>
+<p>Bright annealed and electropolished are answers to different questions. <strong>Bright annealing</strong> is how the tube is softened after cold work: in a furnace filled with hydrogen or a nitrogen-hydrogen mix, so no scale forms and no acid pickling is needed. <strong>Electropolishing</strong> is a finishing step on the bore: the tube is made the anode in an acid electrolyte, and the current dissolves the micro-peaks. A buyer who needs a guaranteed bore roughness should order a finish designation, such as ASME BPE SF4, and a Ra report.</p>
+
+<h2>2. Three Common Conditions Compared</h2>
+<table>
+<thead><tr><th>Condition</th><th>How it is made</th><th>Surface it leaves</th><th>Published Ra figures</th></tr></thead>
+<tbody>
+<tr><td>Annealed and pickled (AP)</td><td>Annealed in air or a controlled atmosphere, then pickled in nitric and hydrofluoric acid to remove scale, then passivated</td><td>Matte, silver-grey</td><td>0.8 to 1.6 µm (Global Seamless); up to 1.6 µm (SSM Alloys)</td></tr>
+<tr><td>Bright annealed (BA)</td><td>Annealed in pure hydrogen or cracked ammonia (75% H₂ / 25% N₂), so the surface stays free of oxide scale</td><td>Bright metallic, no pickling marks</td><td>0.4 to 0.8 µm (Global Seamless); up to 0.4 µm (SSM Alloys)</td></tr>
+<tr><td>Electropolished (EP)</td><td>Tube is the anode in an acid electrolyte; current dissolves the high points of the bore</td><td>Bright, smooth, chromium-enriched surface layer</td><td>ASME BPE SF4 sets 0.38 µm maximum; one supplier quotes lower figures for semiconductor grades</td></tr>
+</tbody>
+</table>
+<p>The two published sources on BA disagree by a factor of two at the top end. That alone is why a process name is a weak basis for acceptance.</p>
+
+<h2>3. What Bright Annealing Does Well</h2>
+<p>Because the furnace atmosphere prevents oxide scale, BA tube skips the acid pickle. Global Seamless notes this avoids the micro-pitting that pickling can cause on sensitive alloys, and that the surface leaves the furnace oxide-free. Suppliers list BA tube for food, pharmaceutical, pure water and high-purity chemical lines where a clean, bright bore is wanted but no BPE finish is called up.</p>
+
+<h2>4. What Electropolishing Adds</h2>
+<p>Electropolishing removes a thin layer of metal and takes the high points first, so it rounds off the peaks that mechanical polishing or drawing leave behind. It also leaves a surface layer richer in chromium. In a comparison published by Alfa Laval, electropolished surfaces held far less residue after cleaning than mechanically polished ones at similar Ra values. That cleanability is why biopharma product-contact lines are commonly specified SF4. The process steps are explained in our <a href="/blog/electropolishing-stainless-steel-pipes-guide/">electropolishing guide</a>, and the follow-up treatment in <a href="/blog/passivation-after-electropolishing/">passivation after electropolishing</a>.</p>
+
+<h2>5. Which to Order</h2>
+<table>
+<thead><tr><th>Requirement on your drawing</th><th>What to order</th></tr></thead>
+<tbody>
+<tr><td>ASME BPE SF4 or "electropolished, Ra 0.38 µm max"</td><td>EP tube to SF4, with a Ra report per lot</td></tr>
+<tr><td>ASME BPE SF1</td><td>Mechanically polished tube to SF1; see <a href="/blog/sf1-vs-sf4-surface-finish/">SF1 vs SF4</a></td></tr>
+<tr><td>"BA" with no Ra limit</td><td>Ask the designer whether a bore finish is actually required before you compare quotes</td></tr>
+<tr><td>"BA, Ra 0.4 µm max"</td><td>Treat the Ra as the acceptance test and ask for a measured report</td></tr>
+</tbody>
+</table>
+<p>The common trap is an engineer reading "bright" as "smooth enough for pharma". BA describes the anneal. Only a measured Ra, against a stated limit, tells you about the bore.</p>
+
+<h2>6. How to Check What Arrived</h2>
+<ul>
+<li>The 3.1 certificate states the standard, grade, heat number and the delivery condition.</li>
+<li>For EP tube, the Ra report gives measured values against the designation ordered.</li>
+<li>Look along the bore under good light: EP has an even, bright finish; polishing lines or a matte band at the weld are signs to query.</li>
+</ul>
+<p>See our <a href="/blog/ep-pipe-inspection-checklist/">EP pipe inspection checklist</a> for the full receiving routine.</p>
+
+${cta("Ordering EP tube?", "Tell us the size, grade and finish designation. Quote within 30 minutes, 24×7, with the 3.1 certificate and Ra report per EP lot.")}
+
+<h2>7. What We Supply</h2>
+<p>Sakshi Forge, Mumbai, supplies electropolished tube and pipe to ASTM A270, A269, A249 and A312 in 304L and 316L, with 904L supplied electropolished, in SF1 and SF4. Every heat carries an EN 10204 3.1 certificate traced to its heat number, PMI is done on every length, and each EP lot has an internal Ra report. Start with <a href="/electropolished-tubes/">electropolished tubes</a> or <a href="/astm-a270-electropolished-tubes/">ASTM A270 tubes</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.globalseamless.com/bright-annealing-vs-pickling/" target="_blank" rel="noopener">Global Seamless: Bright annealing vs pickling for tubes</a></li>
+<li><a href="https://ssmalloys.com/ap-vs-ba-vs-ep-stainless-steel-tube/" target="_blank" rel="noopener">SSM Alloys: AP, BA and EP stainless tube surface treatments compared</a></li>
+<li><a href="https://www.alfalaval.com/media/stories/pharmaceutical-production/how-to-choose-quality-tubes-and-fittings-for-pharmaceutical-processes-surface-finish/" target="_blank" rel="noopener">Alfa Laval: Surface finish of tubes and fittings for pharmaceutical processes</a></li>
+</ul>
+`,
+    faqs: [
+      { q: "Is bright annealed tube the same as electropolished tube?", a: "No. Bright annealing is a heat treatment in a hydrogen-rich atmosphere that leaves the tube free of scale. Electropolishing is an electrochemical step that removes metal from the bore. A tube can be bright annealed without being electropolished." },
+      { q: "What is the Ra of bright annealed tube?", a: "Published figures disagree: one supplier gives up to 0.4 µm, another gives 0.4 to 0.8 µm. If the roughness matters, order a Ra limit and a measured report rather than relying on the process name." },
+      { q: "Does BA tube meet ASME BPE SF4?", a: "Not by itself. SF4 means mechanically polished and electropolished with Ra 0.38 µm maximum. Order SF4 and a Ra report if that is what your specification requires." },
+      { q: "Why does bright annealing avoid pickling?", a: "The furnace atmosphere of hydrogen or cracked ammonia stops oxide scale forming, so there is no scale to remove with acid." },
+      { q: "Which is better for pharma product contact?", a: "Pharma product-contact lines are commonly specified to an ASME BPE finish such as SF4, which is electropolished. Follow the finish named in your user requirement or piping class." }
+    ]
   }
 ];

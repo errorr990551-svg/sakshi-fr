@@ -229,6 +229,8 @@ export const blogPosts = [
 </ul>
 <p>Most Indian buyers who regret their choice made it for the wrong reason: they bought MP for a product-contact line to save cost, then faced cleaning problems or audit queries later.</p>
 
+<p>Bright annealed (BA) tube is a third term buyers meet here. It describes the anneal, not the bore finish; see <a href="/blog/electropolished-vs-bright-annealed-tubes/">electropolished vs bright annealed tube</a>.</p>
+
 <h2>6. Can You Combine Both?</h2>
 <p>Yes, and in high-purity work this is common. A pipe is first mechanically polished to a target roughness (say, a fine grit finish), then electropolished.</p>
 <p>The reason is that electropolishing smooths and improves a surface, but it cannot fully rescue a very rough one. Starting from a good mechanical finish and then electropolishing gives a lower final Ra, and a more consistent result, than EP alone on a coarse surface.</p>
@@ -934,6 +936,7 @@ export const blogPosts = [
 <p>SF4 is the designation most often asked for on pharma and biotech product-contact tube. Sakshi Forge supplies SF1 and SF4 finishes, with an internal Ra report for each EP lot. To convert a reading between µm and µin and see which designation it falls into, use the <a href="/resources/ra-surface-finish-converter/">Ra surface finish converter</a>.</p>
 <p><strong>Food and dairy standards:</strong> Standards such as 3-A Sanitary Standards and EHEDG guidance focus on cleanability, and commonly reference product-contact Ra limits around 0.8 µm for many applications.</p>
 <p>Standards get revised, and your project may apply a particular edition. Check the current text, and quote the exact category or limit on your purchase order rather than writing "as per BPE".</p>
+<p>Choosing between the two finishes we supply? <a href="/blog/sf1-vs-sf4-surface-finish/">SF1 vs SF4</a> sets them side by side with a decision table.</p>
 
 <h2>7. How to Write a Clear Ra Specification</h2>
 <p>A good surface-finish line in your purchase order covers:</p>

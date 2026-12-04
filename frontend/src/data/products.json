@@ -6264,108 +6264,100 @@
     "Category": "Forged Fittings",
     "Product Name": "90° Elbow",
     "URL Slug": "forged-fittings/90-degree-elbow",
-    "Meta Title (<=60 chars)": "90° Elbow Manufacturer & Supplier | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality 90° Elbow (Forged Fittings) from Sakshi Forge Mumbai. Grades: SS 304/316, CS A105, Alloy Steel (as specified). Size: 1/8\" – 4\" NB.",
-    "H1 Tag": "90° Elbow – Threaded & Socket Weld Forged Fitting",
+    "Meta Title (<=60 chars)": "90° Forged Elbow Manufacturer | ASME B16.11 Class 3000 & 6000",
+    "Meta Description (<=160 chars)": "Threaded 90° forged elbows to ASME B16.11 in F304L and F316L. Class 3000 vs 6000 centre-to-end and wall thickness table. Quote in 30 minutes.",
+    "H1 Tag": "90° Forged Threaded Elbow Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "90° elbow manufacturer India",
     "Secondary Keywords (3-5)": "90° elbow supplier, forged 90° elbow, ASME B16.11 90° elbow",
-    "Target Industries": "Oil & Gas | Petrochemical | Power Generation | Marine | Pharmaceutical",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" NB | Pressure Class: 2000 / 3000 / 6000 / 9000 LBS | End Connection: Threaded (NPT/BSPT) or Socket Weld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Key Specs": "Specification | Value\nProduct | 90° Elbow\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Female NPT to ASME B1.20.1, or as stated on your drawing\nClass | 2000, 3000 or 6000: name it in your RFQ\nAngle | 90°\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Changes of direction in threaded small-bore lines",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "90° Elbows are forged fittings used to change the direction of pipe runs by a right angle. Manufactured from bar stock in stainless steel, carbon steel, and alloy steel, they are precision machined and thread/socket-weld finished for a leak-tight, high-pressure joint. Suitable for oil & gas, chemical processing, marine, power, and general engineering piping systems.",
-    "Key Features": "Sharp, accurate 90° bend geometry ; Uniform wall thickness at the bend ; Threaded (NPT/BSPT) or socket weld end options ; High pressure and temperature capability ; Custom material grades and sizes",
-    "Applications": "Process Piping | Instrumentation Lines | Utility Piping | Steam & Water Lines",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A threaded forged 90° elbow turns a line through a right angle with a female NPT thread at each end; its class sets the wall thickness. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below compares Class 3000 and Class 6000 centre-to-end and minimum wall in millimetres. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/90elbow.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the 90° Elbow?",
-        "a": "The 90° Elbow is available in SS 304/316, CS A105 and alloy steel grades, size 1/8\"–4\" NB, pressure class 2000–9000 LBS, with threaded or socket weld ends as per ASME B16.11 and MSS SP-79."
+        "q": "What is the centre-to-end of a 1 inch Class 3000 90° elbow?",
+        "a": "44 mm, with a minimum wall of 4.98 mm, as published by Wermac from ASME B16.11. In Class 6000 the figures are 51 mm and 9.93 mm."
       },
       {
-        "q": "Which end connections are available for the 90° Elbow?",
-        "a": "Both NPT/BSPT threaded and socket weld ends are offered, selected based on the pipe schedule and service requirement."
+        "q": "How much thicker is a Class 6000 elbow than Class 3000?",
+        "a": "Up to NPS 1-1/2 the published minimum wall of Class 6000 is about twice that of Class 3000, while the centre-to-end grows by only 4 to 9 mm."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the 90° Elbow?",
-        "a": "Yes, every batch is supplied with MTC as per EN 10204 3.1, along with dimensional and visual inspection reports."
+        "q": "Does the thread length change with class?",
+        "a": "No. The minimum perfect thread length B is the same in Class 3000 and 6000 at each size, for example 14.7 mm at NPS 1."
       }
-    ]
+    ],
+    "TL;DR": "Threaded 90° forged elbows to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, Class 3000 vs 6000 compared. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "208",
     "Category": "Forged Fittings",
     "Product Name": "45° Elbow",
     "URL Slug": "forged-fittings/45-degree-elbow",
-    "Meta Title (<=60 chars)": "45° Elbow Manufacturer & Supplier | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality 45° Elbow (Forged Fittings) from Sakshi Forge Mumbai. Grades: SS 304/316, CS A105, Alloy Steel (as specified). Size: 1/8\" – 4\" NB.",
-    "H1 Tag": "45° Elbow – Threaded & Socket Weld Forged Fitting",
+    "Meta Title (<=60 chars)": "45° Forged Elbow Manufacturer in Mumbai | ASME B16.11 Threaded",
+    "Meta Description (<=160 chars)": "Threaded 45° forged elbows to ASME B16.11 in F304L and F316L. Centre-to-end C for Class 2000, 3000 and 6000, offset tips. Quote in 30 minutes.",
+    "H1 Tag": "45° Forged Threaded Elbow Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "45° elbow manufacturer India",
     "Secondary Keywords (3-5)": "45° elbow supplier, forged 45° elbow, ASME B16.11 45° elbow",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power Generation | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" NB | Pressure Class: 2000 / 3000 / 6000 / 9000 LBS | End Connection: Threaded (NPT/BSPT) or Socket Weld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Key Specs": "Specification | Value\nProduct | 45° Elbow\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Female NPT to ASME B1.20.1, or as stated on your drawing\nClass | 2000, 3000 or 6000: name it in your RFQ\nAngle | 45°\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Offsets and gentle changes of direction in threaded lines",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "45° Elbows provide a gentler directional change than a 90° elbow, reducing pressure drop and turbulence in the piping line. Forged from bar stock and precision machined, they are available in stainless steel, carbon steel, and alloy steel for a wide range of industrial services.",
-    "Key Features": "Precise 45° angle for smooth flow transition ; Lower pressure drop than 90° elbows ; Threaded or socket weld end options ; Consistent wall thickness and bore alignment ; Custom material grades and sizes",
-    "Applications": "Process Piping | Utility Lines | Skid Piping | Water & Steam Lines",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A threaded forged 45° elbow turns a line through half a right angle; two in series make an offset round an obstacle. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives centre-to-end C for Class 2000, 3000 and 6000 in millimetres. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/45elbow.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the 45° Elbow?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–4\" NB, pressure class 2000–9000 LBS, threaded or socket weld ends, manufactured to ASME B16.11 and MSS SP-79."
+        "q": "What is the centre-to-end of a 2 inch Class 3000 45° elbow?",
+        "a": "44 mm, as published by Wermac from ASME B16.11. Confirm against the edition named on your order."
       },
       {
-        "q": "Where is the 45° Elbow typically used?",
-        "a": "It is used where a gradual change in flow direction is needed to minimize turbulence and pressure loss, common in process and utility piping."
+        "q": "Does class change the size of a 45° elbow?",
+        "a": "Below NPS 2-1/2 it does. From NPS 2-1/2 up, Class 2000 and 3000 have the same centre-to-end C, and at NPS 4 all three classes share 79 mm."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the 45° Elbow?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection documentation."
+        "q": "Which grades of 45° elbow do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Ask for other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Threaded 45° forged elbows to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with centre-to-end C by class. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "209",
     "Category": "Forged Fittings",
     "Product Name": "Street Elbow",
     "URL Slug": "forged-fittings/street-elbow",
-    "Meta Title (<=60 chars)": "Street Elbow Manufacturer & Supplier | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality Street Elbow (Forged Fittings) from Sakshi Forge Mumbai. Grades: SS 304/316, CS A105, Alloy Steel (as specified). Size: 1/8\" – 2\" NB.",
-    "H1 Tag": "Street Elbow – Male-Female Threaded Elbow",
+    "Meta Title (<=60 chars)": "Street Elbow Manufacturer in Mumbai | ASME B16.11 Male x Female",
+    "Meta Description (<=160 chars)": "Forged street elbows (male x female NPT) to ASME B16.11 in F304L and F316L. Class 3000 and 6000 centre-to-end table, NPS 1/2 to 2. Quote in 30 minutes.",
+    "H1 Tag": "Forged Street Elbow Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "street elbow manufacturer India",
     "Secondary Keywords (3-5)": "street elbow supplier, forged street elbow, ASME B16.11 street elbow",
-    "Target Industries": "Instrumentation | Oil & Gas | Marine | Engineering | Construction",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 2\" NB | Pressure Class: 2000 / 3000 / 6000 LBS | End Connection: Male NPT x Female NPT | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, ASME B1.20.1",
+    "Key Specs": "Specification | Value\nProduct | Street Elbow (90°, male x female)\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | NPT to ASME B1.20.1: one female end, one male end\nClass | 3000 or 6000: name it in your RFQ\nSize range in the standard tables | NPS 1/2 to 2\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Tight corners where a nipple and standard elbow would not fit",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Street Elbows have one male (threaded pipe) end and one female (socket) end, allowing a direct connection between a pipe and a fitting without a separate nipple. Available in 90° and 45° configurations for compact piping arrangements.",
-    "Key Features": "Male x Female threaded configuration ; Eliminates need for a separate nipple ; Available in 90° and 45° angles ; Compact design for tight spaces ; Stainless, carbon and alloy steel options",
-    "Applications": "Instrumentation Hook-ups | Compact Skid Piping | Panel Piping",
-    "Standards": "ASME B16.11, ASME B1.20.1",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A street elbow is a 90° elbow with one female and one male NPT end, so it screws straight into a fitting without a nipple. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives centre to female end and centre to male end for Class 3000 and 6000, NPS 1/2 to 2. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/streetelbow.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Street Elbow?",
-        "a": "Street Elbows are available in SS 304/316, CS A105 and alloy steel, size 1/8\"–2\" NB, pressure class 2000–6000 LBS, with male x female NPT threads per ASME B16.11."
+        "q": "What is a street elbow?",
+        "a": "A 90° elbow with a female thread at one end and a male thread at the other, so it screws directly into a fitting or valve without a nipple."
       },
       {
-        "q": "How is a Street Elbow different from a standard elbow?",
-        "a": "A street elbow has one male threaded end and one female threaded end, allowing it to connect directly to a pipe without a separate nipple."
+        "q": "What are the dimensions of a 1 inch Class 3000 street elbow?",
+        "a": "Centre to female end 44 mm and centre to male end 57 mm, as published by Wermac from ASME B16.11."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Street Elbow?",
-        "a": "Yes, MTC as per EN 10204 3.1 is issued with every supply, along with dimensional inspection reports."
+        "q": "Is a Class 6000 street elbow bigger?",
+        "a": "Yes. From NPS 1/2 to 1-1/2, each Class 6000 street elbow has the same centre-to-end figures as the Class 3000 street elbow one size larger."
+      },
+      {
+        "q": "Which grades do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Forged street elbows to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, Class 3000 and 6000, NPS 1/2 to 2. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "210",
@@ -6480,180 +6472,164 @@
     "Category": "Forged Fittings",
     "Product Name": "Cross",
     "URL Slug": "forged-fittings/cross",
-    "Meta Title (<=60 chars)": "Cross Manufacturer & Supplier | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality Cross (Forged Fittings) from Sakshi Forge Mumbai. Grades: SS 304/316, CS A105, Alloy Steel (as specified). Size: 1/8\" – 4\" NB.",
-    "H1 Tag": "Cross – Four-Way Forged Fitting",
+    "Meta Title (<=60 chars)": "Forged Cross Manufacturer in Mumbai | ASME B16.11 Threaded",
+    "Meta Description (<=160 chars)": "Threaded forged crosses to ASME B16.11 in F304L and F316L. Centre-to-end by class 2000/3000/6000 and face-to-face table. Quote in 30 minutes.",
+    "H1 Tag": "Forged Threaded Cross Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "cross manufacturer India",
     "Secondary Keywords (3-5)": "cross supplier, forged cross, ASME B16.11 cross",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Fire Fighting | Marine",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" NB | Pressure Class: 2000 / 3000 / 6000 LBS | End Connection: Threaded (NPT/BSPT) or Socket Weld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Key Specs": "Specification | Value\nProduct | Cross (four-way)\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Female NPT to ASME B1.20.1, or as stated on your drawing\nClass | 2000, 3000 or 6000: name it in your RFQ\nOutlets | Four, at 90°; equal or reducing as stated on the RFQ\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Headers and points where flow splits or joins in several directions",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Crosses connect four pipe runs at 90° intervals, used where flow must be split or combined in multiple directions from a single point. Available in equal and reducing configurations.",
-    "Key Features": "Four-way flow distribution ; Equal or reducing branch options ; Threaded or socket weld ends ; High strength forged construction ; Custom material grades and sizes",
-    "Applications": "Header Distribution | Fire Sprinkler Systems | Multi-Directional Piping",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A forged threaded cross has four female NPT outlets at 90° and, at the same class and size, the same centre-to-end dimension as a tee or 90° elbow. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives centre-to-end A for Class 2000, 3000 and 6000, with the face-to-face length across two outlets. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/cross.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Cross?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–4\" NB, pressure class 2000–6000 LBS, threaded or socket weld ends per ASME B16.11."
+        "q": "What is the centre-to-end of a 1 inch Class 3000 threaded cross?",
+        "a": "44 mm, as published by Wermac from ASME B16.11, so the length across two opposite outlets is 88 mm. Confirm against the edition named on your order."
       },
       {
-        "q": "When is a Cross fitting used instead of two Tees?",
-        "a": "A Cross is used where a single point must distribute or collect flow in four directions, saving space compared to two separate tees."
+        "q": "Is a cross the same size as a tee?",
+        "a": "In the Wermac B16.11 tables, a threaded tee and cross of the same class and NPS share the same centre-to-end A and band outside diameter D, and so does a 90° elbow."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Cross?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with full inspection reports."
+        "q": "Does a higher class cross take more space?",
+        "a": "Yes. From NPS 1/2 to 1-1/2, a Class 3000 cross has the centre-to-end of a Class 2000 cross one size larger, and Class 6000 that of Class 3000 one size larger."
+      },
+      {
+        "q": "Which grades of forged cross do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Threaded forged crosses to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with a centre-to-end table by class. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "214",
     "Category": "Forged Fittings",
     "Product Name": "Coupling",
     "URL Slug": "forged-fittings/coupling",
-    "Meta Title (<=60 chars)": "Coupling Manufacturer & Supplier | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality Coupling (Forged Fittings) from Sakshi Forge Mumbai. Grades: SS 304/316, CS A105, Alloy Steel (as specified). Size: 1/8\" – 4\" NB.",
-    "H1 Tag": "Coupling – Straight Pipe Connector",
+    "Meta Title (<=60 chars)": "Forged Coupling Manufacturer in Mumbai | ASME B16.11 Threaded",
+    "Meta Description (<=160 chars)": "Threaded forged couplings to ASME B16.11 in F304L and F316L. Full, half and reducing types, Class 3000 vs 6000 length and OD table. Quote in 30 minutes.",
+    "H1 Tag": "Forged Threaded Coupling Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "coupling manufacturer India",
     "Secondary Keywords (3-5)": "coupling supplier, forged coupling, ASME B16.11 coupling",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Construction",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" NB | Pressure Class: 2000 / 3000 / 6000 / 9000 LBS | End Connection: Threaded (NPT/BSPT) or Socket Weld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Key Specs": "Specification | Value\nProduct | Coupling (full, half or reducing)\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Female NPT to ASME B1.20.1, or as stated on your drawing\nClass | 3000 or 6000: name it in your RFQ\nTypes | Full, half and reducing; state which on the RFQ\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Joining threaded pipes; threaded outlets on pipes and vessels",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Couplings join two pipe lengths of the same size in a straight line, providing a strong, leak-tight connection. Available in threaded and socket weld types across all standard pressure classes.",
-    "Key Features": "Straight, in-line pipe connection ; Threaded or socket weld end options ; High strength forged body ; Consistent bore alignment ; Custom material grades and sizes",
-    "Applications": "Pipe Line Extension | Repair Joints | Utility Piping",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A threaded forged coupling is a short female-threaded sleeve: full couplings join two pipes, half couplings make a welded-on outlet and reducing couplings join two sizes. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below compares Class 3000 and 6000 length and outside diameter. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/coupling.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Coupling?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–4\" NB, pressure class 2000–9000 LBS, threaded or socket weld ends per ASME B16.11 and MSS SP-79."
+        "q": "Is a Class 6000 coupling longer than a Class 3000 coupling?",
+        "a": "No. In the Wermac B16.11 table the length A is the same in both classes, for example 60 mm at NPS 1. Only the outside diameter grows, from 44 mm to 57 mm at NPS 1."
       },
       {
-        "q": "What is the difference between a Full Coupling and a Half Coupling?",
-        "a": "A Full Coupling connects two pipe ends, while a Half Coupling has one threaded/socket weld end and one weld-on end to the vessel or pipe wall."
+        "q": "What is the difference between a full and a half coupling?",
+        "a": "A full coupling is threaded at both ends and joins two pipes. A half coupling is threaded at one end and is usually welded to a pipe or vessel as an outlet."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Coupling?",
-        "a": "Yes, MTC as per EN 10204 3.1 is issued with every supply along with dimensional inspection."
+        "q": "Which grades of coupling do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Ask for other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Threaded forged couplings to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L: full, half and reducing. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "215",
     "Category": "Forged Fittings",
     "Product Name": "Half Coupling",
     "URL Slug": "forged-fittings/half-coupling",
-    "Meta Title (<=60 chars)": "Half Coupling Manufacturer & Supplier | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality Half Coupling (Forged Fittings) from Sakshi Forge Mumbai. Grades: SS 304/316, CS A105, Alloy Steel (as specified). Size: 1/8\" – 2\" NB.",
-    "H1 Tag": "Half Coupling – Weld-On Branch Connector",
+    "Meta Title (<=60 chars)": "Half Coupling Manufacturer in Mumbai | ASME B16.11 Threaded",
+    "Meta Description (<=160 chars)": "Forged half couplings to ASME B16.11 in F304L and F316L for threaded outlets. OD and thread table for Class 3000 and 6000, RFQ list. Quote in 30 minutes.",
+    "H1 Tag": "Forged Half Coupling Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "half coupling manufacturer India",
     "Secondary Keywords (3-5)": "half coupling supplier, forged half coupling, ASME B16.11 half coupling",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Instrumentation | Marine",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 2\" NB | Pressure Class: 3000 / 6000 LBS | End Connection: Threaded (NPT) or Socket Weld x Weld-On | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79, MSS SP-97",
+    "Key Specs": "Specification | Value\nProduct | Half Coupling\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Female NPT to ASME B1.20.1 at one end, or as stated on your drawing\nClass | 3000 or 6000: name it in your RFQ\nLength | As per your drawing, confirmed on the quotation\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Threaded outlets for gauges, thermowells, vents, drains and small branches",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Half Couplings have one threaded or socket weld end and one plain end that is directly welded onto a pipe or vessel wall, commonly used to create small branch or instrumentation connections.",
-    "Key Features": "One threaded/socket-weld end, one weld-on end ; Compact branch connection solution ; Available in standard and heavy pattern ; High strength forged construction ; Custom material grades and sizes",
-    "Applications": "Instrument Nozzles | Vessel Branch Connections | Small Bore Tie-ins",
-    "Standards": "ASME B16.11, MSS SP-79, MSS SP-97",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A half coupling is threaded female NPT at one end; the plain end is usually welded to a pipe, header or vessel to make a threaded outlet. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives outside diameter for Class 3000 and 6000 and the minimum thread lengths in millimetres. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/halfcoupling.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Half Coupling?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–2\" NB, pressure class 3000–6000 LBS, threaded/socket weld x weld-on end per ASME B16.11 and MSS SP-97."
+        "q": "What is a half coupling used for?",
+        "a": "It is usually welded onto a pipe, header or vessel to give a threaded outlet for a gauge, thermowell, vent, drain or small branch."
       },
       {
-        "q": "Where are Half Couplings typically installed?",
-        "a": "They are welded directly onto vessels, tanks, or run pipes to create small bore branch or instrument connections."
+        "q": "What is the outside diameter of a 1 inch half coupling?",
+        "a": "44 mm in Class 3000 and 57 mm in Class 6000, from the Wermac table for threaded full and half couplings to ASME B16.11."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Half Coupling?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "How long is a half coupling?",
+        "a": "The Wermac table gives no separate half-coupling length, so the length is taken from your drawing and confirmed on the quotation."
       }
-    ]
+    ],
+    "TL;DR": "Forged half couplings to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with OD and thread figures. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "216",
     "Category": "Forged Fittings",
     "Product Name": "Reducing Coupling",
     "URL Slug": "forged-fittings/reducing-coupling",
-    "Meta Title (<=60 chars)": "Reducing Coupling Manufacturer & Supplier | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality Reducing Coupling (Forged Fittings) from Sakshi Forge Mumbai. Grades: SS 304/316, CS A105, Alloy Steel (as specified). Quote within 30 minutes.",
-    "H1 Tag": "Reducing Coupling – Two-Size Pipe Connector",
+    "Meta Title (<=60 chars)": "Reducing Coupling Manufacturer in Mumbai | Threaded, Forged",
+    "Meta Description (<=160 chars)": "Forged threaded reducing couplings in F304L and F316L. Thread length at each end for one-step reductions, ordering notes, RFQ list. Quote in 30 minutes.",
+    "H1 Tag": "Forged Reducing Coupling Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "reducing coupling manufacturer India",
     "Secondary Keywords (3-5)": "reducing coupling supplier, forged reducing coupling, ASME B16.11 reducing coupling",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/4\" x 1/8\" – 4\" x 3\" NB | Pressure Class: 2000 / 3000 / 6000 LBS | End Connection: Threaded (NPT/BSPT) or Socket Weld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Key Specs": "Specification | Value\nProduct | Reducing Coupling\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Female NPT to ASME B1.20.1 at both ends (two sizes), or as stated on your drawing\nClass | 3000 or 6000: name it in your RFQ\nLength and OD | As per your drawing, confirmed on the quotation\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Straight reductions in threaded lines",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Reducing Couplings join two pipes of different diameters in a straight line, eliminating the need for a separate reducer and additional joint.",
-    "Key Features": "Connects two different pipe sizes in-line ; Threaded or socket weld end options ; Smooth internal transition ; High strength forged body ; Custom material grades and sizes",
-    "Applications": "Pipe Size Transition | Line Reduction | Utility Piping",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A reducing coupling joins a larger threaded pipe to a smaller one in a straight line, with a different female NPT size at each end. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives the minimum perfect thread length at each end for one-step reductions; length and OD are confirmed against your drawing. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/reducingcoupling.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Reducing Coupling?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, sizes from 1/4\"x1/8\" to 4\"x3\" NB, pressure class 2000–6000 LBS, per ASME B16.11 and MSS SP-79."
+        "q": "Why use a reducing coupling instead of a bushing?",
+        "a": "It makes the change of size with one part. A bushing screwed into a full coupling adds a part and one more threaded joint."
       },
       {
-        "q": "How does a Reducing Coupling differ from a Bushing?",
-        "a": "A Reducing Coupling has two female (socket/threaded) ends of different sizes, while a Bushing has one male and one female end."
+        "q": "What thread length does a 1 x 3/4 reducing coupling have?",
+        "a": "The minimum perfect thread length B in the B16.11 threaded fitting tables published by Wermac is 14.7 mm at NPS 1 and 12.7 mm at NPS 3/4."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Reducing Coupling?",
-        "a": "Yes, MTC as per EN 10204 3.1 is issued with every supply along with inspection documentation."
+        "q": "Which grades do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Ask for other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Forged threaded reducing couplings in ASTM A182 F304/F304L/F316/F316L, with thread lengths at each end. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "217",
     "Category": "Forged Fittings",
     "Product Name": "Full Coupling",
     "URL Slug": "forged-fittings/full-coupling",
-    "Meta Title (<=60 chars)": "Full Coupling Manufacturer & Supplier | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality Full Coupling (Forged Fittings) from Sakshi Forge Mumbai. Grades: SS 304/316, CS A105, Alloy Steel (as specified). Size: 1/8\" – 4\" NB.",
-    "H1 Tag": "Full Coupling – Standard Straight Coupling",
+    "Meta Title (<=60 chars)": "Full Coupling Manufacturer in Mumbai | ASME B16.11 Class 6000",
+    "Meta Description (<=160 chars)": "Forged full couplings to ASME B16.11 in F304L and F316L. Class 6000 length, OD and thread length table, how to check both ends. Quote in 30 minutes.",
+    "H1 Tag": "Forged Full Coupling Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "full coupling manufacturer India",
     "Secondary Keywords (3-5)": "full coupling supplier, forged full coupling, ASME B16.11 full coupling",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Construction",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" NB | Pressure Class: 3000 / 6000 / 9000 LBS | End Connection: Threaded (NPT/BSPT) or Socket Weld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Key Specs": "Specification | Value\nProduct | Full Coupling\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Female NPT to ASME B1.20.1 at both ends, or as stated on your drawing\nClass | 3000 or 6000: name it in your RFQ\nEnds | Same NPS both ends\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Extending threaded lines and joining two pipe lengths",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Full Couplings are the standard in-line connector joining two pipes of the same size, offering greater thread engagement length than a merchant coupling for higher pressure service.",
-    "Key Features": "Full-length thread engagement ; Straight, in-line same-size connection ; Threaded or socket weld end options ; High strength forged body ; Custom material grades and sizes",
-    "Applications": "High Pressure Pipe Joints | Utility Lines | Repair Connections",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A full coupling is threaded female NPT from both ends and joins two pipes of the same size in a straight line. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives Class 6000 length, outside diameter and minimum thread lengths in millimetres. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/fullcoupling.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Full Coupling?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–4\" NB, pressure class 3000–9000 LBS, per ASME B16.11 and MSS SP-79."
+        "q": "What are the dimensions of a 1/2 inch Class 6000 full coupling?",
+        "a": "Length 48 mm and outside diameter 38 mm, with a minimum perfect thread of 10.9 mm and useful thread of 13.6 mm at each end, as published by Wermac from ASME B16.11."
       },
       {
-        "q": "Why choose a Full Coupling over a standard Coupling?",
-        "a": "A Full Coupling offers longer thread engagement, giving greater joint strength for higher pressure or higher vibration applications."
+        "q": "Can a full coupling be taken apart?",
+        "a": "Not without turning one of the pipes, because both are held by the threads. Where a joint must be opened later, a union is the usual choice."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Full Coupling?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "Which grades do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Forged full couplings to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with a Class 6000 dimension table. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "218",
@@ -7156,108 +7132,96 @@
     "Category": "Forged Fittings",
     "Product Name": "Bushing",
     "URL Slug": "forged-fittings/bushing",
-    "Meta Title (<=60 chars)": "Bushing Manufacturer & Supplier | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality Bushing (Forged Fittings) from Sakshi Forge Mumbai. Grades: SS 304/316, CS A105, Alloy Steel (as specified). Quote within 30 minutes.",
-    "H1 Tag": "Bushing – Male-Female Reducing Fitting",
+    "Meta Title (<=60 chars)": "Bushing Manufacturer in Mumbai | ASME B16.11 Hex Bushing vs Plug",
+    "Meta Description (<=160 chars)": "Forged threaded bushings to ASME B16.11 in F304L and F316L. Hex bushing vs hex plug: thread, across flats and hex height table. Quote in 30 minutes.",
+    "H1 Tag": "Forged Threaded Bushing Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "bushing manufacturer India",
     "Secondary Keywords (3-5)": "bushing supplier, forged bushing, ASME B16.11 bushing",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/4\" x 1/8\" – 4\" x 1/2\" NB | Pressure Class: 2000 / 3000 / 6000 LBS | End Connection: Male x Female NPT/BSPT | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Key Specs": "Specification | Value\nProduct | Bushing\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Male NPT outside, female NPT inside, to ASME B1.20.1\nClass | As stated on your drawing\nHead | Hex head unless your drawing names another\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Reducing fitting outlets for gauges, small valves and smaller pipe",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Bushings connect two fittings of different sizes with a male thread on one end and a female thread on the other, providing a compact size reduction within a single fitting.",
-    "Key Features": "Male x Female reducing connection ; Compact, single-piece size transition ; Threaded or socket weld options ; Available in hex head pattern ; Custom material grades and sizes",
-    "Applications": "Fitting Size Reduction | Instrumentation Adaptation",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A threaded bushing has a male NPT thread outside and a smaller female thread inside, and reduces a fitting outlet to a smaller pipe. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below sets the hex head bushing beside the hex plug: same thread length and spanner size, lower hexagon. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/bushing.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Bushing?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, sizes from 1/4\"x1/8\" to 4\"x1/2\" NB, pressure class 2000–6000 LBS, per ASME B16.11 and MSS SP-79."
+        "q": "Does a hex bushing take the same spanner as a hex plug?",
+        "a": "Yes. At each NPS in the Wermac B16.11 tables, the nominal size across flats is the same for both, for example 35 mm at NPS 1. The bushing hexagon is lower: 6 mm against 10 mm."
       },
       {
-        "q": "What is the difference between a Bushing and a Reducing Coupling?",
-        "a": "A Bushing has one male and one female end, while a Reducing Coupling has two female ends of different sizes."
+        "q": "What does a bushing do?",
+        "a": "It screws into a female outlet and reduces it to a smaller female thread, so a smaller pipe, gauge or valve can be fitted."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Bushing?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "Which grades do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Forged threaded bushings to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, compared with hex plugs. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "233",
     "Category": "Forged Fittings",
     "Product Name": "Hex Bushing",
     "URL Slug": "forged-fittings/hex-bushing",
-    "Meta Title (<=60 chars)": "Hex Bushing Manufacturer & Supplier | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality Hex Bushing (Forged Fittings) from Sakshi Forge Mumbai. Grades: SS 304/316, CS A105, Alloy Steel (as specified). Quote within 30 minutes.",
-    "H1 Tag": "Hex Bushing – Hexagonal Head Reducing Fitting",
+    "Meta Title (<=60 chars)": "Hex Bushing Manufacturer in Mumbai | ASME B16.11 Dimensions",
+    "Meta Description (<=160 chars)": "Forged hex head bushings to ASME B16.11 in F304L and F316L. Thread length, hex height and across-flats table, one-size caution. Quote in 30 minutes.",
+    "H1 Tag": "Hex Bushing Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "hex bushing manufacturer India",
     "Secondary Keywords (3-5)": "hex bushing supplier, forged hex bushing, ASME B16.11 hex bushing",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/4\" x 1/8\" – 4\" x 1/2\" NB | Pressure Class: 2000 / 3000 / 6000 LBS | End Connection: Male x Female NPT/BSPT | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Key Specs": "Specification | Value\nProduct | Hex Head Bushing\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Male NPT outside, female NPT inside, to ASME B1.20.1\nClass | As stated on your drawing\nHead | Hexagon\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Fitting gauges, small valves and smaller pipe to larger outlets",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Hex Bushings are a bushing variant with a hexagonal head at the larger (female) end, allowing wrench tightening while reducing to a smaller male thread size.",
-    "Key Features": "Hexagonal head at the female end ; Male x Female reducing connection ; Wrench-tightening capability ; Compact single-piece transition ; Custom material grades and sizes",
-    "Applications": "Fitting Size Reduction | Valve & Instrument Adaptation",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A hex bushing screws into a female outlet by its hexagon head and reduces it to a smaller female thread. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives minimum thread length, hex height and across-flats size in millimetres, with the caution on one-size reductions. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/hexbushing.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Hex Bushing?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, sizes from 1/4\"x1/8\" to 4\"x1/2\" NB, pressure class 2000–6000 LBS, per ASME B16.11 and MSS SP-79."
+        "q": "What are the dimensions of a 1 inch hex bushing?",
+        "a": "Minimum thread length 19 mm, minimum hex height 6 mm and nominal 35 mm across flats, as published by Wermac from ASME B16.11."
       },
       {
-        "q": "Why choose a Hex Bushing over a plain Bushing?",
-        "a": "The hexagonal head allows for easier wrench tightening, especially in blind or recessed installations."
+        "q": "Can a one-size hex bushing be used anywhere?",
+        "a": "The Wermac bushing page cautions that hex head bushings of one-size reduction should not be used where they might be subject to harmful loads and forces other than internal pressures."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Hex Bushing?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "Which grades do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Ask for other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Forged hex head bushings to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with a dimension table in mm. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "234",
     "Category": "Forged Fittings",
     "Product Name": "Reducing Bushing",
     "URL Slug": "forged-fittings/reducing-bushing",
-    "Meta Title (<=60 chars)": "Reducing Bushing Manufacturer & Supplier | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality Reducing Bushing (Forged Fittings) from Sakshi Forge Mumbai. Grades: SS 304/316, CS A105, Alloy Steel (as specified). Quote within 30 minutes.",
-    "H1 Tag": "Reducing Bushing – Multi-Step Reducing Fitting",
+    "Meta Title (<=60 chars)": "Reducing Bushing Manufacturer in Mumbai | One-Size Caution",
+    "Meta Description (<=160 chars)": "Forged reducing bushings in F304L and F316L. Which one-size reductions the B16.11 caution covers, male thread length, safer options. Quote in 30 minutes.",
+    "H1 Tag": "Reducing Bushing Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "reducing bushing manufacturer India",
     "Secondary Keywords (3-5)": "reducing bushing supplier, forged reducing bushing, ASME B16.11 reducing bushing",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/4\" x 1/8\" – 4\" x 1/2\" NB | Pressure Class: 2000 / 3000 / 6000 LBS | End Connection: Male x Female NPT/BSPT | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Key Specs": "Specification | Value\nProduct | Reducing Bushing\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Male NPT outside, female NPT inside, to ASME B1.20.1\nClass | As stated on your drawing\nReduction | State male and female NPS, for example 1 x 1/2\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Stepping down outlets where loads are mainly internal pressure",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Reducing Bushings provide a size transition between a male and female thread, often available in multiple standard reduction steps for flexible fitting combinations.",
-    "Key Features": "Multiple standard reduction steps ; Male x Female threaded connection ; Compact single-piece transition ; Hex or flat head options ; Custom material grades and sizes",
-    "Applications": "Multi-Step Size Reduction | Fitting-to-Fitting Adaptation",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A reducing bushing steps a female outlet down to a smaller thread; the size of the step decides where it can be used. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below lists one-step size pairs with the male thread length, and the page explains the caution on one-size reductions. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/reducingbushing.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Reducing Bushing?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, sizes from 1/4\"x1/8\" to 4\"x1/2\" NB, pressure class 2000–6000 LBS, per ASME B16.11 and MSS SP-79."
+        "q": "Is a one-size reducing bushing safe?",
+        "a": "A cautionary note on the Wermac B16.11 bushing page says hex head bushings of one-size reduction should not be used where they might be subject to harmful loads and forces other than internal pressures."
       },
       {
-        "q": "Can Reducing Bushings be stacked for larger reductions?",
-        "a": "Stacking multiple bushings is generally discouraged for pressure service; a single-step reducing fitting sized correctly is recommended instead."
+        "q": "What can I use instead of a one-size bushing under load?",
+        "a": "A reducing coupling, which holds both threads in a full sleeve, or a larger reduction such as 1 x 1/2."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Reducing Bushing?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "Which grades do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Forged reducing bushings in ASTM A182 F304/F304L/F316/F316L, with one-step size pairs and the load caution. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "235",

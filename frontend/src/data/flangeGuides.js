@@ -457,4 +457,85 @@ export const FLANGE_GUIDES = {
       },
     ],
   },
+  // Target of the retired "ss flanges buyers guide", "A182 flange grades" and "flanges for oil and gas" URLs (4 Dec 2026).
+  'stainless-steel-flanges': {
+    updated: '2026-12-04',
+    sections: [
+      {
+        h2: 'Choosing a Stainless Flange in Three Decisions',
+        paragraphs: [
+          'Most stainless flange enquiries come down to three choices made in order: the type, which sets how the flange joins the pipe; the pressure class, which sets its thickness and bolting; and the grade, which must suit the fluid and match the pipe. Get those three right and the rest of the order (facing, bore, documents) follows from the piping specification.',
+          'Sakshi Forge, Mumbai, supplies stainless flanges to ASME B16.5 in ASTM A182 F304, F304L, F316 and F316L. If your line needs any other grade, name it in the enquiry and we confirm in writing before we quote.',
+        ],
+      },
+      {
+        h2: 'Flange Type by Service',
+        paragraphs: [
+          'Each type below has its own page with a table only that type needs, such as the bore by schedule for weld necks or the thread data for threaded flanges.',
+        ],
+        table: {
+          caption: 'Which stainless flange type fits which duty, and where to read more',
+          head: ['Type', 'Joined to the pipe by', 'Typical duty', 'Page'],
+          rows: [
+            ['Weld neck', 'Butt weld at the end of a tapered hub', 'High pressure, cycling temperature, joints that are radiographed', '[Weld neck flanges](/flanges/weld-neck-flanges/)'],
+            ['Slip-on', 'Two fillet welds, inside and outside', 'Low-pressure utility and water lines where fit-up speed matters', '[Slip-on flanges](/flanges/slip-on-flanges/)'],
+            ['Socket weld', 'One fillet weld; pipe sits in a socket', 'Small-bore instrument, drain and dosing lines, up to NPS 3', '[Socket weld flanges](/flanges/socket-weld-flanges/)'],
+            ['Threaded', 'NPT taper thread, no welding', 'Areas where hot work is not allowed', '[Threaded flanges](/flanges/threaded-flanges/)'],
+            ['Lap joint', 'Loose ring over a welded stub end', 'Lines opened often; only the stub end needs the costly grade', '[Lap joint flanges](/flanges/lap-joint-flanges/)'],
+            ['Blind', 'Bolted over an open flange; no bore', 'Line ends, test points, future tie-ins', '[Blind flanges](/flanges/blind-flanges/)'],
+          ],
+        },
+      },
+      {
+        h2: 'ASTM A182 Grades for Stainless Flanges',
+        paragraphs: [
+          'Stainless forged flanges are bought to ASTM A182, which prefixes each grade with F for forged. The carbon limit is what separates each pair: the L grade caps carbon at 0.030%, so the zone beside a weld does not lose chromium to carbide and turn prone to intergranular attack. Molybdenum, present only in the 316 family, is what lifts resistance to pitting in chloride.',
+        ],
+        table: {
+          caption: 'The four A182 stainless flange grades we supply, with UNS and EN numbers',
+          head: ['A182 grade', 'UNS', 'EN number', 'Carbon, max', 'Molybdenum', 'Pick it when'],
+          rows: [
+            ['F304', 'S30400', '1.4301', '0.08%', 'None', 'Bolted, non-welded duty in clean water or mild chemicals'],
+            ['F304L', 'S30403', '1.4307', '0.030%', 'None', 'The flange is welded to 304L pipe'],
+            ['F316', 'S31600', '1.4401', '0.08%', '2.00–3.00%', 'Chlorides or acids are present and the flange is not welded'],
+            ['F316L', 'S31603', '1.4404', '0.030%', '2.00–3.00%', 'Welded lines in chemical, pharma utility or coastal service'],
+          ],
+        },
+        subsections: [
+          {
+            h3: 'Match the Flange to the Pipe',
+            paragraphs: [
+              'A weld between F316L and 304L pipe is possible but leaves the joint only as good as the weaker side. Order the flange in the same grade family as the pipe, and use dual-certified material (for example F316/F316L) when one stock must cover both. Our guide to [PREN and corrosion resistance](/blog/pren-corrosion-resistance-stainless-grades/) shows how the grades rank against pitting.',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Stainless Flanges in Oil and Gas Service',
+        paragraphs: [
+          'Carbon steel to ASTM A105 is the usual flange material on hydrocarbon lines. Stainless flanges appear where the fluid or the setting would corrode carbon steel: chemical injection and dosing lines, instrument and sampling tubing, produced-water and utility systems offshore, and plant areas in salt air.',
+          'Three points decide whether a stainless flange is right for such a line:',
+        ],
+        bullets: [
+          'Sour service. If the fluid contains hydrogen sulphide, the purchase order should name NACE MR0175 / ISO 15156. Send that requirement with the enquiry so it is confirmed before quoting.',
+          'Facing. Higher classes on oil and gas lines often use ring-type joint (RTJ) faces in place of raised face. State the facing and the gasket type with the class.',
+          'Size. ASME B16.5 stops at NPS 24. Larger flanges belong to ASME B16.47, which has two series that do not bolt to each other, so the series must be named.',
+        ],
+      },
+      {
+        h2: 'Before You Send the Enquiry',
+        bullets: [
+          'Type and facing, for example weld neck RF or blind RTJ.',
+          'NPS and pressure class under ASME B16.5; for a weld neck, the pipe schedule the bore must match.',
+          'A182 grade: F304, F304L, F316 or F316L, or the other grade your specification names.',
+          'Any service requirement such as NACE MR0175 / ISO 15156.',
+          'Quantity per size. Every lot comes with an EN 10204 3.1 certificate traced to heat number and a PMI check on every piece.',
+        ],
+        paragraphs: [
+          'This is what we need to quote without coming back to you. For the reasoning behind each choice, read our [industrial flanges guide](/blog/industrial-flanges-guide-types-faces-classes/) and the [ASME B16.5 vs EN 1092-1 vs JIS B2220 comparison](/blog/asme-b16-5-vs-en-1092-1-vs-jis-b2220-flanges/). Bolt circles and outside diameters for Class 150 are on the [flange dimension chart](/flange-dimension-chart/).',
+        ],
+        cta: CTA,
+      },
+    ],
+  },
 };

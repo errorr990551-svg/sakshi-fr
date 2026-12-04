@@ -79,6 +79,9 @@ const STANDARDS = [
   [/\bBPE\b/, 'https://www.asme.org/codes-standards/find-codes-standards/bpe-bioprocessing-equipment', 'ASME BPE: Bioprocessing Equipment standard (ASME)'],
 ];
 const SOURCE_TITLES = {
+  'https://webstore.ansi.org/standards/mss/msssp832025': 'MSS SP-83: Class 3000 and 6000 pipe unions, socket welding and threaded (ANSI Webstore)',
+  'https://webstore.ansi.org/standards/mss/msssp952024': 'MSS SP-95-2024: swage(d) nipples and bull plugs (ANSI Webstore)',
+  'https://store.accuristech.com/mss/products/2932051': 'MSS SP-97: integrally reinforced forged branch outlet fittings (Accuris store)',
   'https://alloys.copper.org/alloy/C51000': 'C51000 alloy data: composition, properties, typical uses (Copper Development Association)',
   'https://alloys.copper.org/alloy/C52100': 'C52100 alloy data: composition, properties, typical uses (Copper Development Association)',
   'https://alloys.copper.org/alloy/C54400': 'C54400 alloy data: composition, properties, typical uses (Copper Development Association)',

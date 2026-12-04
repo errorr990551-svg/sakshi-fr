@@ -1,6 +1,7 @@
 import React from 'react';
 import { FileText, ShieldCheck, CheckCircle2, ArrowRight, HelpCircle, Table, Layers } from 'lucide-react';
 import Breadcrumbs from './Breadcrumbs';
+import CategoryGuide from './CategoryGuide';
 
 export default function StandardPage({ standardData, onEnquireClick }) {
   if (!standardData) return null;
@@ -97,6 +98,8 @@ export default function StandardPage({ standardData, onEnquireClick }) {
               </div>
             </>
           )}
+
+          {standardData.guide && <div style={{ marginBottom: '3rem' }}><CategoryGuide guide={standardData.guide} /></div>}
 
           {/* FAQs */}
           {faqs && faqs.length > 0 && (

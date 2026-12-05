@@ -122,6 +122,9 @@ function matchRoute(currentPath) {
   if (cleanPath === '/weight-calculator') {
     return { type: 'weight-calculator', data: null };
   }
+  if (cleanPath === '/procurement-tools') {
+    return { type: 'procurement-tools', data: null };
+  }
 
   if (cleanPath === '/market-area' || cleanPath === '/marketplace') {
     return { type: 'market-area', data: null };
@@ -365,6 +368,7 @@ function buildSitemapGroups() {
     link('Resources', '/resources/'),
     ...epBuildSpecData.filter((p) => p.page_type.startsWith('Resource/')).map((p) => link(p.h1, p.url)),
     link('Metal Weight Calculator', '/weight-calculator/'),
+    link('Procurement Tools', '/procurement-tools/'),
     link('Flange Dimension Chart', '/flange-dimension-chart/'), link('Flange Weight Chart', '/flange-weight-chart/'),
     link('Flange Bolt Chart', '/flange-bolt-chart/'), link('Pipe Schedule Chart', '/pipe-schedule-chart/'),
   ]);

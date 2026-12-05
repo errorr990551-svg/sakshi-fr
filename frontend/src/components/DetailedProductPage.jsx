@@ -9,6 +9,8 @@ import { parseKeySpecs } from '../utils/schemaHelpers';
 import categoriesData from '../data/categories.json';
 import { responsiveImg } from '../utils/imgSize';
 
+import BuyerSpecCard from './BuyerSpecCard';
+
 export default function DetailedProductPage({ product, onEnquireClick }) {
   const [activeTab, setActiveTab] = useState('overview');
   const [openFaq, setOpenFaq] = useState(0);
@@ -786,6 +788,8 @@ export default function DetailedProductPage({ product, onEnquireClick }) {
           </div>
         </div>
       </section>
+
+      <BuyerSpecCard product={product} onEnquireClick={onEnquireClick} />
 
       {/* 6. Collapsible FAQ Section */}
       {customFaqs.length > 0 && (

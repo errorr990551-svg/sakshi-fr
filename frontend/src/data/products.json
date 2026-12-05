@@ -6400,72 +6400,72 @@
     "Category": "Forged Fittings",
     "Product Name": "Equal Tee",
     "URL Slug": "forged-fittings/equal-tee",
-    "Meta Title (<=60 chars)": "Equal Tee Manufacturer in Mumbai | ASME B16.11 Forged",
-    "Meta Description (<=160 chars)": "Forged equal tee to ASME B16.11, three same-size ends for a 90° branch, in 304/304L/316/316L. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Equal Tee – Three-Way Forged Fitting",
+    "Meta Title (<=60 chars)": "Equal Tee Manufacturer in Mumbai | ASME B16.11 Threaded Tee",
+    "Meta Description (<=160 chars)": "Threaded forged equal tees to ASME B16.11 in F304L and F316L. Centre-to-end, band OD and wall by Class 2000/3000/6000. Quote in 30 minutes.",
+    "H1 Tag": "Forged Equal Tee Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "equal tee manufacturer India",
     "Secondary Keywords (3-5)": "equal tee supplier, forged equal tee, ASME B16.11 equal tee",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Pharmaceutical",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" NB | Pressure Class: 2000 / 3000 / 6000 / 9000 LBS | End Connection: Threaded (NPT/BSPT) or Socket Weld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Key Specs": "Specification | Value\nProduct | Equal Tee\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nEnds | Female NPT to ASME B1.20.1, or as stated on your drawing\nClass | 2000, 3000 or 6000: name it in your RFQ\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Branch lines of the same size as the run",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Equal Tees split or combine flow into three equal-diameter branches at 90°. Forged and machined for dimensional accuracy, they are available in stainless, carbon, and alloy steel with threaded or socket weld ends.",
-    "Key Features": "All three ports of equal bore size ; Accurate 90° branch alignment ; Threaded or socket weld end options ; High strength forged construction ; Custom material grades and sizes",
-    "Applications": "Branch Piping | Header Distribution | Utility Lines",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A forged equal tee has three outlets of the same size: two on the run and one branch at 90°. Sakshi Forge, Mumbai, supplies threaded equal tees to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives centre-to-end A, band outside diameter D and minimum wall G for Class 2000, 3000 and 6000, so you can check run length and clearance on your layout. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/equaltee.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Equal Tee?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–4\" NB, pressure class 2000–9000 LBS, threaded or socket weld ends per ASME B16.11 and MSS SP-79."
+        "q": "How long is a 1 inch Class 3000 threaded equal tee?",
+        "a": "The centre-to-end A is 44 mm, so the run is 88 mm end to end, as published by Wermac from ASME B16.11. Confirm against the edition named on your order."
       },
       {
-        "q": "What is the difference between an Equal Tee and a Reducing Tee?",
-        "a": "An Equal Tee has all three ports of the same bore size, while a Reducing Tee has one or more branch ports smaller than the run."
+        "q": "Does the class change the thread of a tee?",
+        "a": "No. The minimum thread length is the same for Class 2000, 3000 and 6000. A higher class adds metal around the thread, so the tee is longer and has a thicker wall."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Equal Tee?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "Should I use an equal tee with a bushing or a reducing tee?",
+        "a": "Where the branch is smaller than the run, a reducing tee avoids the extra joint that a bushing in the branch adds."
+      },
+      {
+        "q": "Which grades of equal tee do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Threaded equal tees to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with a centre-to-end table by class. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "212",
     "Category": "Forged Fittings",
     "Product Name": "Reducing Tee",
     "URL Slug": "forged-fittings/reducing-tee",
-    "Meta Title (<=60 chars)": "Reducing Tee Manufacturer in Mumbai | Forged SW & Threaded",
-    "Meta Description (<=160 chars)": "Forged reducing tee with a branch smaller than the run, in 304/304L/316/316L, Mumbai. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Reducing Tee – Three-Way Fitting with Reduced Branch",
+    "Meta Title (<=60 chars)": "Reducing Tee Manufacturer in Mumbai | ASME B16.11 Socket Weld",
+    "Meta Description (<=160 chars)": "Forged socket weld reducing tees to ASME B16.11 in F304L and F316L. How to write run × run × branch, socket bore and depth table. Quote in 30 minutes.",
+    "H1 Tag": "Forged Reducing Tee Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "reducing tee manufacturer India",
     "Secondary Keywords (3-5)": "reducing tee supplier, forged reducing tee, ASME B16.11 reducing tee",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" x 1/8\" – 3\" NB | Pressure Class: 2000 / 3000 / 6000 LBS | End Connection: Threaded (NPT/BSPT) or Socket Weld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Key Specs": "Specification | Value\nProduct | Reducing Tee\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11\nEnds | Socket weld or female NPT, as stated on your RFQ\nClass | 3000 or 6000 socket weld: name it in your RFQ\nSize | Run × run × branch, for example 2 × 2 × 1\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Branch lines smaller than the run",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Reducing Tees connect a smaller branch line to a larger run pipe, allowing flow diversion without full-size branching. Manufactured to precise reduction ratios in stainless, carbon, and alloy steel.",
-    "Key Features": "Run and branch of different bore sizes ; Precise reduction ratio machining ; Threaded or socket weld end options ; High strength forged body ; Custom material grades and sizes",
-    "Applications": "Branch Connections | Instrumentation Tie-ins | Header Reduction",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A forged reducing tee has a branch smaller than the run, so one fitting replaces an equal tee with a bushing. Sakshi Forge, Mumbai, supplies reducing tees to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. This page shows how to write the size as run × run × branch and gives socket bore, socket depth and body dimensions for Class 3000 and 6000 socket weld tees. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/reducingtee.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Reducing Tee?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, run and branch sizes from 1/8\" to 4\" NB, pressure class 2000–6000 LBS, per ASME B16.11 and MSS SP-79."
+        "q": "How do I write the size of a reducing tee?",
+        "a": "Give the two run ends first and the branch last, for example 2 × 2 × 1 for an NPS 2 run with an NPS 1 branch."
       },
       {
-        "q": "How is the reduction size specified for a Reducing Tee?",
-        "a": "It is specified as run size x run size x branch size (e.g. 2\" x 2\" x 1\"), with the branch being the reduced port."
+        "q": "What is the socket depth of a 2 inch socket weld tee?",
+        "a": "The minimum socket depth J at NPS 2 is 16 mm, as published by Wermac from ASME B16.11. Confirm against the edition named on your order."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Reducing Tee?",
-        "a": "Yes, MTC as per EN 10204 3.1 is issued with each supply along with inspection documentation."
+        "q": "Which pipe schedule goes with Class 3000 and 6000 socket weld fittings?",
+        "a": "Class 3000 is normally matched with Schedule 80 pipe and Class 6000 with Schedule 160. Name both the class and the pipe schedule in your RFQ."
+      },
+      {
+        "q": "Which grades of reducing tee do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Socket weld and threaded reducing tees to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, sized run × run × branch. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "213",
@@ -6852,36 +6852,36 @@
     "Category": "Forged Fittings",
     "Product Name": "Union",
     "URL Slug": "forged-fittings/union",
-    "Meta Title (<=60 chars)": "Forged Union Manufacturer in Mumbai | MSS SP-83 SW & Threaded",
-    "Meta Description (<=160 chars)": "Forged union to MSS SP-83: a joint you open without turning the pipe, in 304/304L/316/316L. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Union – Detachable Pipe Joint",
+    "Meta Title (<=60 chars)": "Forged Union Manufacturer in Mumbai | MSS SP-83 Class 3000",
+    "Meta Description (<=160 chars)": "Forged stainless unions to MSS SP-83, Class 3000, F304L and F316L. Working pressure vs temperature in psi, union vs coupling. Quote in 30 minutes.",
+    "H1 Tag": "Forged Union Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "union manufacturer India",
     "Secondary Keywords (3-5)": "union supplier, forged union, ASME B16.11 union",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" NB | Pressure Class: 2000 / 3000 / 6000 LBS | End Connection: Threaded (NPT/BSPT) or Socket Weld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-83",
+    "Key Specs": "Specification | Value\nProduct | Union\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | MSS SP-83\nEnds | Socket weld or female NPT, as stated on your RFQ\nClass | 3000\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Joints that must open for maintenance without turning the pipe",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Unions provide a joint that can be disconnected without cutting the pipe or rotating either connected line, consisting of two threaded end pieces and a central nut that draws them together.",
-    "Key Features": "Detachable, three-piece design ; No pipe rotation needed for disassembly ; Threaded or socket weld end options ; Ground-joint or O-ring seal available ; Custom material grades and sizes",
-    "Applications": "Serviceable Pipe Joints | Equipment Isolation Points | Maintenance-Friendly Lines",
-    "Standards": "ASME B16.11, MSS SP-83",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A forged union joins two pipes with a nut and two ends, so the joint can be opened without turning either pipe. Sakshi Forge, Mumbai, supplies Class 3000 unions to MSS SP-83 in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives the working pressure of each grade from 100 °F to 1000 °F, as published from MSS SP-83, so you can check the rating at your design temperature. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/union.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Union?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–4\" NB, pressure class 2000–6000 LBS, threaded or socket weld ends per ASME B16.11 and MSS SP-83."
+        "q": "What is the working pressure of a Class 3000 F316 union?",
+        "a": "2915 psi at 100 °F, falling to 1830 psi at 600 °F, as published from MSS SP-83. Check the rating at your design temperature."
       },
       {
-        "q": "Why use a Union instead of a Coupling?",
-        "a": "A Union allows a joint to be disconnected for maintenance without cutting the pipe, unlike a fixed Coupling."
+        "q": "Why is an F316L union rated lower than F316?",
+        "a": "The L grades have lower strength, so their working pressure is lower at every temperature in the table, and no L-grade rating is published above 850 °F."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Union?",
-        "a": "Yes, MTC as per EN 10204 3.1 is issued with every supply along with inspection documentation."
+        "q": "When should I use a union instead of a coupling?",
+        "a": "Use a union where the joint must be opened later, for example beside a valve or instrument. A coupling makes a fixed joint."
+      },
+      {
+        "q": "Which grades of union do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Class 3000 forged unions to MSS SP-83 in ASTM A182 F304/F304L/F316/F316L, with a pressure-temperature table. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "225",
@@ -6960,36 +6960,36 @@
     "Category": "Forged Fittings",
     "Product Name": "Pipe Cap",
     "URL Slug": "forged-fittings/pipe-cap",
-    "Meta Title (<=60 chars)": "Forged Pipe Cap Manufacturer in Mumbai | ASME B16.11",
-    "Meta Description (<=160 chars)": "Forged pipe cap to ASME B16.11, socket weld or threaded end closure, in 304/304L/316/316L. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Pipe Cap – Threaded End Closure",
+    "Meta Title (<=60 chars)": "Forged Pipe Cap Manufacturer in Mumbai | ASME B16.11 SW & NPT",
+    "Meta Description (<=160 chars)": "Forged stainless pipe caps to ASME B16.11, threaded and socket weld, Class 3000/6000, F304L and F316L. Dimension tables in mm. Quote in 30 minutes.",
+    "H1 Tag": "Forged Pipe Cap Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "pipe cap manufacturer India",
     "Secondary Keywords (3-5)": "pipe cap supplier, forged pipe cap, ASME B16.11 pipe cap",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Construction",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" NB | Pressure Class: 2000 / 3000 / 6000 LBS | End Connection: Female NPT/BSPT or Socket Weld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Key Specs": "Specification | Value\nProduct | Pipe Cap\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11\nEnds | Female NPT to ASME B1.20.1 or socket weld, as stated on your RFQ\nClass | 3000 or 6000: name it in your RFQ\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Closing pipe ends, dead ends and lines to be extended later",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Pipe Caps close off the end of a pipe or fitting, providing a pressure-tight seal for line termination, testing, or future connection points.",
-    "Key Features": "Complete end-of-line closure ; Threaded or socket weld options ; High pressure sealing capability ; Simple, reliable installation ; Custom material grades and sizes",
-    "Applications": "Line Termination | Hydrostatic Test Closures | Future Tie-in Points",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A forged pipe cap closes a pipe end from the outside: it screws onto a male-threaded pipe or takes the pipe into a socket for a fillet weld. Sakshi Forge, Mumbai, supplies pipe caps to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The tables below give length, diameter and end wall for threaded caps and socket depth, length and diameter for socket weld caps, in Class 3000 and 6000. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/pipecap.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Pipe Cap?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–4\" NB, pressure class 2000–6000 LBS, threaded or socket weld per ASME B16.11 and MSS SP-79."
+        "q": "What is the difference between a pipe cap and a plug?",
+        "a": "A cap closes a pipe end from the outside. A plug screws into a female thread in a fitting and closes it from the inside."
       },
       {
-        "q": "What is the difference between a Pipe Cap and a Plug?",
-        "a": "A Cap fits over the outside of a pipe end, while a Plug threads into the inside of a fitting or pipe."
+        "q": "How long is a 1 inch Class 3000 pipe cap?",
+        "a": "41 mm for a threaded cap and 26 mm for a socket weld cap, as published by Wermac from ASME B16.11. Confirm against the edition named on your order."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Pipe Cap?",
-        "a": "Yes, MTC as per EN 10204 3.1 is issued with every supply along with inspection documentation."
+        "q": "Should I choose a threaded or a socket weld cap?",
+        "a": "A threaded cap can be removed, which suits a line that will be extended later. A socket weld cap is permanent and shorter at the same size."
+      },
+      {
+        "q": "Which grades of pipe cap do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Threaded and socket weld pipe caps to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with dimension tables. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "228",
@@ -7588,36 +7588,36 @@
     "Category": "Forged Fittings",
     "Product Name": "Weldolet",
     "URL Slug": "forged-fittings/weldolet",
-    "Meta Title (<=60 chars)": "Weldolet Manufacturer in Mumbai | MSS SP-97 Butt-Weld Outlet",
-    "Meta Description (<=160 chars)": "Weldolet to MSS SP-97: a butt-weld branch outlet on the run pipe, in 304/304L/316/316L. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Weldolet – Buttweld Branch Outlet Fitting",
+    "Meta Title (<=60 chars)": "Weldolet Manufacturer in Mumbai | MSS SP-97 Welding Outlet",
+    "Meta Description (<=160 chars)": "Stainless welding outlets (Weldolet® type) to MSS SP-97 in F304L and F316L. Height A table NPS 1/2–24, root gap, schedules. Quote in 30 minutes.",
+    "H1 Tag": "Weldolet (Welding Outlet) Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "weldolet manufacturer India",
     "Secondary Keywords (3-5)": "weldolet supplier, forged weldolet, ASME B16.11 weldolet",
-    "Target Industries": "Oil & Gas | Petrochemical | Power Generation | Refining",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Run Size: 1/2\" – 24\" NB | Branch Size: 1/2\" – 12\" NB | Schedule: Matches run pipe schedule (Sch 40 – XXS) | End Connection: Buttweld | Standards: MSS SP-97, ASME B16.9",
+    "Key Specs": "Specification | Value\nProduct | Welding Outlet (Weldolet® type)\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | MSS SP-97\nEnds | Butt-weld branch end, bevelled to the branch pipe schedule\nSize | Run × branch NPS, with both schedules\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Branch connections on larger run pipes",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Weldolets provide a buttweld branch connection contoured to fit directly onto the run pipe, offering an integrally reinforced, full-penetration weld branch tap.",
-    "Key Features": "Buttweld branch outlet ; Contoured base matches run pipe OD Full penetration weld joint ; Integrally reinforced construction ; Custom material grades and sizes",
-    "Applications": "High Pressure Branch Piping | Pipeline Tap-ins",
-    "Standards": "MSS SP-97, ASME B16.9",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A welding outlet is a forged branch fitting welded onto the run pipe, with a butt-weld end for the branch pipe and its own reinforcement. Weldolet® is a registered name of Bonney Forge; the generic name is welding outlet. Sakshi Forge, Mumbai, supplies welding outlets to MSS SP-97 in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives height A for standard weight, size on size, so you can work out the branch height on your drawing. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/weldolet.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Weldolet?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, run size 1/2\"–24\" NB, branch size 1/2\"–12\" NB, buttweld ends per MSS SP-97 and ASME B16.9."
+        "q": "Is a weldolet the same as a welding outlet?",
+        "a": "Weldolet® is a registered name of Bonney Forge. Welding outlet is the generic name for the same kind of butt-weld branch fitting to MSS SP-97."
       },
       {
-        "q": "When is a Weldolet used instead of a Sockolet?",
-        "a": "Weldolets are used for larger branch sizes requiring a buttweld connection, typically above 2\" branch NB, while Sockolets suit smaller socket weld branches."
+        "q": "What is the height of a 2 inch weldolet?",
+        "a": "For standard weight, size on size, height A is 38.10 mm, as published by Wermac from Bonney Forge data. Confirm with the maker for your run and branch size."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Weldolet?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "How do I work out the branch height on a drawing?",
+        "a": "Add the distance from the run centreline to the outside of the run pipe, the root gap and height A. For NPS 2 on NPS 2: 30.2 + 1.6 + 38.1 = 69.9 mm."
+      },
+      {
+        "q": "Which grades of welding outlet do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Welding outlets to MSS SP-97 in ASTM A182 F304/F304L/F316/F316L, with a height table for standard weight. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "246",
@@ -7625,35 +7625,35 @@
     "Product Name": "Sockolet",
     "URL Slug": "forged-fittings/sockolet",
     "Meta Title (<=60 chars)": "Sockolet Manufacturer in Mumbai | MSS SP-97 Socket Weld Outlet",
-    "Meta Description (<=160 chars)": "Sockolet to MSS SP-97: a socket weld branch outlet, in 304/304L/316/316L, Mumbai. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Sockolet – Socket Weld Branch Outlet Fitting",
+    "Meta Description (<=160 chars)": "Stainless socket weld outlets (Sockolet® type) to MSS SP-97 in F304L and F316L. Height A table, Class 3000, bottoming gap. Quote in 30 minutes.",
+    "H1 Tag": "Sockolet (Socket Weld Outlet) Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "sockolet manufacturer India",
     "Secondary Keywords (3-5)": "sockolet supplier, forged sockolet, ASME B16.11 sockolet",
-    "Target Industries": "Oil & Gas | Petrochemical | Power Generation | Marine",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Run Size: 1/2\" – 24\" NB | Branch Size: 1/8\" – 2\" NB | Pressure Class: 3000 / 6000 / 9000 LBS | End Connection: Socket Weld | Standards: MSS SP-97, ASME B16.11",
+    "Key Specs": "Specification | Value\nProduct | Socket Weld Outlet (Sockolet® type)\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | MSS SP-97; socket to ASME B16.11\nEnds | Socket weld branch end\nClass | 3000 or 6000: name it in your RFQ\nSize | Run × branch NPS\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Small branch, vent, drain and instrument connections on run pipes",
     "Schema Type": "Product",
     "Internal Links": "Forged Fittings | Weldolet | Sockolet",
     "CTA": "Request Price & Specs",
-    "Product Description": "Sockolets provide a socket weld branch connection contoured to fit the run pipe, used for small bore branch taps requiring a socket weld joint.",
-    "Key Features": "Socket weld branch outlet ; Contoured base matches run pipe OD Integrally reinforced construction ; Ideal for small bore branch taps ; Custom material grades and sizes",
-    "Applications": "Small Bore Branch Piping | Instrumentation Tap-ins",
-    "Standards": "MSS SP-97, ASME B16.11",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "A socket weld outlet is a forged branch fitting welded onto the run pipe, with a socket for a small branch pipe. Sockolet® is a registered name of Bonney Forge; the generic name is socket weld outlet. Sakshi Forge, Mumbai, supplies socket weld outlets to MSS SP-97 in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives height A for Class 3000, size on size, and the page explains why the branch pipe must stop short of the socket bottom. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
     "Image": "/Stainless Steel Pipe Fittings.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Sockolet?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, run size 1/2\"–24\" NB, branch size 1/8\"–2\" NB, pressure class 3000–9000 LBS, per MSS SP-97."
+        "q": "Is a sockolet the same as a socket weld outlet?",
+        "a": "Sockolet® is a registered name of Bonney Forge. Socket weld outlet is the generic name for the same kind of branch fitting to MSS SP-97."
       },
       {
-        "q": "When is a Sockolet used instead of a Weldolet?",
-        "a": "Sockolets are used for smaller branch sizes (typically up to 2\") requiring a socket weld connection rather than a buttweld joint."
+        "q": "What is the height of a 1 inch Class 3000 sockolet?",
+        "a": "For size on size, height A is 33.33 mm, as published by Wermac from Bonney Forge data. Confirm with the maker for your run and branch size."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Sockolet?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "Why must the pipe not touch the bottom of the socket?",
+        "a": "A bottoming clearance of at least 1/16 in (1.6 mm) lowers residual stress at the root of the weld. Push the pipe in, mark it, and pull it back before tacking."
+      },
+      {
+        "q": "Which grades of socket weld outlet do you supply?",
+        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "Socket weld outlets to MSS SP-97 in ASTM A182 F304/F304L/F316/F316L, with a Class 3000 height table. Quote within 30 minutes: +91 82913 66340."
   },
   {
     "S.No": "247",

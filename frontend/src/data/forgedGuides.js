@@ -5,6 +5,9 @@
 // projectmaterials.com "What Is a Pipe Plug?" (opened 2026-12-04). Pipe ODs: ASME B36.19M, as on /pipe-schedule-chart/.
 // Elbows, street elbows, tees/crosses, couplings and hex bushings: Wermac dim_thd_elbows.html, dim_thd_street_elbows.html,
 // dim_thd_tees.html, dim_thd_couplings.html, dim_thd_bushings.html (opened 2026-12-04, values in mm).
+// Batch 2026-12-05: Wermac dim_thd_tees.html, dim_sw_tee_cross.html, dim_thd_caps.html, dim_sw_caps.html, dim_thd_unions.html (MSS SP-83
+// pressure-temperature table), dimensions_weldolet_size-on-size_std-wt.html, dimensions_sockolet_size-on-size_class-3000-6000.html and
+// olets_general.html (Bonney Forge data, MSS SP-97), all under https://www.wermac.org/, opened 2026-12-05. Undefined letter columns are not used.
 // The square-head NPS 4 row is left out: its published width (65 mm) does not follow the rest of the series.
 
 const CTA = { label: 'Request a plug quotation', href: '/contact-us/' };
@@ -731,6 +734,340 @@ export const FORGED_GUIDES = {
           'Whether the joint carries loads other than pressure (vibration, a hanging valve).',
           'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
           'Quantity and the EN 10204 3.1 certificate traced to heat number.',
+        ],
+        cta: CTA_F,
+      },
+    ],
+  },
+  'forged-fittings/equal-tee': {
+    updated: '2026-12-05',
+    sections: [
+      {
+        h2: 'What an Equal Tee Is, and the Three Numbers That Size It',
+        paragraphs: [
+          'An equal tee has three outlets of the same NPS: two on the run and one branch at 90°. In a threaded ASME B16.11 tee the size is fixed by three published figures: the centre-to-end A from the middle of the fitting to the end of each outlet, the band outside diameter D around each end, and the minimum body wall G. A fourth pair, B and J, is the minimum length of thread that a pipe must engage.',
+          'The class number (2000, 3000 or 6000) does not change the thread. It changes how much metal surrounds it, so a higher class gives a longer and thicker tee at the same NPS. For a fourth outlet see the [forged cross](/forged-fittings/cross/), which shares these figures.',
+        ],
+      },
+      {
+        h2: 'Threaded Equal Tee Dimensions by Class, ASME B16.11 (mm)',
+        paragraphs: [
+          'Read one class across. Minimum thread lengths B and J are the same for every class, so they appear once in the last column.',
+        ],
+        table: {
+          caption: 'Threaded equal tee: centre-to-end A, band OD D and minimum wall G for Class 2000, 3000 and 6000, with minimum thread length B / J (mm)',
+          head: ['NPS', 'Cl 2000 A / D / G', 'Cl 3000 A / D / G', 'Cl 6000 A / D / G', 'Thread B / J'],
+          rows: [
+            ['1/2', '28 / 33 / 3.18', '33 / 38 / 4.09', '38 / 46 / 8.15', '10.9 / 13.6'],
+            ['3/4', '33 / 38 / 3.18', '38 / 46 / 4.32', '44 / 56 / 8.53', '12.7 / 13.9'],
+            ['1', '38 / 46 / 3.68', '44 / 56 / 4.98', '51 / 62 / 9.93', '14.7 / 17.3'],
+            ['1-1/4', '44 / 56 / 3.89', '51 / 62 / 5.28', '60 / 75 / 10.59', '17.0 / 18.0'],
+            ['1-1/2', '51 / 62 / 4.01', '60 / 75 / 5.56', '64 / 84 / 11.07', '17.8 / 18.4'],
+            ['2', '60 / 75 / 4.27', '64 / 84 / 7.14', '83 / 102 / 12.09', '19.0 / 19.2'],
+            ['2-1/2', '76 / 92 / 5.61', '83 / 102 / 7.65', '95 / 121 / 15.29', '23.6 / 28.9'],
+            ['3', '86 / 109 / 5.99', '95 / 121 / 8.84', '106 / 146 / 16.64', '25.9 / 30.5'],
+            ['4', '106 / 146 / 6.55', '114 / 152 / 11.18', '114 / 152 / 18.67', '27.7 / 33.0'],
+          ],
+        },
+      },
+      {
+        h2: 'Using the Table on a Layout',
+        paragraphs: [
+          SRC,
+          'Run length across the tee is 2 × A: a 1 inch Class 3000 tee is 88 mm end to end before pipe goes in. The pipe then enters each outlet by at least the thread length, so the gap between two pipe ends is shorter than 2 × A by that engagement on each side. The band OD D tells you the clearance you need beside the tee for insulation or a neighbouring line.',
+          'If a line already holds a [90° elbow](/forged-fittings/90-degree-elbow/) of the same class, an equal tee of that class sits on the same centreline spacing. If the branch must be smaller than the run, order a [reducing tee](/forged-fittings/reducing-tee/) instead of an equal tee with a [bushing](/forged-fittings/bushing/) in the branch, which adds a joint.',
+        ],
+      },
+      {
+        h2: 'Equal Tee RFQ Checklist',
+        bullets: [
+          'NPS (one size for all three outlets) and the B16.11 class: 2000, 3000 or 6000 for threaded.',
+          'End type: female NPT to ASME B1.20.1, or socket weld with the pipe schedule, or the end your drawing names.',
+          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
+          'Quantity per size, line pressure and temperature, and the EN 10204 3.1 certificate traced to heat number.',
+        ],
+        cta: CTA_F,
+      },
+    ],
+  },
+  'forged-fittings/reducing-tee': {
+    updated: '2026-12-05',
+    sections: [
+      {
+        h2: 'How a Reducing Tee Size Is Written',
+        paragraphs: [
+          'A reducing tee has a branch smaller than the run. Write the size in the order run × run × branch: 2 × 2 × 1 means a 2 inch run with a 1 inch branch. If the two run ends also differ, give all three in the order of your drawing, for example 2 × 1-1/2 × 1, and mark which end is which.',
+          'Most small-bore reducing tees are socket weld. The socket for each end follows its own NPS, so the run sockets and the branch socket are sized from different rows of the table below. The class follows the pipe wall: Class 3000 socket weld suits Schedule 80 pipe and Class 6000 suits Schedule 160, as the [ASME B16.11 guide](/blog/asme-b16-11-forged-fittings-guide/) explains.',
+        ],
+      },
+      {
+        h2: 'Socket Weld Tee Socket and Body Dimensions, ASME B16.11 (mm)',
+        paragraphs: [
+          'B is the socket bore that the pipe slides into, J the minimum socket depth, A the distance from the centre of the tee to the bottom of the socket, and G the minimum body wall. Class 6000 is published here up to NPS 2.',
+        ],
+        table: {
+          caption: 'Socket weld tee per outlet size: socket bore B (max–min), minimum socket depth J, centre to socket bottom A and minimum body wall G for Class 3000 and 6000 (mm)',
+          head: ['NPS', 'Socket bore B', 'Socket depth J', 'Cl 3000 A / G', 'Cl 6000 A / G'],
+          rows: [
+            ['1/2', '21.95–21.70', '10', '15.5 / 3.75', '19.5 / 4.80'],
+            ['3/4', '27.30–27.05', '13', '19.5 / 3.90', '22.5 / 5.55'],
+            ['1', '34.05–33.80', '13', '22 / 4.55', '27 / 6.35'],
+            ['1-1/4', '42.80–42.55', '13', '27 / 4.85', '32 / 6.35'],
+            ['1-1/2', '48.90–48.65', '13', '32 / 5.10', '38 / 7.15'],
+            ['2', '61.35–61.10', '16', '38 / 5.55', '41 / 8.75'],
+            ['2-1/2', '74.20–73.80', '16', '41.5 / 7.00', '–'],
+            ['3', '90.15–89.80', '16', '57.5 / 7.60', '–'],
+            ['4', '115.80–115.45', '19', '66.5 / 8.55', '–'],
+          ],
+        },
+      },
+      {
+        h2: 'Reading a Reducing Size From the Table',
+        paragraphs: [
+          SRC,
+          'Take a 2 × 2 × 1 Class 3000 tee. Each run socket has the NPS 2 bore of 61.10 to 61.35 mm and at least 16 mm depth; the branch socket has the NPS 1 bore of 33.80 to 34.05 mm and at least 13 mm depth. The socket bore is only slightly larger than the pipe OD (60.33 mm and 33.40 mm in ASME B36.19M), which is what lets the fillet weld close the joint. Before welding, pull the pipe back about 1.6 mm from the socket bottom so the weld does not crack as it cools.',
+          'The overall centre-to-end of a reducing tee is set by the maker for each size combination, so ask for it on the quotation if your spool drawing depends on it. For a branch from a large header, a [socket weld outlet](/forged-fittings/sockolet/) on the run pipe is often the better choice than a reducing tee. For a threaded joint compare the [equal tee](/forged-fittings/equal-tee/) table.',
+        ],
+      },
+      {
+        h2: 'Reducing Tee RFQ Checklist',
+        bullets: [
+          'Size as run × run × branch (for example 2 × 2 × 1), the end type and the B16.11 class.',
+          'Pipe schedule for each end: socket weld Class 3000 for Schedule 80, Class 6000 for Schedule 160.',
+          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
+          'Quantity per size combination, design pressure and temperature, and the EN 10204 3.1 certificate traced to heat number.',
+        ],
+        cta: CTA_F,
+      },
+    ],
+  },
+  'forged-fittings/union': {
+    updated: '2026-12-05',
+    sections: [
+      {
+        h2: 'Why a Union Instead of a Coupling',
+        paragraphs: [
+          'A union is a three-piece joint: two end pieces that go on the two pipes and a nut that draws them together. Undo the nut and the line comes apart without turning either pipe. A [coupling](/forged-fittings/coupling/) cannot do that, because unscrewing one end screws the other end in. So a union goes where a pump, a filter, a meter or a valve has to come out for service.',
+          'Forged unions in small bores are made to MSS SP-83. That standard covers Class 3000 unions with threaded or socket weld ends, and it also publishes how much pressure the union may carry as the temperature rises.',
+        ],
+      },
+      {
+        h2: 'Class 3000 Union Working Pressure vs Temperature, MSS SP-83 (psi)',
+        paragraphs: [
+          'Non-shock working pressure for threaded-end Class 3000 unions, by grade. The °C column is the °F value converted. To get bar, multiply psi by 0.0689.',
+        ],
+        table: {
+          caption: 'Non-shock working pressure of Class 3000 stainless unions with threaded ends, MSS SP-83, as published by Wermac (psi)',
+          head: ['°F', '°C', 'F304', 'F316', 'F304L / F316L'],
+          rows: [
+            ['100', '38', '2915', '2915', '2430'],
+            ['200', '93', '2430', '2510', '2050'],
+            ['300', '149', '2140', '2265', '1835'],
+            ['400', '204', '1905', '2080', '1670'],
+            ['500', '260', '1770', '1935', '1545'],
+            ['600', '316', '1680', '1830', '1460'],
+            ['650', '343', '1650', '1800', '1420'],
+            ['700', '371', '1630', '1750', '1390'],
+            ['750', '399', '1610', '1710', '1360'],
+            ['800', '427', '1595', '1680', '1330'],
+            ['850', '454', '1575', '1645', '1300'],
+            ['900', '482', '1555', '1595', '–'],
+            ['950', '510', '1515', '1565', '–'],
+            ['1000', '538', '1300', '1470', '–'],
+          ],
+        },
+      },
+      {
+        h2: 'What the Pressure Table Tells a Buyer',
+        paragraphs: [
+          'Ratings as published by Wermac from MSS SP-83; confirm them against the edition named on your order.',
+          'The low-carbon grades carry less. At 100 °F an F304L or F316L union is rated 2430 psi against 2915 psi for F304 or F316, because the L grades have a lower specified strength. They are chosen where the union will be welded, since low carbon resists corrosion next to the weld.',
+          'Above 850 °F the table gives no figure for the L grades, so do not use them there. Every grade loses rating as it heats: F316 falls from 2915 psi at 100 °F to 1830 psi at 600 °F. Check your design point against the right column before you fix the grade. For a union with different end sizes see the [reducing union](/forged-fittings/reducing-union/).',
+        ],
+      },
+      {
+        h2: 'Union RFQ Checklist',
+        bullets: [
+          'NPS, Class 3000 to MSS SP-83, and the ends: female NPT to ASME B1.20.1, or socket weld with the pipe schedule.',
+          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
+          'Design pressure and temperature, so the rating can be checked against the table above.',
+          'Quantity per size and the EN 10204 3.1 certificate traced to heat number.',
+        ],
+        cta: CTA_F,
+      },
+    ],
+  },
+  'forged-fittings/weldolet': {
+    updated: '2026-12-05',
+    sections: [
+      {
+        h2: 'Weldolet or Welding Outlet: a Butt-Weld Branch on the Run Pipe',
+        paragraphs: [
+          'Weldolet® is a registered name of Bonney Forge; the generic name is welding outlet. It is a forged branch fitting that sits on a hole cut in the run pipe. Its base is shaped to the curve of the run and welded to it, and the top is bevelled to take a butt weld to the branch pipe. The design is covered by MSS SP-97, and the fitting carries its own reinforcement, so no separate pad is needed around the branch.',
+          'Use it where the branch is too small for a full tee on a large header, or where a butt-welded branch is required. For a socket weld branch see the [socket weld outlet](/forged-fittings/sockolet/), and for a threaded one the [threaded outlet](/forged-fittings/threadolet/).',
+        ],
+      },
+      {
+        h2: 'Welding Outlet Height A, Size on Size, Standard Weight (mm)',
+        paragraphs: [
+          'A is the height of the fitting from its base to the branch weld end. The values below are for standard weight, size-on-size fittings, as published by Wermac from Bonney Forge data.',
+        ],
+        table: {
+          caption: 'Weldolet (welding outlet) height A, standard weight, size on size, by branch NPS (mm)',
+          head: ['Branch NPS', 'Height A', 'Branch NPS', 'Height A'],
+          rows: [
+            ['1/2', '19.05', '5', '57.15'],
+            ['3/4', '22.23', '6', '60.30'],
+            ['1', '26.99', '8', '69.85'],
+            ['1-1/4', '31.75', '10', '77.79'],
+            ['1-1/2', '33.34', '12', '85.73'],
+            ['2', '38.10', '14', '88.90'],
+            ['2-1/2', '41.28', '16', '93.66'],
+            ['3', '44.45', '18', '103.19'],
+            ['3-1/2', '50.80', '20', '117.48'],
+            ['4', '50.80', '24', '136.53'],
+          ],
+        },
+      },
+      {
+        h2: 'Branch Height on the Drawing, and the Root Gap',
+        paragraphs: [
+          'The fitting is raised off the run pipe before welding, using spacers such as welding rods, so the gap between the run and the base is even all round. That gap is the root gap X. The height of the branch weld end above the run centreline is then L = run pipe centreline to outside + X + A. Put that L on the isometric, not A alone.',
+          'Example: a 2 inch size-on-size standard weight outlet has A = 38.10 mm. On a run pipe whose outside surface sits 30.2 mm above its centreline (NPS 2, 60.33 mm OD), with a 1.6 mm gap, the branch end sits at about 30.2 + 1.6 + 38.1 = 69.9 mm. Heights for reducing combinations differ, so ask for them on the quotation.',
+        ],
+      },
+      {
+        h2: 'Name Both Schedules When They Differ',
+        paragraphs: [
+          'When the run and branch have the same schedule, the outlet is named by branch size and schedule: a 16 inch standard weight header with a 6 inch standard weight branch takes a 6 inch standard weight fitting. When they differ, give both, for example 16 inch extra strong × 6 inch standard weight, because the run wall sets the reinforcement and the branch end must match the branch pipe wall.',
+          'Do not treat Schedule 40 as the same as standard weight above NPS 10, or Schedule 80 as extra strong above NPS 8: in those sizes the scheduled pipe is heavier. Check walls on the [pipe schedule chart](/pipe-schedule-chart/).',
+        ],
+      },
+      {
+        h2: 'Welding Outlet RFQ Checklist',
+        bullets: [
+          'Run NPS and schedule × branch NPS and schedule (for example 16 XS × 6 STD).',
+          'Standard: MSS SP-97, and the branch bevel your welding procedure needs.',
+          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
+          'Quantity per combination, design pressure and temperature, and the EN 10204 3.1 certificate traced to heat number.',
+        ],
+        cta: CTA_F,
+      },
+    ],
+  },
+  'forged-fittings/sockolet': {
+    updated: '2026-12-05',
+    sections: [
+      {
+        h2: 'Sockolet or Socket Weld Outlet: a Small Branch With a Socket',
+        paragraphs: [
+          'Sockolet® is a registered name of Bonney Forge; the generic name is socket weld outlet. Like a [welding outlet](/forged-fittings/weldolet/), it is welded on a hole in the run pipe, with a base shaped to the run. The difference is the top: a socket that takes the branch pipe and a fillet weld, sized to ASME B16.11, with the fitting design to MSS SP-97.',
+          'It is the usual way to take a small vent, drain or instrument branch off a larger header, where a [reducing tee](/forged-fittings/reducing-tee/) would mean cutting the header and adding two butt welds. For a screwed branch use the [threaded outlet](/forged-fittings/threadolet/).',
+        ],
+      },
+      {
+        h2: 'Socket Weld Outlet Height A, Class 3000, Size on Size (mm)',
+        paragraphs: [
+          'A is the height of the fitting from its base to the top of the socket, as published by Wermac from Bonney Forge data. The socket itself, bore and depth, follows ASME B16.11 for the branch NPS.',
+        ],
+        table: {
+          caption: 'Sockolet (socket weld outlet) Class 3000 height A by branch NPS, size on size (mm)',
+          head: ['Branch NPS', 'Height A', 'Branch NPS', 'Height A'],
+          rows: [
+            ['1/2', '25.40', '2-1/2', '39.68'],
+            ['3/4', '26.98', '3', '44.45'],
+            ['1', '33.33', '3-1/2', '42.86'],
+            ['1-1/4', '33.33', '4', '47.62'],
+            ['1-1/2', '34.92', '5', '61.91'],
+            ['2', '38.10', '6', '68.26'],
+          ],
+        },
+      },
+      {
+        h2: 'Pull the Pipe Back Before You Weld',
+        paragraphs: [
+          'When the branch pipe goes into the socket, it should not touch the bottom. The published bottoming clearance is at least 1/16 inch (1.6 mm). It lowers the stress at the root of the fillet weld as the weld metal cools and leaves room for the pipe and fitting to expand differently. Mark the pipe at full insertion, then withdraw it by the clearance before tacking.',
+          'Socket weld outlets are made in Class 3000 and 6000 (and 9000). Match the class to the branch pipe wall in the same way as other B16.11 socket weld fittings: Class 3000 with Schedule 80, Class 6000 with Schedule 160. The [ASME B16.11 guide](/blog/asme-b16-11-forged-fittings-guide/) has the full class table.',
+        ],
+      },
+      {
+        h2: 'Socket Weld Outlet RFQ Checklist',
+        bullets: [
+          'Run NPS and schedule × branch NPS, and the class: 3000 or 6000.',
+          'Standard: MSS SP-97, with sockets to ASME B16.11.',
+          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
+          'Quantity per combination and the EN 10204 3.1 certificate traced to heat number.',
+        ],
+        cta: CTA_F,
+      },
+    ],
+  },
+  'forged-fittings/pipe-cap': {
+    updated: '2026-12-05',
+    sections: [
+      {
+        h2: 'Cap or Plug: Which End Closure You Need',
+        paragraphs: [
+          'A forged cap closes a pipe end from the outside: it screws onto a male-threaded pipe end, or the pipe slides into its socket and is fillet welded. A [plug](/forged-fittings/hex-plug/) closes from the inside, screwing into a female thread in a fitting. So the choice is set by what you are closing: a bare pipe end takes a cap, an open fitting outlet takes a plug.',
+          'ASME B16.11 publishes caps in Class 3000 and 6000 for both threaded and socket weld ends. A welded cap is permanent; a threaded cap can come off, which suits a line that will be extended later.',
+        ],
+      },
+      {
+        h2: 'Threaded Cap Dimensions, ASME B16.11 (mm)',
+        paragraphs: [
+          'A is the overall length, D the outside diameter and G the minimum wall of the closed end. The Class 3000 D values for NPS 1/2 and 3/4 are left out, because the published figures do not follow the rest of the series.',
+        ],
+        table: {
+          caption: 'Threaded pipe cap length A, outside diameter D and minimum end wall G, Class 3000 and 6000 (mm)',
+          head: ['NPS', 'Cl 3000 A / D / G', 'Cl 6000 A / D / G'],
+          rows: [
+            ['1/2', '32 / – / 6.4', '33 / 38 / 7.9'],
+            ['3/4', '37 / – / 6.4', '38 / 44 / 7.9'],
+            ['1', '41 / 44 / 9.7', '43 / 57 / 11.2'],
+            ['1-1/4', '44 / 57 / 9.7', '46 / 64 / 11.2'],
+            ['1-1/2', '44 / 64 / 11.2', '48 / 76 / 12.7'],
+            ['2', '48 / 76 / 12.7', '51 / 92 / 15.7'],
+            ['2-1/2', '60 / 92 / 15.7', '64 / 108 / 19.0'],
+            ['3', '65 / 108 / 19.0', '68 / 127 / 22.4'],
+            ['4', '68 / 140 / 22.4', '75 / 159 / 28.4'],
+          ],
+        },
+      },
+      {
+        h2: 'Socket Weld Cap Dimensions, ASME B16.11 (mm)',
+        paragraphs: [
+          'J is the minimum socket depth, Q the cap length and R the cap diameter. Class 6000 is published up to NPS 2.',
+        ],
+        table: {
+          caption: 'Socket weld pipe cap: minimum socket depth J, length Q and diameter R, Class 3000 and 6000 (mm)',
+          head: ['NPS', 'Socket depth J', 'Cl 3000 Q / R', 'Cl 6000 Q / R'],
+          rows: [
+            ['1/2', '10', '19 / 32', '22 / 34'],
+            ['3/4', '13', '23 / 38', '26 / 41'],
+            ['1', '13', '26 / 45', '28 / 50'],
+            ['1-1/4', '13', '28 / 55', '30 / 58'],
+            ['1-1/2', '13', '30 / 65', '32 / 66.5'],
+            ['2', '16', '36 / 75', '38 / 85'],
+            ['2-1/2', '16', '38 / 92', '–'],
+            ['3', '16', '42 / 110', '–'],
+            ['4', '19', '48 / 140', '–'],
+          ],
+        },
+      },
+      {
+        h2: 'Notes for the Drawing',
+        paragraphs: [
+          SRC,
+          'The minimum thread length inside a threaded cap is the same as for other B16.11 threaded fittings of that NPS, for example 14.7 mm at NPS 1. A socket weld cap is shorter than a threaded one at the same size (26 mm against 41 mm at NPS 1, Class 3000), which can matter on a stub that has little room. As with every socket weld, leave about 1.6 mm between the pipe end and the socket bottom before welding. To join two pipes rather than close one, see the [coupling](/forged-fittings/coupling/).',
+        ],
+      },
+      {
+        h2: 'Pipe Cap RFQ Checklist',
+        bullets: [
+          'NPS, end type (female NPT to ASME B1.20.1, or socket weld) and the class: 3000 or 6000.',
+          'For socket weld, the pipe schedule: Class 3000 for Schedule 80, Class 6000 for Schedule 160.',
+          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
+          'Quantity per size and the EN 10204 3.1 certificate traced to heat number.',
         ],
         cta: CTA_F,
       },

@@ -3,9 +3,9 @@ import { Award, ShieldCheck, FileCheck, Layers, Landmark } from 'lucide-react';
 
 export default function CertificationsPage() {
   const certifications = [
-    { icon: <Award size={36} />, name: 'ISO 9001:2015 Certification', body: 'Quality Management Systems certified for the manufacture, stocking, and supply of forged flanges, fittings, and stainless steel pipes.' },
-    { icon: <FileCheck size={36} />, name: 'EN 10204 3.1 Compliance', body: 'Full chemical and physical traceability certificates supplied with every dispatch. Heat-code markings checked at dispatch.' },
-    { icon: <ShieldCheck size={36} />, name: 'ASME B16.5 & ASME BPE Standards', body: 'Dimensional compliance audit sheets generated for all flanges and sanitary electropolished tubes to ensure direct site fitting.' },
+    { icon: <Award size={36} />, name: 'ISO 9001:2015 Certification', body: 'Our quality management system is certified to ISO 9001:2015.' },
+    { icon: <FileCheck size={36} />, name: 'EN 10204 3.1 Certificate and Test Documents', body: 'Paperwork that travels with each order, so your QA team can check it: the 3.1 certificate under EN 10204, whose heat number you can match against the marking on the pipe; a PMI (positive material identification) result for every single length; and a surface roughness (Ra) report for every electropolished lot.' },
+    { icon: <ShieldCheck size={36} />, name: 'Product Standards We Supply To', body: 'Your drawing or RFQ names a product standard, and we quote against it: ASTM A270, A269, A249 or A312 for electropolished pipe and tube, with the ASME BPE finish set at SF1 or SF4; ASME B16.5 for flanges; ASME B16.11 for forged fittings. A standard sets how the material is made and tested. It is not a certificate issued to our company.' },
     { icon: <Landmark size={36} />, name: 'IEC Export Registry & GST Compliance', body: 'Fully registered exporter from India (Mumbai Port) with export shipping documentation prepared for each order.' }
   ];
 
@@ -41,7 +41,7 @@ export default function CertificationsPage() {
             Certifications & <span>Standards Compliance</span>
           </h1>
           <p style={{ color: 'var(--text-secondary)', maxWidth: '700px', margin: '0 auto', fontSize: '1.1rem', lineHeight: '1.6' }}>
-            We adhere to strict international standard audits including ASME, ASTM, DIN, and EN specifications. Check our compliance credentials below.
+            Our one company certification is ISO 9001:2015. Everything else on this page is a document that comes with the material, or a published standard the material is supplied to.
           </p>
         </div>
       </section>

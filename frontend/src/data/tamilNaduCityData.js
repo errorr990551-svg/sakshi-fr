@@ -7,8 +7,8 @@ export const tamilNaduCityData = {
     city: 'Chennai',
     state: 'Tamil Nadu',
     country: 'India',
-    pageTitle: 'Electropolished Pipe Supplier in Chennai | SS 316L, 304 & Duplex EP Pipes | Sakshi Forge',
-    metaDescription: 'Electropolished SS 316L, 304 and duplex pipes supplied to Chennai, Manali, Ambattur and Sriperumbudur. Ra ≤0.4 µm, 100% PMI tested, 3.1 MTC. Quote within 30 minutes.',
+    pageTitle: 'Electropolished Pipe Supplier in Chennai | SS 316L & 304L EP Pipes | Sakshi Forge',
+    metaDescription: 'Electropolished SS 316L and 304L pipes supplied to Chennai, Manali, Ambattur and Sriperumbudur. Ra ≤0.4 µm, 100% PMI tested, 3.1 MTC. Quote within 30 minutes.',
     isTamilNaduRich: true,
     h1: "Electropolished Pipes & Tubes Manufacturer and Supplier in Chennai",
     heroIntro: "Sakshi Forge manufactures electropolished stainless steel pipes and tubes at Mumbai, and supplies plants across Chennai, from the chemical units at Manali to the pharma estates at Ambattur and the production belts at Sriperumbudur and Oragadam.",
@@ -26,14 +26,6 @@ export const tamilNaduCityData = {
         title: "SS 304 / 304L Electropolished Pipes",
         subtitle: "Food, Dairy and Beverage in Chennai",
         desc: "A smooth, easy-to-clean surface for hygienic transfer lines.",
-        actions: [
-          { text: "Get Quote for Chennai", type: "quote" }
-        ]
-      },
-      {
-        title: "Duplex 2205 Electropolished Pipes",
-        subtitle: "Chemical and Coastal Service in Chennai",
-        desc: "High yield strength and extreme chloride resistance.",
         actions: [
           { text: "Get Quote for Chennai", type: "quote" }
         ]
@@ -73,14 +65,6 @@ export const tamilNaduCityData = {
           text: "Welded and seamless, from ½\" to 12\". A cost-effective, easy-to-clean option for beverage, dairy and general hygienic service."
         },
         {
-          heading: "Duplex 2205 Electropolished Pipes: Chloride-Resistant",
-          text: "Welded and seamless, ½\" to 8\". High strength with extreme chloride resistance, for Manali-belt chemical service and coastal installations."
-        },
-        {
-          heading: "Super Duplex Electropolished Pipes",
-          text: "For the most aggressive chloride and high-pressure environments (UNS S32750 / S32760)."
-        },
-        {
           heading: "Electropolished Fittings",
           text: "Elbows (45°, 90°, 180°) finished to match your pipe."
         }
@@ -93,7 +77,7 @@ export const tamilNaduCityData = {
       points: [
         {
           title: "Coastal air and chlorides at Manali and the northern belt",
-          desc: "Chennai sits on the coast, and Manali and Ennore are close to the sea. Salt-laden air and chloride-bearing media attack stainless steel by pitting. We steer coastal and chloride-exposed lines towards 316L or duplex 2205 instead of plain 304, and our external electropolishing leaves a smoother, more passive outer surface as well as the inner one."
+          desc: "Chennai sits on the coast, and Manali and Ennore are close to the sea. Salt-laden air and chloride-bearing media attack stainless steel by pitting. We steer coastal and chloride-exposed lines towards 316L instead of plain 304, and our external electropolishing leaves a smoother, more passive outer surface as well as the inner one."
         },
         {
           title: "An aggressive chemical belt",
@@ -101,27 +85,27 @@ export const tamilNaduCityData = {
         },
         {
           title: "Pharma plants that have to prove their surface",
-          desc: "GMP-regulated pharma lines are audited on documents as much as on steel. Every order ships with a surface report showing measured Ra, a PMI certificate, a hydro test certificate, passivation verification and a 3.1 MTC tied to your heat numbers, so your validation team has evidence rather than claims."
+          desc: "GMP-regulated pharma lines are audited on documents as much as on steel. Every order ships with an Ra report for electropolished lots, PMI on every length and a 3.1 MTC tied to your heat numbers, so your validation team has evidence rather than claims."
         },
         {
           title: "Export-oriented plants",
-          desc: "Units around the Madras Export Processing Zone and Chennai's ports ship products abroad, which means their suppliers get audited by overseas customers too. Our documentation is built for that: full mill traceability and a complete QA inspection report."
+          desc: "Units around the Madras Export Processing Zone and Chennai's ports ship products abroad, which means their suppliers get audited by overseas customers too. Our documentation is built for that: a 3.1 MTC traced to heat number and PMI on every length."
         }
       ]
     },
     specSnapshot: {
       title: "Specifications: Chennai Configuration",
-      headers: ["Feature", "SS 316L EP Pipe", "SS 304 / 304L EP Pipe", "Duplex 2205 EP Pipe"],
+      headers: ["Feature", "SS 316L EP Pipe", "SS 304 / 304L EP Pipe"],
       rows: [
-        { feature: "Grade", col1: "316L (UNS S31603)", col2: "304 (UNS S30400) / 304L", col3: "Duplex 2205 (UNS S31803)" },
-        { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless", col3: "Welded / Seamless" },
-        { feature: "Standard", col1: "ASTM A269 / A270, ASME BPE", col2: "ASTM A269 / A270", col3: "ASTM A790" },
-        { feature: "Size range", col1: "½\" to 12\"", col2: "½\" to 12\" (welded)", col3: "½\" to 8\"" },
-        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Same", col3: "Same" },
-        { feature: "Built for", col1: "Pharma, biotech, WFI", col2: "Food, dairy, beverage", col3: "Chemical, coastal, chloride" },
-        { feature: "Chennai fit", col1: "Pharma estates, clean utilities", col2: "Dairy and beverage lines", col3: "Manali belt, coastal sites" },
-        { feature: "Documents", col1: "MTC 3.1, surface report, PMI, hydro", col2: "Same", col3: "Same" },
-        { feature: "Delivery", col1: "Chennai, Manali, Ambattur, Sriperumbudur, Oragadam", col2: "Same", col3: "Same" }
+        { feature: "Grade", col1: "316L (UNS S31603)", col2: "304 (UNS S30400) / 304L" },
+        { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless" },
+        { feature: "Standard", col1: "ASTM A269 / A270, ASME BPE", col2: "ASTM A269 / A270" },
+        { feature: "Size range", col1: "½\" to 12\"", col2: "½\" to 12\" (welded)" },
+        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Internal Ra ≤0.4 µm, electropolished inside and out" },
+        { feature: "Built for", col1: "Pharma, biotech, WFI", col2: "Food, dairy, beverage" },
+        { feature: "Chennai fit", col1: "Pharma estates, clean utilities", col2: "Dairy and beverage lines" },
+        { feature: "Documents", col1: "MTC 3.1, Ra report, PMI", col2: "MTC 3.1, Ra report, PMI" },
+        { feature: "Delivery", col1: "Chennai, Manali, Ambattur, Sriperumbudur, Oragadam", col2: "Chennai, Manali, Ambattur, Sriperumbudur, Oragadam" }
       ]
     },
     applications: {
@@ -130,7 +114,7 @@ export const tamilNaduCityData = {
         { title: "Pharmaceutical and Biotech", desc: "Sterile bioprocess lines, WFI, purified water and fermentation systems." },
         { title: "Chemical and Petrochemical", desc: "Process fluid transfer and purified water systems, particularly in the Manali belt." },
         { title: "Food, Dairy and Beverage", desc: "Hygienic transfer, clean piping and milk systems." },
-        { title: "Electronics and Semiconductor", desc: "Ultra-pure water (UPW) and high-purity gas delivery for the Sriperumbudur–Oragadam electronics belt." },
+        { title: "Electronics and Semiconductor", desc: "Purified and DM-water lines for the Sriperumbudur–Oragadam electronics belt." },
         { title: "Cosmetics and Laboratories", desc: "Production lines and research facilities." }
       ]
     },
@@ -140,8 +124,8 @@ export const tamilNaduCityData = {
         "Send your requirement. Grade, size, quantity and finish, by phone, email or the form.",
         "Quote within 30 minutes. From someone who can answer technical questions on the same call.",
         "Drawing and specification check. We confirm sizes, standards and documents before production.",
-        "Manufacture and testing in-house. Electropolishing, Ra testing, PMI, hydro and passivation verification.",
-        "Document pack prepared. MTC 3.1, surface report, PMI and hydro certificates, QA inspection report.",
+        "Manufacture and testing in-house. Electropolishing, Ra report and PMI.",
+        "Document pack prepared. MTC 3.1, Ra report and PMI.",
         "Protective packing and dispatch. Capped and sleeved, shipped from Mumbai, to your Chennai plant.",
         "Support after delivery. We stay available for any questions on inspection or installation."
       ],
@@ -153,9 +137,8 @@ export const tamilNaduCityData = {
         "Ask for the measured Ra value, not just \"mirror finish\". Our pipes are internal Ra ≤0.4 µm, with a surface report.",
         "Match the heat number on the 3.1 MTC to the marking on the pipe.",
         "Get the PMI certificate. It confirms the grade is what the paperwork says.",
-        "Ask about passivation verification and the ferrite check.",
-        "Confirm welded or seamless, and the standard (A269, A270 or A790).",
-        "Choose the grade for the environment. Coastal or chloride exposure usually means 316L or duplex, not 304.",
+        "Confirm welded or seamless, and the standard (A269 or A270).",
+        "Choose the grade for the environment. Coastal or chloride exposure usually means 316L, not 304.",
         "Check the packing. Ends should be capped and pipes sleeved, and installers should avoid damaging the finished surface."
       ]
     },
@@ -181,8 +164,8 @@ export const tamilNaduCityData = {
       title: "Why Chennai Buyers Choose Sakshi Forge",
       points: [
         { heading: "Manufactured and electropolished in-house", desc: "No outsourced finishing, so you get one point of accountability." },
-        { heading: "Tested beyond PMI", desc: "Ra, hydro, passivation and ferrite checks, with reports." },
-        { heading: "Paperwork built for audits", desc: "3.1 MTC, mill traceability, QA report, surface report." },
+        { heading: "Tested beyond PMI", desc: "PMI on every length and an Ra report for each electropolished lot." },
+        { heading: "Paperwork built for audits", desc: "3.1 MTC traced to heat number, Ra report, PMI." },
         { heading: "Honest about limits", desc: "We list what electropolished pipe shouldn't be used for." },
         { heading: "Fast, clear quotes", desc: "30-minute quote turnaround." }
       ]
@@ -190,9 +173,9 @@ export const tamilNaduCityData = {
     faqs: [
       { q: "Do you have a Chennai office or warehouse?", a: "No. We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation." },
       { q: "Which grade is best for pharma lines in Chennai?", a: "SS 316L, electropolished to internal Ra ≤0.4 µm, with a surface report for your validation team." },
-      { q: "Is 304 enough for coastal sites near Manali or Ennore?", a: "Often not. Chloride exposure favours 316L or duplex 2205. Tell us your media and we'll recommend a grade." },
+      { q: "Is 304 enough for coastal sites near Manali or Ennore?", a: "Often not. Chloride exposure favours 316L over 304L. Tell us your media and we'll recommend a grade." },
       { q: "Do you supply to Sriperumbudur, Oragadam and Ambattur?", a: "Yes, across Chennai and its surrounding industrial belts." },
-      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1, mill traceability, QA inspection report, surface report with Ra values, and PMI and hydro test certificates." },
+      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply." },
       { q: "Can you make custom sizes?", a: "Yes. Custom dimensions and drawings are supported." },
       { q: "What are the limits of electropolished pipe?", a: "Avoid hydrofluoric acid, abrasive slurries, structural use and high-impact wear." },
       { q: "How fast can I get a quote?", a: "Within 30 minutes, 24×7." }
@@ -212,7 +195,7 @@ export const tamilNaduCityData = {
     state: 'Tamil Nadu',
     country: 'India',
     pageTitle: 'Electropolished Pipe Supplier in Coimbatore | SS 316L, 304 EP Pipes | Sakshi Forge',
-    metaDescription: 'Electropolished SS 304, 316L and duplex pipes for Coimbatore fabricators, OEMs and process plants. Custom lengths, Ra ≤0.4 µm, 100% PMI tested, 3.1 MTC. Quote within 30 minutes.',
+    metaDescription: 'Electropolished SS 304L and 316L pipes for Coimbatore fabricators, OEMs and process plants. Custom lengths, Ra ≤0.4 µm, 100% PMI tested, 3.1 MTC. Quote within 30 minutes.',
     isTamilNaduRich: true,
     h1: "Electropolished Pipes & Tubes Manufacturer and Supplier in Coimbatore",
     heroIntro: "Coimbatore builds the machines that other industries run on: pumps, motors, textile machinery, foundry castings and process equipment. Sakshi Forge supplies the stainless pipe that goes into that work, electropolished in-house and cut to your drawing.",
@@ -262,10 +245,6 @@ export const tamilNaduCityData = {
           text: "For pharma, biotech and chloride-exposed duty."
         },
         {
-          heading: "Duplex 2205 Electropolished Pipes",
-          text: "Welded and seamless, ½\" to 8\", for high-strength, corrosion-resistant assemblies."
-        },
-        {
           heading: "Electropolished Tubes (A270 / BPE)",
           text: "Sanitary tubing for equipment OEMs."
         },
@@ -300,14 +279,14 @@ export const tamilNaduCityData = {
     },
     specSnapshot: {
       title: "Specifications: Coimbatore Snapshot",
-      headers: ["Feature", "SS 304 / 304L", "SS 316 / 316L", "Duplex 2205"],
+      headers: ["Feature", "SS 304 / 304L", "SS 316 / 316L"],
       rows: [
-        { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless", col3: "Welded / Seamless" },
-        { feature: "Standard", col1: "ASTM A269 / A270", col2: "ASTM A269 / A270, ASME BPE", col3: "ASTM A790" },
-        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Same", col3: "Same" },
-        { feature: "Sizes", col1: "Standard range plus custom", col2: "Standard range plus custom", col3: "½\" to 8\" plus custom" },
-        { feature: "Coimbatore fit", col1: "Equipment and hygienic assemblies", col2: "Pharma, chloride duty", col3: "Strength-critical assemblies" },
-        { feature: "Documents", col1: "MTC 3.1, surface report, PMI, hydro", col2: "Same", col3: "Same" }
+        { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless" },
+        { feature: "Standard", col1: "ASTM A269 / A270", col2: "ASTM A269 / A270, ASME BPE" },
+        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Internal Ra ≤0.4 µm, electropolished inside and out" },
+        { feature: "Sizes", col1: "Standard range plus custom", col2: "Standard range plus custom" },
+        { feature: "Coimbatore fit", col1: "Equipment and hygienic assemblies", col2: "Pharma, chloride duty" },
+        { feature: "Documents", col1: "MTC 3.1, Ra report, PMI", col2: "MTC 3.1, Ra report, PMI" }
       ]
     },
     applications: {
@@ -326,7 +305,7 @@ export const tamilNaduCityData = {
         "Send grade, size, quantity and drawing.",
         "Quote within 30 minutes.",
         "Specification and drawing check.",
-        "In-house manufacture and testing (Ra, PMI, hydro, passivation verification).",
+        "Electropolishing, with PMI on every length and an Ra report for each electropolished lot.",
         "Document pack prepared.",
         "Capped, sleeved and dispatched from Mumbai.",
         "After-delivery support."
@@ -365,7 +344,7 @@ export const tamilNaduCityData = {
       points: [
         { heading: "In-house electropolishing", desc: "One point of accountability from raw billet to finished tube." },
         { heading: "Custom lengths and drawings", desc: "Engineered spools and custom tolerances for fabricators." },
-        { heading: "Tested beyond PMI", desc: "Ra, hydro, passivation and ferrite checks supplied on every order." },
+        { heading: "Tested beyond PMI", desc: "PMI on every length and an Ra report for each electropolished lot." },
         { heading: "Honest about limits", desc: "No HF acid, no abrasive slurries." },
         { heading: "Fast, clear quotes", desc: "Priced quotes within 30 minutes." }
       ]
@@ -375,8 +354,8 @@ export const tamilNaduCityData = {
       { q: "Do you supply small quantities for fabricators?", a: "Yes. We quote small project lots and large runs." },
       { q: "Is 304L enough for my Coimbatore plant?", a: "For most inland food and general process duty, yes. Pharma and chloride duty usually need 316L." },
       { q: "Can you cut to length and supply to drawing?", a: "Yes, custom dimensions and cut-to-length lots are supported." },
-      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1, mill traceability, QA report, surface report, PMI and hydro certificates." },
-      { q: "Which standards do you manufacture to?", a: "ASTM A269 / A270 for austenitic grades, ASTM A790 for duplex, with ASME BPE options." }
+      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply." },
+      { q: "Which standards do you manufacture to?", a: "ASTM A269 / A270, with ASME BPE options." }
     ],
     cta: {
       title: "Ready to Specify Electropolished Pipe for Your Coimbatore Business?",
@@ -396,7 +375,7 @@ export const tamilNaduCityData = {
     metaDescription: 'Electropolished SS 316L and 304 pipes for Hosur SIPCOT pharma, electronics and process plants. Ra ≤0.4 µm, 100% PMI tested, 3.1 MTC. Also supplying the Bengaluru belt. Quote within 30 minutes.',
     isTamilNaduRich: true,
     h1: "Electropolished Pipes & Tubes Manufacturer and Supplier in Hosur",
-    heroIntro: "Hosur is where Bengaluru's manufacturing spills over the state line: electronics, auto, pharma and precision engineering in one industrial belt. Sakshi Forge supplies SS 316L, 304 and duplex electropolished pipes to plants across Hosur, delivered factory-direct from Mumbai with the paperwork your quality team asks for.",
+    heroIntro: "Hosur is where Bengaluru's manufacturing spills over the state line: electronics, auto, pharma and precision engineering in one industrial belt. Sakshi Forge supplies SS 316L and 304L electropolished pipes to plants across Hosur, delivered factory-direct from Mumbai with the paperwork your quality team asks for.",
     heroCards: [
       {
         title: "SS 316L Electropolished Pipes",
@@ -437,7 +416,6 @@ export const tamilNaduCityData = {
         { heading: "SS 316L Electropolished Pipes", text: "Pharma, biotech and purified-water lines." },
         { heading: "SS 304 / 304L Electropolished Pipes", text: "Food-grade, utility and general hygienic lines." },
         { heading: "ASTM A270 / ASME BPE Tubes", text: "Sanitary and bioprocess tubing." },
-        { heading: "Duplex 2205 Electropolished Pipes", text: "High-strength, chloride-resistant duty." },
         { heading: "Fittings", text: "Elbows (45°, 90°, 180°) to match your pipe." }
       ],
       btnText: "View All Electropolished Pipes →",
@@ -452,7 +430,7 @@ export const tamilNaduCityData = {
         },
         {
           title: "Pharma plants in the SIPCOT estate",
-          desc: "Hosur's SIPCOT estate lists pharmaceuticals among its core industries. Pharma buyers here need measured Ra, PMI, hydro and passivation records, plus heat-number traceability on a 3.1 MTC."
+          desc: "Hosur's SIPCOT estate lists pharmaceuticals among its core industries. Pharma buyers here need a measured Ra report, PMI and heat-number traceability on a 3.1 MTC."
         },
         {
           title: "Multi-plant supply chains",
@@ -466,21 +444,21 @@ export const tamilNaduCityData = {
     },
     specSnapshot: {
       title: "Specifications Snapshot: Hosur",
-      headers: ["Feature", "SS 316L", "SS 304 / 304L", "Duplex 2205"],
+      headers: ["Feature", "SS 316L", "SS 304 / 304L"],
       rows: [
-        { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless", col3: "Welded / Seamless" },
-        { feature: "Standard", col1: "ASTM A269 / A270, ASME BPE", col2: "ASTM A269 / A270", col3: "ASTM A790" },
-        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Same", col3: "Same" },
-        { feature: "Sizes", col1: "Standard plus custom", col2: "½\" to 12\" (welded) plus custom", col3: "½\" to 8\" plus custom" },
-        { feature: "Hosur fit", col1: "Pharma, UPW", col2: "Utility and food lines", col3: "High-strength lines" },
-        { feature: "Documents", col1: "MTC 3.1, surface report, PMI, hydro", col2: "Same", col3: "Same" }
+        { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless" },
+        { feature: "Standard", col1: "ASTM A269 / A270, ASME BPE", col2: "ASTM A269 / A270" },
+        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Internal Ra ≤0.4 µm, electropolished inside and out" },
+        { feature: "Sizes", col1: "Standard plus custom", col2: "½\" to 12\" (welded) plus custom" },
+        { feature: "Hosur fit", col1: "Pharma, purified water", col2: "Utility and food lines" },
+        { feature: "Documents", col1: "MTC 3.1, Ra report, PMI", col2: "MTC 3.1, Ra report, PMI" }
       ]
     },
     applications: {
       title: "Where Our Pipes Go to Work in Hosur",
       items: [
         { title: "Pharmaceutical and Biotech", desc: "WFI, purified water, sterile process lines." },
-        { title: "Electronics and Semiconductor", desc: "UPW and high-purity gas delivery." },
+        { title: "Electronics and Semiconductor", desc: "Purified and DM-water lines." },
         { title: "Auto and Precision Engineering", desc: "Clean utility and process lines." },
         { title: "Food and Beverage", desc: "Hygienic transfer lines." },
         { title: "Cosmetics and Laboratories", desc: "Formulation and sterile testing suites." }
@@ -505,7 +483,7 @@ export const tamilNaduCityData = {
         "Standardise the spec (grade, standard, Ra) so every site orders the same item.",
         "Ask for one document format across all consignments.",
         "Match heat numbers to markings on every delivery.",
-        "Confirm Ra and passivation records if auditors will check them.",
+        "Confirm the Ra limit if auditors will check it.",
         "Specify end caps and sleeving, so electropolished surfaces arrive undamaged.",
         "Order for the corridor. Consolidate Hosur, Bengaluru and Chennai requirements into one quote."
       ]
@@ -529,7 +507,7 @@ export const tamilNaduCityData = {
       { q: "Can you supply electropolished tubes for ultra-pure water?", a: "Yes. Internal Ra ≤0.4 µm, with surface report." },
       { q: "Which grade for pharma in SIPCOT Hosur?", a: "SS 316L, with ASME BPE tubing where specified." },
       { q: "Can one order serve my Hosur and Bengaluru sites?", a: "Yes, with the same document format." },
-      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1, mill traceability, QA report, surface report, PMI and hydro certificates." }
+      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply." }
     ],
     cta: {
       title: "Ready to Specify Electropolished Pipe for Your Hosur Plant?",
@@ -545,28 +523,16 @@ export const tamilNaduCityData = {
     city: 'Cuddalore',
     state: 'Tamil Nadu',
     country: 'India',
-    pageTitle: 'Electropolished Pipe Supplier in Cuddalore | SS 316L & Duplex EP Pipes | Sakshi Forge',
-    metaDescription: 'Electropolished SS 316L and duplex 2205 pipes for Cuddalore SIPCOT chemical, pharma and petrochemical plants. Chloride-resistant grades, 100% PMI tested, 3.1 MTC. Quote within 30 minutes.',
+    pageTitle: 'Electropolished Pipe Supplier in Cuddalore | SS 316L & 304L EP Pipes | Sakshi Forge',
+    metaDescription: 'Electropolished SS 316L and 304L pipes for Cuddalore SIPCOT chemical, pharma and petrochemical plants. Grade advice for chloride duty, 100% PMI tested, 3.1 MTC. Quote within 30 minutes.',
     isTamilNaduRich: true,
     h1: "Electropolished Pipes & Tubes Manufacturer and Supplier in Cuddalore",
-    heroIntro: "Cuddalore's industrial estate handles chemicals, drugs and pharmaceuticals, petrochemicals and engineering on the Bay of Bengal coast. Sakshi Forge supplies SS 316L and duplex 2205 electropolished pipes for that duty, with the documents regulators and auditors expect.",
+    heroIntro: "Cuddalore's industrial estate handles chemicals, drugs and pharmaceuticals, petrochemicals and engineering on the Bay of Bengal coast. Sakshi Forge supplies SS 316L electropolished pipes for the clean side of that duty, with the documents regulators and auditors expect.",
     heroCards: [
-      {
-        title: "Duplex 2205 Electropolished Pipes",
-        subtitle: "For Chloride & Coastal Chemical Duty",
-        desc: "High strength with extreme chloride resistance.",
-        actions: [{ text: "Get Quote for Cuddalore", type: "quote" }]
-      },
       {
         title: "SS 316L Electropolished Pipes",
         subtitle: "For Pharma and Drug Plants in Cuddalore",
         desc: "Molybdenum-bearing alloy resisting pitting in formulation lines.",
-        actions: [{ text: "Get Quote for Cuddalore", type: "quote" }]
-      },
-      {
-        title: "Super Duplex Electropolished Pipes",
-        subtitle: "For the Most Aggressive Coastal Service",
-        desc: "High PREN index for harsh chloride chemical streams.",
         actions: [{ text: "Get Quote for Cuddalore", type: "quote" }]
       },
       {
@@ -587,8 +553,6 @@ export const tamilNaduCityData = {
     productRange: {
       title: "Product Range for Cuddalore",
       items: [
-        { heading: "Duplex 2205 Electropolished Pipes", text: "Welded and seamless, ½\" to 8\". For chloride-heavy and coastal chemical duty." },
-        { heading: "Super Duplex Electropolished Pipes", text: "For the harshest chloride and high-pressure environments (UNS S32750 / S32760)." },
         { heading: "SS 316 / 316L Electropolished Pipes", text: "For pharma, drug manufacturing and moderate-chloride duty." },
         { heading: "Electropolished Fittings", text: "Elbows (45°, 90°, 180°)." }
       ],
@@ -600,7 +564,7 @@ export const tamilNaduCityData = {
       points: [
         {
           title: "Coastal chlorides",
-          desc: "On a coastal site, plain 304 is exposed to pitting from salt in the air and in process water. We steer you towards 316L or duplex 2205 instead, and the external electropolish gives a smoother, more passive outer surface as well."
+          desc: "On a coastal site, plain 304 is exposed to pitting from salt in the air and in process water. We steer you towards 316L instead, and the external electropolish gives a smoother, more passive outer surface as well."
         },
         {
           title: "Mixed chemical, pharma and petrochemical media",
@@ -608,24 +572,24 @@ export const tamilNaduCityData = {
         },
         {
           title: "Heavy regulatory attention on chemical estates",
-          desc: "Plants in industrial estates like this are closely watched on environmental performance. Leak-free, fully documented piping is part of that case, which is why every order ships with hydro test and PMI certificates and a 3.1 MTC."
+          desc: "Plants in industrial estates like this are closely watched on environmental performance. Fully documented piping is part of that picture, so every order ships with a 3.1 MTC and PMI on every length."
         },
         {
           title: "Pharma inside a chemical estate",
-          desc: "Drug and pharma units here need the same measured Ra and passivation records as any pharma plant, even though the estate around them is industrial."
+          desc: "Drug and pharma units here need the same measured Ra report as any pharma plant, even though the estate around them is industrial."
         }
       ]
     },
     specSnapshot: {
       title: "Specifications: Cuddalore Snapshot",
-      headers: ["Feature", "Duplex 2205", "SS 316 / 316L", "Super Duplex"],
+      headers: ["Feature", "SS 316 / 316L"],
       rows: [
-        { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless", col3: "Welded / Seamless" },
-        { feature: "Standard", col1: "ASTM A790", col2: "ASTM A269 / A270, ASME BPE", col3: "ASTM A790 / A928" },
-        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Same", col3: "Same" },
-        { feature: "Size", col1: "½\" to 8\" plus custom", col2: "Standard plus custom", col3: "½\" to 8\" plus custom" },
-        { feature: "Cuddalore fit", col1: "Coastal chloride, chemical duty", col2: "Pharma and moderate chloride", col3: "Harshest service" },
-        { feature: "Documents", col1: "MTC 3.1, surface report, PMI, hydro", col2: "Same", col3: "Same" }
+        { feature: "Type", col1: "Welded / Seamless" },
+        { feature: "Standard", col1: "ASTM A269 / A270, ASME BPE" },
+        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out" },
+        { feature: "Size", col1: "Standard plus custom" },
+        { feature: "Cuddalore fit", col1: "Pharma and moderate chloride" },
+        { feature: "Documents", col1: "MTC 3.1, Ra report, PMI" }
       ]
     },
     applications: {
@@ -656,8 +620,8 @@ export const tamilNaduCityData = {
       points: [
         "Define the media: fluid, concentration, temperature.",
         "Rule out hydrofluoric acid and abrasive slurries.",
-        "Choose the grade for chlorides: 316L, duplex 2205 or super duplex.",
-        "Confirm the standard: A269 / A270 for austenitic, A790 for duplex.",
+        "Choose the grade for chlorides: 316L, or ask in your RFQ about other grades.",
+        "Confirm the standard: A269 or A270.",
         "Get PMI and 3.1 MTC with heat numbers.",
         "Protect the surface during installation to avoid mechanical damage."
       ]
@@ -678,10 +642,10 @@ export const tamilNaduCityData = {
     },
     faqs: [
       { q: "Do you have a Cuddalore warehouse?", a: "No. We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation." },
-      { q: "Which grade for a coastal Cuddalore site?", a: "Usually 316L or duplex 2205, not plain 304." },
-      { q: "Can you supply for pharma plants inside the SIPCOT estate?", a: "Yes, with measured Ra, PMI, hydro and passivation records." },
+      { q: "Which grade for a coastal Cuddalore site?", a: "Usually 316L, not plain 304." },
+      { q: "Can you supply for pharma plants inside the SIPCOT estate?", a: "Yes, with an Ra report for each electropolished lot, PMI on every length and a 3.1 MTC." },
       { q: "What can't electropolished pipe be used for?", a: "Hydrofluoric acid, abrasive slurries, structural use and high-impact wear." },
-      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1, mill traceability, QA report, surface report, PMI and hydro certificates." }
+      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply." }
     ],
     cta: {
       title: "Ready to Specify Electropolished Pipe for Your Cuddalore Plant?",
@@ -698,7 +662,7 @@ export const tamilNaduCityData = {
     state: 'Tamil Nadu',
     country: 'India',
     pageTitle: 'Electropolished Pipe Supplier in Tiruchirappalli (Trichy) | SS 304, 316L EP Pipes | Sakshi Forge',
-    metaDescription: 'Electropolished SS 304, 316L and duplex pipes for Trichy fabricators, heavy-engineering and process plants. Custom lengths, Ra ≤0.4 µm, 100% PMI tested, 3.1 MTC. Quote within 30 minutes.',
+    metaDescription: 'Electropolished SS 304L and 316L pipes for Trichy fabricators, heavy-engineering and process plants. Custom lengths, Ra ≤0.4 µm, 100% PMI tested, 3.1 MTC. Quote within 30 minutes.',
     isTamilNaduRich: true,
     h1: "Electropolished Pipes & Tubes Manufacturer and Supplier in Tiruchirappalli (Trichy)",
     heroIntro: "Trichy is a fabrication town. Boiler, pressure-equipment and engineering shops here turn raw material into assemblies that ship across India. Sakshi Forge supplies the electropolished stainless pipe that goes into the clean-service side of that work, cut to your drawing and documented for your customer's audit.",
@@ -713,12 +677,6 @@ export const tamilNaduCityData = {
         title: "SS 316L Electropolished Pipes",
         subtitle: "For Pharma & Process Lines Supplied from Trichy",
         desc: "High pitting resistance for sterile packages.",
-        actions: [{ text: "Get Quote for Trichy", type: "quote" }]
-      },
-      {
-        title: "Duplex 2205 Electropolished Pipes",
-        subtitle: "High-Strength, Corrosion-Resistant Assemblies",
-        desc: "Welded and seamless, ½\" to 8\".",
         actions: [{ text: "Get Quote for Trichy", type: "quote" }]
       },
       {
@@ -741,7 +699,6 @@ export const tamilNaduCityData = {
       items: [
         { heading: "SS 304 / 304L Electropolished Pipes", text: "Welded and seamless, ½\" to 12\" in welded form." },
         { heading: "SS 316 / 316L Electropolished Pipes", text: "For pharma, biotech and chloride-exposed duty." },
-        { heading: "Duplex 2205 Electropolished Pipes", text: "Welded and seamless, ½\" to 8\"." },
         { heading: "ASTM A270 / ASME BPE Tubes", text: "Sanitary tubing for equipment builders." },
         { heading: "Fittings and Custom Components", text: "Elbows (45°, 90°, 180°) and made-to-drawing parts." }
       ],
@@ -753,7 +710,7 @@ export const tamilNaduCityData = {
       points: [
         {
           title: "Your pipe goes into someone else's equipment",
-          desc: "You pass traceability downstream. The 3.1 MTC with heat numbers, the PMI certificate and the QA report are what your end-customer asks to see, so we make sure they match the markings on every length."
+          desc: "You pass traceability downstream. The 3.1 MTC with heat numbers and the PMI records are what your end-customer asks to see, so we make sure they match the markings on every length."
         },
         {
           title: "Weld integrity matters more than finish",
@@ -771,14 +728,14 @@ export const tamilNaduCityData = {
     },
     specSnapshot: {
       title: "Specifications Snapshot: Trichy",
-      headers: ["Feature", "SS 304 / 304L", "SS 316 / 316L", "Duplex 2205"],
+      headers: ["Feature", "SS 304 / 304L", "SS 316 / 316L"],
       rows: [
-        { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless", col3: "Welded / Seamless" },
-        { feature: "Standard", col1: "ASTM A269 / A270", col2: "ASTM A269 / A270, ASME BPE", col3: "ASTM A790" },
-        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Same", col3: "Same" },
-        { feature: "Size", col1: "½\" to 12\" (welded) plus custom", col2: "Standard plus custom", col3: "½\" to 8\" plus custom" },
-        { feature: "Trichy fit", col1: "Equipment and hygienic assemblies", col2: "Pharma and chloride duty", col3: "Strength-critical assemblies" },
-        { feature: "Documents", col1: "MTC 3.1, surface report, PMI, hydro", col2: "Same", col3: "Same" }
+        { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless" },
+        { feature: "Standard", col1: "ASTM A269 / A270", col2: "ASTM A269 / A270, ASME BPE" },
+        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Internal Ra ≤0.4 µm, electropolished inside and out" },
+        { feature: "Size", col1: "½\" to 12\" (welded) plus custom", col2: "Standard plus custom" },
+        { feature: "Trichy fit", col1: "Equipment and hygienic assemblies", col2: "Pharma and chloride duty" },
+        { feature: "Documents", col1: "MTC 3.1, Ra report, PMI", col2: "MTC 3.1, Ra report, PMI" }
       ]
     },
     applications: {
@@ -797,7 +754,7 @@ export const tamilNaduCityData = {
         "Send grade, size, quantity and drawing.",
         "Quote within 30 minutes.",
         "Specification check, including weld and passivation requirements.",
-        "In-house manufacture and testing (Ra, PMI, hydro, passivation verification).",
+        "Electropolishing, with PMI on every length and an Ra report for each electropolished lot.",
         "Document pack prepared.",
         "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
         "After-delivery support."
@@ -833,7 +790,7 @@ export const tamilNaduCityData = {
       { q: "Do you have a Trichy warehouse?", a: "No. We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation." },
       { q: "Do you cut to length and supply to drawing?", a: "Yes." },
       { q: "Is 304L enough for my Trichy plant?", a: "For most inland food and general process duty, yes. Pharma and chloride duty usually need 316L." },
-      { q: "Can I get one document pack for my own customer?", a: "Yes. MTC EN 10204 3.1, mill traceability, QA report, surface report, PMI and hydro certificates." },
+      { q: "Can I get one document pack for my own customer?", a: "Yes. MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply." },
       { q: "What shouldn't electropolished pipe be used for?", a: "Hydrofluoric acid, abrasive slurries, structural use and high-impact wear." }
     ],
     cta: {
@@ -886,7 +843,7 @@ export const tamilNaduCityData = {
       title: "Why Salem-Region Buyers Choose Sakshi Forge",
       paragraphs: [
         "Salem has a deep stainless-steel culture, shaped by the stainless plant at the heart of the city and the engineering shops that work around it. Salem purchasers tend to know their grades, chemistry and standards already. They check the certificate, not the brochure.",
-        "We suit that. Every order ships with a 3.1 MTC tied to heat numbers, PMI certification, a surface report with measured Ra, and passivation and ferrite verification, so a technical buyer can verify every claim."
+        "We suit that. Every order ships with a 3.1 MTC tied to heat numbers, PMI on every length and an Ra report for electropolished lots, so a technical buyer can verify every claim."
       ]
     },
     productRange: {
@@ -894,7 +851,6 @@ export const tamilNaduCityData = {
       items: [
         { heading: "SS 304 / 304L Electropolished Pipes", text: "Welded and seamless, ½\" to 12\" in welded form. For food, starch and general hygienic duty." },
         { heading: "SS 316 / 316L Electropolished Pipes", text: "For pharma and chloride-exposed duty." },
-        { heading: "Duplex 2205 Electropolished Pipes", text: "½\" to 8\"." },
         { heading: "ASTM A270 Sanitary Tubes", text: "For food-processing lines." },
         { heading: "Fittings", text: "Elbows (45°, 90°, 180°)." }
       ],
@@ -914,7 +870,7 @@ export const tamilNaduCityData = {
         },
         {
           title: "A stainless-literate buyer base",
-          desc: "Salem purchasers often compare chemistry, ferrite content and passivation records. Every length we supply is PMI tested, each heat has an EN 10204 3.1 certificate, and each electropolished lot has our internal Ra report; ask in the enquiry for any further records you need."
+          desc: "Salem purchasers often compare chemistry and the 3.1 MTC. Every length we supply is PMI tested, each heat has an EN 10204 3.1 certificate, and each electropolished lot has our internal Ra report; ask in the enquiry for any further records you need."
         },
         {
           title: "Check the hygiene detail, not just the polish",
@@ -931,7 +887,7 @@ export const tamilNaduCityData = {
         { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Same", col3: "Same" },
         { feature: "Size", col1: "½\" to 12\" (welded) plus custom", col2: "Standard plus custom", col3: "Standard sanitary range" },
         { feature: "Salem fit", col1: "Starch, sago, food lines", col2: "Pharma, chloride duty", col3: "Food-processing tube" },
-        { feature: "Documents", col1: "MTC 3.1, surface report, PMI, ferrite and passivation check, hydro", col2: "Same", col3: "Same" }
+        { feature: "Documents", col1: "MTC 3.1, Ra report, PMI", col2: "Same", col3: "Same" }
       ]
     },
     applications: {
@@ -962,9 +918,8 @@ export const tamilNaduCityData = {
       points: [
         "Check the chemistry on the MTC against the grade you ordered.",
         "Match the heat number to the pipe marking.",
-        "Ask for the ferrite check and passivation verification records.",
         "Request the measured Ra, not a \"mirror finish\" claim.",
-        "Confirm the standard: A269 / A270 for austenitic, A790 for duplex.",
+        "Confirm the standard: A269 or A270.",
         "Specify packing: capped ends, sleeved pipes."
       ]
     },
@@ -985,9 +940,9 @@ export const tamilNaduCityData = {
     faqs: [
       { q: "Do you have a Salem warehouse?", a: "No. We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation." },
       { q: "Which grade for starch and sago processing?", a: "Usually 304L. 316L if your media or cleaning chemicals demand it." },
-      { q: "Which test records come with a Salem order?", a: "An EN 10204 3.1 certificate per heat with NABL-lab chemical analysis, a PMI result for every length and our internal Ra report for each electropolished lot. Ferrite, passivation or other records can be asked for in the enquiry, and the quotation will state what is included." },
+      { q: "Which test records come with a Salem order?", a: "An EN 10204 3.1 certificate per heat with NABL-lab chemical analysis, a PMI result for every length and our internal Ra report for each electropolished lot. Any other record can be asked for in the enquiry, and the quotation will state what is included." },
       { q: "Do you supply small lots?", a: "Yes, small project lots and large runs." },
-      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1, mill traceability, QA report, surface report, PMI and hydro certificates." }
+      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply." }
     ],
     cta: {
       title: "Ready to Specify Electropolished Pipe for Your Salem Plant?",
@@ -1048,7 +1003,6 @@ export const tamilNaduCityData = {
         { heading: "SS 304 / 304L Electropolished Pipes", text: "Welded and seamless, ½\" to 12\" in welded form." },
         { heading: "SS 316 / 316L Electropolished Pipes", text: "For pharma and chloride duty." },
         { heading: "ASTM A270 Sanitary Tubes", text: "For hygienic food lines." },
-        { heading: "Duplex 2205 Electropolished Pipes", text: "½\" to 8\"." },
         { heading: "Fittings", text: "Elbows (45°, 90°, 180°)." }
       ],
       btnText: "View All Electropolished Pipes →",
@@ -1085,7 +1039,7 @@ export const tamilNaduCityData = {
         { feature: "Size", col1: "½\" to 12\" (welded) plus custom", col2: "Standard plus custom", col3: "Standard sanitary range" },
         { feature: "Madurai fit", col1: "Food and agro processing", col2: "Acidic and chloride media", col3: "Hygienic transfer" },
         { feature: "Order size", col1: "Small lots to bulk", col2: "Small lots to bulk", col3: "Small lots to bulk" },
-        { feature: "Documents", col1: "MTC 3.1, surface report, PMI, hydro", col2: "Same", col3: "Same" }
+        { feature: "Documents", col1: "MTC 3.1, Ra report, PMI", col2: "Same", col3: "Same" }
       ]
     },
     applications: {
@@ -1141,7 +1095,7 @@ export const tamilNaduCityData = {
       { q: "Do you accept small orders?", a: "Yes. We quote small project lots as well as bulk." },
       { q: "Which grade for food processing?", a: "Usually 304L. 316L for acidic or chloride-bearing media." },
       { q: "Can you deliver to several sites in one dispatch?", a: "Yes, share the addresses and we'll quote it." },
-      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1, mill traceability, QA report, surface report, PMI and hydro certificates." }
+      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply." }
     ],
     cta: {
       title: "Ready to Specify Electropolished Pipe for Your Madurai Plant?",
@@ -1157,24 +1111,12 @@ export const tamilNaduCityData = {
     city: 'Thoothukudi',
     state: 'Tamil Nadu',
     country: 'India',
-    pageTitle: 'Electropolished Pipe Supplier in Thoothukudi | Duplex & SS 316L EP Pipes | Sakshi Forge',
-    metaDescription: 'Electropolished duplex 2205, super duplex and SS 316L pipes for Thoothukudi port, chemical, power and seafood-processing plants. Chloride-resistant grades, 100% PMI tested, 3.1 MTC. Quote within 30 minutes.',
+    pageTitle: 'Electropolished Pipe Supplier in Thoothukudi | SS 316L & 304L EP Pipes | Sakshi Forge',
+    metaDescription: 'Electropolished SS 316L and 304L pipes for Thoothukudi port, chemical, power and seafood-processing plants. Grade advice for chloride duty, 100% PMI tested, 3.1 MTC. Quote within 30 minutes.',
     isTamilNaduRich: true,
     h1: "Electropolished Pipes & Tubes Manufacturer and Supplier in Thoothukudi",
-    heroIntro: "Thoothukudi is a port city on the Gulf of Mannar coast, with power plants, chemical units and seafood and agro processing around it. That means salt air, chloride-bearing water and hard-working lines. Sakshi Forge supplies duplex, super duplex and SS 316L electropolished pipes chosen for exactly that.",
+    heroIntro: "Thoothukudi is a port city on the Gulf of Mannar coast, with power plants, chemical units and seafood and agro processing around it. That means salt air, chloride-bearing water and hard-working lines. Sakshi Forge supplies SS 316L electropolished pipes for the clean side of these plants; for the most chloride-heavy duty, ask in your RFQ about other grades.",
     heroCards: [
-      {
-        title: "Duplex 2205 Electropolished Pipes",
-        subtitle: "For Coastal & Chloride Service",
-        desc: "Extreme resistance to chloride pitting.",
-        actions: [{ text: "Get Quote for Thoothukudi", type: "quote" }]
-      },
-      {
-        title: "Super Duplex Electropolished Pipes",
-        subtitle: "For the Harshest Duty",
-        desc: "High-pressure, aggressive brine and seawater lines.",
-        actions: [{ text: "Get Quote for Thoothukudi", type: "quote" }]
-      },
       {
         title: "SS 316L Electropolished Pipes",
         subtitle: "For Seafood, Food & Pharma Lines",
@@ -1199,8 +1141,6 @@ export const tamilNaduCityData = {
     productRange: {
       title: "Product Range for Thoothukudi",
       items: [
-        { heading: "Duplex 2205 Electropolished Pipes", text: "Welded and seamless, ½\" to 8\". High strength with extreme chloride resistance, suited to marine, chemical and desalination-type duty." },
-        { heading: "Super Duplex Electropolished Pipes", text: "For the most aggressive chloride and high-pressure environments (UNS S32750 / S32760)." },
         { heading: "SS 316 / 316L Electropolished Pipes", text: "For seafood processing, food and pharma lines with moderate chloride exposure." },
         { heading: "Electropolished Fittings", text: "Elbows (45°, 90°, 180°)." }
       ],
@@ -1212,7 +1152,7 @@ export const tamilNaduCityData = {
       points: [
         {
           title: "Chlorides, inside and out",
-          desc: "A coastal site attacks pipe from outside (salt air) and inside (chloride-bearing media). Plain 304 is a poor bet. Electropolishing inside and out leaves a smoother, more passive surface, but the base grade still decides how long the pipe lasts. Duplex 2205 is the usual choice, with super duplex where conditions are severe."
+          desc: "A coastal site attacks pipe from outside (salt air) and inside (chloride-bearing media). Plain 304 is a poor bet. Electropolishing inside and out leaves a smoother, more passive surface, but the base grade still decides how long the pipe lasts. For chloride-heavy duty, ask in your RFQ about other grades."
         },
         {
           title: "Seafood and agro-processing needs hygiene plus corrosion resistance",
@@ -1220,7 +1160,7 @@ export const tamilNaduCityData = {
         },
         {
           title: "Port and power-plant utility lines",
-          desc: "Cooling, demineralised-water and utility lines around port and power infrastructure need reliable corrosion resistance and clean documentation. Every order ships with a 3.1 MTC, PMI and hydro certificates."
+          desc: "Cooling, demineralised-water and utility lines around port and power infrastructure need reliable corrosion resistance and clean documentation. Every order ships with a 3.1 MTC and PMI on every length."
         },
         {
           title: "Honest limits",
@@ -1230,14 +1170,14 @@ export const tamilNaduCityData = {
     },
     specSnapshot: {
       title: "Specifications Snapshot: Thoothukudi",
-      headers: ["Feature", "Duplex 2205", "Super Duplex", "SS 316 / 316L"],
+      headers: ["Feature", "SS 316 / 316L"],
       rows: [
-        { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless", col3: "Welded / Seamless" },
-        { feature: "Standard", col1: "ASTM A790", col2: "ASTM A790 / A928", col3: "ASTM A269 / A270, ASME BPE" },
-        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Same", col3: "Same" },
-        { feature: "Size", col1: "½\" to 8\" plus custom", col2: "Custom heavy wall", col3: "Standard plus custom" },
-        { feature: "Thoothukudi fit", col1: "Coastal, chloride duty", col2: "Harshest service", col3: "Seafood, food, pharma" },
-        { feature: "Documents", col1: "MTC 3.1, surface report, PMI, hydro", col2: "Same", col3: "Same" }
+        { feature: "Type", col1: "Welded / Seamless" },
+        { feature: "Standard", col1: "ASTM A269 / A270, ASME BPE" },
+        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out" },
+        { feature: "Size", col1: "Standard plus custom" },
+        { feature: "Thoothukudi fit", col1: "Seafood, food, pharma" },
+        { feature: "Documents", col1: "MTC 3.1, Ra report, PMI" }
       ]
     },
     applications: {
@@ -1267,8 +1207,8 @@ export const tamilNaduCityData = {
       title: "6 Checks Before You Buy Electropolished Pipe for a Coastal Site",
       points: [
         "Define the chloride exposure, both atmospheric and in the media.",
-        "Don't default to 304. Consider 316L, duplex 2205 or super duplex.",
-        "Confirm the standard: A790 for duplex, A269 / A270 for austenitic.",
+        "Don't default to 304. Consider 316L, or ask in your RFQ about other grades.",
+        "Confirm the standard: A269 or A270.",
         "Get PMI and 3.1 MTC so the grade is verified, not assumed.",
         "Check packing: capped ends, sleeved pipes, protection from salt air in storage.",
         "Plan installation to avoid damaging the finished surface."
@@ -1290,10 +1230,10 @@ export const tamilNaduCityData = {
     },
     faqs: [
       { q: "Do you have a Thoothukudi warehouse?", a: "No. We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation." },
-      { q: "Which grade for a coastal site?", a: "Usually 316L or duplex 2205, with super duplex for severe conditions." },
+      { q: "Which grade for a coastal site?", a: "Usually 316L; for severe conditions, ask in your RFQ about other grades." },
       { q: "Can you supply for seafood plants?", a: "Yes. 316L is often the safer choice with chlorinated wash water." },
       { q: "What can't electropolished pipe be used for?", a: "Hydrofluoric acid, abrasive slurries, structural use and high-impact wear." },
-      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1, mill traceability, QA report, surface report, PMI and hydro certificates." }
+      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply." }
     ],
     cta: {
       title: "Ready to Specify Electropolished Pipe for Your Thoothukudi Plant?",
@@ -1331,12 +1271,6 @@ export const tamilNaduCityData = {
         subtitle: "Hygienic Transfer Systems",
         desc: "High-purity sanitary tubing finished to Ra ≤0.4 µm inside and out.",
         actions: [{ text: "Get Quote for Erode", type: "quote" }]
-      },
-      {
-        title: "Duplex 2205 Electropolished Pipes",
-        subtitle: "Aggressive Chemical Duty",
-        desc: "High yield strength and pitting resistance for concentrated process media.",
-        actions: [{ text: "Get Quote for Erode", type: "quote" }]
       }
     ],
     trustStrip: ["Factory Direct", "ISO 9001:2015", "100% PMI Tested", "EN 10204 3.1 MTC", "Quote within 30 Minutes"],
@@ -1353,7 +1287,6 @@ export const tamilNaduCityData = {
         { heading: "SS 316 / 316L Electropolished Pipes", text: "Dyeing, chemical and moderate-chloride duty. Welded and seamless." },
         { heading: "SS 304 / 304L Electropolished Pipes", text: "Welded and seamless, ½\" to 12\" in welded form. Food, agro and general hygienic service." },
         { heading: "ASTM A270 Sanitary Tubes", text: "Sanitary and bioprocess tubing with verified internal Ra ≤0.4 µm." },
-        { heading: "Duplex 2205 Electropolished Pipes", text: "½\" to 8\" welded and seamless for aggressive chemical dosing." },
         { heading: "Fittings", text: "Elbows (45°, 90°, 180°), tees and reducers finished to match your pipe." }
       ],
       btnText: "View All Electropolished Pipes →",
@@ -1382,14 +1315,14 @@ export const tamilNaduCityData = {
     },
     specSnapshot: {
       title: "Specifications Snapshot: Erode Configuration",
-      headers: ["Feature", "SS 316 / 316L", "SS 304 / 304L", "Duplex 2205"],
+      headers: ["Feature", "SS 316 / 316L", "SS 304 / 304L"],
       rows: [
-        { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless", col3: "Welded / Seamless" },
-        { feature: "Standard", col1: "ASTM A269 / A270, ASME BPE", col2: "ASTM A269 / A270", col3: "ASTM A790" },
-        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Same", col3: "Same" },
-        { feature: "Size", col1: "Standard plus custom", col2: "½\" to 12\" (welded) plus custom", col3: "½\" to 8\" plus custom" },
-        { feature: "Erode fit", col1: "Dyeing, chemical dosing", col2: "Food and agro lines", col3: "Aggressive chemical duty" },
-        { feature: "Documents", col1: "MTC 3.1, surface report, PMI, hydro", col2: "Same", col3: "Same" }
+        { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless" },
+        { feature: "Standard", col1: "ASTM A269 / A270, ASME BPE", col2: "ASTM A269 / A270" },
+        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Internal Ra ≤0.4 µm, electropolished inside and out" },
+        { feature: "Size", col1: "Standard plus custom", col2: "½\" to 12\" (welded) plus custom" },
+        { feature: "Erode fit", col1: "Dyeing, chemical dosing", col2: "Food and agro lines" },
+        { feature: "Documents", col1: "MTC 3.1, Ra report, PMI", col2: "MTC 3.1, Ra report, PMI" }
       ]
     },
     applications: {
@@ -1447,7 +1380,7 @@ export const tamilNaduCityData = {
       { q: "Which grade for dyeing lines?", a: "Usually 316L, because dye-house salts bring chlorides. Tell us your media to confirm." },
       { q: "Do you accept small orders?", a: "Yes. Small project lots and bulk, with the same documents." },
       { q: "Which grade for turmeric and food processing?", a: "Usually 304L." },
-      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1, mill traceability, QA report, surface report, PMI and hydro certificates." }
+      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply." }
     ],
     cta: {
       title: "Ready to Specify Electropolished Pipe for Your Erode Plant?",
@@ -1488,12 +1421,6 @@ export const tamilNaduCityData = {
         subtitle: "Bioprocess and Pharma Systems",
         desc: "Sterile bioprocess and WFI tubing meeting stringent ASME BPE dimensions.",
         actions: [{ text: "Get Quote for Vellore and Ranipet", type: "quote" }]
-      },
-      {
-        title: "Duplex 2205 Electropolished Pipes",
-        subtitle: "Chloride and Aggressive Chemical Service",
-        desc: "Extreme resistance to pitting and stress corrosion cracking.",
-        actions: [{ text: "Get Quote for Vellore and Ranipet", type: "quote" }]
       }
     ],
     trustStrip: ["Factory Direct", "ISO 9001:2015", "100% PMI Tested", "EN 10204 3.1 MTC", "Quote within 30 Minutes"],
@@ -1510,7 +1437,6 @@ export const tamilNaduCityData = {
         { heading: "SS 316 / 316L Electropolished Pipes", text: "Pharma, chemical and moderate-chloride duty." },
         { heading: "SS 304 / 304L Electropolished Pipes", text: "Welded and seamless, ½\" to 12\" in welded form." },
         { heading: "ASTM A270 / ASME BPE Tubes", text: "Hygienic tubing for bioprocess and pharma systems." },
-        { heading: "Duplex 2205 Electropolished Pipes", text: "½\" to 8\" welded and seamless." },
         { heading: "Fittings", text: "Elbows (45°, 90°, 180°) and sanitary fittings." }
       ],
       btnText: "View All Electropolished Pipes →",
@@ -1533,20 +1459,20 @@ export const tamilNaduCityData = {
         },
         {
           title: "Documentation for regulated plants",
-          desc: "Pharma and chemical units here face audits. Every consignment carries a 3.1 MTC, mill traceability, PMI and hydro certificates, and a surface report."
+          desc: "Pharma and chemical units here face audits. Every consignment carries a 3.1 MTC traced to heat number, PMI on every length and an Ra report for electropolished lots."
         }
       ]
     },
     specSnapshot: {
       title: "Specifications Snapshot: Vellore Configuration",
-      headers: ["Feature", "SS 316 / 316L", "SS 304 / 304L", "Duplex 2205"],
+      headers: ["Feature", "SS 316 / 316L", "SS 304 / 304L"],
       rows: [
-        { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless", col3: "Welded / Seamless" },
-        { feature: "Standard", col1: "ASTM A269 / A270, ASME BPE", col2: "ASTM A269 / A270", col3: "ASTM A790" },
-        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Same", col3: "Same" },
-        { feature: "Size", col1: "Standard plus custom", col2: "½\" to 12\" (welded) plus custom", col3: "½\" to 8\" plus custom" },
-        { feature: "Vellore fit", col1: "Pharma and chemical", col2: "Engineering and utility", col3: "Chloride and aggressive duty" },
-        { feature: "Documents", col1: "MTC 3.1, surface report, PMI, hydro", col2: "Same", col3: "Same" }
+        { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless" },
+        { feature: "Standard", col1: "ASTM A269 / A270, ASME BPE", col2: "ASTM A269 / A270" },
+        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Internal Ra ≤0.4 µm, electropolished inside and out" },
+        { feature: "Size", col1: "Standard plus custom", col2: "½\" to 12\" (welded) plus custom" },
+        { feature: "Vellore fit", col1: "Pharma and chemical", col2: "Engineering and utility" },
+        { feature: "Documents", col1: "MTC 3.1, Ra report, PMI", col2: "MTC 3.1, Ra report, PMI" }
       ]
     },
     applications: {
@@ -1604,7 +1530,7 @@ export const tamilNaduCityData = {
       { q: "Is electropolished pipe used in tanneries?", a: "It is not the usual choice for tannery process lines. Our best fit is pharma, chemical and engineering plants." },
       { q: "Which grade for pharma in Ranipet?", a: "SS 316L, with ASME BPE tubing where specified." },
       { q: "Can you supply one order for sites in Ranipet and Hosur?", a: "Yes, with a shared document format." },
-      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1, mill traceability, QA report, surface report, PMI and hydro certificates." }
+      { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply." }
     ],
     cta: {
       title: "Ready to Specify Electropolished Pipe for Your Vellore or Ranipet Plant?",

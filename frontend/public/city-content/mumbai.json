@@ -37,6 +37,31 @@
       ]
     },
     {
+      "heading": "Flanges and Forged Fittings from Mumbai",
+      "paragraphs": [
+        "Electropolished tube is our main line, but a Mumbai project seldom needs tube alone. The same order can carry stainless flanges to ASME B16.5 and forged fittings to ASME B16.11, such as elbows, crosses and couplings, plus bull plugs, which are usually ordered to MSS SP-95. We supply them in 304, 304L, 316 and 316L; for any other grade, ask in your RFQ.",
+        "Flanges and fittings are chosen by type, pressure rating and size rather than by surface finish, so their enquiry needs different details. For a flange, name the type (weld neck, slip-on, blind and so on), the facing, the pressure class and the pipe schedule it must match. For a B16.11 fitting, give the end type (socket weld or threaded), the pressure class and the nominal size. Ask for the EN 10204 3.1 certificate traced to heat number on these items too, so their papers match the tube."
+      ],
+      "links": [
+        {
+          "label": "Stainless steel flanges",
+          "href": "/flanges/"
+        },
+        {
+          "label": "Forged fittings",
+          "href": "/forged-fittings/"
+        },
+        {
+          "label": "Guide: flange types, faces and classes",
+          "href": "/blog/industrial-flanges-guide-types-faces-classes/"
+        },
+        {
+          "label": "Guide: ASME B16.11 forged fittings",
+          "href": "/blog/asme-b16-11-forged-fittings-guide/"
+        }
+      ]
+    },
+    {
       "heading": "What a Mumbai Buyer Should Put in an RFQ",
       "bullets": [
         "The plant the tube will be delivered to, even if the order is placed from a Mumbai office.",
@@ -102,6 +127,14 @@
     {
       "title": "Scroll.in: Years before tree-cutting protests, Aarey Milk Colony was an Indian welfare state dream project (3 Nov 2019)",
       "url": "https://scroll.in/article/941964/years-before-tree-cutting-protests-aarey-milk-colony-was-an-indian-welfare-state-dream-project"
+    },
+    {
+      "title": "ASME B16.11 Forged Fittings, Socket-Welding and Threaded (standard page)",
+      "url": "https://www.asme.org/codes-standards/find-codes-standards/b16-11-forged-fittings-socket-welding-threaded"
+    },
+    {
+      "title": "ASME B16.5 Pipe Flanges and Flanged Fittings (standard page)",
+      "url": "https://www.asme.org/codes-standards/find-codes-standards/b16-5-pipe-flanges-flanged-fittings-nps-1-2-nps-24-metric-inch-standard"
     }
   ]
 }

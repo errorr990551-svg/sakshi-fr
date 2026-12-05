@@ -273,3 +273,8 @@ date	path	type	status	nearest_overlap_before	nearest_overlap_after	words_before	
 2026-12-04	/market-area/neemuch/	city-in	keep	0.471	0.382	2006	2578	Wikipedia Opium and Alkaloid Works, ThePrint (CBN chain, 2022 tenders); neemuch.nic.in had no usable text
 2026-12-04	/market-area/raichur/	city-in	discard	0.462	0.462	2050	2050	discard: insufficient verifiable sources (search shows rice mills and pulses only, 2013-18 data; no EP-relevant plant)
 2026-12-04	/market-area/rajahmundry/	city-in	discard	0.425	0.425	2417	2417	discard: insufficient verifiable sources (only a caustic soda plant at Balabhadrapuram found; no EP-relevant plant)
+2026-12-05	/market-area/ramagundam/	city-in	discard	0.459	0.459	2083	2083	discard: insufficient verifiable sources (Wikipedia shows urea, NTPC power, coal and cement only; search found no dairy, pharma or food plant)
+2026-12-05	/market-area/ratlam/	city-in	keep	0.423	0.344	2212	2874	WHO PQ reports IPCA Ratlam API and FPP (Oct 2025, PW and WFI loops), SEIAA MP EC 2022 Sejavta, Medical Dialogues USFDA EIR 2023
+2026-12-05	/market-area/siddipet/	city-in	keep	0.458	0.367	2127	2805	Deccan Chronicle and Analytics India Mag (Ciro Pharma oncology plant, Karakapatla, Jul 2026), Siddipet district industries page, Telangana Today (TGIIC Mulugu park)
+2026-12-05	/market-area/siliguri/	city-in	discard	0.465	0.465	2127	2127	discard: insufficient verifiable sources (HIMUL sources are 2012 article and 2013 tender; no current dairy or pharma plant found)
+2026-12-05	/market-area/ujjain/	city-in	keep	0.412	0.335	2259	2900	DD News and The Hans India (3 lakh LPD Rs 255 cr milk plant, Oct 2026), MPCDF Sanchi projects page (Ujjain dairy plant strengthening)

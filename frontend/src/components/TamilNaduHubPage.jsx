@@ -11,7 +11,7 @@ export default function TamilNaduHubPage({ onEnquireClick, onShowContactDetails 
       slug: "chennai",
       path: "/market-area/chennai",
       clusters: "Manali, Ambattur, Sriperumbudur, Oragadam, Ennore",
-      focus: "Pharma, Biotech, Chemical & Electronics EP Pipes (SS 316L, 304, Duplex)",
+      focus: "Pharma, Biotech, Chemical & Electronics EP Pipes (SS 316L, 304)",
       tag: "Coastal & Pharma Hub"
     },
     {
@@ -35,7 +35,7 @@ export default function TamilNaduHubPage({ onEnquireClick, onShowContactDetails 
       slug: "cuddalore",
       path: "/market-area/cuddalore",
       clusters: "SIPCOT Cuddalore Phase 1 & 2, Kudikadu Coastal Complex",
-      focus: "Duplex 2205 & Super Duplex for Chemical, Petrochemical & Coastal Duty",
+      focus: "SS 316L for Chemical, Petrochemical & Coastal Duty",
       tag: "Chemical & Marine Hub"
     },
     {
@@ -67,7 +67,7 @@ export default function TamilNaduHubPage({ onEnquireClick, onShowContactDetails 
       slug: "thoothukudi",
       path: "/market-area/thoothukudi",
       clusters: "SIPCOT Thoothukudi, Port Logistics, Gulf of Mannar Coast",
-      focus: "Duplex, Super Duplex & SS 316L for Seawater, Port & Seafood Plants",
+      focus: "SS 316L for Seawater, Port & Seafood Plants",
       tag: "Deepwater Port & Marine"
     },
     {
@@ -93,7 +93,7 @@ export default function TamilNaduHubPage({ onEnquireClick, onShowContactDetails 
     document.title = "Electropolished Pipe Supplier Across Tamil Nadu | Sakshi Forge";
     const meta = document.querySelector('meta[name="description"]');
     if (meta) {
-      meta.setAttribute("content", "Sakshi Forge supplies electropolished SS 316L, 304L and duplex pipes across Tamil Nadu industrial hubs: Chennai, Coimbatore, Hosur, Cuddalore, Trichy, Salem, Madurai and Thoothukudi.");
+      meta.setAttribute("content", "Sakshi Forge supplies electropolished SS 316L and 304L pipes across Tamil Nadu industrial hubs: Chennai, Coimbatore, Hosur, Cuddalore, Trichy, Salem, Madurai and Thoothukudi.");
     }
   }, []);
 

@@ -72,7 +72,7 @@ export const odishaCityData = {
       "applications": [
         {
           "title": "Pharma and biotech purified water and WFI",
-          "desc": "316L with a smooth internal surface and verified passivation."
+          "desc": "316L with an SF4 electropolished internal surface."
         },
         {
           "title": "Seafood, brine and wash lines",
@@ -100,7 +100,7 @@ export const odishaCityData = {
         "Institutions buy formally. Hospitals, universities and state bodies generally purchase through tenders, registered vendors and public procurement portals. If yours does, send us the tender specification, quantities and delivery schedule and we'll respond with a technical and commercial offer and the document pack.",
         "Seafood is a brine problem. Shrimp and fish processing uses brine, ice-water and chlorinated wash. 316L is usually the minimum, and a smooth electropolished interior is easier to clean and sanitise. Send us your cleaning chemistry and chloride levels.",
         "The parks are still developing. Don't plan around their timelines. Send your drawings or specification whenever your project is ready, and we'll quote against them and flag anything that doesn't suit electropolished pipe.",
-        "Pharma and biotech are audited. Every order ships with heat-number traceability, a measured Ra surface report, and passivation and ferrite records. These support your validation file but don't replace your own validation documentation.",
+        "Pharma and biotech are audited. Every order ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. These support your validation file but don't replace your own validation documentation.",
         "Electronics and IT aren't the target. Their main processes don't use electropolished pipe. We'd rather tell you than sell you something you don't need.",
         "Send the whole requirement at once. Consolidated orders spread freight better. If you also buy for Cuttack, Paradeep or Berhampur, send the requirements together and we'll quote one consolidated dispatch with one document format.",
         "If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits.",
@@ -154,7 +154,7 @@ export const odishaCityData = {
       },
       {
         "q": "We are a hospital, university or state laboratory. Can you respond to a tender, and what documents will you supply?",
-        "a": "Yes. Send us the tender specification, quantities and delivery schedule, and we'll respond with a technical and commercial offer and the document pack: MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra. We supply cut lengths and small lots as well as large ones."
+        "a": "Yes. Send us the tender specification, quantities and delivery schedule, and we'll respond with a technical and commercial offer and the documents: MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. We supply cut lengths and small lots as well as large ones."
       },
       {
         "q": "Is it worth ordering from Mumbai when Bhubaneswar has local dealers, and can you combine our order with Cuttack or Paradeep?",
@@ -245,7 +245,7 @@ export const odishaCityData = {
         },
         {
           "title": "Purified water in small pharma and food units",
-          "desc": "316L with a smooth internal surface and verified passivation."
+          "desc": "316L with an SF4 electropolished internal surface."
         },
         {
           "title": "DM-water and boiler-feed in heavy plants",
@@ -319,7 +319,7 @@ export const odishaCityData = {
       },
       {
         "q": "We are a hospital, medical college or state laboratory. Can you respond to a tender, and what documents will you supply?",
-        "a": "Yes. Send us the tender specification, quantities and delivery schedule, and we'll respond with a technical and commercial offer and the document pack: MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra. We supply cut lengths and small lots as well as large ones."
+        "a": "Yes. Send us the tender specification, quantities and delivery schedule, and we'll respond with a technical and commercial offer and the documents: MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. We supply cut lengths and small lots as well as large ones."
       },
       {
         "q": "Is it worth ordering from Mumbai when Cuttack has local dealers, and can you combine our order with Bhubaneswar?",
@@ -348,7 +348,7 @@ export const odishaCityData = {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Berhampur, Gopalpur and Ganjam",
@@ -358,7 +358,7 @@ export const odishaCityData = {
           "zone": "Gopalpur Industrial Park (about 2,970 acres, SEZ and DTA)",
           "endUse": "Planned green hydrogen, renewable equipment, speciality chemicals, tyres, mineral and food processing",
           "application": "Design-stage specs for clean utility, DM water, hygienic lines; stainless gas and utility lines where your specification requires",
-          "spec": "316L; duplex 2205 for coastal chloride duty; project quotes"
+          "spec": "316L, project quotes; other grades: ask in your RFQ"
         },
         {
           "zone": "Berhampur, Autonagar and Chhatrapur industrial estates, and the MSME parks",
@@ -411,10 +411,6 @@ export const odishaCityData = {
           "desc": "Stainless tube cut to drawing, where your specification calls for it, with an honest statement of what we can guarantee."
         },
         {
-          "title": "Coastal and chloride-heavy duty",
-          "desc": "Duplex 2205 and 316L, chosen for chloride resistance rather than finish alone."
-        },
-        {
           "title": "CIP and SIP lines",
           "desc": "A smooth bore cleans faster and drains better."
         },
@@ -427,7 +423,7 @@ export const odishaCityData = {
         "Gopalpur is a project-stage market. Don't plan around the park's timeline. Send your drawings or specification whenever your project is ready, and we'll quote against them, mark up the specification, flag anything that doesn't suit electropolished pipe, and prepare the document pack you'll need for commissioning.",
         "High-purity gas and hydrogen specifications are demanding. If your project needs stainless tube for hydrogen, high-purity gas or deionised-water service, send the specification and we'll say plainly what Ra, standards and documents we can guarantee, and what we can't. Avoid hydrofluoric acid and abrasive slurries.",
         "New plants usually buy through EPC contractors. If you're an EPC or a fabricator, we supply with the document pack your client's inspector expects. If your client has an approved-vendor process, send us the form and we'll complete it.",
-        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L or duplex 2205.",
+        "Plain 304 is a poor bet on this coast. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L.",
         "Cashew shelling, granite and silk aren't the target. Those are dry or craft processes. We'd rather tell you than sell you something you don't need.",
         "We're a very long way from Berhampur, and we'll say so. For a few plain lengths, a local dealer will usually be cheaper. We're the better choice when you need a measured Ra, heat-number traceability, a particular size or finish, or the full document pack.",
         "Between Bhubaneswar and Visakhapatnam. If you also buy for Bhubaneswar, or for Visakhapatnam and Anakapalle in Andhra Pradesh, send the requirements together and we'll quote one consolidated dispatch with one document format.",
@@ -948,7 +944,7 @@ export const odishaCityData = {
       },
       {
         "q": "We are a university, medical college or hospital. Can you respond to a tender, and what documents will you supply?",
-        "a": "Yes. Send us the tender specification, quantities and delivery schedule, and we'll respond with a technical and commercial offer and the document pack: MTC EN 10204 3.1 with heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra. We supply cut lengths and small lots as well as large ones."
+        "a": "Yes. Send us the tender specification, quantities and delivery schedule, and we'll respond with a technical and commercial offer and the documents: MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. We supply cut lengths and small lots as well as large ones."
       },
       {
         "q": "Is it worth ordering from Mumbai when Sambalpur has local dealers, and can you combine our order with Jharsuguda or Rourkela?",
@@ -1276,21 +1272,21 @@ export const odishaCityData = {
     "country": "India",
     "pageUrl": "/market-area/paradip",
     "pageTitle": "Electropolished Pipe Manufacturer Paradip | Sakshi Forge",
-    "metaDescription": "Electropolished 316L & duplex SS pipes for Paradip refinery, petrochemical, fertiliser and port-complex clean utilities. ASTM A270/A790, MTC EN 10204 3.1.",
+    "metaDescription": "Electropolished 316L & 304L SS pipes for Paradip refinery, petrochemical, fertiliser and port-complex clean utilities. ASTM A270, MTC EN 10204 3.1.",
     "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Paradip",
-    "subHeadline": "Paradip is eastern India's premier deep-water port hub and petrochemical investment region (PCPIR), anchored by major oil refining, petrochemical, fertiliser and polymer clusters along the Bay of Bengal. We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and supply Paradip's coastal plants, refineries and EPC contractors directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
+    "subHeadline": "Paradip is eastern India's premier deep-water port hub and petrochemical investment region (PCPIR), anchored by major oil refining, petrochemical, fertiliser and polymer clusters along the Bay of Bengal. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Paradip's coastal plants, refineries and EPC contractors directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",
       "EN 10204 3.1 MTC",
       "100% PMI Tested",
       "Internal Ra ≤0.4 µm",
-      "ASTM A269 / A270 / A790"
+      "ASTM A269 / A270"
     ],
     "defaultFilter": {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Paradip Port & Petrochemical Corridor",
@@ -1300,7 +1296,7 @@ export const odishaCityData = {
           "zone": "Paradip Refinery & Petrochemicals Complex (IOCL, PCPIR)",
           "endUse": "Oil refining, petrochemicals, polypropylene",
           "application": "DM water, sampling loops, catalyst additive lines, laboratory analytical piping",
-          "spec": "316L / duplex 2205, Ra ≤0.4 µm"
+          "spec": "316L, SF4 finish; other grades: ask in your RFQ"
         },
         {
           "zone": "Fertiliser Complex (IFFCO, PPL)",
@@ -1318,7 +1314,7 @@ export const odishaCityData = {
           "zone": "Paradip Port & Marine Terminal Utilities",
           "endUse": "Port operations, captive power, marine bunkering",
           "application": "Marine coastal utilities, seawater reverse osmosis DM lines, instrument skids",
-          "spec": "Duplex 2205 (chloride-resistant) / 316L"
+          "spec": "316L; other grades: ask in your RFQ"
         },
         {
           "zone": "Marine Seafood Processing & Cold Chain Belt",
@@ -1344,7 +1340,7 @@ export const odishaCityData = {
         },
         {
           "title": "Coastal marine and chloride-heavy duty",
-          "desc": "Duplex 2205 and 316L chosen specifically to resist coastal pitting and marine atmospheric salt attack."
+          "desc": "316L for coastal salt air; for seawater-adjacent duty, ask in your RFQ about other grades."
         },
         {
           "title": "Seafood and marine export hygienic lines",
@@ -1360,7 +1356,7 @@ export const odishaCityData = {
         }
       ],
       "localNotes": [
-        "Marine salt air is severe in Paradip. Bare 304 exposed to coastal winds will pit rapidly. We recommend 316L minimum for external runs and duplex 2205 for seawater-adjacent utility lines.",
+        "Marine salt air is severe in Paradip. Bare 304 exposed to coastal winds will pit rapidly. We recommend 316L minimum for external runs; for seawater-adjacent utility lines, ask in your RFQ about other grades.",
         "Refinery and fertiliser units purchase through formal vendor registrations and tender bids. We provide comprehensive MTC EN 10204 3.1, 100% PMI and third-party inspection certifications.",
         "Consolidated dispatch saves freight: Paradip orders can be combined with Cuttack, Bhubaneswar and Jajpur requirements into a single dedicated shipment.",
         "We pack with double-end protective caps and heavy-duty sealed polythene sleeving."
@@ -1406,12 +1402,12 @@ export const odishaCityData = {
         "a": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends with plastic caps, sleeve each length in sealed UV-resistant plastic, and crate them to protect against humid, salt-laden coastal air."
       },
       {
-        "q": "Which grade should be specified for Paradip: SS 316L or Duplex 2205?",
-        "a": "For internal demineralised water, sampling and food lines, electropolished SS 316L is standard. For outdoor runs exposed to marine saline winds or high-chloride cooling water, Duplex 2205 (UNS S31803 / S32205) offers superior pitting resistance and double the yield strength."
+        "q": "Which grade should be specified for Paradip?",
+        "a": "For internal demineralised water, sampling and food lines, electropolished SS 316L is standard. For outdoor runs exposed to marine saline winds or high-chloride cooling water, ask in your RFQ about grades beyond 316L."
       },
       {
         "q": "Can you supply documentation for refinery and petrochemical third-party inspectors in Paradip?",
-        "a": "Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemical analysis from a NABL-accredited laboratory. Every length is PMI tested, and each electropolished lot has our internal Ra report. If your inspection test plan calls for a hydrostatic test certificate, third-party witness or other records, list them in the enquiry and the quotation will state what is included."
+        "a": "Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemical analysis from a NABL-accredited laboratory. Every length is PMI tested, and each electropolished lot has our internal Ra report. If your inspection test plan calls for third-party witness or other records, list them in the enquiry and the quotation will state what is included."
       },
       {
         "q": "Can you combine our Paradip shipment with Cuttack or Bhubaneswar sites?",
@@ -1440,7 +1436,7 @@ export const odishaCityData = {
       "grade": "316L",
       "ra": "0.4"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Balasore Industrial Estates & Maritime Belt",
@@ -1512,7 +1508,7 @@ export const odishaCityData = {
       "localNotes": [
         "Balasore sits directly on NH-16 between Kolkata and Cuttack.",
         "Coastal proximity at Chandipur requires protective packaging: every length is individually sleeved and end-capped to protect the internal electropolished Ra finish from humidity.",
-        "Tenders and institutional procurement: We regularly supply government bodies, defence laboratories, and educational institutions with complete paperwork dossiers.",
+        "Tenders and institutional procurement: send the tender's document list with your enquiry, and the quotation states which documents are included.",
         "Combine orders with nearby coastal hubs: Balasore orders can be paired with Cuttack, Jajpur or Kolkata dispatches for optimal logistics rates."
       ]
     },
@@ -1562,7 +1558,7 @@ export const odishaCityData = {
       },
       {
         "q": "Can you supply defence and institutional research facilities in Balasore and Chandipur?",
-        "a": "Yes. We supply high-purity ASTM A269 seamless instrument tubing and ASME BPE sanitary tubes with 100% PMI spectrometry, hydrostatic testing, profilometer Ra surface charts, and EN 10204 3.1 mill test certificates."
+        "a": "Yes. We supply ASTM A269 tubing and ASME BPE sanitary tubes with PMI on every length, an Ra report for each electropolished lot and EN 10204 3.1 certificates."
       },
       {
         "q": "Can Balasore orders be combined with Cuttack or Kolkata deliveries?",

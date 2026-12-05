@@ -28,7 +28,7 @@ export default function GujaratHubPage({ onEnquireClick, onShowContactDetails })
       slug: "vapi",
       path: "/market-area/vapi",
       clusters: "Vapi GIDC (Phases I-IV), Sarigam, Umbergaon, Atul, Daman & Silvassa Corridor",
-      focus: "Duplex 2205 & 316L for Specialty Chemical, Dyes, Pesticides Process Lines",
+      focus: "316L for Specialty Chemical, Dyes, Pesticides Process Lines",
       tag: "Chemical & Dye Capital"
     },
     {
@@ -44,7 +44,7 @@ export default function GujaratHubPage({ onEnquireClick, onShowContactDetails })
       slug: "ankleshwar",
       path: "/market-area/ankleshwar",
       clusters: "Ankleshwar GIDC Mega Estate, Panoli GIDC, Jhagadia, Valia Complex",
-      focus: "API, Pharma, Dyes, Pesticides & High Chloride Process Utilities (316L & Duplex 2205)",
+      focus: "API, Pharma, Dyes, Pesticides & High Chloride Process Utilities (316L)",
       tag: "Chemical Capital of India"
     },
     {
@@ -86,7 +86,7 @@ export default function GujaratHubPage({ onEnquireClick, onShowContactDetails })
     document.title = "Electropolished Pipe Manufacturer Across Gujarat | Sakshi Forge";
     const meta = document.querySelector('meta[name="description"]');
     if (meta) {
-      meta.setAttribute("content", "Sakshi Forge manufactures and supplies electropolished SS 316L, 304L and duplex pipes across Gujarat industrial corridors: Ahmedabad, Vadodara, Vapi, Sanand, Ankleshwar, Surat, Dahej, Anand, and Mehsana.");
+      meta.setAttribute("content", "Sakshi Forge manufactures and supplies electropolished SS 316L and 304L pipes across Gujarat industrial corridors: Ahmedabad, Vadodara, Vapi, Sanand, Ankleshwar, Surat, Dahej, Anand, and Mehsana.");
     }
   }, []);
 
@@ -136,7 +136,7 @@ export default function GujaratHubPage({ onEnquireClick, onShowContactDetails })
           </h1>
 
           <p style={{ color: '#cbd5e1', fontSize: '1.1rem', lineHeight: '1.7', marginBottom: '2rem' }}>
-            Direct manufacturer supply of ASTM A270 and ASME BPE compliant SS 316L, 304L and duplex 2205 electropolished tubes to Gujarat's premier pharma, chemical, dairy, textile and EPC infrastructure clusters. Electropolished with certified Ra ≤0.4 µm, 100% PMI testing, and EN 10204 3.1 MTCs on every order.
+            Direct manufacturer supply of ASTM A270 and ASME BPE compliant SS 316L and 304L electropolished tubes to Gujarat's premier pharma, chemical, dairy, textile and EPC infrastructure clusters. Electropolished with certified Ra ≤0.4 µm, 100% PMI testing, and EN 10204 3.1 MTCs on every order.
           </p>
 
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginBottom: '2rem' }}>

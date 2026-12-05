@@ -1,0 +1,100 @@
+{
+  "slug": "siddipet",
+  "updated": "2026-12-05",
+  "sections": [
+    {
+      "heading": "Siddipet's Biotech Park Phase III at Karakapatla",
+      "paragraphs": [
+        "Siddipet district's pharma cluster sits at Biotech Park Phase III in Karakapatla village, part of Genome Valley. In July 2026 Telangana's Industries Minister Duddilla Sridhar Babu inaugurated Ciro Pharma's integrated oncology manufacturing facility there, built with an investment of Rs 800 crore. Deccan Chronicle and Analytics India Magazine both report that it will make oral oncology medicines, sterile injectables, lyophilised powder injections and softgel capsules, with about 500 direct jobs at the start.",
+        "The district industries page of the Siddipet administration lists more units at the same park, including biologicals, enzymes and life-science plants in Karakapatla, Mulugu mandal, and gives the Bio Tech Park, Karakapatla, as 608.92 acres split into SEZ and non-SEZ areas."
+      ]
+    },
+    {
+      "heading": "Siddipet Oncology and Sterile Lines: Where the Finish Matters",
+      "paragraphs": [
+        "Sterile injectables and lyophilised powders are made from solutions that are compounded, sterile filtered, filled and freeze-dried. The pipework from the compounding vessel to the filling machine, the WFI and clean-steam headers, and the CIP and SIP circuits are all product-contact or near-product lines, and oncology products add containment and cleaning-validation demands on top of normal sterile GMP.",
+        "For these lines an electropolished SF4 bore in 316L does two jobs: it gives cleaning swabs and rinse samples less surface to hold residue, and it gives the validation team an Ra figure they can file per lot. Oral solid and softgel areas use less product-contact pipe, but their purified water, and the gelatin and fill-mass transfer lines for softgels, still benefit from a smooth, drainable bore."
+      ]
+    },
+    {
+      "heading": "Which Siddipet Pharma and Food Lines Need SF4 316L",
+      "bullets": [
+        "WFI and clean-steam distribution to compounding, filling and lyophiliser areas: 316L, SF4, ASTM A270.",
+        "Product transfer from compounding vessel to sterile filter and filling line: 316L, SF4, sloped to drain.",
+        "Purified water loops to oral solid and softgel blocks: 316L, SF4 at final-rinse points, SF1 elsewhere.",
+        "CIP and SIP supply and return: 316L, matching the finish of the lines they serve.",
+        "Food and seed processing at Wargal and Mulugu: 304L or 316L, SF1 for general process water and utilities, SF4 only where a product-contact hygiene spec asks for it."
+      ]
+    },
+    {
+      "heading": "Siddipet's Next Industrial Park in Mulugu Mandal",
+      "paragraphs": [
+        "Telangana Today reported in May 2025 that TGIIC was preparing an industrial park on more than 1,000 acres in Mulugu mandal, with land identified in Mulugu, Peerlapally, Kothur, Wargal and Tunki Bollaram villages. The district industries page also lists seed and feed units at Wargal and Gajwel. New parks mean new plants with whole pipework packages, which is when grade, OD standard and finish are cheapest to settle."
+      ]
+    },
+    {
+      "heading": "What a Siddipet Project Should Put in an RFQ",
+      "paragraphs": [
+        "Group lines by area: sterile compounding and filling, lyophilisation, oral solids and softgels, water systems and CIP. For each give OD and wall to ASTM A270 or A269, or NPS and schedule to A312, grade (304, 304L, 316 or 316L; other grades: ask in your RFQ), total metres, ends, and SF1 or SF4. Name the block and say which lines sit in a Grade A or B area, so the SF4 finish and Ra report go where your validation file needs them.",
+        "Use the contact page and a quotation reaches you within 30 minutes, at any hour, 24x7. Paperwork with each lot: an EN 10204 3.1 certificate traced to heat number, a PMI result for every length, and for SF4 tube an internal Ra report that can go into your validation file."
+      ],
+      "links": [
+        {
+          "label": "Request a quotation for Siddipet",
+          "href": "/contact-us/"
+        },
+        {
+          "label": "Electropolished pipes",
+          "href": "/electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished tubes",
+          "href": "/electropolished-tubes/"
+        }
+      ]
+    },
+    {
+      "heading": "Delivery to Siddipet",
+      "paragraphs": [
+        "Siddipet is a road delivery from Mumbai; dispatch and transit are confirmed in writing with each quotation, so a plant shutdown or commissioning date can be planned against a written date.",
+        "Nearby city pages:"
+      ],
+      "links": [
+        {
+          "label": "Genome Valley",
+          "href": "/market-area/genome-valley/"
+        },
+        {
+          "label": "Hyderabad",
+          "href": "/market-area/hyderabad/"
+        },
+        {
+          "label": "Karimnagar",
+          "href": "/market-area/karimnagar/"
+        },
+        {
+          "label": "Warangal",
+          "href": "/market-area/warangal/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Deccan Chronicle: Sridhar Babu Inaugurates Cancer Drug Plant in Siddipet",
+      "url": "https://www.deccanchronicle.com/southern-states/telangana/sridhar-babu-inaugurates-cancer-drug-plant-in-siddipet-1968745"
+    },
+    {
+      "title": "Analytics India Magazine: Telangana Govt Strengthens Life Sciences Ecosystem With Rs 800 Cr Oncology Pharma Facility",
+      "url": "https://analyticsindiamag.com/ai-news/telangana-govt-strengthens-life-sciences-ecosystem-with-800-cr-oncology-pharma-facility"
+    },
+    {
+      "title": "Siddipet district administration: District Industries",
+      "url": "https://siddipet.telangana.gov.in/district-industries/"
+    },
+    {
+      "title": "Telangana Today: TGIIC to set up industrial park in 1000 acres in Siddipet's Mulugu",
+      "url": "https://telanganatoday.com/tgiic-to-set-up-industrial-park-in-1000-acres-in-siddipets-mulugu"
+    }
+  ]
+}

@@ -89,7 +89,7 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
   }, [raUin]);
 
   const handleWidgetEnquiry = () => {
-    const gradeName = calcGrade === '0.02491' ? 'SS 304L' : calcGrade === '0.02450' ? 'Duplex 2205' : 'SS 316L';
+    const gradeName = calcGrade === '0.02491' ? 'SS 304L' : 'SS 316L';
     const note = `${cityData.city} Calc: ${gradeName}, OD ${calcOD}mm x WT ${calcWT}mm, Length ${calcLen}m (Weight: ${weightResult.kgm} kg/m)`;
     if (onEnquireClick) {
       onEnquireClick('Electropolished Pipe', { message: note });
@@ -107,9 +107,6 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
     { grade: 'SS 304L', type: 'Seamless', od: '½" to 2" (12.7–50.8 mm)', wt: '1.65–2.11 mm', ra: '≤0.4 µm', standard: 'ASTM A269' },
     { grade: 'SS 304L', type: 'Welded', od: '2½" to 6" (63.5–152.4 mm)', wt: '2.11–2.77 mm', ra: '≤0.4 µm', standard: 'ASTM A269 / A270' },
     { grade: 'SS 304L', type: 'Welded', od: '8" to 12" (219.1–323.9 mm)', wt: '2.77–3.05 mm', ra: '≤0.4 µm', standard: 'ASTM A269' },
-    { grade: 'Duplex 2205', type: 'Welded', od: '½" to 2" (12.7–50.8 mm)', wt: '1.65–2.11 mm', ra: '≤0.4 µm', standard: 'ASTM A790' },
-    { grade: 'Duplex 2205', type: 'Seamless', od: '½" to 4" (12.7–101.6 mm)', wt: '2.11–3.05 mm', ra: '≤0.4 µm', standard: 'ASTM A790' },
-    { grade: 'Duplex 2205', type: 'Welded', od: '4" to 8" (101.6–219.1 mm)', wt: '2.77–3.76 mm', ra: '≤0.4 µm', standard: 'ASTM A790' }
   ];
 
   const filteredSpecRows = useMemo(() => {
@@ -340,7 +337,7 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
             {/* 4A. Grades Table */}
             <div style={{ marginBottom: '3rem' }}>
               <h3 style={{ fontSize: '1.35rem', color: '#fff', marginBottom: '1rem' }}>
-                4A. Stainless Steel & Duplex Material Grades
+                4A. Stainless Steel Material Grades
               </h3>
               <div style={{ overflowX: 'auto', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.9rem' }}>
@@ -364,18 +361,6 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
                       <td style={{ padding: '0.9rem 1.25rem', color: 'var(--text-secondary)' }}>S30403</td>
                       <td style={{ padding: '0.9rem 1.25rem', color: 'var(--text-secondary)' }}>1.4307</td>
                       <td style={{ padding: '0.9rem 1.25rem', color: '#e2e8f0' }}>Dairy, food, beverage, winery, general hygienic & utility lines</td>
-                    </tr>
-                    <tr style={{ borderBottom: '1px solid var(--border-color)' }}>
-                      <td style={{ padding: '0.9rem 1.25rem', fontWeight: '700', color: '#fff' }}>Duplex 2205</td>
-                      <td style={{ padding: '0.9rem 1.25rem', color: 'var(--text-secondary)' }}>S31803 / S32205</td>
-                      <td style={{ padding: '0.9rem 1.25rem', color: 'var(--text-secondary)' }}>1.4462</td>
-                      <td style={{ padding: '0.9rem 1.25rem', color: '#e2e8f0' }}>High yield strength, extreme chloride resistance, chemical & coastal duty</td>
-                    </tr>
-                    <tr>
-                      <td style={{ padding: '0.9rem 1.25rem', fontWeight: '700', color: '#fff' }}>Super Duplex</td>
-                      <td style={{ padding: '0.9rem 1.25rem', color: 'var(--text-secondary)' }}>S32750 / S32760</td>
-                      <td style={{ padding: '0.9rem 1.25rem', color: 'var(--text-secondary)' }}>1.4410 / 1.4501</td>
-                      <td style={{ padding: '0.9rem 1.25rem', color: '#e2e8f0' }}>High-pressure aggressive acids, offshore, harsh petrochemical streams</td>
                     </tr>
                   </tbody>
                 </table>
@@ -430,7 +415,7 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
                 4C. Weight Formula and Illustrative Dimensions
               </h3>
               <p style={{ color: 'var(--text-secondary)', fontSize: '0.88rem', marginBottom: '1rem' }}>
-                Weight (kg/m) = (OD − WT) × WT × K, where K = 0.02491 (304/304L, 7.93 g/cm³), 0.02507 (316/316L, 7.98 g/cm³) and 0.02450 (Duplex 2205, 7.80 g/cm³).
+                Weight (kg/m) = (OD − WT) × WT × K, where K = 0.02491 (304/304L, 7.93 g/cm³) and 0.02507 (316/316L, 7.98 g/cm³).
               </p>
               <div style={{ overflowX: 'auto', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', textAlign: 'left', fontSize: '0.9rem' }}>
@@ -441,16 +426,15 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
                       <th style={{ padding: '0.85rem 1.25rem', borderBottom: '1px solid var(--border-color)' }}>WT (mm)</th>
                       <th style={{ padding: '0.85rem 1.25rem', borderBottom: '1px solid var(--border-color)' }}>304L (kg/m)</th>
                       <th style={{ padding: '0.85rem 1.25rem', borderBottom: '1px solid var(--border-color)' }}>316L (kg/m)</th>
-                      <th style={{ padding: '0.85rem 1.25rem', borderBottom: '1px solid var(--border-color)' }}>Duplex 2205 (kg/m)</th>
                     </tr>
                   </thead>
                   <tbody>
                     {[
-                      { nom: '½"', od: '12.7', wt: '1.65', w304: '0.454', w316: '0.457', wDup: '0.447' },
-                      { nom: '¾"', od: '19.05', wt: '1.65', w304: '0.715', w316: '0.720', wDup: '0.703' },
-                      { nom: '1"', od: '25.4', wt: '1.65', w304: '0.976', w316: '0.982', wDup: '0.960' },
-                      { nom: '1½"', od: '38.1', wt: '1.65', w304: '1.498', w316: '1.508', wDup: '1.473' },
-                      { nom: '2"', od: '50.8', wt: '1.65', w304: '2.020', w316: '2.033', wDup: '1.987' }
+                      { nom: '½"', od: '12.7', wt: '1.65', w304: '0.454', w316: '0.457' },
+                      { nom: '¾"', od: '19.05', wt: '1.65', w304: '0.715', w316: '0.720' },
+                      { nom: '1"', od: '25.4', wt: '1.65', w304: '0.976', w316: '0.982' },
+                      { nom: '1½"', od: '38.1', wt: '1.65', w304: '1.498', w316: '1.508' },
+                      { nom: '2"', od: '50.8', wt: '1.65', w304: '2.020', w316: '2.033' }
                     ].map((row, idx) => (
                       <tr key={idx} style={{ borderBottom: '1px solid var(--border-color)', backgroundColor: idx % 2 === 0 ? 'var(--bg-dark-900)' : 'transparent' }}>
                         <td style={{ padding: '0.85rem 1.25rem', fontWeight: '700', color: '#fff' }}>{row.nom}</td>
@@ -458,7 +442,6 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
                         <td style={{ padding: '0.85rem 1.25rem', color: 'var(--text-secondary)' }}>{row.wt}</td>
                         <td style={{ padding: '0.85rem 1.25rem', color: '#e2e8f0' }}>{row.w304}</td>
                         <td style={{ padding: '0.85rem 1.25rem', color: 'var(--primary-yellow)', fontWeight: '600' }}>{row.w316}</td>
-                        <td style={{ padding: '0.85rem 1.25rem', color: '#e2e8f0' }}>{row.wDup}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -474,7 +457,7 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
                     4D. Core Technical Specifications
                   </h3>
                   <p style={{ color: 'var(--text-secondary)', fontSize: '0.85rem', margin: '0.25rem 0 0' }}>
-                    Interactive specification explorer with live filters (DOM-preserved for search indexing)
+                    Indicative ranges to help you write an RFQ. The sizes, walls and finish we supply are confirmed in writing on each quotation.
                   </p>
                 </div>
 
@@ -492,7 +475,6 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
                     <option value="ALL">All Grades</option>
                     <option value="316L">SS 316L</option>
                     <option value="304L">SS 304L</option>
-                    <option value="Duplex">Duplex 2205</option>
                   </select>
 
                   <select 
@@ -601,7 +583,6 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
                     >
                       <option value="0.02491">SS 304 / 304L (7.93 g/cm³)</option>
                       <option value="0.02507">SS 316 / 316L (7.98 g/cm³)</option>
-                      <option value="0.02450">Duplex 2205 (≈7.80 g/cm³)</option>
                     </select>
                   </div>
 
@@ -756,11 +737,9 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
                 <tbody>
                   {[
                     { doc: 'MTC EN 10204 3.1 with heat-number traceability', status: 'Confirmed (Standard with every dispatch)' },
-                    { doc: '100% PMI test and certificate', status: 'Confirmed (Handheld XRF on every pipe length)' },
-                    { doc: 'Ra surface roughness test (stylus profilometer) & surface report', status: 'Confirmed (Supplied with measured Ra values)' },
-                    { doc: 'Hydro (leak and pressure) test & certificate', status: 'Confirmed (Hydrostatic tested per ASTM spec)' },
-                    { doc: 'Passivation verification and ferrite check', status: 'Confirmed (Reported in quality dossier)' },
-                    { doc: 'QA inspection report and mill traceability', status: 'Confirmed (Approved origin mills)' }
+                    { doc: 'PMI (positive material identification)', status: 'Confirmed (On every length)' },
+                    { doc: 'Ra report', status: 'Confirmed (For each electropolished lot)' },
+                    { doc: 'Any other test or document', status: 'Name it in your RFQ; confirmed in writing on the quotation' }
                   ].map((row, idx) => (
                     <tr key={idx} style={{ borderBottom: '1px solid var(--border-color)', backgroundColor: idx % 2 === 0 ? 'var(--bg-dark-800)' : 'transparent' }}>
                       <td style={{ padding: '0.9rem 1.25rem', fontWeight: '600', color: '#fff' }}>{row.doc}</td>

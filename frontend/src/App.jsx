@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import EPRelatedLinks from './components/EPRelatedLinks';
-import CityDeepContent from './components/CityDeepContent';
+import CityDeepContent, { CityFlangeLinks } from './components/CityDeepContent';
 import ProductModal from './components/ProductModal';
 import EnquiryModal from './components/EnquiryModal';
 import { ArrowRight } from 'lucide-react';
@@ -367,6 +367,9 @@ function App({ path, route, Page }) {
 
       {(resolvedRoute.type === 'market-city' || resolvedRoute.type === 'maharashtra-city' || resolvedRoute.type.endsWith('-hub')) && currentPath.startsWith('/market-area/') && (
         <CityDeepContent slug={currentPath.replace(/^\/market-area\/|\/$/g, '')} />
+      )}
+      {(resolvedRoute.type === 'market-city' || resolvedRoute.type === 'maharashtra-city') && resolvedRoute.data?.city && (resolvedRoute.data.country || 'India') === 'India' && resolvedRoute.data.slug !== 'mumbai' && (
+        <CityFlangeLinks city={resolvedRoute.data.city} />
       )}
       {resolvedRoute.type !== '404' && <EPRelatedLinks groups={resolvedRoute.related} />}
 

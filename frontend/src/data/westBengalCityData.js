@@ -23,7 +23,7 @@ export const westBengalCityData = {
       "grade": "316L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey and for Kolkata's humid air, so the electropolished finish arrives undamaged. If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Kolkata and the Plants Around It",
@@ -63,7 +63,7 @@ export const westBengalCityData = {
       "applications": [
         {
           "title": "Purified water and WFI for pharma plants",
-          "desc": "316L with a smooth internal surface and verified passivation, for the Falta park and other pharma sites."
+          "desc": "316L with an SF4 electropolished internal surface, for the Falta park and other pharma sites."
         },
         {
           "title": "Clean utility and DM water for the port belt",
@@ -107,26 +107,14 @@ export const westBengalCityData = {
       {
         "name": "Ra surface roughness test (profilometer) and report",
         "status": "Confirmed (Mitutoyo profilometer)"
-      },
-      {
-        "name": "Hydrostatic pressure test and certificate",
-        "status": "Confirmed (ASTM A269/A270)"
-      },
-      {
-        "name": "Passivation verification and ferrite check",
-        "status": "Confirmed (ASTM A967/B912)"
-      },
-      {
-        "name": "QA inspection report and mill traceability pack",
-        "status": "Confirmed"
       }
     ],
     "specifications": {
-      "standards": "ASTM A269, ASTM A270, ASTM A790 (Duplex), ASME BPE compliant options",
-      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307), Duplex 2205 (UNS S31803 / 1.4462)",
+      "standards": "ASTM A269, ASTM A270, ASME BPE options",
+      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307)",
       "sizes": "½\" to 12\" OD welded; ½\" to 6\" seamless; custom wall SCH 5S / SCH 10S / SCH 40S",
       "finish": "Electropolished inside and outside, mirror-like finish (Ra ≤0.4 µm / SF4 standard)",
-      "testing": "100% PMI, profilometer Ra test, hydrostatic test, passivation verification, ferrite check, visual & dimensional"
+      "testing": "PMI on every length, Ra report for each electropolished lot"
     },
     "dimensions": [
       {
@@ -232,21 +220,21 @@ export const westBengalCityData = {
     "country": "India",
     "pageUrl": "/market-area/haldia",
     "pageTitle": "Electropolished Pipe Manufacturer Haldia | Sakshi Forge",
-    "metaDescription": "Electropolished 316L & duplex SS pipes for Haldia petrochemical, port and chemical-belt clean utilities. ASTM A270/A790, MTC EN 10204 3.1, PMI tested.",
+    "metaDescription": "Electropolished 316L & 304L SS pipes for Haldia petrochemical, port and chemical-belt clean utilities. ASTM A270, MTC EN 10204 3.1, PMI tested.",
     "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Haldia",
-    "subHeadline": "Haldia is eastern India's petrochemical and port city, with a refinery, a large petrochemical complex and chemical and fertiliser plants on a salt-air estuary. We manufacture and electropolish SS 316L and duplex 2205 pipes and tubes and supply the clean-utility, sampling and laboratory lines of these plants, and the contractors who serve them, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
+    "subHeadline": "Haldia is eastern India's petrochemical and port city, with a refinery, a large petrochemical complex and chemical and fertiliser plants on a salt-air estuary. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply the clean-utility, sampling and laboratory lines of these plants, and the contractors who serve them, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",
       "EN 10204 3.1 MTC",
       "100% PMI Tested",
       "Internal Ra ≤0.4 µm",
-      "ASTM A269 / A270 / A790"
+      "ASTM A269 / A270"
     ],
     "defaultFilter": {
       "grade": "316L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey and for the humid, saline air, so the electropolished finish arrives undamaged. If your turnaround has a fixed date, tell us when you enquire and we'll say plainly whether it fits.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Haldia's Industrial Belt",
@@ -256,7 +244,7 @@ export const westBengalCityData = {
           "zone": "Haldia petrochemical, refinery and chemical belt",
           "endUse": "Petrochemicals, refining, industrial chemicals, fertiliser",
           "application": "DM-water, sampling, instrument and laboratory lines; not main process service",
-          "spec": "316L; duplex 2205 for chloride duty"
+          "spec": "316L after a media check; other grades: ask in your RFQ"
         },
         {
           "zone": "Haldia Industrial Park (Durga Chawk, within the port-trust area)",
@@ -268,7 +256,7 @@ export const westBengalCityData = {
           "zone": "Haldia Dock and liquid terminals",
           "endUse": "Port services, bulk and liquid handling",
           "application": "Chloride-heavy and salt-air duty",
-          "spec": "Duplex 2205; super duplex for severe cases"
+          "spec": "Grade after a media check: ask in your RFQ"
         },
         {
           "zone": "Contractors and fabricators serving the complex",
@@ -286,7 +274,7 @@ export const westBengalCityData = {
       "applications": [
         {
           "title": "Chloride-heavy coastal duty",
-          "desc": "Duplex 2205 and 316L, chosen for chloride resistance rather than finish alone."
+          "desc": "316L for moderate chloride; for heavier chloride duty, ask in your RFQ about other grades."
         },
         {
           "title": "DM-water and sampling lines",
@@ -310,7 +298,7 @@ export const westBengalCityData = {
         }
       ],
       "localNotes": [
-        "Plain 304 is a poor bet on this estuary. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L or duplex 2205, and suggest super duplex for the harshest seawater-linked duty. Electropolishing leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
+        "Plain 304 is a poor bet on this estuary. Salt-laden air and chloride-bearing water attack 304 by pitting. We steer exposed and wet runs towards 316L; for the harshest seawater-linked duty, ask in your RFQ about other grades. Electropolishing leaves a smoother, more passive surface, but the base grade decides how long the pipe lasts.",
         "We'll say plainly where electropolished pipe isn't the answer. Main process lines in a petrochemical complex or refinery are carbon or alloy steel. Our pipe is for the clean side. Send us the line, the media and the temperature and we'll say honestly whether it fits. Avoid hydrofluoric acid and abrasive slurries.",
         "PMI is routine here, and so are we. Plants in this belt typically require positive material identification on stainless. Every length we supply is 100% PMI tested, with the result on the certificate and a 3.1 MTC tied to heat numbers.",
         "Large plants buy formally. Major plants generally purchase through tenders, approved-vendor lists, registered contractors and third-party inspection. If yours does, send us the tender specification and we'll respond with a technical and commercial offer and the document pack.",
@@ -332,26 +320,14 @@ export const westBengalCityData = {
       {
         "name": "Ra surface roughness test (profilometer) and report",
         "status": "Confirmed (Mitutoyo profilometer)"
-      },
-      {
-        "name": "Hydrostatic pressure test and certificate",
-        "status": "Confirmed (ASTM A269/A270)"
-      },
-      {
-        "name": "Passivation verification and ferrite check",
-        "status": "Confirmed (ASTM A967/B912)"
-      },
-      {
-        "name": "QA inspection report and mill traceability pack",
-        "status": "Confirmed"
       }
     ],
     "specifications": {
-      "standards": "ASTM A269, ASTM A270, ASTM A790 (Duplex), ASME BPE compliant options",
-      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307), Duplex 2205 (UNS S31803 / 1.4462)",
+      "standards": "ASTM A269, ASTM A270, ASME BPE options",
+      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307)",
       "sizes": "½\" to 12\" OD welded; ½\" to 6\" seamless; custom wall SCH 5S / SCH 10S / SCH 40S",
       "finish": "Electropolished inside and outside, mirror-like finish (Ra ≤0.4 µm / SF4 standard)",
-      "testing": "100% PMI, profilometer Ra test, hydrostatic test, passivation verification, ferrite check, visual & dimensional"
+      "testing": "PMI on every length, Ra report for each electropolished lot"
     },
     "dimensions": [
       {
@@ -396,8 +372,8 @@ export const westBengalCityData = {
         "a": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey and for the humid, saline air, so the electropolished finish arrives undamaged. If your turnaround has a fixed date, tell us when you enquire and we'll say plainly whether it fits."
       },
       {
-        "q": "Which grade should I use on the Haldia estuary: 316L, duplex 2205 or super duplex?",
-        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most clean-utility, DM-water and laboratory lines. Duplex 2205 is the stronger choice for higher chloride levels and higher strength, and super duplex is for the harshest seawater-linked duty. Send us the media, chloride level and temperature and we'll recommend a grade."
+        "q": "Which grade should I use on the Haldia estuary?",
+        "a": "Plain 304 is a poor choice here because salt air and chloride-bearing water cause pitting. 316L suits most clean-utility, DM-water and laboratory lines. For higher chloride levels, a higher-alloy grade may be needed, so ask in your RFQ. Send us the media, chloride level and temperature and we'll recommend a grade."
       },
       {
         "q": "Where does electropolished pipe fit in a petrochemical complex or refinery?",
@@ -459,7 +435,7 @@ export const westBengalCityData = {
       "grade": "304L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey and for humid air, so the electropolished finish arrives undamaged. If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Kalyani's Industrial Belt",
@@ -549,26 +525,14 @@ export const westBengalCityData = {
       {
         "name": "Ra surface roughness test (profilometer) and report",
         "status": "Confirmed (Mitutoyo profilometer)"
-      },
-      {
-        "name": "Hydrostatic pressure test and certificate",
-        "status": "Confirmed (ASTM A269/A270)"
-      },
-      {
-        "name": "Passivation verification and ferrite check",
-        "status": "Confirmed (ASTM A967/B912)"
-      },
-      {
-        "name": "QA inspection report and mill traceability pack",
-        "status": "Confirmed"
       }
     ],
     "specifications": {
-      "standards": "ASTM A269, ASTM A270, ASTM A790 (Duplex), ASME BPE compliant options",
-      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307), Duplex 2205 (UNS S31803 / 1.4462)",
+      "standards": "ASTM A269, ASTM A270, ASME BPE options",
+      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307)",
       "sizes": "½\" to 12\" OD welded; ½\" to 6\" seamless; custom wall SCH 5S / SCH 10S / SCH 40S",
       "finish": "Electropolished inside and outside, mirror-like finish (Ra ≤0.4 µm / SF4 standard)",
-      "testing": "100% PMI, profilometer Ra test, hydrostatic test, passivation verification, ferrite check, visual & dimensional"
+      "testing": "PMI on every length, Ra report for each electropolished lot"
     },
     "dimensions": [
       {
@@ -676,7 +640,7 @@ export const westBengalCityData = {
       "grade": "304L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey and for humid, riverside air, so the electropolished finish arrives undamaged. If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Howrah's Industrial Belts",
@@ -766,26 +730,14 @@ export const westBengalCityData = {
       {
         "name": "Ra surface roughness test (profilometer) and report",
         "status": "Confirmed (Mitutoyo profilometer)"
-      },
-      {
-        "name": "Hydrostatic pressure test and certificate",
-        "status": "Confirmed (ASTM A269/A270)"
-      },
-      {
-        "name": "Passivation verification and ferrite check",
-        "status": "Confirmed (ASTM A967/B912)"
-      },
-      {
-        "name": "QA inspection report and mill traceability pack",
-        "status": "Confirmed"
       }
     ],
     "specifications": {
-      "standards": "ASTM A269, ASTM A270, ASTM A790 (Duplex), ASME BPE compliant options",
-      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307), Duplex 2205 (UNS S31803 / 1.4462)",
+      "standards": "ASTM A269, ASTM A270, ASME BPE options",
+      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307)",
       "sizes": "½\" to 12\" OD welded; ½\" to 6\" seamless; custom wall SCH 5S / SCH 10S / SCH 40S",
       "finish": "Electropolished inside and outside, mirror-like finish (Ra ≤0.4 µm / SF4 standard)",
-      "testing": "100% PMI, profilometer Ra test, hydrostatic test, passivation verification, ferrite check, visual & dimensional"
+      "testing": "PMI on every length, Ra report for each electropolished lot"
     },
     "dimensions": [
       {
@@ -900,7 +852,7 @@ export const westBengalCityData = {
       "grade": "304L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey and for humid air, so the electropolished finish arrives undamaged. If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Dankuni's Industrial Belt",
@@ -997,26 +949,14 @@ export const westBengalCityData = {
       {
         "name": "Ra surface roughness test (profilometer) and report",
         "status": "Confirmed (Mitutoyo profilometer)"
-      },
-      {
-        "name": "Hydrostatic pressure test and certificate",
-        "status": "Confirmed (ASTM A269/A270)"
-      },
-      {
-        "name": "Passivation verification and ferrite check",
-        "status": "Confirmed (ASTM A967/B912)"
-      },
-      {
-        "name": "QA inspection report and mill traceability pack",
-        "status": "Confirmed"
       }
     ],
     "specifications": {
-      "standards": "ASTM A269, ASTM A270, ASTM A790 (Duplex), ASME BPE compliant options",
-      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307), Duplex 2205 (UNS S31803 / 1.4462)",
+      "standards": "ASTM A269, ASTM A270, ASME BPE options",
+      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307)",
       "sizes": "½\" to 12\" OD welded; ½\" to 6\" seamless; custom wall SCH 5S / SCH 10S / SCH 40S",
       "finish": "Electropolished inside and outside, mirror-like finish (Ra ≤0.4 µm / SF4 standard)",
-      "testing": "100% PMI, profilometer Ra test, hydrostatic test, passivation verification, ferrite check, visual & dimensional"
+      "testing": "PMI on every length, Ra report for each electropolished lot"
     },
     "dimensions": [
       {
@@ -1135,7 +1075,7 @@ export const westBengalCityData = {
       "grade": "304L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey so the electropolished finish arrives undamaged. If your shutdown has a fixed window, tell us when you enquire and we'll say plainly whether it fits.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Durgapur's Industrial Belt",
@@ -1231,26 +1171,14 @@ export const westBengalCityData = {
       {
         "name": "Ra surface roughness test (profilometer) and report",
         "status": "Confirmed (Mitutoyo profilometer)"
-      },
-      {
-        "name": "Hydrostatic pressure test and certificate",
-        "status": "Confirmed (ASTM A269/A270)"
-      },
-      {
-        "name": "Passivation verification and ferrite check",
-        "status": "Confirmed (ASTM A967/B912)"
-      },
-      {
-        "name": "QA inspection report and mill traceability pack",
-        "status": "Confirmed"
       }
     ],
     "specifications": {
-      "standards": "ASTM A269, ASTM A270, ASTM A790 (Duplex), ASME BPE compliant options",
-      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307), Duplex 2205 (UNS S31803 / 1.4462)",
+      "standards": "ASTM A269, ASTM A270, ASME BPE options",
+      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307)",
       "sizes": "½\" to 12\" OD welded; ½\" to 6\" seamless; custom wall SCH 5S / SCH 10S / SCH 40S",
       "finish": "Electropolished inside and outside, mirror-like finish (Ra ≤0.4 µm / SF4 standard)",
-      "testing": "100% PMI, profilometer Ra test, hydrostatic test, passivation verification, ferrite check, visual & dimensional"
+      "testing": "PMI on every length, Ra report for each electropolished lot"
     },
     "dimensions": [
       {
@@ -1363,7 +1291,7 @@ export const westBengalCityData = {
       "grade": "304L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey and for the foothills' heavy rain and humidity, so the electropolished finish arrives undamaged. If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Siliguri's Industrial Belts",
@@ -1460,26 +1388,14 @@ export const westBengalCityData = {
       {
         "name": "Ra surface roughness test (profilometer) and report",
         "status": "Confirmed (Mitutoyo profilometer)"
-      },
-      {
-        "name": "Hydrostatic pressure test and certificate",
-        "status": "Confirmed (ASTM A269/A270)"
-      },
-      {
-        "name": "Passivation verification and ferrite check",
-        "status": "Confirmed (ASTM A967/B912)"
-      },
-      {
-        "name": "QA inspection report and mill traceability pack",
-        "status": "Confirmed"
       }
     ],
     "specifications": {
-      "standards": "ASTM A269, ASTM A270, ASTM A790 (Duplex), ASME BPE compliant options",
-      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307), Duplex 2205 (UNS S31803 / 1.4462)",
+      "standards": "ASTM A269, ASTM A270, ASME BPE options",
+      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307)",
       "sizes": "½\" to 12\" OD welded; ½\" to 6\" seamless; custom wall SCH 5S / SCH 10S / SCH 40S",
       "finish": "Electropolished inside and outside, mirror-like finish (Ra ≤0.4 µm / SF4 standard)",
-      "testing": "100% PMI, profilometer Ra test, hydrostatic test, passivation verification, ferrite check, visual & dimensional"
+      "testing": "PMI on every length, Ra report for each electropolished lot"
     },
     "dimensions": [
       {
@@ -1583,7 +1499,7 @@ export const westBengalCityData = {
       "grade": "304L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey and for humid air, so the electropolished finish arrives undamaged. If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Kharagpur's Industrial Belt",
@@ -1673,26 +1589,14 @@ export const westBengalCityData = {
       {
         "name": "Ra surface roughness test (profilometer) and report",
         "status": "Confirmed (Mitutoyo profilometer)"
-      },
-      {
-        "name": "Hydrostatic pressure test and certificate",
-        "status": "Confirmed (ASTM A269/A270)"
-      },
-      {
-        "name": "Passivation verification and ferrite check",
-        "status": "Confirmed (ASTM A967/B912)"
-      },
-      {
-        "name": "QA inspection report and mill traceability pack",
-        "status": "Confirmed"
       }
     ],
     "specifications": {
-      "standards": "ASTM A269, ASTM A270, ASTM A790 (Duplex), ASME BPE compliant options",
-      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307), Duplex 2205 (UNS S31803 / 1.4462)",
+      "standards": "ASTM A269, ASTM A270, ASME BPE options",
+      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307)",
       "sizes": "½\" to 12\" OD welded; ½\" to 6\" seamless; custom wall SCH 5S / SCH 10S / SCH 40S",
       "finish": "Electropolished inside and outside, mirror-like finish (Ra ≤0.4 µm / SF4 standard)",
-      "testing": "100% PMI, profilometer Ra test, hydrostatic test, passivation verification, ferrite check, visual & dimensional"
+      "testing": "PMI on every length, Ra report for each electropolished lot"
     },
     "dimensions": [
       {
@@ -1742,7 +1646,7 @@ export const westBengalCityData = {
       },
       {
         "q": "We are a laboratory or research facility. Can you supply small lots with full documentation, and respond to a tender?",
-        "a": "Yes. We supply cut lengths and custom sizes to drawing in small lots, with MTC EN 10204 3.1 and heat numbers, a PMI certificate, a hydro certificate, a QA report and a surface report with measured Ra. If you buy through a tender or registered-vendor process, send us the specification and we'll respond with a technical and commercial offer."
+        "a": "Yes. We supply cut lengths and custom sizes to drawing in small lots, with MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If you buy through a tender or registered-vendor process, send us the specification and we'll respond with a technical and commercial offer."
       },
       {
         "q": "Can you combine a Kharagpur order with Kolkata, Haldia or Durgapur?",
@@ -1800,7 +1704,7 @@ export const westBengalCityData = {
       "grade": "304L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap pipe ends, sleeve each length and pack for safe transit.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Asansol and the Raniganj Industrial Belt",
@@ -1883,26 +1787,14 @@ export const westBengalCityData = {
       {
         "name": "Ra surface roughness test (profilometer) and report",
         "status": "Confirmed (Mitutoyo profilometer)"
-      },
-      {
-        "name": "Hydrostatic pressure test and certificate",
-        "status": "Confirmed (ASTM A269/A270)"
-      },
-      {
-        "name": "Passivation verification and ferrite check",
-        "status": "Confirmed (ASTM A967/B912)"
-      },
-      {
-        "name": "QA inspection report and mill traceability pack",
-        "status": "Confirmed"
       }
     ],
     "specifications": {
-      "standards": "ASTM A269, ASTM A270, ASTM A790 (Duplex), ASME BPE compliant options",
-      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307), Duplex 2205 (UNS S31803 / 1.4462)",
+      "standards": "ASTM A269, ASTM A270, ASME BPE options",
+      "grades": "SS 316L (UNS S31603 / 1.4404), SS 304L (UNS S30403 / 1.4307)",
       "sizes": "½\" to 12\" OD welded; ½\" to 6\" seamless; custom wall SCH 5S / SCH 10S / SCH 40S",
       "finish": "Electropolished inside and outside, mirror-like finish (Ra ≤0.4 µm / SF4 standard)",
-      "testing": "100% PMI, profilometer Ra test, hydrostatic test, passivation verification, ferrite check, visual & dimensional"
+      "testing": "PMI on every length, Ra report for each electropolished lot"
     },
     "dimensions": [
       {
@@ -2021,7 +1913,7 @@ export const westBengalCityData = {
       "grade": "304L",
       "type": "ALL"
     },
-    "hasDuplex": true,
+    "hasDuplex": false,
     "transitInfo": "We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation. We cap the pipe ends, sleeve each length and pack for the journey and for humid air, so the electropolished finish arrives undamaged. If your project has a fixed date, tell us when you enquire and we'll say plainly whether it fits.",
     "regionalCapability": {
       "title": "Electropolished Pipe for Bardhaman's Agro-Industrial Belt",
@@ -2111,26 +2003,14 @@ export const westBengalCityData = {
       {
         "name": "Ra surface roughness test (profilometer) and report",
         "status": "Confirmed (Mitutoyo profilometer)"
-      },
-      {
-        "name": "Hydrostatic pressure test and certificate",
-        "status": "Confirmed (ASTM A269/A270)"
-      },
-      {
-        "name": "Passivation verification and ferrite check",
-        "status": "Confirmed (ASTM A967/B912)"
-      },
-      {
-        "name": "QA inspection report and mill traceability pack",
-        "status": "Confirmed"
       }
     ],
     "specifications": {
-      "standards": "ASTM A269, ASTM A270, ASTM A790 (Duplex), ASME BPE compliant options",
-      "grades": "SS 304L (UNS S30403 / 1.4307), SS 316L (UNS S31603 / 1.4404), Duplex 2205 (UNS S31803 / 1.4462)",
+      "standards": "ASTM A269, ASTM A270, ASME BPE options",
+      "grades": "SS 304L (UNS S30403 / 1.4307), SS 316L (UNS S31603 / 1.4404)",
       "sizes": "½\" to 12\" OD welded; ½\" to 6\" seamless; custom wall SCH 5S / SCH 10S / SCH 40S",
       "finish": "Electropolished inside and outside, mirror-like finish (Ra ≤0.4 µm / SF4 standard)",
-      "testing": "100% PMI, profilometer Ra test, hydrostatic test, passivation verification, ferrite check, visual and dimensional"
+      "testing": "PMI on every length, Ra report for each electropolished lot"
     },
     "dimensions": [
       {

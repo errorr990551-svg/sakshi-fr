@@ -1,0 +1,90 @@
+{
+  "slug": "ujjain",
+  "updated": "2026-12-05",
+  "sections": [
+    {
+      "heading": "Ujjain's New 3 Lakh Litre per Day Milk Processing Plant",
+      "paragraphs": [
+        "On 3 October 2026, at a state-level Gopalak Sammelan held at the BHEL Dussehra Maidan in Bhopal, Union Home Minister Amit Shah digitally laid the foundation stone for a milk processing plant in Ujjain with a capacity of three lakh litres per day, to be built at a cost of Rs 255 crore. DD News and The Hans India (IANS) both report the figures, and both place the project inside the Centre's White Revolution 2.0 push through dairy cooperatives.",
+        "The same programme opened a 40,000 litres per day product dairy plant in Bhopal, built for about Rs 16.5 crore, and a state-level central dairy laboratory costing Rs 12.42 crore. For Ujjain the point is scale: a three lakh litre plant is a new greenfield milk line, so its hygienic pipework will be specified, bought and installed as one project rather than patched into an older site."
+      ]
+    },
+    {
+      "heading": "Sanchi and the Existing Ujjain Dairy Plant",
+      "paragraphs": [
+        "Ujjain already has a cooperative dairy under the Madhya Pradesh State Cooperative Dairy Federation, which sells as Sanchi. The federation's own projects page lists 'Strengthening of Ujjain Dairy Plant' among its sanctioned RKVY proposals, and names Ujjain among the unions in its NPDD quality programme, under which FTIR analysers were installed at Indore, Ujjain, Morena and Mandsaur.",
+        "So Ujjain buyers fall into two groups: the new plant, where every line is new, and the strengthening work at the existing plant, where new pipe has to match tube sizes, ends and finish already in service. The second group should send a photo or drawing of the existing joint along with the RFQ, so the OD, wall and finish are matched rather than guessed."
+      ]
+    },
+    {
+      "heading": "Which Ujjain Dairy Lines Need SF4 and Which Run on SF1",
+      "bullets": [
+        "Raw milk reception, tanker unloading and chilled milk transfer to the silos: 304L or 316L tube to ASTM A270, SF1 is normally enough at this stage.",
+        "Pasteurised milk from the heat-treatment outlet to storage tanks and packing machines: 316L, SF4 electropolished where the plant's hygiene specification asks for the smoother bore.",
+        "CIP supply and return headers that carry hot caustic and acid washes: 316L, matching the finish of the product lines they clean.",
+        "Laboratory and sampling lines feeding the plant's quality lab: 316L tube in small OD, SF4 where low hold-up matters.",
+        "Hot water, steam condensate and other utility lines outside the product zone: 304L pipe to ASTM A312, SF1."
+      ]
+    },
+    {
+      "heading": "What an Ujjain Dairy Project Should Put in an RFQ",
+      "paragraphs": [
+        "Split the list by plant section: reception and chilling, silo storage, heat treatment, product storage, packing, CIP and utilities. For each line give OD and wall to ASTM A270 or A269, or NPS and schedule to A312, then grade (304, 304L, 316 or 316L; other grades: ask in your RFQ), total metres, end type and SF1 or SF4. Mark which lines are new-plant and which tie into the existing Sanchi plant, so the strengthening lines are matched to what is already installed.",
+        "Send it from the contact page and the quotation comes back within 30 minutes, 24x7. Every lot ships with an EN 10204 3.1 certificate traced to heat number and PMI on every length, and SF4 tube includes an internal Ra report."
+      ],
+      "links": [
+        {
+          "label": "Request a quotation for Ujjain",
+          "href": "/contact-us/"
+        },
+        {
+          "label": "Electropolished pipes",
+          "href": "/electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished tubes",
+          "href": "/electropolished-tubes/"
+        }
+      ]
+    },
+    {
+      "heading": "Delivery to Ujjain",
+      "paragraphs": [
+        "Ujjain is a road delivery from Mumbai; dispatch and transit are confirmed in writing with each quotation, so a plant shutdown or commissioning date can be planned against a written date.",
+        "Nearby city pages:"
+      ],
+      "links": [
+        {
+          "label": "Indore",
+          "href": "/market-area/indore/"
+        },
+        {
+          "label": "Dewas",
+          "href": "/market-area/dewas/"
+        },
+        {
+          "label": "Ratlam",
+          "href": "/market-area/ratlam/"
+        },
+        {
+          "label": "Bhopal",
+          "href": "/market-area/bhopal/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "DD News: Madhya Pradesh to get major push under White Revolution 2.0: Amit Shah",
+      "url": "https://ddnews.gov.in/en/madhya-pradesh-to-get-major-push-under-white-revolution-2-0-amit-shah/"
+    },
+    {
+      "title": "The Hans India (IANS): HM Shah sets 50-crore-litre milk production target for Madhya Pradesh in next 3 years",
+      "url": "https://www.thehansindia.com/news/national/hm-shah-sets-50-crore-litre-milk-production-target-for-madhya-pradesh-in-next-3-years-1128423"
+    },
+    {
+      "title": "MP State Cooperative Dairy Federation (Sanchi): Projects",
+      "url": "https://sanchidairy.com/Project.aspx"
+    }
+  ]
+}

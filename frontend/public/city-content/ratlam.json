@@ -1,0 +1,94 @@
+{
+  "slug": "ratlam",
+  "updated": "2026-12-05",
+  "sections": [
+    {
+      "heading": "Ratlam's API and Injectable Site at Sejavta",
+      "paragraphs": [
+        "The largest pharmaceutical site in Ratlam district is Ipca Laboratories' plant at Sejavta. Two WHO Prequalification inspection reports, both public, describe it: a routine GMP inspection of the API blocks IBD-IX, IBD-X and IBD-XII on 6 to 8 October 2025, and a routine GMP inspection of the finished-product side from 29 September to 4 October 2025, which the WHO records as its fifth PQ inspection of the site.",
+        "The WHO describes Ratlam as producing active pharmaceuticals, sterile active pharmaceutical ingredients and finished products in oral and injectable dosage forms. The finished-product report lists aseptically prepared and terminally sterilised ampoules and vials, sterile Artesunate API, oral solids, liquid orals and dry suspensions. Medical Dialogues reported in October 2023 that the US FDA classified the Ratlam API facility as Voluntary Action Indicated after a June 2023 inspection."
+      ]
+    },
+    {
+      "heading": "How Water Moves Through a Ratlam Pharma Site",
+      "paragraphs": [
+        "The API report says purified water for blocks IBD-IX, IBD-X and IBD-XII came from Purified Water Plant 01, a resin-bed system with RO and UF rated at 20 cubic metres per hour, supplying 16 API plants and the QC laboratory through storage tanks and distribution loops. The finished-product report adds a WFI distribution loop whose user points were tested daily, pure steam tested monthly, and water systems sanitised to SOP.",
+        "That is the part of a pharma site where electropolished tube earns its cost. A loop that is sampled daily and sanitised on a schedule rewards a bore with fewer sites for biofilm to start and a finish that can be documented lot by lot. An environmental clearance granted in 2022 by the Madhya Pradesh SEIAA covers an API expansion at village Sejavta, so new block and loop work in Ratlam is an ongoing need, not a one-off."
+      ]
+    },
+    {
+      "heading": "Which Ratlam Pharma Lines Need SF4 316L",
+      "bullets": [
+        "WFI generation and distribution loop, including user-point drops to the vial and ampoule lines: 316L, SF4 electropolished, ASTM A270.",
+        "Purified water loops to API blocks and the QC laboratory: 316L, SF4 where the loop feeds final crystallisation or equipment final rinse; SF1 is acceptable on early-stage process water.",
+        "Pure steam distribution and condensate from sterilisers: 316L, SF4 on clean steam headers.",
+        "Solvent transfer and recovery lines in synthetic blocks: 304L or 316L pipe to ASTM A312, SF1, where pressure rating matters more than bore finish.",
+        "CIP supply and return serving the sterile and API areas: 316L, matching the finish of the lines being cleaned."
+      ]
+    },
+    {
+      "heading": "What a Ratlam Pharma Project Should Put in an RFQ",
+      "paragraphs": [
+        "Group the lines by block and by water grade: WFI, purified water, pure steam, process solvent and CIP. Every line needs its size (OD and wall for A270 or A269 tube, NPS and schedule for A312 pipe), its grade from 304, 304L, 316 and 316L (other grades: ask in your RFQ), the metres required, the end preparation and the finish, SF1 or SF4. Name the block number from your drawing and say whether the line sits in a sterile area, because that decides where the SF4 finish and the Ra report are needed.",
+        "Send it from the contact page and the quotation comes back within 30 minutes, 24x7. Every lot ships with an EN 10204 3.1 certificate traced to heat number and PMI on every length, and SF4 tube includes an internal Ra report."
+      ],
+      "links": [
+        {
+          "label": "Request a quotation for Ratlam",
+          "href": "/contact-us/"
+        },
+        {
+          "label": "Electropolished pipes",
+          "href": "/electropolished-pipes/"
+        },
+        {
+          "label": "Electropolished tubes",
+          "href": "/electropolished-tubes/"
+        }
+      ]
+    },
+    {
+      "heading": "Delivery to Ratlam",
+      "paragraphs": [
+        "Ratlam is a road delivery from Mumbai; dispatch and transit are confirmed in writing with each quotation, so a plant shutdown or commissioning date can be planned against a written date.",
+        "Nearby city pages:"
+      ],
+      "links": [
+        {
+          "label": "Neemuch",
+          "href": "/market-area/neemuch/"
+        },
+        {
+          "label": "Ujjain",
+          "href": "/market-area/ujjain/"
+        },
+        {
+          "label": "Indore",
+          "href": "/market-area/indore/"
+        },
+        {
+          "label": "Pithampur",
+          "href": "/market-area/pithampur/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "WHO Prequalification: Inspection report, IPCA Ratlam API, 6-8 October 2025",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopir_files/WHOPIR_IPCA-Ratlam6-8October2025.pdf"
+    },
+    {
+      "title": "WHO Prequalification: Inspection report, IPCA Ratlam FPP, 29 September - 4 October 2025",
+      "url": "https://extranet.who.int/prequal/sites/default/files/whopir_files/WHOPIR_IPCARatlamFPP_29Sept-4October2025.pdf"
+    },
+    {
+      "title": "SEIAA Madhya Pradesh: Environmental clearance for API expansion at village Sejavta, Ratlam (2022)",
+      "url": "https://ipca.com/wp-content/pdf/API/Ratlam-EC-2022.pdf"
+    },
+    {
+      "title": "Medical Dialogues: Ipca Labs gets USFDA EIR for Ratlam facility",
+      "url": "https://medicaldialogues.in/news/industry/pharma/ipca-labs-gets-usfda-eir-for-ratlam-facility-119210"
+    }
+  ]
+}

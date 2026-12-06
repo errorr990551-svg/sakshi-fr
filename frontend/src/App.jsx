@@ -271,6 +271,10 @@ function App({ path, route, Page }) {
         <Page onEnquireClick={handleOpenEnquiry} />
       )}
 
+      {resolvedRoute.type === 'procurement-tools' && (
+        <Page onEnquireClick={handleOpenEnquiry} />
+      )}
+
       {resolvedRoute.type === 'market-area' && (
         <Page cities={resolvedRoute.cities} stateHubs={resolvedRoute.stateHubs} />
       )}

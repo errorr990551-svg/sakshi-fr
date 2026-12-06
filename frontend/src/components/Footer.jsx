@@ -85,6 +85,7 @@ export default function Footer({ onNavigate, onEnquireClick, hasUnlockedContact 
               <li><a href="/gallery/" onClick={(e) => handleLinkClick(e, '/gallery/')}>Facility Gallery</a></li>
               <li><a href="/quality-assurance/" onClick={(e) => handleLinkClick(e, '/quality-assurance/')}>Quality Assurance</a></li>
               <li><a href="/weight-calculator/" onClick={(e) => handleLinkClick(e, '/weight-calculator/')}>Weight Calculator</a></li>
+              <li><a href="/procurement-tools/" onClick={(e) => handleLinkClick(e, '/procurement-tools/')}>Procurement Tools</a></li>
               <li><a href="/market-area/" onClick={(e) => handleLinkClick(e, '/market-area/')} style={{ color: 'var(--primary-yellow)', fontWeight: '700' }}>Market Area Directory</a></li>
               <li><a href="/contact-us/" onClick={(e) => handleLinkClick(e, '/contact-us/')}>Contact Us</a></li>
             </ul>

@@ -538,4 +538,171 @@ export const FLANGE_GUIDES = {
       },
     ],
   },
+  // Product pages rewritten 8 Dec 2026 for "ss flange manufacturer in mumbai", "duplex flange manufacturer" and "ss 310s flange supplier".
+  'stainless-steel-flange': {
+    updated: '2026-12-08',
+    sources: [
+      'https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24',
+    ],
+    sections: [
+      {
+        h2: '304, 304L, 316 or 316L: Choosing the Flange Grade',
+        paragraphs: [
+          'Order the flange in the grade of the pipe it is welded or bolted to, then check two things: chlorides and welding. The 2 to 3% molybdenum in 316 and 316L resists chloride pitting; the 0.030% carbon limit of the L grades protects the weld zone.',
+          'The table gives the ASTM A182 limits that separate the four grades. The EN 10204 3.1 certificate reports the measured chemistry and strength of the actual heat.',
+        ],
+        table: {
+          caption: 'ASTM A182 stainless flange grades: key chemistry limits (%) and minimum strength',
+          head: ['Grade (UNS)', 'Carbon max', 'Chromium', 'Nickel', 'Molybdenum', 'Tensile / yield min, MPa (ksi)'],
+          rows: [
+            ['F304 (S30400)', '0.08', '18.0–20.0', '8.0–11.0', '–', '515 / 205 (75 / 30)'],
+            ['F304L (S30403)', '0.030', '18.0–20.0', '8.0–13.0', '–', '485 / 170 (70 / 25)'],
+            ['F316 (S31600)', '0.08', '16.0–18.0', '10.0–14.0', '2.00–3.00', '515 / 205 (75 / 30)'],
+            ['F316L (S31603)', '0.030', '16.0–18.0', '10.0–15.0', '2.00–3.00', '485 / 170 (70 / 25)'],
+          ],
+        },
+      },
+      {
+        h2: 'Flange Type, Class and Facing',
+        paragraphs: [
+          'The type follows the joint. A [weld neck flange](/flanges/weld-neck-flanges/) is butt-welded to the pipe and suits high-pressure or cyclic duty; a [slip-on flange](/flanges/slip-on-flanges/) is fillet-welded and suits lower-pressure lines; a [blind flange](/flanges/blind-flanges/) closes a line. Small bores use [socket weld](/flanges/socket-weld-flanges/) or [threaded flanges](/flanges/threaded-flanges/), and a [lap joint flange](/flanges/lap-joint-flanges/) rides loose on a stub end.',
+          'The class comes from the ASME B16.5 pressure–temperature table for the material group and design temperature. Raised face (RF) suits most stainless lines; flat face (FF) is used against flat-faced or cast iron equipment flanges; ring type joint (RTJ) is for high-pressure, high-temperature service. Outside diameters and bolt circles for Class 150 are on the [flange dimension chart](/flange-dimension-chart/). For a type-by-service table and notes on oil and gas lines, read the [stainless steel flanges buyer\'s guide](/stainless-steel-flanges/).',
+        ],
+      },
+      {
+        h2: 'Where Stainless Flange Orders Go Wrong',
+        bullets: [
+          'Grade mismatch: a 304 flange on a 316L line is the first part to pit. Order the flange in the grade of the line.',
+          'Bore mismatch: a weld neck flange is bored to the pipe schedule. State the schedule, for example Sch 10S or 40S, so the bore meets the pipe wall.',
+          'Galling: stainless bolts in stainless nuts can seize on assembly. Use an anti-seize compound on stainless bolting.',
+          'Iron contamination: grinding stainless with tools used on carbon steel leaves iron that rusts. Keep tools and storage separate.',
+        ],
+      },
+      {
+        h2: 'What to Send for a Stainless Flange Quotation',
+        bullets: [
+          'Type (weld neck, slip-on, blind, socket weld, threaded or lap joint) and NPS.',
+          'Class (150 to 2500) and facing (RF, FF or RTJ).',
+          'Bore or pipe schedule for weld neck and socket weld flanges.',
+          'Grade: F304, F304L, F316 or F316L, or dual-certified 316/316L if your specification accepts it.',
+          'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with a PMI check on every piece.',
+        ],
+        paragraphs: [
+          'For chloride, high-temperature and nickel alloy service, see [duplex 2205 flanges](/duplex-2205-f51-f60-flange/), [SS 310S flanges](/flanges/ss-310s-flange/) and [Inconel 625 flanges](/inconel-625-flanges/). Every type and material is listed on the [flanges](/flanges/) page.',
+        ],
+        cta: CTA,
+      },
+    ],
+  },
+  'duplex-2205-f51-f60-flange': {
+    updated: '2026-12-08',
+    sources: [
+      'https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24',
+    ],
+    sections: [
+      {
+        h2: 'F51 or F60: The Two Duplex 2205 Grades',
+        paragraphs: [
+          'ASTM A182 lists duplex 2205 forgings under two grades. F60 is the tighter, higher-nitrogen version of F51; every F60 limit lies inside the F51 range, which is why one heat can be certified to both.',
+        ],
+        table: {
+          caption: 'ASTM A182 F51 and F60: chemistry limits (%) and minimum mechanical properties',
+          head: ['', 'F51 (UNS S31803)', 'F60 (UNS S32205)'],
+          rows: [
+            ['Chromium', '21.0–23.0', '22.0–23.0'],
+            ['Nickel', '4.5–6.5', '4.5–6.5'],
+            ['Molybdenum', '2.5–3.5', '3.0–3.5'],
+            ['Nitrogen', '0.08–0.20', '0.14–0.20'],
+            ['Carbon max', '0.030', '0.030'],
+            ['Tensile min, MPa (ksi)', '620 (90)', '655 (95)'],
+            ['Yield min, MPa (ksi)', '450 (65)', '450 (65)'],
+            ['Elongation min', '25%', '25%'],
+          ],
+        },
+      },
+      {
+        h2: 'Why Duplex Instead of 316L',
+        paragraphs: [
+          'Pitting resistance is compared with PREN = %Cr + 3.3 × %Mo + 16 × %N. Duplex 2205 comes out at about 35 and 316L at about 25, so duplex holds out longer against pitting and crevice corrosion in warm, salty water.',
+          'Its roughly equal mix of austenite and ferrite also resists chloride stress corrosion cracking, which attacks 304L and 316L in hot chloride service. The ferrite adds strength: a minimum yield of 450 MPa against 170 MPa for F316L.',
+        ],
+      },
+      {
+        h2: 'Limits to Check Before You Order',
+        bullets: [
+          'Temperature: duplex is normally kept below about 300 °C (570 °F), because longer exposure at higher temperatures embrittles the ferrite.',
+          'Welding: weld with controlled heat input and a matching or over-alloyed filler such as 2209, to keep the austenite–ferrite balance in the weld.',
+          'Mating parts: bolt duplex flanges to duplex or more highly alloyed pipe and fittings; a 304 or carbon steel part in seawater service corrodes first.',
+          'Extra tests: if your project specification asks for a ferrite count, an impact test or a corrosion test such as ASTM A923 or ASTM G48, name it in the RFQ so the quotation covers it.',
+        ],
+      },
+      {
+        h2: 'What to Send for a Duplex Flange Quotation',
+        bullets: [
+          'Type and NPS; class (150 to 2500) and facing (RF, FF or RTJ).',
+          'Bore or pipe schedule for weld neck and socket weld flanges.',
+          'Grade: F51, F60 or dual-certified F51/F60.',
+          'Any extra tests your specification requires.',
+          'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, and every piece gets a PMI check.',
+        ],
+        paragraphs: [
+          'For seawater duty beyond 2205, see [super duplex 2507 flanges](/duplex-2507-f53-f55-flange/). Matching [duplex pipe fittings](/duplex-pipe-fittings/) and all [duplex 2205 products](/duplex-2205-products/) are listed separately.',
+        ],
+        cta: CTA,
+      },
+    ],
+  },
+  'flanges/ss-310s-flange': {
+    updated: '2026-12-08',
+    sources: [
+      'https://atlassteels.com.au/stainless-steel-310-310s-310h-grade-data-sheet-23-04-21',
+    ],
+    sections: [
+      {
+        h2: '310, 310S or 310H: Pick by Carbon',
+        paragraphs: [
+          'All three are 25% chromium (24.0–26.0%), 20% nickel (19.0–22.0%) heat-resisting stainless steels. Only the carbon differs, and with it the use. Enquiries often say "F310S"; name the UNS number, S31008, so the certificate shows the low-carbon grade.',
+        ],
+        table: {
+          caption: '310 family: carbon limit and typical use',
+          head: ['Grade', 'UNS', 'Carbon', 'Typical use'],
+          rows: [
+            ['310', 'S31000', '0.25% max', 'General heat-resisting parts'],
+            ['310S', 'S31008', '0.08% max', 'Welded furnace, kiln and heat-treatment piping'],
+            ['310H', 'S31009', '0.04–0.10%', 'Pressure parts that need creep strength'],
+          ],
+        },
+      },
+      {
+        h2: 'An Oxidation Limit Is Not a Pressure Rating',
+        paragraphs: [
+          'Published grade data give 310S oxidation resistance in air up to about 1,150 °C in continuous service and about 1,040 °C in intermittent service, where heating and cooling crack the scale.',
+          'That is a scaling limit. At furnace temperatures the strength of every stainless steel falls steeply, so the allowable pressure at temperature is the ASME B16.5 value for the class and material, far below its room-temperature rating. Where the flange carries pressure at high temperature, ask about 310H.',
+        ],
+      },
+      {
+        h2: 'Service Problems to Plan For',
+        bullets: [
+          'Sigma phase: long service between about 650 and 900 °C can form sigma phase, which makes the flange brittle once it cools. Re-annealing restores ductility.',
+          'Thermal cycling: repeated heating and cooling cracks and sheds oxide scale faster than steady service.',
+          'Sulphur-bearing gases: in reducing, sulphur-rich atmospheres high-nickel grades can suffer sulphidation; check the gas composition before choosing 310S.',
+          'Bolting: choose bolts and gaskets rated for the design temperature in your piping specification.',
+        ],
+      },
+      {
+        h2: 'What to Send for a 310S Flange Quotation',
+        bullets: [
+          'Type and NPS; class and facing (RF or FF).',
+          'Bore or pipe schedule for weld neck and socket weld flanges.',
+          'Grade: 310S (UNS S31008), or 310H if creep strength matters.',
+          'Design temperature, if you want the quotation to note it.',
+          'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with a PMI check on every piece.',
+        ],
+        paragraphs: [
+          'Matching material: [SS 310S pipe](/310s-stainless-steel-pipe/), [SS 310S round bar](/310s-stainless-steel-round-bar/) and [SS 310S coil](/ss-310s-stainless-steel-coil/). For other grades, see [stainless steel flanges](/stainless-steel-flange/) or all [flanges](/flanges/).',
+        ],
+        cta: CTA,
+      },
+    ],
+  },
 };

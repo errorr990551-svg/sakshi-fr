@@ -830,7 +830,7 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
                 Specify Electropolished Pipe for Your {cityData.city} Plant
               </h2>
               <p style={{ color: 'var(--text-secondary)', fontSize: '1.05rem', maxWidth: '700px', margin: '0 auto' }}>
-                Pick the grade, finish and quantity. Your quote arrives within 30 minutes, 24×7.
+                Tell us the grade, finish and quantity. Your quote arrives within 30 minutes, 24×7.
               </p>
             </div>
 

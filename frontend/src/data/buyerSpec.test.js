@@ -48,3 +48,14 @@ test('rfq list export and landed cost', () => {
   const r = landedCost({ price: 100, qty: 10, freight: 100, packing: 0, gst: 18, creditDays: 365, rate: 10 });
   assert.equal(r.total.toFixed(2), String((1000 + 100 + 198 - 100).toFixed(2)));
 });
+
+test('forged-fitting order line follows the fitting named', () => {
+  const po = (name) => buildBuyerSpec({ Category: 'Forged Fittings', 'Product Name': name }).po;
+  assert.doesNotMatch(po('Coupling'), /elbow/);
+  assert.match(po('Coupling'), /B16\.11 Class 3000/);
+  assert.match(po('Union'), /MSS SP-83/);
+  assert.match(po('Weldolet'), /MSS SP-97/);
+  assert.match(po('Bull Plug'), /MSS SP-95/);
+  assert.match(po('Swage Nipple (Concentric)'), /MSS SP-95/);
+  assert.match(po('Street Elbow'), /male × female/);
+});

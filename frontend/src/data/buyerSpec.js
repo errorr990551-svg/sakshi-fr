@@ -163,7 +163,19 @@ export function poLine(p, form, g) {
     case 'shim': return `${n}: ${SPEC.shim()}, ${gn}, 0.10 mm thick, width __ mm, temper annealed / half hard / full hard (state which), thickness tolerance __ mm, ${cert}.`;
     case 'angle': return `${n}: ASTM A276, ${gn}, 50 × 50 × 6 mm equal angle, 6 m lengths, hot rolled and pickled, ${cert}, qty __ m.`;
     case 'flange': return `${n}: ASME B16.5, ${flangeMat(g)}, weld neck, NPS 4 Class 150 RF, bore to match Sch 10S, ${cert}, qty __ pcs.`;
-    case 'forged': return `${n}: ASME B16.11 Class 3000, ${g ? flangeMat(g) : 'ASTM A182 F316L'}, socket weld 90° elbow, 1", ${cert}, qty __ pcs.`;
+    case 'forged': {
+      // The standard and ends follow the fitting named, so a coupling or union page never prints an elbow line.
+      const m = g ? flangeMat(g) : 'ASTM A182 F316L';
+      if (/olet|outlet/i.test(n)) return `${n}: MSS SP-97, ${m}, run NPS __ × branch NPS __, butt weld, socket weld or threaded outlet (state which), ${cert}, qty __ pcs.`;
+      if (/union/i.test(n)) return `${n}: MSS SP-83 Class 3000, ${m}, socket weld or NPT threaded (state which), 1", ${cert}, qty __ pcs.`;
+      if (/swage/i.test(n)) return `${n}: MSS SP-95, ${m}, 2" × 1", end types: plain, bevelled or threaded (state each end), ${cert}, qty __ pcs.`;
+      if (/bull plug/i.test(n)) return `${n}: MSS SP-95, ${m}, NPS 2, solid or hollow, plain, bevelled or threaded end (state which), ${cert}, qty __ pcs.`;
+      if (/plug|bushing/i.test(n)) return `${n}: ASME B16.11, ${m}, NPT threaded, ${/bushing/i.test(n) ? '1" × 1/2"' : '1"'}, ${cert}, qty __ pcs.`;
+      if (/nipple|adapter/i.test(n)) return `${n}: ${m}, 1", end types and length __ mm (state both), ${cert}, qty __ pcs.`;
+      if (/street/i.test(n)) return `${n}: ASME B16.11 Class 3000, ${m}, NPT threaded, male × female, 1", ${cert}, qty __ pcs.`;
+      if (/elbow|tee|cross|coupling|cap|socket weld fitting|threaded forged/i.test(n) && !/lateral|return/i.test(n)) return `${n}: ASME B16.11 Class 3000, ${m}, socket weld or NPT threaded (state which), ${/reducing/i.test(n) ? '1" × 1/2"' : '1"'}, ${cert}, qty __ pcs.`;
+      return `${n}: ${m}, size __, end type and class or drawing __ (state which), ${cert}, qty __ pcs.`;
+    }
     case 'buttweld': return `${n}: ASME B16.9, ${fittingMat(g)}, 90° long-radius elbow, NPS 2 Sch 10S, bevelled ends to ASME B16.25, ${cert}, qty __ pcs.`;
     case 'dairy': return `${n}: ${g ? g.name : '316L'}, 38.1 mm OD × 1.65 mm wall (1.5"), ends as per drawing, internal finish SF1 or SF4 (ASME BPE), ${cert}, qty __ pcs.`;
     case 'fastener': return `${n}: hex bolt ISO 4014 (part thread) or ISO 4017 (full thread), M16 × 80, ${g && g.key.startsWith('304') ? 'A2-70' : g && g.key.startsWith('316') ? 'A4-70' : gn}, with ISO 4032 nut, ${cert}, qty __ sets.`;

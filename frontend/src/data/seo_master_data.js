@@ -92,23 +92,113 @@ export const gradePages = {
   },
   'inconel-625-flanges': {
     slug: 'inconel-625-flanges',
-    title: 'Inconel 625 Flanges Supplier | 30-Minute Quote | Sakshi Forge',
-    h1: 'Inconel 625 (UNS N06625) Forged Flanges & Fittings',
+    title: 'Inconel 625 Flanges Supplier in Mumbai | ASTM B564 N06625',
+    h1: 'Inconel 625 Flanges Supplier in Mumbai (ASTM B564, UNS N06625)',
     gradeCode: 'Inconel 625 (UNS N06625 / 2.4856)',
-    category: 'High-Nickel Superalloy',
-    desc: 'ASTM B564 Inconel 625 forged flanges in Class 150 to Class 2500. Exceptional strength from cryogenic temperatures up to 1800°F (982°C) with high oxidation resistance.',
+    category: 'Nickel-Chromium-Molybdenum Alloy',
+    desc: 'Sakshi Forge, Mumbai, supplies Inconel 625 flanges forged to ASTM B564 (UNS N06625, W.Nr. 2.4856) and made to ASME B16.5 dimensions, with an EN 10204 3.1 certificate traced to heat number and a PMI check on every piece. Send your list and we quote within 30 minutes.',
     chemistryTable: [
-      { grade: 'Inconel 625 (N06625)', c: '0.10 max', cr: '20.0 - 23.0', ni: '58.0 min', mo: '8.0 - 10.0', other: 'Nb+Ta 3.15 - 4.15, Fe 5.0 max' }
-    ],
-    mechanicalTable: [
-      { property: 'Inconel 625 Solution Annealed', tensile: '827 min', yield: '414 min', elongation: '30% min', hardness: '220 HB max' }
+      {
+        grade: 'Inconel 625 (N06625)',
+        c: '0.10 max',
+        cr: '20.0–23.0',
+        ni: '58.0 min',
+        mo: '8.0–10.0',
+        other: 'Nb+Ta 3.15–4.15, Fe 5.0 max, Ti 0.40 max, Al 0.40 max',
+      },
     ],
     applications: [
-      { title: 'Aerospace & Exhaust Systems', desc: 'Extreme temperature flare stacks, turbine components, and chemical headers.' }
+      {
+        title: 'Seawater and Offshore Piping',
+        desc: 'Lines where chlorides pit stainless steel and outrun duplex, such as seawater cooling and offshore utility systems.',
+      },
+      {
+        title: 'Chemical Process Lines',
+        desc: 'Acid and mixed-chemical service where molybdenum and nickel give resistance that stainless steel cannot.',
+      },
+      {
+        title: 'Flue Gas Desulphurisation',
+        desc: 'Scrubber and duct connections exposed to hot, acidic condensate.',
+      },
+      {
+        title: 'High-Temperature Ducting',
+        desc: 'Exhaust and hot-gas lines that need oxidation resistance and strength without age hardening.',
+      },
     ],
     faqs: [
-      { q: 'What ASTM spec governs Inconel 625 flanges?', a: 'Inconel 625 flanges are manufactured under ASTM B564 / ASME SB564 specifications.' }
-    ]
+      {
+        q: 'Who supplies Inconel 625 flanges in Mumbai?',
+        a: 'Sakshi Forge, Kumbharwada, Mumbai, supplies Inconel 625 flanges to ASTM B564 (UNS N06625) in ASME B16.5 types such as weld neck, slip-on, blind and socket weld. Send the type, NPS, class, facing and quantity, and we quote within 30 minutes, 24×7.',
+      },
+      {
+        q: 'Which ASTM specification covers Inconel 625 flanges?',
+        a: 'ASTM B564 (ASME SB564), the specification for nickel alloy forgings, with UNS N06625 as the alloy. The dimensions follow ASME B16.5 for NPS 1/2 to 24.',
+      },
+      {
+        q: 'What is the difference between Grade 1 and Grade 2 Inconel 625?',
+        a: 'Grade 1 is annealed and is the usual choice for service up to about 593 °C (1,100 °F). Grade 2 is solution annealed and is used above that, where creep and rupture strength matter. State the grade on your order.',
+      },
+      {
+        q: 'Is Inconel 625 the same as alloy 625 or 2.4856?',
+        a: 'Yes. Inconel is a trade name; the same alloy is sold as alloy 625, UNS N06625 and W.Nr. 2.4856. The certificate names the UNS number and the specification, so check those rather than the trade name.',
+      },
+      {
+        q: 'What documents come with Inconel 625 flanges?',
+        a: 'An EN 10204 3.1 certificate traced to heat number, with chemical analysis from a NABL-accredited laboratory, and a PMI check on every piece to confirm the alloy.',
+      },
+    ],
+    guide: {
+      updated: '2026-12-08',
+      sources: ['https://store.astm.org/b0564-25.html'],
+      sections: [
+        {
+          h2: 'Grade 1 or Grade 2: Choosing the Condition',
+          paragraphs: [
+            'ASTM B564 supplies alloy 625 forgings in two heat-treatment conditions. The choice depends on the design temperature, so state it on the order.',
+          ],
+          table: {
+            caption: 'Inconel 625 (UNS N06625) flange conditions under ASTM B564',
+            head: ['Condition', 'Heat treatment', 'Use it for'],
+            rows: [
+              ['Grade 1', 'Annealed', 'Service up to about 593 °C (1,100 °F), including most corrosion duty'],
+              ['Grade 2', 'Solution annealed', 'Service above about 593 °C, where creep and rupture strength matter'],
+            ],
+          },
+        },
+        {
+          h2: 'Why 625 Instead of Stainless or Duplex',
+          paragraphs: [
+            'Alloy 625 is nickel-based, with about 21.5% chromium, 9% molybdenum and 3.6% niobium. Its PREN works out at about 51, against about 35 for duplex 2205 and about 25 for 316L, so it holds out in chloride service that pits those grades.',
+            'The high nickel content resists chloride stress corrosion cracking, and the molybdenum and niobium strengthen the alloy without an age-hardening treatment. Use 625 where stainless steel or duplex has failed or will not last.',
+          ],
+        },
+        {
+          h2: 'Practical Points Before You Order',
+          bullets: [
+            'Mating parts: pair the flanges with 625 pipe to ASTM B444 and fittings to ASTM B366, so the joint is not the weak point.',
+            'Welding: weld with a matching nickel alloy filler such as ERNiCrMo-3 (AWS A5.14).',
+            'Trade names: write UNS N06625 on the order; Inconel, alloy 625 and 2.4856 all mean the same alloy.',
+            'Extra tests: if your specification asks for a corrosion test, an ultrasonic test or third-party inspection, name it in the RFQ so the quotation covers it.',
+          ],
+        },
+        {
+          h2: 'What to Send for an Inconel 625 Flange Quotation',
+          bullets: [
+            'Type and NPS; class (150 to 2500) and facing (RF, FF or RTJ).',
+            'Bore or pipe schedule for weld neck and socket weld flanges.',
+            'Condition: Grade 1 (annealed) or Grade 2 (solution annealed).',
+            'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, and every piece gets a PMI check.',
+          ],
+          paragraphs: [
+            'Related: [Inconel 625 fasteners](/inconel-625-fasteners/), [Hastelloy flanges](/hastelloy-flanges/), [duplex 2205 flanges](/duplex-2205-f51-f60-flange/) and every type and material on the [flanges](/flanges/) page.',
+          ],
+          cta: {
+            label: 'Request an Inconel 625 flange quotation',
+            href: '/contact-us/',
+          },
+        },
+      ],
+    },
   }
 };
 

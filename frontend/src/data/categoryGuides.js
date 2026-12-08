@@ -313,7 +313,98 @@ export const CATEGORY_GUIDES = {
         a: 'Each order is supported by an EN 10204 3.1 certificate traced to the heat number, a PMI record confirming the grade, and a measured internal Ra report for each electropolished lot. Ask in the enquiry if your specification needs particular Ra measurement locations or additional records.'
       }
     ]
-  }
+  },
+  // /flanges/ hub, written 8 Dec 2026 for "flanges manufacturers in mumbai" and "flange manufacturer near me".
+  flanges: {
+    updated: '2026-12-08',
+    sections: [
+      {
+        h2: 'Flanges by Material',
+        paragraphs: [
+          'Sakshi Forge supplies forged flanges from Mumbai in stainless steel, duplex, nickel alloys and carbon steel. Each material below has its own page with the grade chemistry, the applications and the questions buyers ask; the grid above lists the other grades we supply.',
+        ],
+        table: {
+          caption: 'Flange materials, the grades and standards we supply, and where to read more',
+          head: ['Material', 'Grades and standard', 'Page'],
+          rows: [
+            ['Stainless steel', 'ASTM A182 F304, F304L, F316, F316L', '[Stainless steel flanges](/stainless-steel-flange/)'],
+            ['Heat-resisting stainless', '310S (UNS S31008)', '[SS 310S flanges](/flanges/ss-310s-flange/)'],
+            ['Duplex 2205', 'ASTM A182 F51 (S31803), F60 (S32205)', '[Duplex 2205 flanges](/duplex-2205-f51-f60-flange/)'],
+            ['Super duplex', 'ASTM A182 F53 (S32750), F55 (S32760)', '[Super duplex flanges](/duplex-2507-f53-f55-flange/)'],
+            ['Nickel alloy 625', 'ASTM B564, UNS N06625', '[Inconel 625 flanges](/inconel-625-flanges/)'],
+            ['Hastelloy', 'ASTM B564', '[Hastelloy flanges](/hastelloy-flanges/)'],
+            ['Carbon steel', 'ASTM A105', '[A105 flanges](/astm-a105-flanges/)'],
+          ],
+        },
+      },
+      {
+        h2: 'Flange Types',
+        bullets: [
+          '[Weld neck](/flanges/weld-neck-flanges/): butt-welded through a tapered hub, for high pressure and cycling temperature.',
+          '[Slip-on](/flanges/slip-on-flanges/): slides over the pipe and is fillet-welded inside and out, for lower-pressure lines.',
+          '[Socket weld](/flanges/socket-weld-flanges/): the pipe sits in a socket and takes one fillet weld, for small-bore lines.',
+          '[Threaded](/flanges/threaded-flanges/): screwed on with an NPT thread, where welding is not allowed.',
+          '[Lap joint](/flanges/lap-joint-flanges/): a loose ring over a welded stub end, for lines opened often.',
+          '[Blind](/flanges/blind-flanges/): closes a line end or a test point.',
+          '[Orifice](/flanges/orifice-flanges/): drilled with pressure taps and paired to hold an orifice plate for flow measurement.',
+        ],
+      },
+      {
+        h2: 'Standard, Pressure Class and Facing',
+        paragraphs: [
+          'ASME B16.5 covers flanges from NPS 1/2 to NPS 24 in Classes 150, 300, 400, 600, 900, 1500 and 2500; Class 2500 stops at NPS 12. Flanges above NPS 24 belong to ASME B16.47, Series A or B. For B16.47, EN 1092-1 or a drawing, name it in your RFQ and we confirm in writing before we quote.',
+          'The class is a rating designation, not a pressure. The allowable pressure comes from the B16.5 table for the material group and the design temperature, and falls as the temperature rises. Raised face (RF) suits most lines, flat face (FF) mates with flat-faced equipment, and ring type joint (RTJ) is for high pressure. Class 150 sizes in mm are on the [flange dimension chart](/flange-dimension-chart/).',
+        ],
+      },
+      {
+        h2: 'Checks and Documents on Every Order',
+        bullets: [
+          'EN 10204 3.1 certificate traced to the heat number marked on each flange.',
+          'Chemical analysis from a NABL-accredited laboratory.',
+          'PMI check on every piece, so the alloy matches the certificate.',
+          'Quality system certified to ISO 9001:2015.',
+        ],
+      },
+      {
+        h2: 'What to Send for a Flange Quotation',
+        bullets: [
+          'Type, NPS and class, for example weld neck, NPS 4, Class 300.',
+          'Facing (RF, FF or RTJ) and, for weld neck and socket weld flanges, the pipe schedule.',
+          'Material and grade, for example ASTM A182 F316L.',
+          'Quantity per size, and any extra tests your specification names.',
+        ],
+        paragraphs: [
+          'We quote within 30 minutes, 24×7, and confirm the delivery date in writing with each quotation.',
+        ],
+        cta: {
+          label: 'Request a flange quotation',
+          href: '/contact-us/',
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: 'Where can I buy flanges in Mumbai?',
+        a: 'Sakshi Forge supplies flanges from Shop No. 05, 113/117, Dr. MG Mahimtura Marg, 3rd Kumbharwada, Mumbai 400004. Call +91 82913 66340 or send your list through the contact page; we quote within 30 minutes, 24×7, and confirm delivery with each quotation.',
+      },
+      {
+        q: 'Which flange materials do you supply?',
+        a: 'Stainless steel (ASTM A182 F304, F304L, F316, F316L and other grades), duplex and super duplex (F51, F60, F53, F55), nickel alloys such as Inconel 625 and Hastelloy to ASTM B564, titanium, and A105 carbon steel.',
+      },
+      {
+        q: 'Which flange standard do you work to?',
+        a: 'ASME B16.5, NPS 1/2 to 24, Classes 150 to 2500. For ASME B16.47, EN 1092-1 or flanges made to a drawing, name the standard in your RFQ and we confirm in writing before we quote.',
+      },
+      {
+        q: 'Is a Class 150 flange rated for 150 psi?',
+        a: 'No. The class is a rating designation. ASME B16.5 gives the allowable pressure for each class, material group and temperature, and the rating falls as the temperature rises.',
+      },
+      {
+        q: 'What documents come with the flanges?',
+        a: 'An EN 10204 3.1 certificate traced to heat number, with chemical analysis from a NABL-accredited laboratory, and a PMI check on every piece. Our quality system is certified to ISO 9001:2015.',
+      },
+    ],
+  },
 };
 
 Object.assign(CATEGORY_GUIDES, HUB_GUIDES);

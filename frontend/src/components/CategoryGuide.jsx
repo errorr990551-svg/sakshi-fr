@@ -79,6 +79,9 @@ const STANDARDS = [
   [/\bBPE\b/, 'https://www.asme.org/codes-standards/find-codes-standards/bpe-bioprocessing-equipment', 'ASME BPE: Bioprocessing Equipment standard (ASME)'],
 ];
 const SOURCE_TITLES = {
+  'https://atlassteels.com.au/stainless-steel-310-310s-310h-grade-data-sheet-23-04-21': 'Stainless steel grade 310, 310S and 310H data sheet (Atlas Steels)',
+  'https://store.astm.org/b0564-25.html': 'ASTM B564-25: Nickel alloy forgings (ASTM)',
+  'https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24': 'ASTM A182/A182M-24: Forged or rolled alloy and stainless steel pipe flanges, forged fittings, and valves and parts (iTeh preview)',
   'https://webstore.ansi.org/standards/mss/msssp832025': 'MSS SP-83: Class 3000 and 6000 pipe unions, socket welding and threaded (ANSI Webstore)',
   'https://webstore.ansi.org/standards/mss/msssp952024': 'MSS SP-95-2024: swage(d) nipples and bull plugs (ANSI Webstore)',
   'https://store.accuristech.com/mss/products/2932051': 'MSS SP-97: integrally reinforced forged branch outlet fittings (Accuris store)',

@@ -1212,7 +1212,7 @@ export default function HomePage({ onEnquireClick }) {
                 Tell Us What You Need. Get Your Quote in 30 Minutes.
               </h2>
               <p style={{ color: 'var(--text-secondary)', fontSize: '1.08rem', maxWidth: '750px', margin: '0 auto' }}>
-                Pick the product, grade and quantity. Your quote arrives within 30 minutes, 24×7.
+                Tell us the product, grade and quantity. Your quote arrives within 30 minutes, 24×7.
               </p>
             </div>
 

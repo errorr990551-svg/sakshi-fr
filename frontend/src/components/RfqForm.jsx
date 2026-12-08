@@ -1,23 +1,21 @@
 import { useState, useId } from 'react';
-import { CheckCircle2, Loader2, AlertCircle, Phone, Mail, MapPin, Gift, Clock, ArrowRight, ArrowLeft } from 'lucide-react';
+import { CheckCircle2, Loader2, AlertCircle, Phone, Mail, MapPin, Gift, Clock, ArrowRight } from 'lucide-react';
 import { trackEvent, trackLeadSubmission } from '../utils/analytics';
 import { ADDRESS_LINE } from '../data/business.js';
-import { PRODUCTS, GRADES, FINISHES, EMPTY_RFQ, guessFromLabel, step1Errors, step2Errors, isBot, toPayload } from '../utils/rfq.js';
+import { EMPTY_RFQ, RFQ_VERSION, productInterest, rfqErrors, isBot, toPayload } from '../utils/rfq.js';
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://sakshi-fr.errorr990551.workers.dev';
-const RFQ_VERSION = 'giftcard_30min';
 
-// One RFQ form for the pop-up and every on-page form. prefill: { name, phone, message } typed elsewhere (calculator, old cards)
+// One RFQ form for the pop-up and every on-page form: name, phone, email, location, requirements.
+// prefill: { name, phone, message } typed elsewhere (calculator, old cards)
 export default function RfqForm({ formType, product = '', prefill = null, onDone, onUnlockContact = () => {} }) {
   const uid = useId();
   const [data, setData] = useState(() => ({
     ...EMPTY_RFQ,
-    ...guessFromLabel(product),
-    details: prefill?.message || '',
     name: prefill?.name || '',
-    phone: prefill?.phone || ''
+    phone: prefill?.phone || '',
+    requirements: prefill?.message || ''
   }));
-  const [step, setStep] = useState(1);
   const [errors, setErrors] = useState({});
   const [started, setStarted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -41,20 +39,11 @@ export default function RfqForm({ formType, product = '', prefill = null, onDone
   };
   const onChange = (e) => set(e.target.name, e.target.value);
 
-  const next = (e) => {
-    e.preventDefault();
-    const errs = step1Errors(data);
-    setErrors(errs);
-    if (Object.keys(errs).length) return;
-    trackEvent('rfq_step1_done', { form_name: formType, page, product_interest: data.product, rfq_version: RFQ_VERSION });
-    setStep(2);
-  };
-
   const submit = async (e) => {
     e.preventDefault();
     if (isSubmitting) return;
     setSubmitError('');
-    const errs = step2Errors(data);
+    const errs = rfqErrors(data);
     setErrors(errs);
     if (Object.keys(errs).length) return;
     // Bot filled the hidden field: show success, send nothing
@@ -74,9 +63,8 @@ export default function RfqForm({ formType, product = '', prefill = null, onDone
         try { localStorage.setItem('contactDetailsUnlocked', 'true'); } catch { /* storage blocked */ }
         trackLeadSubmission({
           formType,
-          product: data.product === 'Other' ? data.otherProduct : data.product,
-          company: data.company,
-          location: data.city,
+          product: productInterest(product),
+          location: data.location,
           rfqVersion: RFQ_VERSION
         });
         onUnlockContact();
@@ -117,18 +105,6 @@ export default function RfqForm({ formType, product = '', prefill = null, onDone
       <Err name={name} />
     </div>
   );
-  const chips = (name, legend, options) => (
-    <fieldset className="rfq-chips">
-      <legend>{legend}</legend>
-      <div>
-        {options.map((o) => (
-          <button key={o} type="button" className="rfq-chip" aria-pressed={data[name] === o}
-            onClick={() => set(name, data[name] === o && name !== 'product' ? '' : o)}>{o}</button>
-        ))}
-      </div>
-      <Err name={name} />
-    </fieldset>
-  );
 
   return (
     <div className="rfq">
@@ -136,53 +112,37 @@ export default function RfqForm({ formType, product = '', prefill = null, onDone
         <span className="rfq-badge"><Clock size={14} /> Quote in 30 minutes, 24×7</span>
         <span className="rfq-badge"><Gift size={14} /> ₹500 Amazon gift card when your RFQ becomes an order</span>
       </div>
-      <div className="rfq-progress">
-        <span>Step {step} of 2 · {step === 1 ? 'What do you need?' : 'Where do we send the quote?'}</span>
-        <div className="rfq-bar"><span style={{ width: step === 1 ? '50%' : '100%' }} /></div>
-      </div>
 
       {submitError && (
         <div className="rfq-alert" role="alert"><AlertCircle size={16} /> <span>{submitError}</span></div>
       )}
 
-      {step === 1 ? (
-        <form onSubmit={next} className="enquiry-form rfq-form" noValidate>
-          {chips('product', 'Product *', PRODUCTS)}
-          {data.product === 'Other' && input('otherProduct', 'Which product? *')}
-          {chips('grade', 'Grade', GRADES)}
-          {chips('finish', 'Finish', FINISHES)}
-          <div className="form-group-row">
-            {input('quantity', 'Quantity * (m or pcs)')}
-            {input('city', 'Delivery city *', 'text', { autoComplete: 'address-level2' })}
-          </div>
-          <div className="form-group">
-            <label htmlFor={id('details')} className="sr-only">Size and details</label>
-            <textarea id={id('details')} name="details" rows={2} className="form-input" value={data.details} onChange={onChange}
-              onFocus={markStarted} placeholder="Size & details (OD × wall or NPS × schedule)" />
-          </div>
-          <button type="submit" className="btn btn-primary rfq-submit">Next: where to send the quote <ArrowRight size={16} /></button>
-        </form>
-      ) : (
-        <form onSubmit={submit} className="enquiry-form rfq-form" noValidate>
-          <button type="button" className="rfq-back" onClick={() => { setErrors({}); setStep(1); }}><ArrowLeft size={14} /> Back</button>
-          <div className="form-group-row">
-            {input('name', 'Your name *', 'text', { autoComplete: 'name' })}
-            {input('company', 'Company *', 'text', { autoComplete: 'organization' })}
-          </div>
-          <div className="form-group-row">
-            {input('email', 'Work email *', 'email', { autoComplete: 'email' })}
-            {input('phone', 'Phone *', 'tel', { autoComplete: 'tel' })}
-          </div>
-          <div className="rfq-hp" aria-hidden="true">
-            <label htmlFor={id('website')}>Website</label>
-            <input id={id('website')} name="website" type="text" tabIndex={-1} autoComplete="off" value={data.website} onChange={onChange} />
-          </div>
-          <button type="submit" disabled={isSubmitting} className="btn btn-primary rfq-submit">
-            {isSubmitting ? <><Loader2 size={18} className="rfq-spin" /> Sending...</> : <>Get my quote in 30 minutes <ArrowRight size={16} /></>}
-          </button>
-          <p className="rfq-fine">Gift card: paid by email after the order is confirmed. One card per order.</p>
-        </form>
-      )}
+      <form onSubmit={submit} className="enquiry-form rfq-form" noValidate>
+        <div className="form-group-row">
+          {input('name', 'Your name *', 'text', { autoComplete: 'name' })}
+          {input('phone', 'Phone number *', 'tel', { autoComplete: 'tel' })}
+        </div>
+        <div className="form-group-row">
+          {input('email', 'Email *', 'email', { autoComplete: 'email' })}
+          {input('location', 'Location (city) *', 'text', { autoComplete: 'address-level2' })}
+        </div>
+        <div className="form-group">
+          <label htmlFor={id('requirements')} className="sr-only">Requirements</label>
+          <textarea id={id('requirements')} name="requirements" rows={3} value={data.requirements} onChange={onChange}
+            onFocus={markStarted} className={`form-input ${errors.requirements ? 'error' : ''}`}
+            placeholder="Requirements * (product, grade, size, quantity)"
+            aria-invalid={Boolean(errors.requirements)} aria-describedby={errors.requirements ? id('requirements-err') : undefined} />
+          <Err name="requirements" />
+        </div>
+        <div className="rfq-hp" aria-hidden="true">
+          <label htmlFor={id('website')}>Website</label>
+          <input id={id('website')} name="website" type="text" tabIndex={-1} autoComplete="off" value={data.website} onChange={onChange} />
+        </div>
+        <button type="submit" disabled={isSubmitting} className="btn btn-primary rfq-submit">
+          {isSubmitting ? <><Loader2 size={18} className="rfq-spin" /> Sending...</> : <>Get my quote in 30 minutes <ArrowRight size={16} /></>}
+        </button>
+        <p className="rfq-fine">Gift card: paid by email after the order is confirmed. One card per order.</p>
+      </form>
     </div>
   );
 }

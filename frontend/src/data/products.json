@@ -1380,12 +1380,12 @@
     "Schema Type": "Product",
     "Internal Links": "304 SS Pipe | 316 SS Pipe | SS Pipe Fittings",
     "CTA": "Get a Quote",
-    "Product Description": "Sakshi Forge, Mumbai, supplies stainless steel pipe flanges forged to ASTM A182 and machined to ASME B16.5 dimensions, in grades F304, F304L, F316 and F316L. Choose 316 or 316L where chlorides are present, and an L grade where the flange is welded. Name the type, size, class and facing in your enquiry: sizes and delivery are confirmed in writing on the quotation.",
+    "Product Description": "Sakshi Forge, Mumbai, supplies SS (stainless steel) pipe flanges forged to ASTM A182 and machined to ASME B16.5 dimensions, in grades F304, F304L, F316 and F316L. Choose 316 or 316L where chlorides are present, and an L grade where the flange is welded. Name the type, size, class and facing in your enquiry: sizes and delivery are confirmed in writing on the quotation.",
     "Key Features": "Forged to ASTM A182, dimensions to ASME B16.5; Grades F304, F304L, F316 and F316L; RF, FF or RTJ facing; EN 10204 3.1 certificate traced to heat number; PMI check on every piece; Quotation within 30 minutes, 24×7",
     "Applications": "Chemical and process piping, Water and effluent treatment, Food and dairy utilities, Pharmaceutical utilities, Pump and vessel nozzles, Coastal plant piping",
     "Standards": "ASME B16.5, ASME B16.47, ASTM A182",
     "Image": "/Stainless Steel Flanges.webp",
-    "TL;DR": "Stainless steel flanges to ASME B16.5 in ASTM A182 F304, F304L, F316 and F316L: weld neck, slip-on, blind, socket weld, threaded and lap joint. Each lot has an EN 10204 3.1 certificate traced to heat number. Quote within 30 minutes: +91 82913 66340.",
+    "TL;DR": "SS (stainless steel) flanges to ASME B16.5, forged to ASTM A182 in F304, F304L, F316 and F316L: weld neck, slip-on, blind, socket weld, threaded and lap joint. Each lot has an EN 10204 3.1 certificate traced to heat number. Quote within 30 minutes: +91 82913 66340.",
     "Available Grades": "F304 (UNS S30400), F304L (UNS S30403), F316 (UNS S31600), F316L (UNS S31603)",
     "FAQs": [
       {
@@ -1407,6 +1407,10 @@
       {
         "q": "Is a Class 150 stainless flange rated for 150 psi?",
         "a": "No. The class is a rating designation, not a pressure. ASME B16.5 gives the allowable pressure for each class, material group and temperature, and the rating falls as the temperature rises. Read the B16.5 table at your design temperature."
+      },
+      {
+        "q": "How can I check that an SS flange is the grade I ordered?",
+        "a": "Match the heat number on the flange to the EN 10204 3.1 certificate, then read the certificate: an L grade needs carbon at 0.030% or less, and 316 or 316L needs 2.00–3.00% molybdenum. A handheld XRF analyser reads molybdenum, so it tells 316 from 304, but it cannot measure carbon: the certificate, or a test that measures carbon such as spark OES, shows whether a flange is an L grade. We PMI-check every piece before dispatch."
       },
       {
         "q": "Which documents come with the flanges?",
@@ -11022,8 +11026,8 @@
     "Product Name": "SS 310S Flange",
     "Category": "Flanges",
     "URL Slug": "flanges/ss-310s-flange",
-    "Meta Title": "SS 310S Flange Manufacturer in Mumbai | UNS S31008",
-    "Meta Description": "SS 310S (UNS S31008) flanges to ASME B16.5 for furnace and high-temperature lines, from Sakshi Forge, Mumbai. EN 10204 3.1 certificate. Quote in 30 minutes.",
+    "Meta Title": "SS 310S Flange Supplier & Manufacturer in Mumbai | S31008",
+    "Meta Description": "SS 310S flange supplier in Mumbai: UNS S31008 flanges to ASME B16.5 for furnace and hot-gas lines. The 3.1 certificate shows the carbon. Quote in 30 minutes.",
     "H1 Tag": "SS 310S Flange Manufacturer & Supplier in Mumbai (UNS S31008)",
     "Robots": "index, follow",
     "Sitemap priority": "0.8",
@@ -11049,6 +11053,10 @@
       {
         "q": "What is the difference between 310, 310S and 310H flanges?",
         "a": "All three are 25% chromium, 20% nickel stainless steels; they differ in carbon. 310 (UNS S31000) allows up to 0.25%, 310S (S31008) up to 0.08%, and 310H (S31009) is held between 0.04 and 0.10% for creep strength. Name the UNS number on the order so the certificate shows the right grade."
+      },
+      {
+        "q": "What should a 310S flange certificate show?",
+        "a": "UNS S31008, with carbon at 0.08% or less, chromium 24.0–26.0% and nickel 19.0–22.0%. ASTM A182 grade F310 on its own allows carbon up to 0.25%, so a certificate that names only \"F310\" does not show that the flange is 310S."
       },
       {
         "q": "Up to what temperature can a 310S flange be used?",
@@ -11716,41 +11724,57 @@
     "Product Name": "Inconel 600 Flange",
     "Category": "Flanges",
     "URL Slug": "flanges/inconel-600-flange",
-    "Meta Title": "Inconel 600 Flange Manufacturer Mumbai | Sakshi Forge",
-    "Meta Description": "Inconel 600 (UNS N06600 / ASTM B564) nickel-chromium superalloy flange manufacturer in Mumbai. Oxidation & chloride SCC resistant. EN 10204 3.1 MTC.",
-    "H1 Tag": "Inconel 600 Flange - Nickel-Chromium Superalloy Flange | Sakshi Forge",
+    "Meta Title": "Inconel 600 Flanges Manufacturer in Mumbai | UNS N06600",
+    "Meta Description": "Inconel 600 flanges (UNS N06600, W.Nr. 2.4816) forged to ASTM B564 and machined to ASME B16.5. 3.1 certificate and PMI on every piece. Quote in 30 minutes.",
+    "H1 Tag": "Inconel 600 Flanges Manufacturer & Supplier in Mumbai (UNS N06600)",
     "Robots": "index, follow",
     "Sitemap priority": "0.8",
     "Changefreq": "monthly",
     "Breadcrumb trail": "Home > Flanges > Inconel 600 Flange",
     "Schema on page": "Product + BreadcrumbList + FAQPage",
-    "Primary Keyword": "Inconel 600 flange manufacturer",
-    "Secondary Keywords (3-5)": "UNS N06600 flange, ASTM B564 Inconel 600 flange, nickel chromium superalloy flange",
-    "Secondary Keywords": "UNS N06600 flange, ASTM B564 Inconel 600 flange, nickel chromium superalloy flange",
-    "Long-tail Keywords": "Inconel 600 flange temperature limit; UNS N06600 flange dimensions; Inconel 600 flange price India",
-    "Product Description": "Inconel 600 (UNS N06600) is a nickel-chromium alloy offering excellent resistance to oxidation and carburization at high temperature, along with good resistance to chloride-ion stress corrosion cracking.",
-    "TL;DR": "Inconel 600 Flange (UNS N06600 / ASTM B564): Nickel-chromium superalloy flange for high-temperature furnace and nuclear process piping. Class 150-1500.",
-    "Target Industries": "Aerospace | Power Generation | Chemical Processing | Nuclear",
-    "Key Specs": "Specification | Value\nProduct | Inconel 600 Flange\nStandard | ASME B16.5\nUNS No | N06600\nSize Range | 1/2\" – 24\" NB\nPressure Class | 150 / 300 / 600 / 900 / 1500 LBS\nFlange Types | Weld Neck, Slip-On, Blind, Socket Weld\nFace Type | RF / RTJ\nBase Spec | ASTM B564",
+    "Primary Keyword": "Inconel 600 flanges manufacturer",
+    "Secondary Keywords (3-5)": "inconel 600 flanges, UNS N06600 flange, ASTM B564 Inconel 600 flange, alloy 600 flange",
+    "Secondary Keywords": "inconel 600 flanges, UNS N06600 flange, ASTM B564 Inconel 600 flange, alloy 600 flange",
+    "Long-tail Keywords": "Inconel 600 flange temperature limit; Inconel 600 vs 601 vs 625 flanges; UNS N06600 flange certificate",
+    "Product Description": "Sakshi Forge, Mumbai, supplies Inconel 600 flanges forged to ASTM B564 (UNS N06600) and machined to ASME B16.5 dimensions. Alloy 600 is a nickel-chromium-iron alloy: at least 72% nickel makes it virtually immune to chloride stress corrosion cracking, and 14–17% chromium gives oxidation resistance at high temperature. It is used on furnace, heat-treatment and chemical process lines. Name the type, size, class and facing in your enquiry; sizes and delivery are confirmed in writing on the quotation.",
+    "TL;DR": "Inconel 600 flanges (UNS N06600, W.Nr. 2.4816) forged to ASTM B564 and machined to ASME B16.5, for furnace, heat-treatment and chemical process lines. Each lot ships with an EN 10204 3.1 certificate traced to heat number. Quote within 30 minutes.",
+    "Target Industries": "Heat Treatment | Chemical Processing | Food Processing",
+    "Key Specs": "Specification | Value\nProduct | Inconel 600 Flange\nStandard | ASME B16.5\nUNS No | N06600\nW.Nr. | 2.4816\nSize Range | 1/2\" – 24\" NB\nPressure Class | 150 / 300 / 600 / 900 / 1500 LBS\nFlange Types | Weld Neck, Slip-On, Blind, Socket Weld\nFace Type | RF / RTJ\nBase Spec | ASTM B564",
     "Internal Links Raw": "'Flanges' -> https://steelmanufacturer.in/flanges/\n'Weld Neck Flanges' -> https://steelmanufacturer.in/flanges/weld-neck-flanges/\n'Slip On Flanges' -> https://steelmanufacturer.in/flanges/slip-on-flanges/\n'Blind Flanges' -> https://steelmanufacturer.in/flanges/blind-flanges/",
     "Image": "/Stainless Steel Flanges.webp",
     "Image Alt Texts": "Hero: \"Inconel 600 Flange manufactured by Sakshi Forge Mumbai India\"",
-    "Key Features": "Nickel-chromium superalloy composition; Excellent high-temperature oxidation resistance; Good resistance to chloride stress corrosion cracking; Retains strength and structural stability at elevated temperature; Custom sizes, classes and face finishes",
-    "Applications": "High Temperature Process Piping, Heat Treatment Furnaces",
+    "Key Features": "Nickel 72.0% min (with cobalt), chromium 14.0–17.0%, iron 6.00–10.00%; Virtually immune to chloride-ion stress corrosion cracking; Oxidation resistance at high temperature from its chromium; Forged to ASTM B564 and machined to ASME B16.5; EN 10204 3.1 certificate and a PMI check on every piece",
+    "Applications": "Furnace and Heat-Treatment Piping, Chemical Process Lines, Food Processing Equipment",
     "Standards": "ASME B16.5 / ASTM B564",
     "Available Grades": "UNS N06600",
     "FAQs": [
       {
-        "q": "What are the specifications of the Inconel 600 Flange?",
-        "a": "Available in UNS N06600, size 1/2\"–24\" NB, pressure class 150–1500 LBS, in Weld Neck, Slip-On, Blind and Socket Weld types per ASTM B564."
+        "q": "Do you supply Inconel 600 flanges in Mumbai?",
+        "a": "Yes. Sakshi Forge, Mumbai, supplies Inconel 600 flanges forged to ASTM B564 (UNS N06600) in weld neck, slip-on, blind and socket weld types, to buyers in Mumbai and across India. Send the type, NPS, class, facing and quantity, and we quote within 30 minutes."
       },
       {
-        "q": "What is Inconel 600 primarily used for?",
-        "a": "It is widely used in high-temperature furnace, chemical processing, and nuclear applications requiring resistance to oxidation and chloride stress corrosion cracking."
+        "q": "Which specification covers Inconel 600 flanges?",
+        "a": "ASTM B564 (ASME SB564), the specification for nickel alloy forgings, which lists alloy 600 as UNS N06600 in its nickel-chromium-iron group. The flange dimensions follow ASME B16.5, NPS 1/2 to 24."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Inconel 600 Flange?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with PMI test reports."
+        "q": "What is Inconel 600 used for?",
+        "a": "Special Metals, which owns the INCONEL trademark, lists furnace components, chemical and food processing, nuclear engineering and sparking electrodes. Two properties explain most of that list: oxidation resistance at high temperature from its chromium, and near-immunity to chloride stress corrosion cracking from its nickel, a failure that attacks 304 and 316 stainless steel in hot chloride service."
+      },
+      {
+        "q": "What is the difference between Inconel 600, 601 and 625 flanges?",
+        "a": "The alloying. Alloy 601 has less nickel (58.0–63.0%), more chromium (21.0–25.0%) and 1.0–1.7% aluminium for oxidation resistance at higher temperatures; Special Metals cites up to 1,200 °C. Alloy 625 adds 8.0–10.0% molybdenum, which resists pitting and crevice corrosion in chlorides, and 3.15–4.15% niobium plus tantalum, which with the molybdenum gives it higher strength. Alloy 600 has neither addition."
+      },
+      {
+        "q": "Up to what temperature can Inconel 600 flanges be used?",
+        "a": "Special Metals reports alloy 600 in service from cryogenic temperatures to above 1,095 °C (2,000 °F). That describes the alloy's resistance to heat, not a pressure rating: the allowable pressure at your design temperature comes from the ASME B16.5 table for the class and material, and it falls as the temperature rises."
+      },
+      {
+        "q": "Is Inconel 600 suitable for sulphur-bearing gases?",
+        "a": "Only at moderate temperatures. Its chromium resists sulphur compounds there, but in hot, sulphur-bearing atmospheres the alloy is subject to sulphidation. Check the gas analysis and temperature with your process engineer before choosing alloy 600 for such service."
+      },
+      {
+        "q": "Which documents come with Inconel 600 flanges?",
+        "a": "An EN 10204 3.1 certificate traced to heat number, with chemical analysis from a NABL-accredited laboratory, and a PMI check on every piece to confirm the alloy."
       }
     ]
   },
@@ -12362,41 +12386,49 @@
     "Product Name": "Hastelloy B3 Flange",
     "Category": "Flanges",
     "URL Slug": "flanges/hastelloy-b3-flange",
-    "Meta Title": "Hastelloy B3 Flange Manufacturer Mumbai | Sakshi Forge",
-    "Meta Description": "Hastelloy B3 (UNS N10675 / ASTM B564) improved thermal stability nickel-molybdenum flange manufacturer in Mumbai. Hydrochloric acid resistant, MTC 3.1.",
-    "H1 Tag": "Hastelloy B3 Flange – Improved Thermal Stability Nickel-Molybdenum Flange | Sakshi Forge",
+    "Meta Title": "Hastelloy B3 Flanges Manufacturer in Mumbai | UNS N10675",
+    "Meta Description": "Hastelloy B-3 flanges (UNS N10675) forged to ASTM B564 and machined to ASME B16.5 for hydrochloric acid lines. 3.1 certificate and PMI on every piece.",
+    "H1 Tag": "Hastelloy B3 Flanges Manufacturer & Supplier in Mumbai (UNS N10675)",
     "Robots": "index, follow",
     "Sitemap priority": "0.8",
     "Changefreq": "monthly",
     "Breadcrumb trail": "Home > Flanges > Hastelloy B3 Flange",
     "Schema on page": "Product + BreadcrumbList + FAQPage",
-    "Primary Keyword": "Hastelloy B3 flange manufacturer",
-    "Secondary Keywords (3-5)": "UNS N10675 flange, ASTM B564 Hastelloy B3 flange, B3 vs B2 Hastelloy flange",
-    "Secondary Keywords": "UNS N10675 flange, ASTM B564 Hastelloy B3 flange, B3 vs B2 Hastelloy flange",
-    "Long-tail Keywords": "why choose Hastelloy B3 over B2; Hastelloy B3 flange weldability; UNS N10675 flange rating",
-    "Product Description": "Hastelloy B3 (UNS N10675) is an improved version of the B-family alloys with better thermal stability and fabricability, retaining excellent resistance to hydrochloric and other reducing acids.",
-    "TL;DR": "Hastelloy B3 Flange (UNS N10675 / ASTM B564): Advanced nickel-molybdenum flange offering improved thermal stability and weldability for hydrochloric acid lines.",
-    "Target Industries": "Chemical Processing | Pharmaceutical | Acid Production",
+    "Primary Keyword": "Hastelloy B3 flanges manufacturer",
+    "Secondary Keywords (3-5)": "hastelloy b3 flanges, UNS N10675 flange, ASTM B564 Hastelloy B3 flange, B3 vs B2 Hastelloy flange",
+    "Secondary Keywords": "hastelloy b3 flanges, UNS N10675 flange, ASTM B564 Hastelloy B3 flange, B3 vs B2 Hastelloy flange",
+    "Long-tail Keywords": "why choose Hastelloy B3 over B2; Hastelloy B3 ferric and cupric salts; UNS N10675 flange specification",
+    "Product Description": "Sakshi Forge, Mumbai, supplies Hastelloy B-3 flanges forged to ASTM B564 (UNS N10675) and machined to ASME B16.5 dimensions. B-3 is a nickel-molybdenum alloy, at least 65% nickel with about 28.5% molybdenum, made for hydrochloric acid and other non-oxidising acids. It contains very little chromium (about 1.5%), so it must be kept away from oxidising conditions, including ferric or cupric salts. Name the type, size, class and facing in your enquiry; sizes and delivery are confirmed in writing on the quotation.",
+    "TL;DR": "Hastelloy B-3 flanges (UNS N10675) forged to ASTM B564 and machined to ASME B16.5, for hydrochloric acid and other non-oxidising acid lines. Each lot ships with an EN 10204 3.1 certificate traced to heat number. Quote within 30 minutes.",
+    "Target Industries": "Chemical Processing | Acid Production",
     "Key Specs": "Specification | Value\nProduct | Hastelloy B3 Flange\nStandard | ASME B16.5\nUNS No | N10675\nSize Range | 1/2\" – 20\" NB\nPressure Class | 150 / 300 / 600 / 900 LBS\nFlange Types | Weld Neck, Slip-On, Blind, Socket Weld\nFace Type | RF / RTJ\nBase Spec | ASTM B564",
     "Internal Links Raw": "'Flanges' -> https://steelmanufacturer.in/flanges/\n'Weld Neck Flanges' -> https://steelmanufacturer.in/flanges/weld-neck-flanges/\n'Slip On Flanges' -> https://steelmanufacturer.in/flanges/slip-on-flanges/\n'Blind Flanges' -> https://steelmanufacturer.in/flanges/blind-flanges/",
     "Image": "/Stainless Steel Flanges.webp",
     "Image Alt Texts": "Hero: \"Hastelloy B3 Flange manufactured by Sakshi Forge Mumbai India\"",
-    "Key Features": "Improved thermal stability versus Hastelloy B2; Better fabricability and weldability; Outstanding resistance to hydrochloric acid; Reduced susceptibility to embrittlement; Custom sizes, classes and face finishes",
-    "Applications": "Hydrochloric Acid Piping, Welded Reducing Acid Systems",
+    "Key Features": "Nickel 65% min, molybdenum 28.5% nominal (Haynes International); Highly resistant to pure hydrochloric, hydrobromic and sulphuric acids; Slower to form embrittling Ni4Mo than Hastelloy B-2, so more ductile through welding and heat cycles; Not for oxidising media or where ferric or cupric salts are present; EN 10204 3.1 certificate and a PMI check on every piece",
+    "Applications": "Hydrochloric Acid Piping, Welded Non-Oxidising Acid Systems",
     "Standards": "ASME B16.5 / ASTM B564",
     "Available Grades": "UNS N10675",
     "FAQs": [
       {
-        "q": "What are the specifications of the Hastelloy B3 Flange?",
-        "a": "Available in UNS N10675, size 1/2\"–20\" NB, pressure class 150–900 LBS, in Weld Neck, Slip-On, Blind and Socket Weld types per ASTM B564."
+        "q": "Do you supply Hastelloy B3 flanges in Mumbai?",
+        "a": "Yes. Sakshi Forge, Mumbai, supplies Hastelloy B-3 flanges forged to ASTM B564 (UNS N10675) in weld neck, slip-on, blind and socket weld types, to buyers in Mumbai and across India. Send the type, NPS, class, facing and quantity, and we quote within 30 minutes."
       },
       {
         "q": "Why choose Hastelloy B3 over B2?",
-        "a": "B3 offers improved thermal stability and better fabricability/weldability while retaining the reducing acid resistance the B-family is known for."
+        "a": "Thermal stability. Haynes International reports that B-2 forms the embrittling Ni4Mo phase rapidly at around 750 °C, while B-3 takes several hours at around 650 °C before harmful second phases appear. B-3 therefore stays more ductile during and after welding and other heat cycles, and it keeps the resistance to hydrochloric acid that the B family is known for."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Hastelloy B3 Flange?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with PMI test reports."
+        "q": "Can Hastelloy B3 flanges be used where ferric or cupric ions are present?",
+        "a": "No. B-3 contains very little chromium (about 1.5%), so it should not be used in oxidising media or where ferric or cupric salts are present. These salts can form when hydrochloric acid picks up iron or copper elsewhere in the system, so check the other wetted materials as well."
+      },
+      {
+        "q": "Which ASTM specification covers Hastelloy B3 flanges?",
+        "a": "ASTM B564, the specification for nickel alloy forgings, lists the alloy as UNS N10675, and so does ASTM B462 for forged or rolled nickel alloy pipe flanges and fittings. The dimensions follow ASME B16.5. If your piping specification names B462, say so in the enquiry and we confirm in writing before we quote."
+      },
+      {
+        "q": "Which documents come with Hastelloy B3 flanges?",
+        "a": "An EN 10204 3.1 certificate traced to heat number, with chemical analysis from a NABL-accredited laboratory, and a PMI check on every piece to confirm the alloy."
       }
     ]
   },

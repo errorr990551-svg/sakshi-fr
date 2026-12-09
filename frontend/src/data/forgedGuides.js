@@ -260,7 +260,7 @@ export const FORGED_GUIDES = {
     ],
   },
   'forged-fittings/90-degree-elbow': {
-    updated: '2026-12-04',
+    updated: '2026-12-09',
     sections: [
       {
         h2: 'What Changes Between Class 3000 and Class 6000',
@@ -288,7 +288,7 @@ export const FORGED_GUIDES = {
         paragraphs: [
           SRC,
           'Up to NPS 1-1/2 the Class 6000 minimum wall is about twice the Class 3000 figure, while A grows by only 4 to 9 mm. At NPS 4 the two classes have the same A, so only the wall differs. The minimum perfect thread length B is the same in both classes at each size (for example 14.7 mm at NPS 1), so the change of class does not change how far the pipe screws in.',
-          'For a 45° change of direction see the [45° elbow](/forged-fittings/45-degree-elbow/); where one end should be male, the [street elbow](/forged-fittings/street-elbow/) saves a nipple.',
+          'For a 45° change of direction see the [45° elbow](/forged-fittings/45-degree-elbow/); where one end should be male, the [street elbow](/forged-fittings/street-elbow/) saves a nipple. Lines above NPS 4, beyond the range of ASME B16.11, use [buttweld stainless steel elbows](/stainless-steel-elbow/) to ASME B16.9.',
         ],
       },
       {
@@ -304,12 +304,12 @@ export const FORGED_GUIDES = {
     ],
   },
   'forged-fittings/45-degree-elbow': {
-    updated: '2026-12-04',
+    updated: '2026-12-09',
     sections: [
       {
         h2: 'Where a 45° Elbow Earns Its Place',
         paragraphs: [
-          'A 45° elbow turns the line through half a right angle. Two of them in series make an offset that gets a run past an obstacle with a gentler change of flow direction than a pair of 90° turns. In threaded ASME B16.11 form both ends are female NPT.',
+          'A 45° elbow turns the line through half a right angle. Two of them in series make an offset that gets a run past an obstacle with a gentler change of flow direction than a pair of 90° turns. In threaded ASME B16.11 form both ends are female NPT. Lines above NPS 4, beyond the range of ASME B16.11, use [buttweld stainless steel elbows](/stainless-steel-elbow/) to ASME B16.9.',
         ],
       },
       {

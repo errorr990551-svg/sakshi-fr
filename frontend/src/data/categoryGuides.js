@@ -3,6 +3,7 @@
 // Company claims here are limited to what the rest of the site already states.
 
 import { HUB_GUIDES } from './hubGuides.js';
+import { ADDRESS_LINE, PHONE } from './business.js';
 
 export const CATEGORY_GUIDES = {
   'electropolished-pipes': {
@@ -314,25 +315,52 @@ export const CATEGORY_GUIDES = {
       }
     ]
   },
-  // /flanges/ hub, written 8 Dec 2026 for "flanges manufacturers in mumbai" and "flange manufacturer near me".
+  // /flanges/ hub, written 8 Dec 2026 for "flanges manufacturers in mumbai" and "flange manufacturer near me";
+  // forged-flange section added 9 Dec 2026 for "forged flanges manufacturer in mumbai / in india".
   flanges: {
-    updated: '2026-12-08',
+    updated: '2026-12-09',
+    sources: [
+      'https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24',
+      'https://store.astm.org/b0564-25.html',
+      'https://store.astm.org/b0462-26.html',
+    ],
     sections: [
+      {
+        h2: 'What Makes a Flange a Forged Flange',
+        paragraphs: [
+          'A forged flange is machined from a forging: metal worked to shape by hammering or pressing rather than cut from a flat plate. On paper the difference is the material specification. A forged flange is certified to a forging specification such as ASTM A182 for stainless steel; a plate flange is cut from plate made to a plate specification such as ASTM A240.',
+          'ASME B16.5 covers flanges made from forged or cast material, and allows plate only for blind flanges and certain reducing flanges. Apart from those reducing flanges, a B16.5 weld neck, slip-on, socket weld, threaded or lap joint flange cannot be cut from plate. Plate flanges belong to other standards, such as the EN 1092-1 Type 01 plate flange for welding, or are made to a drawing.',
+        ],
+        subsections: [
+          {
+            h3: 'How to Check That Your Flanges Are Forged',
+            bullets: [
+              'The EN 10204 3.1 certificate names a forging specification and grade, for example ASTM A182 F316L, not a plate specification such as ASTM A240.',
+              'The heat number marked on each flange matches the heat number on the certificate.',
+              'The certificate records the heat treatment the specification requires; for A182 austenitic stainless grades that is solution treatment and quenching.',
+              'A PMI check confirms the alloy. We check every piece by PMI.',
+            ],
+          },
+        ],
+      },
       {
         h2: 'Flanges by Material',
         paragraphs: [
-          'Sakshi Forge supplies forged flanges from Mumbai in stainless steel, duplex, nickel alloys and carbon steel. Each material below has its own page with the grade chemistry, the applications and the questions buyers ask; the grid above lists the other grades we supply.',
+          'Sakshi Forge supplies forged flanges from Mumbai in stainless steel, duplex, nickel alloys, titanium and carbon steel. Each material below is listed with its forging specification and has its own page with the grade chemistry, the applications and the questions buyers ask; the grid above lists the other grades we supply.',
         ],
         table: {
-          caption: 'Flange materials, the grades and standards we supply, and where to read more',
-          head: ['Material', 'Grades and standard', 'Page'],
+          caption: 'Flange materials, their forging specifications and grades, and where to read more',
+          head: ['Material', 'Forging specification and grades', 'Page'],
           rows: [
             ['Stainless steel', 'ASTM A182 F304, F304L, F316, F316L', '[Stainless steel flanges](/stainless-steel-flange/)'],
-            ['Heat-resisting stainless', '310S (UNS S31008)', '[SS 310S flanges](/flanges/ss-310s-flange/)'],
+            ['Heat-resisting stainless', 'ASTM A182, 310 family; order 310S as UNS S31008 (carbon 0.08% max)', '[SS 310S flanges](/flanges/ss-310s-flange/)'],
             ['Duplex 2205', 'ASTM A182 F51 (S31803), F60 (S32205)', '[Duplex 2205 flanges](/duplex-2205-f51-f60-flange/)'],
             ['Super duplex', 'ASTM A182 F53 (S32750), F55 (S32760)', '[Super duplex flanges](/duplex-2507-f53-f55-flange/)'],
+            ['Nickel alloy 600', 'ASTM B564, UNS N06600', '[Inconel 600 flanges](/flanges/inconel-600-flange/)'],
             ['Nickel alloy 625', 'ASTM B564, UNS N06625', '[Inconel 625 flanges](/inconel-625-flanges/)'],
-            ['Hastelloy', 'ASTM B564', '[Hastelloy flanges](/hastelloy-flanges/)'],
+            ['Hastelloy', 'ASTM B564, for example B-3 (UNS N10675)', '[Hastelloy flanges](/hastelloy-flanges/), [Hastelloy B3 flanges](/flanges/hastelloy-b3-flange/)'],
+            ['Alloy 20', 'ASTM B462, UNS N08020', '[Alloy 20 flanges](/flanges/alloy-20-flange/)'],
+            ['Titanium', 'ASTM B381, for example F2 (UNS R50400)', '[Titanium grade 2 flanges](/flanges/titanium-grade-2-flange/)'],
             ['Carbon steel', 'ASTM A105', '[A105 flanges](/astm-a105-flanges/)'],
           ],
         },
@@ -384,8 +412,16 @@ export const CATEGORY_GUIDES = {
     ],
     faqs: [
       {
-        q: 'Where can I buy flanges in Mumbai?',
-        a: 'Sakshi Forge supplies flanges from Shop No. 05, 113/117, Dr. MG Mahimtura Marg, 3rd Kumbharwada, Mumbai 400004. Call +91 82913 66340 or send your list through the contact page; we quote within 30 minutes, 24×7, and confirm delivery with each quotation.',
+        q: 'Where can I buy forged flanges in Mumbai?',
+        a: `Sakshi Forge supplies forged flanges from ${ADDRESS_LINE}, to buyers in Mumbai and across India. Call ${PHONE} or send your list through the contact page; we quote within 30 minutes, 24×7, and confirm delivery with each quotation.`,
+      },
+      {
+        q: 'Are your flanges forged?',
+        a: 'Our flange pages list the forging specification for each material: ASTM A182 for stainless and duplex steel, ASTM B564 or B462 for most nickel alloys, ASTM B381 for titanium and ASTM A105 for carbon steel. Name the specification in your enquiry; the quotation confirms it in writing, and the EN 10204 3.1 certificate names it together with the heat number marked on each flange.',
+      },
+      {
+        q: 'What is the difference between a forged flange and a plate flange?',
+        a: 'A forged flange is machined from a forging certified to a forging specification such as ASTM A182. A plate flange is cut from plate made to a plate specification such as ASTM A240. ASME B16.5 allows plate only for blind flanges and certain reducing flanges, so its other flanges, such as weld neck and slip-on flanges, are made from forged or cast material.',
       },
       {
         q: 'Which flange materials do you supply?',
@@ -402,6 +438,100 @@ export const CATEGORY_GUIDES = {
       {
         q: 'What documents come with the flanges?',
         a: 'An EN 10204 3.1 certificate traced to heat number, with chemical analysis from a NABL-accredited laboratory, and a PMI check on every piece. Our quality system is certified to ISO 9001:2015.',
+      },
+    ],
+  },
+  // /forged-fittings/ hub, written 9 Dec 2026 for "high pressure forged steel fittings". Class facts match
+  // the /asme-b16-11-forged-fittings/ page; grades are the ones that page and the fitting pages already state.
+  'forged-fittings': {
+    updated: '2026-12-09',
+    sources: [
+      'https://webstore.ansi.org/standards/mss/msssp832025',
+      'https://webstore.ansi.org/standards/mss/msssp952024',
+      'https://store.accuristech.com/mss/products/2932051',
+    ],
+    sections: [
+      {
+        h2: 'What "High Pressure" Means for Forged Fittings',
+        paragraphs: [
+          'Small-bore forged fittings are made to ASME B16.11 and rated by class, and the class ties each fitting to a pipe wall. A fitting is rated as if it were a piece of the straight pipe it matches, so its allowable pressure follows from that pipe wall, the material and the design temperature under ASME B31.3 or your plant code. The heavier the class, the heavier the pipe it suits.',
+          'The class is not a pressure in psi: a Class 3000 fitting is not rated for 3000 psi. Dimensions for every class are on our [ASME B16.11 forged fittings](/asme-b16-11-forged-fittings/) page.',
+        ],
+        table: {
+          caption: 'ASME B16.11 classes: the end types made in each, and the pipe wall each socket weld class matches',
+          head: ['Class', 'End types made', 'Socket weld fittings match'],
+          rows: [
+            ['Class 2000', 'Threaded (NPT) only', '–'],
+            ['Class 3000', 'Socket weld, NPS 1/8 to 4; threaded', 'Sch 80 / 80S pipe'],
+            ['Class 6000', 'Socket weld, up to NPS 2; threaded', 'Sch 160 pipe'],
+            ['Class 9000', 'Socket weld only, up to NPS 2', 'XXS pipe'],
+          ],
+        },
+      },
+      {
+        h2: 'Forged Fittings by Job',
+        paragraphs: [
+          'Choose the fitting by what it has to do in the line. Each one has its own page with the dimensions and checks that matter for it.',
+        ],
+        table: {
+          caption: 'Forged fittings grouped by job, with the standard that covers each',
+          head: ['Job', 'Fittings', 'Standard'],
+          rows: [
+            ['Change direction', '[90° elbow](/forged-fittings/90-degree-elbow/), [45° elbow](/forged-fittings/45-degree-elbow/), [street elbow](/forged-fittings/street-elbow/)', 'ASME B16.11'],
+            ['Branch off', '[Equal tee](/forged-fittings/equal-tee/), [reducing tee](/forged-fittings/reducing-tee/), [cross](/forged-fittings/cross/)', 'ASME B16.11'],
+            ['Branch from a header', '[Weldolet](/forged-fittings/weldolet/), [sockolet](/forged-fittings/sockolet/), [threadolet](/forged-fittings/threadolet/), [half coupling](/forged-fittings/half-coupling/)', 'MSS SP-97 (olets); ASME B16.11 (half coupling)'],
+            ['Join two pipes', '[Full coupling](/forged-fittings/full-coupling/)', 'ASME B16.11'],
+            ['Reduce the size', '[Hex bushing](/forged-fittings/hex-bushing/), [concentric swage nipple](/forged-fittings/swage-nipple-concentric/)', 'ASME B16.11 (bushings); MSS SP-95 (swage nipples)'],
+            ['Close a line', '[Pipe cap](/forged-fittings/pipe-cap/), [hex plug](/forged-fittings/hex-plug/), [square head plug](/forged-fittings/square-head-plug/), [bull plug](/forged-fittings/bull-plug/)', 'ASME B16.11; MSS SP-95 (bull plugs)'],
+            ['Open the line without cutting', '[Union](/forged-fittings/union/)', 'MSS SP-83'],
+          ],
+        },
+      },
+      {
+        h2: 'Grades and Documents',
+        paragraphs: [
+          'We supply forged fittings in ASTM A182 F304, F304L, F316 and F316L. Match the grade to the pipe the fittings join: an L grade suits welded joints, and 316 or 316L suits lines that carry chlorides. For carbon steel or any other material, name it in the enquiry and we confirm in writing before we quote.',
+          'Each lot ships with an EN 10204 3.1 certificate traced to heat number, and every piece gets a PMI check.',
+        ],
+      },
+      {
+        h2: 'What to Send for a Forged Fittings Quotation',
+        bullets: [
+          'Fitting type and NPS; both sizes for reducing tees, bushings and swage nipples.',
+          'End type and class written together, such as SW 3000 or NPT 6000.',
+          'For socket weld fittings, the pipe schedule, so the bore matches the pipe.',
+          'Grade: ASTM A182 F304, F304L, F316 or F316L.',
+          'Quantity per item.',
+        ],
+        paragraphs: [
+          'Above NPS 4, beyond the range of ASME B16.11, lines use buttweld fittings: see [buttweld fittings](/buttweld-fittings/) and [stainless steel elbows](/stainless-steel-elbow/). Matching flanges are on the [forged flanges](/flanges/) page, and socket weld and threaded joints are compared in [socket weld vs threaded fittings](/blog/socket-weld-vs-threaded-fittings/).',
+        ],
+        cta: {
+          label: 'Request a forged fittings quotation',
+          href: '/contact-us/',
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: 'What are high pressure forged steel fittings?',
+        a: 'Small-bore forged fittings made to ASME B16.11 in socket weld Class 3000, 6000 and 9000 or threaded Class 2000, 3000 and 6000. The class matches each fitting to a pipe wall, so a Class 6000 socket weld fitting suits Sch 160 pipe and a Class 9000 one suits XXS.',
+      },
+      {
+        q: 'Is a Class 3000 forged fitting rated for 3000 psi?',
+        a: 'No. The class is a designation tied to the pipe wall the fitting matches. The allowable pressure comes from that pipe wall, the material and the design temperature under your piping code.',
+      },
+      {
+        q: 'Which class should I order for a high-pressure line?',
+        a: 'The class your piping specification names. For socket weld fittings it follows the pipe: Class 3000 for Sch 80, Class 6000 for Sch 160 and Class 9000 for XXS. Take the class for threaded fittings from the piping specification too.',
+      },
+      {
+        q: 'Which grades do you supply forged fittings in?',
+        a: 'ASTM A182 F304, F304L, F316 and F316L. For any other grade, name it in the enquiry and we confirm in writing before quoting.',
+      },
+      {
+        q: 'What documents come with forged fittings?',
+        a: 'An EN 10204 3.1 certificate traced to heat number, and a PMI check on every piece.',
       },
     ],
   },

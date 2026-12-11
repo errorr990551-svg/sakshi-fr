@@ -214,7 +214,7 @@ ${cta('Want tube that arrives inspection-ready?', 'Every length we supply is PMI
 
 <h2>2. Tube or Pipe</h2>
 <p><strong>Tube</strong> is specified by actual outside diameter and wall thickness, for example 1 in OD × 0.065 in wall or 38.1 mm × 1.65 mm. Hygienic systems in pharma, biotech, dairy, food and beverage use tube, joined by orbital welding or hygienic clamp fittings. <strong>Pipe</strong> is specified by nominal pipe size and schedule, for example NPS 2 Sch 10S, under ASME B36.19M. Process, utility and chemical lines that use flanges and buttweld fittings use pipe.</p>
-<p>The two are not interchangeable: a 2 in tube has a 2.000 in OD, a 2 in pipe has a 2.375 in OD. Fittings, gaskets and clamps are made for one or the other. Our <a href="/blog/astm-a270-vs-a269-vs-a249-vs-a312/">comparison of ASTM A270, A269, A249 and A312</a> explains which standard covers which.</p>
+<p>The two are not interchangeable: a 2 in tube has a 2.000 in OD, a 2 in pipe has a 2.375 in OD. Fittings, gaskets and clamps are made for one or the other. Our <a href="/blog/electropolished-fittings-buyers-guide/">electropolished fittings buyer's guide</a> maps each fitting to its standard and the RFQ line it needs. Our <a href="/blog/astm-a270-vs-a269-vs-a249-vs-a312/">comparison of ASTM A270, A269, A249 and A312</a> explains which standard covers which.</p>
 
 <h2>3. Standard and Supplementary Requirements</h2>
 <ul>
@@ -1840,6 +1840,185 @@ ${cta("Not sure which finish to write?", "Send the drawing note as it stands (fo
       { q: "Is 320 grit the same as an electropolished finish?", a: "No. 320 grit is a mechanical polish of about 9–11 µin Ra. Electropolishing is a separate electrochemical step, usually after mechanical polishing, and SF4 includes it." },
       { q: "Does a 240 grit finish meet SF1?", a: "At the guide values, yes: 15–20 µin is within SF1's 20 µin (0.51 µm) maximum. But SF1 is a measured limit, so only an Ra measurement on the tube confirms it." },
       { q: "Which is smoother, 180 grit or 320 grit?", a: "320 grit. A higher grit number means a finer abrasive and a smoother surface, about 9–11 µin Ra for 320 grit against 20–25 µin for 180 grit on the OSU guide." }
+    ]
+  },
+  {
+    id: "electropolished-fittings-buyers-guide",
+    slug: "electropolished-fittings-buyers-guide",
+    seoTitle: "Electropolished Fittings Buyer's Guide: Which Fitting, Which Job",
+    title: "Electropolished Fittings Buyer's Guide: Which Fitting for Which Job, the Standard Behind It and What to Check on Arrival",
+    category: "Fittings & Components",
+    date: "December 11, 2026",
+    readTime: "14 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "Electropolished fittings guide: tube vs pipe fittings, which fitting for which job, the standard behind each, ASME BPE tolerances, finish and arrival checks.",
+    image: "",
+    tags: ["Electropolished Fittings", "ASME BPE", "Hygienic Fittings", "Orbital Welding", "Clamp Ferrule", "MSS SP-97", "RFQ"],
+    keyTakeaways: [
+      "Electropolished fittings come in two families that do not mix: tube fittings sized by outside diameter (ASME BPE, orbital weld or clamp ends) and pipe fittings sized by NPS and schedule (ASME B16.9, B16.11, MSS SP-97).",
+      "Pick the family from the line, then the fitting from the job: change direction, branch, change size, connect, close or take an instrument reading.",
+      "ASME BPE allows an electropolished fitting a wider minus tolerance on wall than a mechanically polished one, because electropolishing removes metal. Check the wall against the right column.",
+      "Small BPE elbows are not 1.5D: the 1/2\" and 3/4\" elbows share a 1.125\" centreline radius, so a 1/2\" elbow is about 2.25D.",
+      "An RFQ line for a fitting needs seven things: type, size series, OD × wall, end type, grade, ID and OD finish, and documents."
+    ],
+    content: `
+<p><strong>Quick answer:</strong> choose an electropolished fitting in two steps. First match the line: tube sized by outside diameter takes ASME BPE tube fittings with orbital weld or clamp ends; pipe sized by NPS and schedule takes ASME B16.9 butt-weld, B16.11 forged or MSS SP-97 branch fittings. Then pick the fitting for the job, and write its finish and wall tolerance on the order.</p>
+
+<p>This guide sits over our 43 electropolished fitting pages. It does not repeat each page. It tells you which page you need, what standard sits behind that fitting, and what to check when the box arrives. For the tube itself, start with <a href="/electropolished-tubes/">electropolished tubes</a> or <a href="/electropolished-pipes/">electropolished pipes</a>.</p>
+
+<h2>1. Tube Fittings or Pipe Fittings: Decide This First</h2>
+<p>Most ordering mistakes with hygienic fittings come from mixing two size systems. A hygienic tube line is sized by its actual outside diameter: a 1" tube is 1.000" (25.4 mm) OD. A process pipe line is sized by nominal pipe size (NPS) and schedule: a 1" NPS pipe is 1.315" (33.4 mm) OD. A 1" tube fitting will not weld to 1" pipe, and the reverse is also true. Our <a href="/blog/stainless-steel-pipe-vs-tube/">pipe vs tube guide</a> explains the two systems in full, and the <a href="/resources/ep-pipe-size-chart/">EP pipe size chart</a> lists the sizes side by side.</p>
+<table>
+<caption>The two fitting families on an electropolished system</caption>
+<thead><tr><th></th><th>Tube fittings</th><th>Pipe fittings</th></tr></thead>
+<tbody>
+<tr><td>Sized by</td><td>Tube OD and wall (e.g. 1" OD × 0.065")</td><td>NPS and schedule (e.g. 1" Sch 10S)</td></tr>
+<tr><td>Main standard</td><td>ASME BPE dimensional tables; ASTM A270 tube</td><td>ASME B16.9 (butt weld), ASME B16.11 (socket weld and threaded), MSS SP-97 (branch outlets)</td></tr>
+<tr><td>How they join</td><td>Orbital weld on a straight tangent, or a clamp ferrule</td><td>Butt weld, socket weld or thread</td></tr>
+<tr><td>Typical service</td><td>Product, purified water, WFI, CIP supply and return</td><td>Utilities, chemical lines, higher-pressure process lines</td></tr>
+<tr><td>Finish named as</td><td>A surface designation (SF1, SF4) or a maximum Ra</td><td>A maximum Ra, or "electropolished" with a figure</td></tr>
+</tbody>
+</table>
+<p><strong>Decision rule:</strong> if the line is drawn in tube OD and will be orbital welded or clamped, buy tube fittings to ASME BPE. If it is drawn in NPS and schedule, buy pipe fittings to B16.9, B16.11 or SP-97, and state the electropolished finish as an extra line. Never let one purchase order mix the two without saying which line each item is for.</p>
+
+<h2>2. Which Fitting for Which Job</h2>
+<p>Every fitting on a hygienic line does one of a few jobs: turn, branch, change size, join, close or take a reading. The table maps each job to the fitting, the standard it is normally bought to, the usual end, and the words that should appear on the order. Each fitting name links to its own page.</p>
+<table>
+<caption>Job → fitting → governing standard → what to write on the RFQ</caption>
+<thead><tr><th>Job</th><th>Fitting</th><th>Normally bought to</th><th>Usual end</th><th>Write on the RFQ</th></tr></thead>
+<tbody>
+<tr><td>Turn 90°</td><td><a href="/electropolished-pipe-fittings/electropolished-90-degree-elbow/">90° elbow</a></td><td>ASME BPE (tube) or B16.9 (pipe)</td><td>Weld tangent, or clamp</td><td>Angle, OD × wall, end each side</td></tr>
+<tr><td>Turn 45°, keep a line draining</td><td><a href="/electropolished-pipe-fittings/electropolished-45-degree-elbow/">45° elbow</a></td><td>ASME BPE or B16.9</td><td>Weld tangent</td><td>As above</td></tr>
+<tr><td>U-turn in a coil or loop</td><td><a href="/electropolished-pipe-fittings/electropolished-180-degree-return-bend/">180° return bend</a></td><td>ASME BPE or B16.9</td><td>Weld tangent</td><td>Centre-to-centre needed</td></tr>
+<tr><td>Equal branch</td><td><a href="/electropolished-pipe-fittings/electropolished-tee/">Tee</a></td><td>ASME BPE or B16.9</td><td>Weld tangent, or clamp</td><td>Run × run × branch</td></tr>
+<tr><td>Smaller branch</td><td><a href="/electropolished-pipe-fittings/electropolished-reducing-tee/">Reducing tee</a></td><td>ASME BPE or B16.9</td><td>Weld tangent</td><td>Run OD × branch OD</td></tr>
+<tr><td>Sensor or gauge point</td><td><a href="/electropolished-pipe-fittings/electropolished-instrument-tee/">Instrument tee</a> (short outlet)</td><td>ASME BPE</td><td>Clamp on the branch</td><td>Short outlet, branch ferrule size</td></tr>
+<tr><td>Four-way branch</td><td><a href="/electropolished-pipe-fittings/electropolished-cross/">Cross</a></td><td>ASME BPE or B16.9</td><td>Weld tangent</td><td>Size each port</td></tr>
+<tr><td>Angled branch</td><td><a href="/electropolished-pipe-fittings/electropolished-lateral-tee/">Lateral tee</a></td><td>The standard named on your drawing</td><td>Butt weld</td><td>Branch angle, run and branch size</td></tr>
+<tr><td>Size change, vertical line</td><td><a href="/electropolished-pipe-fittings/electropolished-concentric-reducer/">Concentric reducer</a></td><td>ASME BPE or B16.9</td><td>Weld tangent</td><td>Large OD × small OD</td></tr>
+<tr><td>Size change, horizontal line</td><td><a href="/electropolished-pipe-fittings/electropolished-eccentric-reducer/">Eccentric reducer</a></td><td>ASME BPE or B16.9</td><td>Weld tangent</td><td>Large × small, flat side marked</td></tr>
+<tr><td>Removable joint</td><td><a href="/electropolished-pipe-fittings/electropolished-clamp-ferrule/">Clamp ferrule</a> + <a href="/electropolished-pipe-fittings/electropolished-tri-clover-clamp/">clamp</a></td><td>ASME BPE</td><td>Weld one side, clamp face the other</td><td>Tube OD, ferrule type, gasket material</td></tr>
+<tr><td>Close a line end</td><td><a href="/electropolished-pipe-fittings/electropolished-end-cap/">End cap</a> or <a href="/electropolished-pipe-fittings/electropolished-blind-cap/">blind cap</a></td><td>ASME BPE or B16.9</td><td>Weld, or clamp</td><td>OD, end type</td></tr>
+<tr><td>Branch off a large pipe</td><td><a href="/electropolished-pipe-fittings/electropolished-weldolet/">Weldolet</a>, <a href="/electropolished-pipe-fittings/electropolished-sockolet/">sockolet</a>, <a href="/electropolished-pipe-fittings/electropolished-threadolet/">threadolet</a></td><td>MSS SP-97</td><td>Butt weld, socket weld or thread</td><td>Run NPS × branch NPS, schedule or class</td></tr>
+<tr><td>Lap-joint flange end</td><td><a href="/electropolished-pipe-fittings/electropolished-short-stub-end/">Short</a> or <a href="/electropolished-pipe-fittings/electropolished-long-stub-end/">long stub end</a></td><td>MSS SP-43 (short) or B16.9 (long)</td><td>Butt weld</td><td>NPS, schedule, short or long</td></tr>
+<tr><td>Join two pipe sizes with thread or bevel</td><td><a href="/electropolished-pipe-fittings/electropolished-swage-nipple/">Swage nipple</a></td><td>MSS SP-95</td><td>Plain, bevel or thread each end</td><td>Large × small NPS, each end</td></tr>
+<tr><td>Small threaded or socket joints</td><td><a href="/electropolished-pipe-fittings/electropolished-coupling/">Coupling</a>, <a href="/electropolished-pipe-fittings/electropolished-union/">union</a>, <a href="/electropolished-pipe-fittings/electropolished-bushing/">bushing</a></td><td>ASME B16.11 (union: MSS SP-83)</td><td>Socket weld or thread</td><td>NPS, class 3000 or 6000, thread type</td></tr>
+</tbody>
+</table>
+<p>Hose connections (<a href="/electropolished-pipe-fittings/electropolished-hose-barb/">hose barbs</a>, <a href="/electropolished-pipe-fittings/electropolished-hose-adapter/">hose adapters</a>) and <a href="/electropolished-pipe-fittings/electropolished-male-adapter/">male</a> and <a href="/electropolished-pipe-fittings/electropolished-female-adapter/">female adapters</a> sit at the edge of the system, where a tube line meets equipment. Name both ends on the order: the tube side and the equipment side.</p>
+
+${cta("Not sure which fitting your line needs?", "Send the isometric or a line list. We reply with the fitting, the standard and the order wording within 30 minutes, 24×7.")}
+
+<h2>3. Elbows: the Radius Is Not Always 1.5D</h2>
+<p>Buyers who know pipe fittings expect a long-radius elbow to have a centreline radius (CLR) of 1.5 times the nominal size. ASME BPE tube elbows follow a different pattern at the small end. The dimension table that the Steel &amp; O'Brien 2024 BPE catalogue reproduces from ASME BPE Part DT gives these radii:</p>
+<table>
+<caption>Centreline radius of ASME BPE tube elbows, and the radius as a multiple of tube OD (source: Steel &amp; O'Brien BPE catalogue 2024, citing ASME BPE DT-3-1)</caption>
+<thead><tr><th>Tube OD</th><th>CLR, in</th><th>CLR, mm</th><th>CLR ÷ OD</th></tr></thead>
+<tbody>
+<tr><td>1/2"</td><td>1.125</td><td>28.58</td><td>2.25</td></tr>
+<tr><td>3/4"</td><td>1.125</td><td>28.58</td><td>1.5</td></tr>
+<tr><td>1"</td><td>1.500</td><td>38.10</td><td>1.5</td></tr>
+<tr><td>1-1/2"</td><td>2.250</td><td>57.15</td><td>1.5</td></tr>
+<tr><td>2"</td><td>3.000</td><td>76.20</td><td>1.5</td></tr>
+<tr><td>2-1/2"</td><td>3.750</td><td>95.25</td><td>1.5</td></tr>
+<tr><td>3"</td><td>4.500</td><td>114.30</td><td>1.5</td></tr>
+<tr><td>4"</td><td>6.000</td><td>152.40</td><td>1.5</td></tr>
+<tr><td>6"</td><td>9.000</td><td>228.60</td><td>1.5</td></tr>
+</tbody>
+</table>
+<p>Two practical points follow. First, a 1/2" and a 3/4" elbow take the same space on a drawing, so a designer who scales the 1/2" bend down from the 1" bend gets the route wrong. Second, the same catalogue gives the CLR tolerance as ±10% of the nominal OD, and the end-to-end and centre-to-end tolerance as 0.050" (1.27 mm). That is the allowance to use when you check a spool against the drawing.</p>
+<p>A BPE elbow also has straight tangents at each end. The catalogue notes that the minimum tangent length comes from a separate ASME BPE table. The tangent is there so the orbital weld head can clamp on straight tube and the weld sits away from the bend. Our <a href="/blog/orbital-welding-ep-tube/">orbital welding guide</a> covers why that matters for the weld bead.</p>
+
+<h2>4. The Tolerance Most Buyers Miss: EP Wall vs MP Wall</h2>
+<p>Electropolishing removes a thin layer of metal from the surface. ASME BPE allows for this. In the DT-3-1 table, as reproduced in the Steel &amp; O'Brien catalogue, the wall tolerance for an electropolished fitting is wider on the minus side than for a mechanically polished one:</p>
+<table>
+<caption>ASME BPE fitting tolerances by size (source: Steel &amp; O'Brien BPE catalogue 2024, citing ASME BPE DT-3-1)</caption>
+<thead><tr><th>Tube OD</th><th>OD tolerance, in</th><th>Wall tol., mech. polished, in</th><th>Wall tol., electropolished, in</th><th>Squareness, face to tangent, max, in</th><th>Off plane, max, in</th></tr></thead>
+<tbody>
+<tr><td>1/2" – 1"</td><td>±0.005</td><td>+0.005 / −0.008</td><td>+0.005 / −0.010</td><td>0.005 (1/2", 3/4"); 0.008 (1")</td><td>0.030</td></tr>
+<tr><td>1-1/2" – 2"</td><td>±0.008</td><td>+0.005 / −0.008</td><td>+0.005 / −0.010</td><td>0.008</td><td>0.050</td></tr>
+<tr><td>2-1/2" – 3"</td><td>±0.010</td><td>+0.005 / −0.008</td><td>+0.005 / −0.010</td><td>0.010 (2-1/2"); 0.016 (3")</td><td>0.050</td></tr>
+<tr><td>4"</td><td>±0.015</td><td>+0.008 / −0.010</td><td>+0.008 / −0.012</td><td>0.016</td><td>0.060</td></tr>
+<tr><td>6"</td><td>±0.030</td><td>+0.015 / −0.015</td><td>+0.015 / −0.017</td><td>0.030</td><td>0.060</td></tr>
+</tbody>
+</table>
+<p>Why it matters: on a 1" × 0.065" fitting, the mechanically polished minimum wall is 0.057", and the electropolished minimum is 0.055". An inspector who checks an SF4 fitting against the mechanically polished column can reject a good part. An inspector who checks an SF1 fitting against the electropolished column can accept a thin one. Write the finish designation on the order, and check the wall against the column for that finish.</p>
+<p>The squareness limit matters for the weld, not just the look. If the tangent face is not square, the orbital head closes on a gap that varies around the joint, and the bead width changes with it. The same applies to tube ends cut on site; see the <a href="/blog/ep-pipe-inspection-checklist/">EP pipe inspection checklist</a> for the tube side.</p>
+
+<h2>5. Finish: Name the ID and the OD Separately</h2>
+<p>Fitting catalogues give the inside and outside finish as separate choices. The Steel &amp; O'Brien catalogue, for example, lists these combinations:</p>
+<table>
+<caption>How a BPE fitting catalogue separates ID and OD finish (source: Steel &amp; O'Brien BPE catalogue 2024)</caption>
+<thead><tr><th>Designation</th><th>ID (product contact)</th><th>OD</th></tr></thead>
+<tbody>
+<tr><td>SF0</td><td>Unpolished</td><td>Unpolished</td></tr>
+<tr><td>SF1</td><td>Mechanically polished, Ra 20 µin (0.51 µm) max</td><td>Unpolished, or mechanically polished 32 µin Ra</td></tr>
+<tr><td>SF4</td><td>Mechanically polished and electropolished, Ra 15 µin (0.38 µm) max</td><td>Unpolished, or mechanically polished 32 µin Ra</td></tr>
+</tbody>
+</table>
+<p>So "SF4" on its own tells the supplier about the bore only. If the fittings are on show in a clean room and the OD should be polished, say so. If the line will be insulated, an unpolished OD is the sensible choice. We supply SF1 and SF4; for the difference between them, read <a href="/blog/sf1-vs-sf4-surface-finish/">SF1 vs SF4</a>, and convert µin and µm with the <a href="/resources/ra-surface-finish-converter/">Ra converter</a>.</p>
+<p>Keep the fitting finish the same as the tube finish. A WFI loop built from SF4 tube with SF1 fittings has its roughest surfaces at the elbows and tees, which are the places where flow changes and deposits start. Our <a href="/blog/wfi-loop-piping-design/">WFI loop design guide</a> covers the rest of the loop.</p>
+
+<h2>6. Branches: Keep Them Short</h2>
+<p>Every branch is a possible dead leg. ASME BPE recommends an L/D of 2 or less, measured from the inside wall of the main run; our <a href="/blog/dead-leg-ld-rule-hygienic-piping/">dead-leg L/D rule</a> article works through the numbers. The fitting choice decides most of that length before the line is built:</p>
+<ul>
+<li><strong>Instrument points:</strong> use a short-outlet <a href="/electropolished-pipe-fittings/electropolished-instrument-tee/">instrument tee</a>, not a full tee with a reducer on the branch. The reducer adds length that counts against L/D.</li>
+<li><strong>Large-pipe branches:</strong> on NPS pipe, a <a href="/electropolished-pipe-fittings/electropolished-weldolet/">weldolet</a> keeps the branch close to the run wall, where a reducing tee would add two welds.</li>
+</ul>
+
+<h2>7. Size Changes: Which Reducer, Which Way Up</h2>
+<p>A <a href="/electropolished-pipe-fittings/electropolished-concentric-reducer/">concentric reducer</a> keeps the centreline. Use it on vertical lines. An <a href="/electropolished-pipe-fittings/electropolished-eccentric-reducer/">eccentric reducer</a> keeps one wall straight. On a horizontal hygienic line it goes flat side down, so the bottom of the line has no step and drains after CIP. At a pump suction on a process line it often goes flat side up, so no air collects at the top. The two uses pull in opposite directions, so mark the flat side on the isometric and check it at installation.</p>
+
+<h2>8. Worked RFQ Example</h2>
+<p>A pharma purified-water loop in 316L tube, 1-1/2" and 1", orbital welded, SF4 bore. The fittings list on the RFQ:</p>
+<ul>
+<li>90° elbow, ASME BPE, 1-1/2" OD × 0.065" wall, weld tangent both ends, 316L, ID SF4, OD unpolished — qty 24 pcs</li>
+<li>Reducing tee, ASME BPE, 1-1/2" × 1-1/2" × 1" OD, 0.065" wall, weld tangents, 316L, ID SF4, OD unpolished — qty 6 pcs</li>
+<li>Instrument tee, short outlet, ASME BPE, 1-1/2" OD run, 3/4" clamp ferrule branch, 316L, ID SF4 — qty 4 pcs</li>
+<li>Eccentric reducer, ASME BPE, 1-1/2" × 1" OD, 0.065" wall, weld tangents, 316L, ID SF4 — qty 2 pcs (install flat side down)</li>
+<li>Clamp ferrule, ASME BPE, 1" OD × 0.065" wall, 316L, ID SF4 — qty 10 pcs</li>
+<li>All items: sulphur 0.005–0.017% to suit orbital welding; EN 10204 3.1 certificate traced to heat number; PMI; Ra report per electropolished lot; ends capped and bagged.</li>
+</ul>
+<p>Each line answers the seven questions a supplier has to ask: type, size series, OD × wall, end type, grade, ID and OD finish, and documents. The sulphur line ties the fittings to the tube heat for a steady weld; see <a href="/blog/316l-sulfur-content-orbital-welding/">316L sulphur content for orbital welding</a>.</p>
+
+<h2>9. What to Check When the Fittings Arrive</h2>
+<ol>
+<li><strong>Marking against the certificate.</strong> Each fitting should carry a heat number that appears on the EN 10204 3.1 certificate. See <a href="/en-10204-31-mtc/">how to read a 3.1 certificate</a>.</li>
+<li><strong>Grade.</strong> Match the PMI record to the grade on the order, piece by piece.</li>
+<li><strong>Finish report.</strong> The Ra report should name the surface measured (ID) and give values at or below the order limit, in the same unit as the order.</li>
+<li><strong>OD and wall.</strong> Measure at the tangent end and compare with the DT-3-1 column for the finish you ordered (Section 4).</li>
+<li><strong>Squareness and angle.</strong> Place an elbow on a surface plate and check the tangent face with a square; off-angle and off-plane limits are in the same table.</li>
+<li><strong>Protection.</strong> Ends capped, fittings bagged, no marks from handling on the bore. Our <a href="/blog/ep-pipe-packing-transport/">packing and transport guide</a> lists what good packing looks like.</li>
+</ol>
+
+<h2>10. Common Mistakes</h2>
+<ul>
+<li><strong>Ordering by "size" alone.</strong> "1 inch tee" does not say tube or pipe. Write OD × wall for tube, NPS × schedule for pipe.</li>
+<li><strong>Grit numbers instead of a finish.</strong> "240 grit" is a process, not a limit; write SF1 or a maximum Ra. Our <a href="/blog/180-vs-240-vs-320-grit-finish-ra/">grit vs Ra article</a> explains the gap.</li>
+<li><strong>Mixing dimension series.</strong> An ASME BPE fitting does not line up with DIN 11850 tube. Order fittings in the same series as the tube.</li>
+<li><strong>Leaving out the OD finish.</strong> The supplier then picks one, and it may not be the one you wanted.</li>
+<li><strong>Checking the wrong tolerance column.</strong> SF4 and SF1 fittings have different minus wall limits.</li>
+</ul>
+
+<h2>11. What We Supply</h2>
+<p>Sakshi Forge, Mumbai, supplies electropolished tube and pipe in 304L and 316L to ASTM A270, A269, A249 and A312, in SF1 and SF4, with 904L supplied electropolished. Every heat carries an EN 10204 3.1 certificate traced to its heat number, PMI is done on every length, and each EP lot has an internal Ra report. The fittings in the table above are listed on our <a href="/electropolished-pipe-fittings/electropolished-bpe-fittings/">ASME BPE fittings</a> page and the pages it links to. For other grades, ask in your RFQ.</p>
+
+${cta("Send your fittings list", "Paste the list as you have it. We return it in the seven-point format above, with a quotation, within 30 minutes.")}
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.steelobrien.com/wp-content/uploads/2024/04/BPE-Catalog-2024.pdf" target="_blank" rel="noopener">Steel &amp; O'Brien, BPE Products Catalog 2024: finish designations, and dimensions and tolerances as specified in ASME BPE Part DT-3-1</a></li>
+<li><a href="https://www.wermac.org/fittings/olets_general.html" target="_blank" rel="noopener">Wermac: Branch connection fittings (MSS SP-97) — weldolet, sockolet, threadolet</a></li>
+<li><a href="https://www.asme.org/codes-standards/find-codes-standards/bpe-bioprocessing-equipment" target="_blank" rel="noopener">ASME BPE: Bioprocessing Equipment (standard overview)</a></li>
+</ul>
+`,
+    faqs: [
+      { q: "What is the difference between an ASME BPE fitting and a B16.9 fitting?", a: "An ASME BPE fitting is a tube fitting sized by outside diameter, with straight tangents for orbital welding and a finish designation such as SF4. A B16.9 fitting is a butt-weld pipe fitting sized by NPS and schedule. They do not fit each other's lines." },
+      { q: "What is the centreline radius of a 1 inch ASME BPE elbow?", a: "1.500 inches (38.10 mm), which is 1.5 times the tube OD. The 1/2 and 3/4 inch elbows both use 1.125 inches, so the 1/2 inch elbow is about 2.25 times its OD." },
+      { q: "Why is the wall tolerance different for electropolished fittings?", a: "Electropolishing removes a thin layer of metal. ASME BPE allows for this with a wider minus tolerance: for 1/2 to 3 inch fittings, −0.010 inch electropolished against −0.008 inch mechanically polished." },
+      { q: "Does SF4 cover the outside of the fitting?", a: "No. SF4 describes the inside, product-contact surface. Fitting catalogues offer the OD unpolished or mechanically polished as a separate choice, so state the OD finish on the order." },
+      { q: "Which fitting should I use for a pressure gauge on a hygienic line?", a: "A short-outlet instrument tee with a clamp ferrule on the branch. It keeps the branch short for the dead-leg rule and lets the gauge come off for calibration." }
     ]
   }
 ];

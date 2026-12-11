@@ -6,9 +6,9 @@ import { CHART_GUIDES } from '../data/chartGuides';
 export default function ChartToolsPage({ toolType, onEnquireClick }) {
   const toolsData = {
     'flange-dimension-chart': {
-      title: 'ASME B16.5 Flange Dimension Chart: Class 150-2500',
-      h1: 'ASME B16.5 Flange Dimension Chart (Class 150)',
-      desc: 'Outside diameter, bolt circle and bolt holes for Class 150 weld neck, slip-on, socket weld and blind flanges, NPS 1/2 to 12.',
+      title: 'ASME B16.5 Class 150 Flange Dimensions in mm',
+      h1: 'ASME B16.5 Class 150 Flange Dimensions in mm (NPS 1/2 to 12)',
+      desc: 'ASME B16.5 Class 150 flange dimensions in mm for NPS 1/2 to 12: outside diameter, bolt circle diameter, number of bolt holes and hole diameter. For example, an NPS 2 Class 150 flange has a 152 mm outside diameter and four 19.0 mm bolt holes on a 120.6 mm bolt circle. The values are the same for weld neck, slip-on, socket weld and blind flanges.',
       cta: 'Request a Flange Quote',
       breadcrumb: 'Flange Dimension Chart',
       slug: 'flange-dimension-chart'

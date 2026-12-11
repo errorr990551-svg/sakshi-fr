@@ -2,12 +2,13 @@ import React, { useEffect } from 'react';
 import { X } from 'lucide-react';
 import { trackEvent } from '../utils/analytics';
 import RfqForm from './RfqForm';
+import { RFQ_VERSION } from '../utils/rfq.js';
 
 export default function EnquiryModal({ isOpen, onClose, preselectedProduct = '', customTitle = '', prefill = null, onUnlockContact = () => {} }) {
   const isContactDetailsForm = customTitle.includes('phone') || customTitle.includes('contact');
 
   useEffect(() => {
-    if (isOpen) trackEvent('rfq_open', { page: window.location.pathname, product_interest: preselectedProduct || 'none', rfq_version: 'giftcard_30min' });
+    if (isOpen) trackEvent('rfq_open', { page: window.location.pathname, product_interest: preselectedProduct || 'none', rfq_version: RFQ_VERSION });
   }, [isOpen, preselectedProduct]);
 
   // Unmounting on close resets the form, so every open starts from the page's own prefill

@@ -1,11 +1,12 @@
 import React from 'react';
 import { ShieldCheck, CheckCircle2, FileText, ArrowRight, HelpCircle, Layers, Cpu } from 'lucide-react';
 import Breadcrumbs from './Breadcrumbs';
+import CategoryGuide from './CategoryGuide';
 
 export default function GradePage({ gradeData, onEnquireClick }) {
   if (!gradeData) return null;
 
-  const { title, h1, gradeCode, category, desc, chemistryTable, mechanicalTable, applications, faqs, slug } = gradeData;
+  const { title, h1, gradeCode, category, desc, chemistryTable, mechanicalTable, applications, faqs, slug, guide } = gradeData;
 
   return (
     <div style={{ backgroundColor: 'var(--bg-dark-900)', color: 'var(--text-primary)', paddingBottom: '5rem', paddingTop: '5.5rem' }}>
@@ -128,6 +129,8 @@ export default function GradePage({ gradeData, onEnquireClick }) {
               </div>
             ))}
           </div>
+
+          {guide && <div style={{ marginBottom: '3rem' }}><CategoryGuide guide={guide} /></div>}
 
           {/* FAQs */}
           {faqs && faqs.length > 0 && (

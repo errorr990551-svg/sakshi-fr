@@ -2856,6 +2856,7 @@ nav {
 /* Shared 2-step RFQ form (RfqForm.jsx) */
 .rfq { display: flex; flex-direction: column; gap: 1rem; text-align: left; }
 .rfq-form { gap: 1rem; }
+.rfq-form .form-group-row { row-gap: 1rem; } /* stacked on phones: same spacing as between rows */
 .rfq-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .rfq-badge {
   display: inline-flex; align-items: center; gap: 0.35rem;
@@ -2864,24 +2865,7 @@ nav {
   background: var(--primary-yellow-glow); color: var(--primary-yellow);
   border: 1px solid rgba(255, 193, 7, 0.4);
 }
-.rfq-progress { display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); }
-.rfq-bar { height: 4px; background: var(--border-color); border-radius: 2px; overflow: hidden; }
-.rfq-bar span { display: block; height: 100%; background: var(--primary-yellow); transition: width 0.3s ease; }
-.rfq-chips { border: 0; padding: 0; margin: 0; min-width: 0; }
-.rfq-chips legend { font-size: 0.85rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 0.45rem; padding: 0; }
-.rfq-chips > div { display: flex; flex-wrap: wrap; gap: 0.45rem; }
-.rfq-chip {
-  font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer;
-  padding: 0.5rem 0.9rem; min-height: 40px; border-radius: 999px;
-  background: var(--bg-dark-900); color: var(--text-primary);
-  border: 1px solid var(--border-color); transition: var(--transition-smooth);
-}
-.rfq-chip:hover { border-color: var(--primary-yellow); }
-.rfq-chip:focus-visible { outline: 2px solid var(--primary-yellow); outline-offset: 2px; }
-.rfq-chip[aria-pressed="true"] { background: var(--primary-yellow); color: #12151c; border-color: var(--primary-yellow); }
 .rfq-submit { width: 100%; padding: 0.9rem; font-size: 0.95rem; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
-.rfq-back { align-self: flex-start; background: none; border: 0; padding: 0; color: var(--text-secondary); font: inherit; font-size: 0.85rem; cursor: pointer; display: inline-flex; align-items: center; gap: 0.3rem; }
-.rfq-back:hover { color: var(--primary-yellow); }
 .rfq-fine { font-size: 0.75rem; color: var(--text-muted); text-align: center; margin: 0; }
 .rfq-alert { display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1rem; border-radius: 6px; font-size: 0.85rem; color: #f87171; background: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.4); }
 .rfq-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }

@@ -513,7 +513,7 @@ ${cta('Not sure which standard your line list needs?', 'Send the service, sizes 
 </table>
 
 <h2>7. Where ASME BPE Fits</h2>
-<p>ASME BPE is not an ASTM product standard; it is the bioprocessing equipment standard. For tube it sets dimensions and tolerances, material requirements such as the sulphur range for 316L, and surface designations: SF1 (mechanically polished, Ra 0.51 µm / 20 µin maximum) and SF4 (mechanically polished and electropolished, Ra 0.38 µm / 15 µin maximum) are the most used. A typical bioprocessing order names both: "ASTM A270 S2 and ASME BPE, 316L, SF4". Our article on <a href="/blog/how-to-specify-electropolished-pipe/">how to specify electropolished pipe</a> shows a full specification line.</p>
+<p>ASME BPE is not an ASTM product standard; it is the bioprocessing equipment standard. For tube it sets dimensions and tolerances, material requirements such as the sulphur range for 316L, and surface designations: SF1 (mechanically polished, Ra 0.51 µm / 20 µin maximum) and SF4 (mechanically polished and electropolished, Ra 0.38 µm / 15 µin maximum) are the most used. A typical bioprocessing order names both: "ASTM A270 S2 and ASME BPE, 316L, SF4". Our article on <a href="/blog/how-to-specify-electropolished-pipe/">how to specify electropolished pipe</a> shows a full specification line. If the drawing comes from Europe and names EN 10357 or DIN 11866 instead, our <a href="/blog/hygienic-tube-standards-compared/">guide to European hygienic tube standards</a> shows which of those lines can become an A270 order.</p>
 
 <h2>8. Common Mistakes</h2>
 <ul>
@@ -1996,7 +1996,7 @@ ${cta("Not sure which fitting your line needs?", "Send the isometric or a line l
 <ul>
 <li><strong>Ordering by "size" alone.</strong> "1 inch tee" does not say tube or pipe. Write OD × wall for tube, NPS × schedule for pipe.</li>
 <li><strong>Grit numbers instead of a finish.</strong> "240 grit" is a process, not a limit; write SF1 or a maximum Ra. Our <a href="/blog/180-vs-240-vs-320-grit-finish-ra/">grit vs Ra article</a> explains the gap.</li>
-<li><strong>Mixing dimension series.</strong> An ASME BPE fitting does not line up with DIN 11850 tube. Order fittings in the same series as the tube.</li>
+<li><strong>Mixing dimension series.</strong> An ASME BPE fitting does not line up with DIN 11850 tube. Order fittings in the same series as the tube. Our <a href="/blog/hygienic-tube-standards-compared/">EN 10357 vs DIN 11866 vs ASME BPE comparison</a> explains the series.</li>
 <li><strong>Leaving out the OD finish.</strong> The supplier then picks one, and it may not be the one you wanted.</li>
 <li><strong>Checking the wrong tolerance column.</strong> SF4 and SF1 fittings have different minus wall limits.</li>
 </ul>
@@ -2019,6 +2019,179 @@ ${cta("Send your fittings list", "Paste the list as you have it. We return it in
       { q: "Why is the wall tolerance different for electropolished fittings?", a: "Electropolishing removes a thin layer of metal. ASME BPE allows for this with a wider minus tolerance: for 1/2 to 3 inch fittings, −0.010 inch electropolished against −0.008 inch mechanically polished." },
       { q: "Does SF4 cover the outside of the fitting?", a: "No. SF4 describes the inside, product-contact surface. Fitting catalogues offer the OD unpolished or mechanically polished as a separate choice, so state the OD finish on the order." },
       { q: "Which fitting should I use for a pressure gauge on a hygienic line?", a: "A short-outlet instrument tee with a clamp ferrule on the branch. It keeps the branch short for the dead-leg rule and lets the gauge come off for calibration." }
+    ]
+  },
+  {
+    id: "hygienic-tube-standards-compared",
+    slug: "hygienic-tube-standards-compared",
+    seoTitle: "Hygienic Tube Standards: EN 10357, DIN 11866 vs ASME BPE",
+    title: "Hygienic Tube Standards Compared: EN 10357, DIN 11866, ASME BPE and ASTM A270, and How to Turn a European Drawing into an RFQ",
+    category: "Standards & Specifications",
+    date: "December 11, 2026",
+    readTime: "13 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "EN 10357 vs DIN 11866 vs ASME BPE: hygienic and aseptic tube families, series A/C/D, tolerance and Ra rules, and how to turn a DIN drawing into an RFQ.",
+    image: "",
+    tags: ["EN 10357", "DIN 11866", "DIN 11850", "ASME BPE", "ASTM A270", "Hygienic Tube", "Aseptic", "RFQ"],
+    keyTakeaways: [
+      "European hygienic tube comes in two families: hygienic (DIN 11850, now EN 10357, with DIN 11851/11852/11853 and DIN 32676 connections) and aseptic (DIN 11866 tube with DIN 11864 and 11865 parts).",
+      "EN 10357 replaced DIN 11850 at the start of 2014. Its series A keeps the old DIN 11850 sizes, series C follows ASME BPE sizes and series D follows ISO 2037.",
+      "DIN 11866 tightens tolerances against EN 10357-A from DN65 (wall) and DN100 (outside diameter), and its H3 class asks for Ra below 0.8 µm in the weld area too.",
+      "None of the European finish classes means electropolished on its own. If you need EP, write EP and a maximum Ra, or name ASME BPE SF4.",
+      "A European line moves to an ASTM A270 / ASME BPE order cleanly only when it is already in the inch series (EN 10357-C or DIN series C). A metric line needs a design decision, not a substitution."
+    ],
+    content: `
+<p><strong>Quick answer:</strong> EN 10357 (the successor of DIN 11850) covers hygienic tube for food, dairy and general process lines; DIN 11866 covers aseptic tube for pharma and chemical plants and is not interchangeable with it. ASME BPE and ASTM A270 are the inch-based US pair. Only the inch series of the European standards matches an ASTM A270 / BPE order.</p>
+
+<p>This article is for the buyer or project engineer who receives a drawing from a European OEM and has to place the order with a supplier that works to ASTM and ASME. It is a map, not a size chart. For the side-by-side OD × wall figures of the inch, DIN 11850 and SMS series, use our <a href="/sanitary-hygienic-ep-pipes/">sanitary and hygienic EP pipes page</a>, which already carries those tables. Here we cover what each standard is for, where they differ in tolerance and finish, and how to rewrite a European line as an RFQ without changing what the designer meant.</p>
+
+<h2>1. Two European Families: Hygienic and Aseptic</h2>
+<p>The German standards come in sets: a tube standard plus the fittings and connections made to fit it. Alfa Laval's overview of DIN 11850 and EN 10357 lists the two sets this way:</p>
+<ul>
+<li><strong>Hygienic:</strong> DIN 11850 tubes (now EN 10357), DIN 11851 unions, DIN 11852 bends, tees and reducers, and DIN 11853 clamp, flange and threaded connections. Alfa Laval's DIN fittings leaflet adds that EN 10357-A tube is typically used with DIN 11852, DIN 11851, DIN 11853 and DIN 32676 clamps.</li>
+<li><strong>Aseptic:</strong> DIN 11866 tubes, DIN 11865 tees, reducers and bends, and DIN 11864 connections. The same leaflet says DIN 11866 tube is typically used with DIN 11864 and DIN 11865.</li>
+</ul>
+<p>The split matters more than the numbers. An aseptic line is designed so that every joint and surface can be cleaned and sterilised to a tighter standard. If your drawing says DIN 11864 or DIN 11865 anywhere, treat the whole line as aseptic, even where the tube note is brief.</p>
+
+<p>On the US side, the pair is different in kind. <a href="/astm-a270-electropolished-tubes/">ASTM A270</a> is a product standard for sanitary tubing: grade, manufacture, tests and finish options. <a href="/asme-bpe-electropolished-tubes/">ASME BPE</a> is a standard for bioprocessing equipment that sets dimensions, tolerances and surface finish designations such as SF1 and SF4 for tube and fittings. A pharma order usually names both. Our <a href="/blog/astm-a270-vs-a269-vs-a249-vs-a312/">comparison of A270, A269, A249 and A312</a> explains how the ASTM product standards divide the work.</p>
+
+<table>
+<thead><tr><th>Standard</th><th>What it covers</th><th>Family</th><th>Parts it is used with</th></tr></thead>
+<tbody>
+<tr><td>DIN 11850 (withdrawn 2014)</td><td>Hygienic stainless tube</td><td>Hygienic</td><td>DIN 11851, 11852, 11853</td></tr>
+<tr><td>EN 10357 (series A, C, D)</td><td>Welded hygienic stainless tube; replaced DIN 11850</td><td>Hygienic</td><td>Series A: DIN 11851, 11852, 11853, DIN 32676</td></tr>
+<tr><td>DIN 11866</td><td>Seamless and welded tube for aseptic use, OD 6.35 to 219.1 mm</td><td>Aseptic</td><td>DIN 11864, DIN 11865, DIN 32676</td></tr>
+<tr><td>ASTM A270</td><td>Seamless and welded sanitary tubing (product standard)</td><td>Sanitary, US</td><td>Named together with ASME BPE for pharma</td></tr>
+<tr><td>ASME BPE</td><td>Bioprocessing equipment: dimensions, tolerances, finish (SF1, SF4 and others)</td><td>Bioprocessing, US</td><td>BPE tube fittings, clamp ferrules</td></tr>
+</tbody>
+</table>
+<p><em>Sources: Alfa Laval DIN 11850/EN 10357 overview and DIN EN 10357-A fittings leaflet; DIN 11866:2016-11 product page at DIN Media; ASME BPE overview.</em></p>
+
+${cta("Have a European drawing on your desk?", "Send the tube and fitting notes as they appear on the drawing. We reply within 30 minutes with the ASTM / ASME BPE lines we can quote and the points your engineer must confirm.")}
+
+<h2>2. EN 10357 Replaced DIN 11850: What Changed</h2>
+<p>DIN 11850 was replaced by the European standard EN 10357 at the beginning of 2014, so that EU countries share one hygienic tube standard instead of several national ones. Old drawings still say DIN 11850. The two are close, but not identical: according to Alfa Laval, EN 10357 defines a tolerance for 254 mm tube, which DIN 11850 did not, and both limit straightness to 0.0015 × length, with no more than 2 mm per metre.</p>
+<p>EN 10357 groups its sizes into series. Alfa Laval's overview states the basis of each:</p>
+<ul>
+<li><strong>Series A</strong> follows the dimensions of the old DIN 11850. Alfa Laval's leaflet specifies "former DIN 11850 Reihe 2": for example DN25 is 29 × 1.5 mm and DN50 is 53 × 1.5 mm.</li>
+<li><strong>Series C</strong> follows ASME BPE sizes, so its tube is sized in inches.</li>
+<li><strong>Series D</strong> follows ISO 2037 sizes, the ones used in Swedish and SMS-style dairy lines.</li>
+</ul>
+<p>One trap is worth knowing. DIN 11850 had more than one row of sizes (Reihe 1 and Reihe 2). Alfa Laval notes that its DIN 11851 "W" expanding connections are meant for the old Reihe 1 and do not match EN 10357-A tube up to DN50. So a drawing that says only "DIN 11850" with an old union type may be on a different row from a newer line that says EN 10357-A. Ask the engineer which row is meant before anything is cut.</p>
+
+<h2>3. DIN 11866: The Aseptic Tube Standard</h2>
+<p>DIN 11866 (current edition 2016-11) is titled "Stainless steel components for aseptic applications in the chemical and pharmaceutical industry – Tubes". The DIN Media product page states that it covers seamless and welded tube with outside diameters from 6.35 mm to 219.1 mm, sets dimensions, materials, inner and outer surface finish and marking, and that the tube, after end processing, suits orbital welding and the DIN 11864, DIN 11865, DIN 11867 and DIN 32676 parts. The page is plain on one point: the standard differs significantly from others such as DIN EN 10357 and "is not interchangeable with other standards on stainless steel tubes".</p>
+<p>Two features set DIN 11866 apart in practice:</p>
+<ul>
+<li><strong>Hygiene classes.</strong> Tube is ordered in a hygiene class from H1 to H5 (Kieselmann lists all five as available). The class fixes the surface finish. We do not quote the Ra limit of every class here because we could not open a source that states them clearly; take them from the standard's own table.</li>
+<li><strong>Three series.</strong> The 2026 draft of the matching fittings standard, E DIN 11865:2026-02, gives tees, bends, reducers and end caps for Reihe A, Reihe B and Reihe C, with Reihe C "nach ASME BPE-2024", that is, to ASME BPE dimensions. It also has reducers for transitions between series B and A, B and C, and A and C. The 6.35 mm lower size limit of DIN 11866 is exactly 1/4 inch.</li>
+</ul>
+<p>The 2016 contents list shows what an aseptic tube order is expected to state: dimensions and tolerances, straightness, tube ends, designation and ordering details, materials, surface finish and execution, testing and documentation, acceptance criteria, marking, and packaging. It also carries an annex on delta ferrite content. The 2026 fittings draft adds a separate table of visual acceptance criteria for electropolished inner surfaces. Both are signs of how much the aseptic family expects to be written down.</p>
+
+<h2>4. Tolerance and Pressure: EN 10357-A against DIN 11866</h2>
+<p>Because both standards share the same metric outside diameters in series A, buyers often assume the tube is the same. Alfa Laval's leaflet shows it is not. The tolerances match up to DN50, then DIN 11866 tightens: the wall from DN65 and the outside diameter from DN100. The pressure columns are Alfa Laval's own calculation for welded tube in 1.4301 with full weld-seam strength.</p>
+
+<table>
+<thead><tr><th>DN</th><th>OD × wall (mm)</th><th>OD tol. EN 10357-A</th><th>OD tol. DIN 11866</th><th>Wall tol. EN 10357-A</th><th>Wall tol. DIN 11866</th><th>Max. bar at 20 °C</th><th>Max. bar at 150 °C</th></tr></thead>
+<tbody>
+<tr><td>25</td><td>29 × 1.5</td><td>±0.15</td><td>±0.15</td><td>±0.15</td><td>±0.15</td><td>159</td><td>98</td></tr>
+<tr><td>50</td><td>53 × 1.5</td><td>±0.27</td><td>±0.27</td><td>±0.15</td><td>±0.15</td><td>87</td><td>53</td></tr>
+<tr><td>65</td><td>70 × 2</td><td>±0.35</td><td>±0.35</td><td>±0.20</td><td>±0.15</td><td>87</td><td>54</td></tr>
+<tr><td>80</td><td>85 × 2</td><td>±0.43</td><td>±0.43</td><td>±0.20</td><td>±0.15</td><td>72</td><td>44</td></tr>
+<tr><td>100</td><td>104 × 2</td><td>±0.78</td><td>±0.52</td><td>±0.20</td><td>±0.15</td><td>59</td><td>36</td></tr>
+<tr><td>150</td><td>154 × 2</td><td>±1.16</td><td>±0.77</td><td>±0.20</td><td>±0.15</td><td>39</td><td>24</td></tr>
+<tr><td>200</td><td>204 × 2</td><td>±1.53</td><td>±1.02</td><td>±0.20</td><td>±0.15</td><td>30</td><td>18</td></tr>
+</tbody>
+</table>
+<p><em>Source: Alfa Laval, Hygienic fittings DIN EN 10357-A product leaflet (sizes, tolerances and permissible operating pressures). Tolerances in mm.</em></p>
+<p>What this means for an order: a tube made to EN 10357-A at DN100 can be 0.78 mm off on the outside diameter and still pass, while DIN 11866 allows 0.52 mm. On an orbital weld, that difference shows up as mismatch at the joint. If the drawing says DIN 11866, the tighter column applies, and a series A tube from stock may not meet it.</p>
+
+<h2>5. How Each Standard States Surface Finish</h2>
+<p>Finish is where the two traditions speak different languages. The European tube standards use surface codes and hygiene classes; ASME BPE uses SF numbers with a maximum Ra. The table puts the codes the sources define next to each other.</p>
+
+<table>
+<thead><tr><th>Code</th><th>Standard</th><th>Inner surface</th><th>Inner weld area</th><th>Outer surface</th><th>Electropolished?</th></tr></thead>
+<tbody>
+<tr><td>CC</td><td>EN 10357-A / DIN 11850</td><td>Ra &lt; 0.8 µm, pickled and passivated</td><td>Ra &lt; 1.6 µm</td><td>Pickled and passivated</td><td>No</td></tr>
+<tr><td>CD</td><td>EN 10357-A / DIN 11850</td><td>Ra &lt; 0.8 µm, pickled and passivated</td><td>Ra &lt; 1.6 µm</td><td>Polished, Ra &lt; 1.0 µm</td><td>No</td></tr>
+<tr><td>BC</td><td>EN 10357-A / DIN 11850</td><td>Ra &lt; 0.8 µm, annealed</td><td>Ra &lt; 1.6 µm</td><td>Pickled and passivated or bright annealed</td><td>No</td></tr>
+<tr><td>BD</td><td>EN 10357-A / DIN 11850</td><td>Ra &lt; 0.8 µm, annealed</td><td>Ra &lt; 1.6 µm</td><td>Polished, Ra &lt; 1.0 µm</td><td>No</td></tr>
+<tr><td>H3</td><td>DIN 11866</td><td>Ra &lt; 0.8 µm</td><td>Ra &lt; 0.8 µm</td><td>Pickled, or polished to Ra &lt; 1.0 µm</td><td>No</td></tr>
+<tr><td>SF1</td><td>ASME BPE</td><td>Ra max 0.51 µm (20 µin), mechanical polish</td><td>—</td><td>Ordered separately</td><td>No</td></tr>
+<tr><td>SF4</td><td>ASME BPE</td><td>Ra max 0.38 µm (15 µin), mechanical polish and electropolish</td><td>—</td><td>Ordered separately</td><td>Yes</td></tr>
+</tbody>
+</table>
+<p><em>Sources: Alfa Laval DIN EN 10357-A leaflet (CC, CD, BC, BD, H3); Steel &amp; O'Brien BPE Catalog 2024 (SF1, SF4). Kieselmann describes DIN 11866 BC as annealed and etched inside and out, and BD as annealed, etched inside and polished outside.</em></p>
+<p>On paper, EN 10357 writes these codes with a class prefix (CL1 or CL2) in front of CC, CD, BC or BD, while DIN 11850 uses the surface code alone, so "CL1 BC" and "BC" on two drawings can describe the same surface family.</p>
+
+<p>Three things stand out:</p>
+<ol>
+<li><strong>The weld area is the European tell.</strong> EN 10357-A allows the inner weld area to be twice as rough as the parent tube (1.6 against 0.8 µm). DIN 11866 H3 holds the weld area to the same 0.8 µm. That single cell is often why a drawing says DIN 11866.</li>
+<li><strong>Measurement rules are written into EN 10357.</strong> Alfa Laval summarises them: Ra to ISO 4287, measured by the ISO 4288 method on at least every 20th tube length, 5 mm from the tube end, with the joint area and inner surface documented in the acceptance certificate. A measurement across the weld seam is a separate agreement. If your plant cares about the seam, write that agreement into the order.</li>
+<li><strong>None of the European codes above means electropolished.</strong> They are pickled, annealed or mechanically polished surfaces. SF4 is the one in the table that includes electropolishing, and at 0.38 µm it is also the smoothest. If the user requirement says "electropolished", the order has to say it in words. Our <a href="/blog/sf1-vs-sf4-surface-finish/">SF1 vs SF4 guide</a> covers the choice, and the <a href="/resources/ra-surface-finish-converter/">Ra converter</a> moves between µm and µin.</li>
+</ol>
+
+<h2>6. Testing, Material and Documents</h2>
+<p>Per Alfa Laval's overview, EN 10357 tube is tested to EN 10217-7 in test category 1, or test category 2 together with AD 2000 Merkblatt W2. The materials it lists are 1.4301 (304), 1.4307 (304L) and 1.4404 (316L), the EN numbers from EN 10088. Alfa Laval states that its DIN 11866 tube is annealed, pickled and passivated to EN 10217-7 W2Ab, and that all its product-wetted parts come with an EN 10204 3.1 certificate; Kieselmann also offers 3.1 to EN 10204, with AD 2000 W2 on request.</p>
+<p>For a buyer converting to ASTM, two points matter. First, the EN number and the ASTM grade are close relatives, not twins: 1.4404 is sold as 316L, but EN 10088 and ASTM set their own chemistry limits, so if both must be met, ask for a heat certified to both and check it on the certificate. Second, AD 2000 and the EU Pressure Equipment Directive are European regulatory frames. If the finished skid goes to Europe, ask the OEM which documents its notified body expects before you order. Our <a href="/en-10204-31-mtc/">EN 10204 3.1 certificate guide</a> shows what a 3.1 should carry.</p>
+
+<h2>7. The Decision Rule: Can This Line Become an ASTM A270 / BPE Order?</h2>
+<p>Read the tube note on the drawing and follow the first rule that fits:</p>
+<ol>
+<li><strong>It says EN 10357-C, or DIN 11866 / DIN 11865 series C.</strong> The sizes are ASME BPE inch sizes. The line can be ordered as ASTM A270 tube to ASME BPE dimensions. You still need the engineer to confirm the finish (Section 5) and, for DIN 11866, the tighter tolerances.</li>
+<li><strong>It says EN 10357-A, DIN 11850, DIN 11866 series A, or a metric size such as 29 × 1.5 or 53 × 1.5.</strong> No inch tube fits. A 1 inch BPE tube is 25.40 × 1.65 mm; DN25 series A is 29 × 1.5 mm. The fittings, clamps and orbital weld heads all follow the series. This is a design decision for the owner and the OEM: keep the metric series, or re-specify the line in series C. Do not let anyone "substitute the nearest size".</li>
+<li><strong>It says EN 10357-D or ISO 2037.</strong> Same as rule 2: a metric series with its own fittings (ISO 2852, SMS). See the series table on our <a href="/sanitary-hygienic-ep-pipes/">sanitary EP pipes page</a>.</li>
+<li><strong>It mixes series.</strong> A metric process skid joining an inch utility header is normal. The joint is made with a transition reducer, and E DIN 11865:2026-02 lists reducers for A to C and B to C transitions. Put the transition fitting on the drawing, not in the welder's head.</li>
+<li><strong>It names an aseptic class (H1 to H5) or EP.</strong> Write the finish as a measured number. If EP is meant, state EP and the maximum Ra, or name ASME BPE SF4.</li>
+</ol>
+<p>Whatever rule applies, check <a href="/blog/dead-leg-ld-rule-hygienic-piping/">dead legs</a> again after a series change: branch lengths are measured from the tube, so a series swap can change the L/D ratio at an instrument tee.</p>
+
+<h2>8. Worked Example: From a European Note to an RFQ Line</h2>
+<p>A European OEM sends a skid drawing for a purified water loop. The tube note reads:</p>
+<blockquote><p>"Aseptic tube to DIN 11866, series C, 1 inch, hygiene class H3, material 1.4404. Orbital welded. Fittings to DIN 11865."</p></blockquote>
+<p>Rule 1 applies: series C is the ASME BPE inch series, so the tube can be ordered to ASTM A270 with BPE dimensions. The RFQ line becomes:</p>
+<blockquote><p>"Tube, ASTM A270, grade 316L (to match 1.4404; heat to meet both if required), 1.000 in OD × 0.065 in wall (25.40 × 1.65 mm), ASME BPE dimensions and tolerances. ID finish: SF1, 0.51 µm Ra max, <em>or</em> SF4, 0.38 µm Ra max electropolished, as confirmed by the engineer. OD finish: state. Ends: square cut, capped and bagged. Documents: EN 10204 3.1 traced to heat number, PMI record, Ra report. Quantity in metres."</p></blockquote>
+<p>Then send three questions back to the OEM before ordering:</p>
+<ul>
+<li>H3 asks for Ra below 0.8 µm in the weld area. Does the OEM need a seam measurement, which EN-style tube treats as a separate agreement?</li>
+<li>Is electropolishing required, or is a mechanically polished SF1 surface acceptable? H3 does not say EP.</li>
+<li>Do the DIN 11865 series C fittings and the BPE tube come from the same dimension series, so the tangents line up for orbital welding? Our <a href="/blog/electropolished-fittings-buyers-guide/">EP fittings buyer's guide</a> lists what to check on each fitting.</li>
+</ul>
+<p>The same note with "series A, DN25" instead would stop at rule 2. The answer to the OEM is then a design question, not a quotation.</p>
+
+<h2>9. Common Mistakes</h2>
+<ul>
+<li><strong>"DIN 11850 equivalent" on an inch order.</strong> There is no inch equivalent of series A. The OD differs, so the fittings differ.</li>
+<li><strong>Treating DIN 11866 as EN 10357 with a new name.</strong> DIN says it is not interchangeable, and the tolerance table above shows why.</li>
+<li><strong>Reading a hygiene class as "electropolished".</strong> H3 is a roughness class. EP must be written.</li>
+<li><strong>Ignoring the weld area.</strong> EN 10357-A allows 1.6 µm there; an aseptic user may not accept it.</li>
+<li><strong>Assuming the EN number and the ASTM grade are one material.</strong> They overlap; the limits are each standard's own. Check the 3.1.</li>
+<li><strong>Forgetting the sulphur range for orbital welding.</strong> Two heats with very different sulphur weld badly together. See <a href="/blog/316l-sulfur-content-orbital-welding/">316L sulphur and orbital welding</a>.</li>
+</ul>
+
+<h2>10. What We Supply</h2>
+<p>Sakshi Forge, Mumbai, supplies electropolished tube and pipe in 304L and 316L to ASTM A270, A269, A249 and A312, in SF1 and SF4, with 904L supplied electropolished. Every heat carries an EN 10204 3.1 certificate traced to its heat number, PMI is done on every length, and each EP lot has an internal Ra report. DIN and EN tube standards appear in this article for comparison only. For inch sizes, see our <a href="/resources/ep-pipe-size-chart/">EP size chart</a> and the <a href="/electropolished-tubes/">electropolished tubes</a> page. For other grades, ask in your RFQ.</p>
+
+${cta("Send the drawing note, not a guess", "Paste the tube and fitting notes from your drawing. We reply within 30 minutes with the RFQ lines we can quote and the questions for your OEM.")}
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.alfalaval.com/products/fluid-handling/din-11850-en-10357/" target="_blank" rel="noopener">Alfa Laval: DIN 11850 and EN 10357, what you need to know (replacement in 2014, series A/C/D, straightness, testing, Ra measurement)</a></li>
+<li><a href="https://assets.alfalaval.com/documents/p1d5118c5/alfa-laval-hygienic-fittings-din-en-10357-a-product-leaflets-en-gb.pdf" target="_blank" rel="noopener">Alfa Laval: Hygienic fittings DIN EN 10357-A product leaflet (surface codes, sizes, tolerances, permissible pressures)</a></li>
+<li><a href="https://www.din.de/en/wdc-beuth:din21:257419480" target="_blank" rel="noopener">DIN Media: DIN 11866:2016-11, Stainless steel components for aseptic applications – Tubes (scope)</a></li>
+<li><a href="https://www.din.de/de/mitwirken/normenausschuesse/naa/entwuerfe/wdc-beuth:din21:398026757/toc-3667153/download" target="_blank" rel="noopener">DIN: E DIN 11865:2026-02 table of contents (series A, B and C; transition reducers; EP visual criteria)</a></li>
+<li><a href="https://www.pulpandpaper-technology.com/products/kieselmann-gmbh/tubes-din-en-11866" target="_blank" rel="noopener">Kieselmann: Tubes DIN 11866 (hygiene classes H1–H5, BC and BD versions)</a></li>
+<li><a href="https://www.steelobrien.com/wp-content/uploads/2024/04/BPE-Catalog-2024.pdf" target="_blank" rel="noopener">Steel &amp; O'Brien: BPE Products Catalog 2024 (SF1 and SF4 Ra limits)</a></li>
+<li><a href="https://www.asme.org/codes-standards/find-codes-standards/bpe-bioprocessing-equipment" target="_blank" rel="noopener">ASME BPE: Bioprocessing Equipment (standard overview)</a></li>
+</ul>
+`,
+    faqs: [
+      { q: "Is EN 10357 the same as DIN 11850?", a: "Nearly. EN 10357 replaced DIN 11850 at the beginning of 2014. Its series A keeps the old DIN 11850 sizes, and it adds a tolerance for 254 mm tube that DIN 11850 did not define. Series C and D follow ASME BPE and ISO 2037 sizes." },
+      { q: "Can DIN 11866 tube replace EN 10357 tube?", a: "Not automatically. DIN states that DIN 11866 is not interchangeable with other tube standards. In series A it has the same outside diameters, but tighter wall tolerance from DN65 and tighter OD tolerance from DN100, and the aseptic classes control the weld area finish." },
+      { q: "Does DIN 11866 H3 mean electropolished?", a: "No. In Alfa Laval's table, H3 asks for an inner Ra below 0.8 µm, including the weld area, with a pickled or polished outside. Electropolishing has to be ordered separately, for example as ASME BPE SF4 at 0.38 µm Ra maximum." },
+      { q: "Can I order a DIN 11850 line in ASTM A270 tube?", a: "Only if the line is redesigned. DIN 11850 and EN 10357-A use metric outside diameters, such as 29 mm at DN25, while a 1 inch A270 / BPE tube is 25.40 mm. Fittings, clamps and weld heads follow the series, so nearest-size swaps do not work." },
+      { q: "Which EN 10357 series matches ASME BPE?", a: "Series C. Alfa Laval's overview states that EN 10357-C follows ASME BPE sizes, while series A follows the old DIN 11850 sizes and series D follows ISO 2037." }
     ]
   }
 ];

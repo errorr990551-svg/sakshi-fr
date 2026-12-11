@@ -964,7 +964,7 @@ export const SPEC_GUIDES = {
           {
             h3: 'Which Series to Choose',
             paragraphs: [
-              'Follow the equipment you already have. Many Indian dairies built on SMS unions use ISO 2037 / SMS tube; European process skids often arrive with DIN 11850 connections; export-oriented and US-referenced projects use ASME BPE / 3-A inch tube. A new plant should choose one series and hold every supplier to it. Our [dairy fittings](/dairy-fittings/) and [sanitary tri-clamp fittings](/dairy-fittings/tc-clamp-fittings/) are available to match.'
+              'Follow the equipment you already have. Many Indian dairies built on SMS unions use ISO 2037 / SMS tube; European process skids often arrive with DIN 11850 connections; export-oriented and US-referenced projects use ASME BPE / 3-A inch tube. A new plant should choose one series and hold every supplier to it. Our [dairy fittings](/dairy-fittings/) and [sanitary tri-clamp fittings](/dairy-fittings/tc-clamp-fittings/) are available to match. If a European drawing names EN 10357 or DIN 11866, our [hygienic tube standards comparison](/blog/hygienic-tube-standards-compared/) shows how each one maps to an ASTM A270 order.'
             ]
           }
         ]

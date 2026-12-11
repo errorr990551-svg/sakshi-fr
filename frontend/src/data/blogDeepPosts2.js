@@ -1192,7 +1192,7 @@ ${cta('Chloride service on your line?', 'Send the grade, size and service condit
 <h2>7. Choosing a Grade With PREN</h2>
 <ol>
 <li>Start with the service: chloride level, temperature and cleaning regime.</li>
-<li>Use PREN to shortlist grades: 304L for mild service, 316L where chlorides are present, 904L where 316L is not enough.</li>
+<li>Use PREN to shortlist grades: 304L for mild service, 316L where chlorides are present, <a href="/ss-904l-electropolished-pipes/">904L</a> where 316L is not enough.</li>
 <li>Check the heat chemistry on the 3.1 certificate for critical service.</li>
 <li>Specify the surface: a finish such as SF1 or SF4 for hygienic lines.</li>
 <li>For severe or unusual service, confirm with a corrosion engineer and test data.</li>
@@ -1343,7 +1343,7 @@ ${cta('Seamless or welded on your spec?', 'Send the standard, grade, size and ro
 <p>The full SF0 to SF6 list, in µm and µin, is in our <a href="/blog/ra-value-ep-pipes-surface-finish/">ASME BPE surface finish chart</a>. This article is only about the choice between the two finishes we supply.</p>
 
 <h2>3. Why the Ra Number Does Not Settle It</h2>
-<p>Ra is an average of the height of the surface profile. Two surfaces can share one Ra and still look very different under magnification. Alfa Laval gives two examples: a cold-rolled and pickled surface and a 240-grit polished surface both measured Ra 0.55 µm with very different topography, and a cold-drawn surface at Ra 0.12 µm showed a maximum deviation almost three times that of an electropolished surface at Ra 0.32 µm.</p>
+<p>Ra is an average of the height of the surface profile. Two surfaces can share one Ra and still look very different under magnification. Alfa Laval gives two examples: a cold-rolled and pickled surface and a 240-grit polished surface both measured Ra 0.55 µm with very different topography, and a cold-drawn surface at Ra 0.12 µm showed a maximum deviation almost three times that of an electropolished surface at Ra 0.32 µm. Typical Ra ranges for 180, 240 and 320 grit, and how to rewrite a grit callout, are in <a href="/blog/180-vs-240-vs-320-grit-finish-ra/">180 vs 240 vs 320 grit finish</a>.</p>
 <p>The same source reports that, for residues left after cleaning, electropolished surfaces did far better than mechanically polished ones at both Ra 0.8 and Ra 0.4 µm. That is the practical case for SF4: the electropolished surface does not just meet a lower Ra, it holds less soil after the cleaning cycle.</p>
 <p>So a mechanically polished tube that happens to read 0.35 µm is still SF1, not SF4. The designation names the process as well as the number.</p>
 
@@ -1733,6 +1733,113 @@ ${cta("Building a PW or WFI loop?", "Send the loop and branch sizes, grade and f
       { q: "Is D the diameter of the main pipe or the branch?", a: "The branch. A small branch off a large loop is judged on the small branch bore." },
       { q: "Why is the 6D rule no longer used?", a: "The ASME branch study abstract says the 6D limit was set mostly by what fabrication could achieve at the time. As methods improved, L/D of 2 or less became the standard, and testing showed long branches did not clear in good time." },
       { q: "Where is the dead-leg length measured from?", a: "It depends on the guideline. The old 6D figure was measured from the centre of the main pipe and the 3D figure from its wall. State the reference point and the end point, usually the valve seal, in your specification." }
+    ]
+  },
+  {
+    id: "180-vs-240-vs-320-grit-finish-ra",
+    slug: "180-vs-240-vs-320-grit-finish-ra",
+    seoTitle: "180 vs 240 vs 320 Grit Finish: Ra Values and How to Specify",
+    title: "180 vs 240 vs 320 Grit Finish: What Each Means in Ra, and What to Write on the Order",
+    category: "Surface Finish & EP",
+    date: "December 11, 2026",
+    readTime: "7 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "180, 240 and 320 grit finishes in Ra (µin and µm), why a grit number is not a specification, how grit compares with SF1 and SF4, and what to write instead.",
+    image: "",
+    tags: ["Grit Finish", "Ra", "Surface Finish", "SF1", "SF4", "ASTM A270", "Sanitary Tubing"],
+    keyTakeaways: [
+      "A published guide puts 180 grit at about 20–25 µin Ra, 240 grit at 15–20 µin and 320 grit at 9–11 µin. The same guide says the comparison is not exact.",
+      "Grit describes the abrasive used. Ra is a measured roughness. Only Ra can be checked on the finished tube.",
+      "At the guide values, 240 and 320 grit fall within SF1's 0.51 µm (20 µin) maximum, while 180 grit can exceed it.",
+      "No grit number is SF4 on its own: SF4 is mechanically polished and then electropolished, to 0.38 µm (15 µin) maximum.",
+      "Write a maximum Ra, or SF1 or SF4, and say whether it applies to the ID, the OD or both."
+    ],
+    content: `
+<h2>1. The Short Answer</h2>
+<p>A 180 grit polish is roughly 20–25 µin Ra (0.51–0.64 µm), 240 grit roughly 15–20 µin (0.38–0.51 µm) and 320 grit roughly 9–11 µin (0.23–0.28 µm). These figures come from an Oklahoma State University fact sheet on sanitary piping, which calls them a guide and says the match between grit and Ra is not exact. For an order, write the maximum Ra you need, or SF1 or SF4, rather than a grit number.</p>
+
+<h2>2. Grit and Ra Side by Side</h2>
+<table>
+<caption>Guide to grit finish and Ra (OSU FAPC-127, Table 2). The µm values are converted at 1 µin = 0.0254 µm and rounded</caption>
+<thead><tr><th>Grit</th><th>Ra, µin (guide range)</th><th>Ra, µm (converted)</th></tr></thead>
+<tbody>
+<tr><td>150</td><td>30–35</td><td>0.76–0.89</td></tr>
+<tr><td>180</td><td>20–25</td><td>0.51–0.64</td></tr>
+<tr><td>240</td><td>15–20</td><td>0.38–0.51</td></tr>
+<tr><td>320</td><td>9–11</td><td>0.23–0.28</td></tr>
+</tbody>
+</table>
+<p>The same fact sheet gives a point of comparison at the smooth end: an Ra of about 4 µin corresponds to a "mirror" finish. For converting any Ra figure between µm and µin, use our <a href="/resources/ra-surface-finish-converter/">Ra surface finish converter</a>.</p>
+
+<h2>3. Why a Grit Number Is Not a Specification</h2>
+<p>Grit is the number of abrasive grains in a given area: the higher the number, the finer the abrasive, much like sandpaper. It tells you what the polisher used, not what the surface measures. The OSU sheet says the grit-to-Ra comparison depends on variables such as the polishing equipment, the materials and the technique. Two shops polishing with the same 240 grit belt can leave different Ra values on the same tube.</p>
+<p>Ra, the roughness average, is measured. The OSU sheet describes it as an arithmetic average of surface roughness, measured by the stylus motion of an instrument, as defined in ANSI/ASME B46.1. Because it is a number from an instrument, it can be checked on receipt, written on a report and compared against the order. A grit number cannot. Our article on <a href="/blog/ra-value-ep-pipes-surface-finish/">Ra values for EP pipes</a> explains how Ra is read and reported.</p>
+
+${cta("Not sure which finish to write?", "Send the drawing note as it stands (for example \"180 grit ID\") with the size and grade, and we will quote it with the Ra figure it corresponds to. Quotation within 30 minutes, 24x7.")}
+
+<h2>4. What ASTM A270 Lets You Specify</h2>
+<p>ASTM A270 covers sanitary tubing for the dairy and food industry with special surface finishes. Its summary lists the finishes that may be specified:</p>
+<ul>
+<li>mill finish;</li>
+<li>mechanically polished surface finish;</li>
+<li>finish No. 80, No. 120, No. 180 and No. 240;</li>
+<li>electropolished finish;</li>
+<li>maximum roughness average (Ra) surface finish.</li>
+</ul>
+<p>So "No. 180" and "No. 240" are names A270 recognises, but the standard also lets you skip them and write a maximum Ra, which is the one you can measure. The same summary notes that a longitudinally polished finish is done on the inside surface only, while a circumferential polish can be done on the inside, the outside or both. See our <a href="/astm-a270-electropolished-tubes/">ASTM A270 electropolished tubes</a> page for the rest of the standard.</p>
+
+<h2>5. Grit Compared with SF1 and SF4</h2>
+<p>ASME BPE uses surface designations rather than grit. The two we supply are SF1, mechanically polished to Ra 0.51 µm (20 µin) maximum, and SF4, mechanically polished and electropolished to Ra 0.38 µm (15 µin) maximum. Set against the OSU guide values:</p>
+<table>
+<caption>Grit guide values against the SF1 and SF4 Ra limits</caption>
+<thead><tr><th>Grit</th><th>Guide Ra, µm</th><th>Within SF1 (0.51 max)?</th><th>Within SF4 (0.38 max, plus EP)?</th></tr></thead>
+<tbody>
+<tr><td>180 grit</td><td>0.51–0.64</td><td>Only at the bottom of the guide range</td><td>No</td></tr>
+<tr><td>240 grit</td><td>0.38–0.51</td><td>Yes, at the guide values</td><td>Ra only at the bottom of the range, and SF4 also needs electropolishing</td></tr>
+<tr><td>320 grit</td><td>0.23–0.28</td><td>Yes</td><td>Ra yes, but it is not SF4 until it is electropolished</td></tr>
+</tbody>
+</table>
+<p>Two points follow. First, "240 grit" and "SF1" are close but not the same thing: SF1 is a measured limit, so a 240 grit tube is SF1 only when its Ra report says so. In an Alfa Laval example cited in our SF1 vs SF4 article, a 240-grit polished surface measured Ra 0.55 µm, above the SF1 limit. Second, polishing finer does not turn a mechanical finish into SF4. Electropolishing is a separate step after mechanical polishing, and the SF4 designation includes it. Our comparison of <a href="/blog/sf1-vs-sf4-surface-finish/">SF1 vs SF4</a> covers when each one is used.</p>
+
+<h2>6. If the Drawing Says This, Write This Instead</h2>
+<table>
+<caption>Turning a grit or descriptive finish note into an order line that can be checked</caption>
+<thead><tr><th>Drawing says</th><th>Write on the order</th></tr></thead>
+<tbody>
+<tr><td>"150 grit ID" or "32 Ra ID"</td><td>ID mechanically polished, Ra 0.81 µm (32 µin) max; OD mill finish if that was the intent</td></tr>
+<tr><td>"180 grit ID"</td><td>ID mechanically polished, Ra 0.64 µm (25 µin) max, or SF1 if the line needs 0.51 µm</td></tr>
+<tr><td>"240 grit ID"</td><td>SF1: ID mechanically polished, Ra 0.51 µm (20 µin) max</td></tr>
+<tr><td>"320 grit ID"</td><td>ID mechanically polished, Ra 0.38 µm (15 µin) max; SF4 if it must also be electropolished</td></tr>
+<tr><td>"Mirror finish" or "EP"</td><td>SF4, or "electropolished, Ra … µm max" with the figure your line needs</td></tr>
+<tr><td>"Polished" with no side named</td><td>The ID and OD finish stated separately</td></tr>
+</tbody>
+</table>
+<p>The OSU sheet adds two practical notes for the OD. Outside polish is normally specified for appearance or easier cleaning, and piping that will be insulated is often specified unpolished. Writing ID and OD separately avoids paying for an OD polish that ends up under insulation.</p>
+
+<h2>7. Checking the Finish You Receive</h2>
+<ul>
+<li><strong>Ask for a number.</strong> An Ra report gives a measured value you can compare with the order line. A grit number on a certificate is a description of the process, not a result.</li>
+<li><strong>Use one unit.</strong> Mixing µin on the drawing and µm on the report causes most finish disputes. Convert once, with the <a href="/resources/ra-surface-finish-converter/">converter</a>, and write both on the order.</li>
+<li><strong>Name the surface.</strong> A report should say whether it measured the ID or the OD.</li>
+<li><strong>Keep the grade and the finish together.</strong> For hygienic 316L tube, the finish line sits next to the standard and the sulphur range; see <a href="/ss-316l-electropolished-tubes/">316L electropolished tubes</a>.</li>
+</ul>
+
+<h2>8. What We Supply</h2>
+<p>Sakshi Forge, Mumbai, supplies electropolished tube and pipe in 304L and 316L to ASTM A270, A269, A249 and A312, in SF1 and SF4, with 904L supplied electropolished. Every heat carries an EN 10204 3.1 certificate traced to its heat number, PMI is done on every length, and each EP lot has an internal Ra report. For other grades, ask in your RFQ.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://pods.okstate.edu/fact-sheets/FAPC-127pod.pdf" target="_blank" rel="noopener">Oklahoma State University FAPC-127: Sanitary piping, standards and finishes (Tables 2 and 3)</a></li>
+<li><a href="https://store.astm.org/a0270_a0270m-24.html" target="_blank" rel="noopener">ASTM A270/A270M-24: Seamless and welded austenitic stainless steel sanitary tubing (summary)</a></li>
+</ul>
+`,
+    faqs: [
+      { q: "What is the Ra value of a 240 grit finish?", a: "About 15–20 µin Ra, or 0.38–0.51 µm, according to the Oklahoma State University guide to grit and Ra. The guide says the match is not exact, so order a maximum Ra if the figure matters." },
+      { q: "What is the Ra of a 180 grit finish?", a: "About 20–25 µin Ra, or 0.51–0.64 µm, on the same guide. The top of that range is above the SF1 limit of 0.51 µm, so 180 grit is not a safe substitute for SF1." },
+      { q: "Is 320 grit the same as an electropolished finish?", a: "No. 320 grit is a mechanical polish of about 9–11 µin Ra. Electropolishing is a separate electrochemical step, usually after mechanical polishing, and SF4 includes it." },
+      { q: "Does a 240 grit finish meet SF1?", a: "At the guide values, yes: 15–20 µin is within SF1's 20 µin (0.51 µm) maximum. But SF1 is a measured limit, so only an Ra measurement on the tube confirms it." },
+      { q: "Which is smoother, 180 grit or 320 grit?", a: "320 grit. A higher grit number means a finer abrasive and a smoother surface, about 9–11 µin Ra for 320 grit against 20–25 µin for 180 grit on the OSU guide." }
     ]
   }
 ];

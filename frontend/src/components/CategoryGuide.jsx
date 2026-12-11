@@ -106,6 +106,12 @@ const SOURCE_TITLES = {
   'https://en.wikipedia.org/wiki/ISO_13485': 'ISO 13485 (Wikipedia)',
   'https://en.wikipedia.org/wiki/ISO_14644': 'ISO 14644 cleanroom standards (Wikipedia)',
   'https://en.wikipedia.org/wiki/Water_for_injection': 'Water for injection (Wikipedia)',
+  'https://store.astm.org/a0249_a0249m-24ae01.html': 'ASTM A249/A249M-24e1: Welded austenitic steel boiler, superheater, heat-exchanger and condenser tubes',
+  'https://store.astm.org/a0270_a0270m-24.html': 'ASTM A270/A270M-24: Austenitic stainless steel sanitary tubing',
+  'https://store.astm.org/a0269_a0269m-15a.html': 'ASTM A269/A269M-15a: Seamless and welded austenitic stainless steel tubing for general service',
+  'https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/superaustenitic/ati_904l_tds_en_v1.pdf': 'ATI 904L technical data sheet (ATI)',
+  'https://www.rolledalloys.ca/wp-content/uploads/904L_Datasheet_rolled-alloyso.pdf': '904L data sheet (Rolled Alloys)',
+  'https://pods.okstate.edu/fact-sheets/FAPC-127pod.pdf': 'FAPC-127: Sanitary piping, standards and finishes (Oklahoma State University)',
 };
 
 function references(guide) {

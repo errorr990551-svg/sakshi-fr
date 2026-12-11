@@ -188,7 +188,7 @@ export const STANDARD_GUIDES = {
         h2: "Electropolishing Small-Bore A269 Tube",
         paragraphs: [
           "The narrower the bore, the harder it is to electropolish uniformly along the full length, because the electrolyte flow and the cathode have to reach every point of a few millimetres of ID. That is why small-bore EP tube is specified carefully: state the length you actually need finished, the maximum ID Ra, and whether the OD is also polished. For gas systems that must meet semiconductor UHP specifications rather than general instrument cleanliness, see our [ultra-high-purity EP tubes](/ultra-high-purity-ep-tubes/) page, which covers the stricter requirements.",
-          "If the line is a hygienic product line rather than an instrument line, A269 is usually the wrong standard. Sanitary tolerances and finishes are in [ASTM A270](/astm-a270-electropolished-tubes/), normally with [ASME BPE](/asme-bpe-electropolished-tubes/) dimensions."
+          "If the line is a hygienic product line rather than an instrument line, A269 is usually the wrong standard. Sanitary tolerances and finishes are in [ASTM A270](/astm-a270-electropolished-tubes/), normally with [ASME BPE](/asme-bpe-electropolished-tubes/) dimensions. Welded tube bought to a heat-exchanger or condenser specification is covered on our [ASTM A249](/astm-a249-electropolished-tubes/) page."
         ]
       },
       {
@@ -211,6 +211,109 @@ export const STANDARD_GUIDES = {
       { q: "Can A269 tube be used for hygienic product lines?", a: "It is not the usual choice. Hygienic product lines are normally built from ASTM A270 sanitary tube to ASME BPE dimensions, which match clamp ferrules and orbital weld fittings." },
       { q: "Is A269 tube electropolished as standard?", a: "No. A269 does not define a surface finish. An electropolished bore, its maximum Ra and whether the OD is also polished must be stated in the order." }
     ]
+  },
+
+  '/astm-a249-electropolished-tubes/': {
+    updated: '2026-12-11',
+    sections: [
+      {
+        h2: "ASTM A249 in One Paragraph",
+        paragraphs: [
+          "ASTM A249/A249M covers welded austenitic stainless steel tubes for boiler, superheater, heat-exchanger and condenser service. It has two product forms: nominal-wall welded tube and heavily cold worked (HCW) welded tube. Sizes usually furnished run from 1/8 in inside diameter to 12 in outside diameter. It sets chemistry, heat treatment and tests, but no surface finish.",
+          "So an A249 order tells the mill how the tube is made and tested. It does not tell anyone how smooth the bore must be. For an electropolished tube, the finish, its maximum Ra and any weld-bead limit must be added as separate lines on the order."
+        ]
+      },
+      {
+        h2: "Grades: What the H Grades Are For",
+        paragraphs: [
+          "The standard lists its grades in Table 1. Section 1.2 names a group of H grades (TP304H, TP316H, TP321H, TP347H and others) as modifications of the base grades, intended for high-temperature service such as superheaters and reheaters. Those are not the grades an electropolished hygienic or process line needs.",
+          "Sakshi Forge supplies A249 tube in 304, 304L, 316 and 316L, electropolished. For other grades, ask in your RFQ. Whatever the grade, A249 requires the tube to be furnished in the heat-treated condition, using the solution temperature and quenching method the standard sets for that grade."
+        ]
+      },
+      {
+        h2: "ASTM A249 at a Glance",
+        table: {
+          caption: "What ASTM A249/A249M-24ae1 says, and what to add for an electropolished order (scope and abstract, ASTM store page)",
+          head: ["Item", "What A249 says", "What to add for an EP order"],
+          rows: [
+            ["Product form", "Nominal-wall welded tube, and heavily cold worked (HCW) welded tube. No seamless tube.", "Write which form you need. If the line must be seamless, A249 is the wrong standard."],
+            ["Intended service", "Boiler, superheater, heat-exchanger and condenser tubes.", "Name your real duty, so the finish and documents can be matched to it."],
+            ["Sizes usually furnished", "1/8 in [3.2 mm] ID to 12 in [304.8 mm] OD; wall 0.015 to 0.320 in [0.4 to 8.1 mm].", "Give OD x wall in one unit system, plus length per piece."],
+            ["Outside that range", "Other dimensions may be furnished if the tube meets all other requirements. Mechanical property requirements do not apply below 1/8 in ID or 0.015 in wall.", "For very small tube, agree in writing which tests still apply."],
+            ["Heat treatment", "Furnished heat treated, to the solution temperature and quench set for the grade.", "Nothing to add; check it on the certificate."],
+            ["Mechanical tests", "Tension, flattening, flange, reverse-bend and hardness tests.", "Nothing to add; results go on the certificate."],
+            ["Leak-tightness test", "A hydrostatic test or a non-destructive electric test.", "If your code requires one of the two, name it on the order."],
+            ["Grain size", "Determined for the grades that need it, by the stated test methods.", "Nothing to add."],
+            ["Units", "Inch-pound and SI values are each standard on their own; do not mix them. Inch-pound applies unless A249M is ordered.", "Write A249 or A249M, not both."],
+            ["Supplementary requirements", "Optional; each one applies only if it is stated in the order.", "List any you need by number."],
+            ["Surface finish", "Not defined.", "Add the finish: SF1 or SF4, or a maximum Ra in µm, and say whether it applies to the ID, the OD or both."]
+          ]
+        }
+      },
+      {
+        h2: "The Weld Seam and What Electropolishing Does to It",
+        paragraphs: [
+          "Every A249 tube has a longitudinal weld. On the bore, that seam is the part most likely to hold product or cleaning residue, because the bead can stand proud of the strip surface or leave a small groove beside it. Electropolishing removes a thin layer of metal and levels microscopic peaks. It does not flatten a raised bead or fill an undercut. Those have to be right before polishing.",
+          "That is why an EP order for welded tube should say two things the standard leaves open: the acceptance for the ID weld bead (for example, the maximum bead height you accept), and whether the maximum Ra applies across the weld zone as well as the parent metal. If both are written down, the Ra report for the lot can be checked against them."
+        ],
+        subsections: [
+          {
+            h3: "Nominal-Wall or HCW?",
+            paragraphs: [
+              "HCW tube is cold worked after welding, which works the weld zone along with the rest of the wall. A249 covers both forms, so the order has to say which one you want. If your project specification names HCW, write HCW on the order line; do not assume the mill will choose it."
+            ]
+          }
+        ]
+      },
+      {
+        h2: "A249, A269, A270 or A312: Which One Belongs on Your Order",
+        table: {
+          caption: "Choosing the ASTM standard for an electropolished stainless line (scope of each standard)",
+          head: ["Standard", "Made as", "Written for", "Finish in the standard?"],
+          rows: [
+            ["ASTM A249", "Welded, nominal-wall or HCW", "Boiler, superheater, heat-exchanger and condenser tubes", "No: add SF1/SF4 or a max Ra"],
+            ["[ASTM A269](/astm-a269-electropolished-tubing/)", "Seamless or welded", "General corrosion-resisting and low- or high-temperature service; instrument tubing", "No: add it"],
+            ["[ASTM A270](/astm-a270-electropolished-tubes/)", "Seamless, welded or HCW welded", "Sanitary tubing for dairy and food, with special surface finishes; pharmaceutical quality as a supplementary requirement", "Yes: a finish is part of the order"],
+            ["[ASTM A312](/astm-a312-electropolished-pipes/)", "Seamless, welded or HCW pipe", "Pipe sized by NPS and schedule", "No: add it"]
+          ]
+        },
+        paragraphs: [
+          "A simple rule: hygienic product contact points to A270, usually with [ASME BPE](/asme-bpe-electropolished-tubes/) dimensions; instrument and small-bore service points to A269; pipe sized by schedule points to A312. A249 is the standard to name when your design calls for welded tube to a heat-exchanger or condenser specification. Our [comparison of A270, A269, A249 and A312](/blog/astm-a270-vs-a269-vs-a249-vs-a312/) goes through more cases."
+        ]
+      },
+      {
+        h2: "Grades and Documents with Every Lot",
+        bullets: [
+          "Grades: 304, 304L, 316 and 316L. Other grades: ask in your RFQ.",
+          "An EN 10204 3.1 certificate traced to the heat number, showing chemistry, heat treatment and the mechanical test results.",
+          "The leak-tightness test used (hydrostatic or non-destructive electric) is the one stated on the 3.1 certificate for that lot.",
+          "Chemical analysis from our NABL-accredited laboratory, and PMI on every length, recorded against the heat number.",
+          "An Ra report for each electropolished lot, so the finish can be checked against your order line. See the [SF1 vs SF4 guide](/blog/sf1-vs-sf4-surface-finish/) for the two finishes we supply."
+        ]
+      },
+      {
+        h2: "What to Put on an A249 EP Tube RFQ",
+        bullets: [
+          "The standard and form, for example: ASTM A249 TP316L welded (nominal wall), or ASTM A249 TP316L HCW.",
+          "OD x wall in one unit system (A249 or A249M), length per piece and total metres per size.",
+          "Finish: SF1 or SF4, or a maximum Ra in µm; ID only, or ID and OD.",
+          "ID weld bead acceptance, and whether the Ra limit covers the weld zone.",
+          "Any supplementary requirement by number, and whether your code needs the hydrostatic or the electric test.",
+          "Documents: EN 10204 3.1 traced to heat number, PMI on every length, Ra report per EP lot.",
+          "Send it through the contact page; we reply with a quotation within 30 minutes, 24x7."
+        ],
+        cta: { label: "Request an ASTM A249 EP tube quotation", href: "/contact-us/" }
+      }
+    ],
+    faqs: [
+      { q: "What is ASTM A249 used for?", a: "ASTM A249 covers welded austenitic stainless steel tubes intended for boiler, superheater, heat-exchanger and condenser service. It is the standard to name when a design calls for welded tube to that kind of specification." },
+      { q: "Is ASTM A249 tube seamless or welded?", a: "Welded only. A249 covers nominal-wall-thickness welded tube and heavily cold worked (HCW) welded tube. If the line must be seamless, use a standard that covers seamless tube, such as A269 or A270." },
+      { q: "What sizes does ASTM A249 cover?", a: "The sizes usually furnished are 1/8 in (3.2 mm) inside diameter to 12 in (304.8 mm) outside diameter, with walls of 0.015 to 0.320 in (0.4 to 8.1 mm). Other dimensions may be furnished if the tube meets all other requirements of the standard." },
+      { q: "What is the difference between ASTM A249 and A269?", a: "A249 is welded tube for boiler, superheater, heat-exchanger and condenser service. A269 covers seamless and welded tubing for general corrosion-resisting and low- or high-temperature service, and is the usual standard for instrument tubing." },
+      { q: "Does ASTM A249 specify an electropolished finish?", a: "No. A249 does not define a surface finish. For electropolished tube, add the finish (SF1 or SF4, or a maximum Ra in µm), say whether it applies to the ID, the OD or both, and state the ID weld bead acceptance." },
+      { q: "Which tests does ASTM A249 require?", a: "Tension, flattening, flange, reverse-bend and hardness tests, a hydrostatic or non-destructive electric test, and a grain size determination for the grades that need it. The test used for a lot is shown on its EN 10204 3.1 certificate." }
+    ],
+    sources: ['https://store.astm.org/a0249_a0249m-24ae01.html']
   },
 
   '/astm-a270-electropolished-tubes/': {
@@ -384,7 +487,7 @@ export const STANDARD_GUIDES = {
             ["WFI, purified water, clean steam, bioprocess", "ASTM A270 (S2)", "ASME BPE", "SF4, Ra 0.38 µm, electropolished"],
             ["Dairy, food, beverage, brewery product lines", "ASTM A270", "ASME BPE dimensions or plant standard", "SF1 polished, or electropolished where residue is the concern"],
             ["Instrument, sample and utility gas lines", "ASTM A269", "Fitting maker's hardness limit", "Annealed; ID electropolished for clean gas"],
-            ["Heat exchanger and evaporator tube", "ASTM A249", "Exchanger design code", "Electropolished bore on the product side if specified"],
+            ["Heat exchanger and evaporator tube", "[ASTM A249](/astm-a249-electropolished-tubes/)", "Exchanger design code", "Electropolished bore on the product side if specified"],
             ["Chemical and process headers built to pipe sizes", "ASTM A312", "ASME B36.19M, B16.9 fittings", "ID Ra stated in the order"]
           ]
         }
@@ -408,6 +511,12 @@ export const STANDARD_GUIDES = {
             h3: "ASTM A269: General-Service and Instrument Tube",
             paragraphs: [
               "Small-bore tube for compression-fitted instrument, sample and utility lines. See [ASTM A269 electropolished tubing](/astm-a269-electropolished-tubing/)."
+            ]
+          },
+          {
+            h3: "ASTM A249: Welded Heat-Exchanger and Condenser Tube",
+            paragraphs: [
+              "Welded tube only, nominal-wall or heavily cold worked, for boiler, superheater, heat-exchanger and condenser duty. It defines no surface finish, so the EP finish and weld-bead limit go on the order. See [ASTM A249 electropolished tubes](/astm-a249-electropolished-tubes/)."
             ]
           },
           {
@@ -638,7 +747,7 @@ export const STANDARD_GUIDES = {
           rows: [
             ["Sanitary EP tube", "ASTM A270, A270 S2, ASME BPE", "304L, 316L", "SF1, SF4 or stated Ra", "[Electropolished tubes](/electropolished-tubes/)"],
             ["Instrument and general-service EP tube", "ASTM A269", "304L, 316L", "ID electropolished, OD as specified", "[A269 tubing](/astm-a269-electropolished-tubing/)"],
-            ["Welded EP tube for exchangers", "ASTM A249", "304L, 316L", "Electropolished bore", "[Welded EP pipes](/electropolished-welded-erw-pipes/)"],
+            ["Welded EP tube for exchangers", "ASTM A249", "304L, 316L", "Electropolished bore", "[A249 EP tubes](/astm-a249-electropolished-tubes/)"],
             ["EP process pipe", "ASTM A312", "304, 304L, 316, 316L", "ID Ra stated in the order", "[Electropolished pipes](/electropolished-pipes/)"],
             ["Acid and chloride service", "As ordered", "904L, supplied electropolished", "As specified", "[High purity pipes](/high-purity-stainless-steel-pipes/)"],
             ["Electropolished fittings", "ASME BPE and as ordered", "304L, 316L", "To match the tube", "[EP fittings](/electropolished-pipe-fittings/)"]
@@ -757,7 +866,7 @@ export const STANDARD_GUIDES = {
           "Schedule: the wall series of a pipe size. Stainless schedules under ASME B36.19M carry an S (5S, 10S, 40S, 80S); the OD stays the same and the wall grows with the schedule. See the [pipe schedule chart](/pipe-schedule-chart/).",
           "ASTM A270: welded and seamless austenitic tubing for sanitary service such as dairy and food, with supplementary requirement S2 for pharmaceutical quality. See [A270 tubes](/astm-a270-electropolished-tubes/).",
           "ASTM A269: seamless and welded austenitic tubing for general corrosion-resisting and low- or high-temperature service, common on instrument lines. See [A269 tubing](/astm-a269-electropolished-tubing/).",
-          "ASTM A249: welded austenitic tubes for boilers, superheaters, heat exchangers and condensers. See [welded EP pipes](/electropolished-welded-erw-pipes/).",
+          "ASTM A249: welded austenitic tubes for boilers, superheaters, heat exchangers and condensers. See [ASTM A249 electropolished tubes](/astm-a249-electropolished-tubes/).",
           "ASTM A312: seamless and welded austenitic stainless pipe for high-temperature and general corrosive service, named by NPS and schedule. See [A312 pipes](/astm-a312-electropolished-pipes/).",
           "Heat number: the identity of the melt the steel came from. Chemistry is reported per heat, so the heat number ties each length to its analysis.",
           "EN 10204 3.1: an inspection certificate issued by the manufacturer and validated by an inspection representative independent of production, with test results for the products actually supplied. See the [3.1 certificate guide](/en-10204-31-mtc/).",
@@ -814,7 +923,7 @@ export const STANDARD_GUIDES = {
           {
             h3: "Grit Numbers Are Not a Finish Specification",
             paragraphs: [
-              "Older dairy specifications describe polish by abrasive grit (for example \"180 grit\"). The Ra a grit produces depends on the starting surface, the belt, the pressure and the operator, so a grit number cannot be converted to a reliable Ra. Replace grit callouts with a maximum Ra or an ASME BPE designation when you write a new specification."
+              "Older dairy specifications describe polish by abrasive grit (for example \"180 grit\"). The Ra a grit produces depends on the starting surface, the belt, the pressure and the operator, so a grit number cannot be converted to a reliable Ra. Replace grit callouts with a maximum Ra or an ASME BPE designation when you write a new specification. Guide ranges for 180, 240 and 320 grit, and a rewrite table, are in [180 vs 240 vs 320 grit finish](/blog/180-vs-240-vs-320-grit-finish-ra/)."
             ]
           }
         ]

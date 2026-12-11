@@ -17,7 +17,7 @@ export const SPEC_GUIDES = {
         h2: 'Tube, Not Pipe: How Electropolished Tubes Are Sized and Specified',
         paragraphs: [
           'Electropolished tube is ordered by outside diameter and a fixed wall thickness, not by nominal pipe size and schedule. A 1" tube is 25.4 mm OD in every wall thickness, so its bore changes with the wall; a 1" NPS pipe is 33.4 mm OD whatever its schedule. This is why hygienic systems, which are built around clamp ferrules and orbital weld heads that fit a fixed OD, use tube, and why mixing the two vocabularies in an enquiry is the most common cause of wrong quotations.',
-          'Tube for hygienic duty is made to [ASTM A270](/astm-a270-electropolished-tubes/) (sanitary tubing), [ASTM A269](/astm-a269-electropolished-tubing/) (general corrosion-resistant tubing) or the [ASME BPE](/asme-bpe-electropolished-tubes/) dimensional and finish tables that reference A270. Pipe to NPS schedules is covered on our main [electropolished pipes](/electropolished-pipes/) page.'
+          'Tube for hygienic duty is made to [ASTM A270](/astm-a270-electropolished-tubes/) (sanitary tubing), [ASTM A269](/astm-a269-electropolished-tubing/) (general corrosion-resistant tubing) or the [ASME BPE](/asme-bpe-electropolished-tubes/) dimensional and finish tables that reference A270. Pipe to NPS schedules is covered on our main [electropolished pipes](/electropolished-pipes/) page, and 316L tube by duty on [316L electropolished tubes](/ss-316l-electropolished-tubes/).'
         ],
         table: {
           caption: 'ASME BPE tube OD series with standard wall (product-contact tubing)',
@@ -210,7 +210,7 @@ export const SPEC_GUIDES = {
         bullets: [
           'Required: WFI, clean steam and hot purified water; bioprocess media, buffer and product lines; salted, acidic or brine food products; hot CIP supply; chloride-bearing process streams.',
           'Usually over-specified: ambient purified water for oral solids where the owner accepts [304L](/ss-304l-electropolished-pipes/); plain milk and beverage lines; utilities with no product contact.',
-          'Not enough: hot concentrated chlorides, seawater, and service where chloride stress corrosion cracking is a risk above roughly 60 °C. Review a higher alloy with your materials engineer.'
+          'Not enough: hot concentrated chlorides, seawater, and service where chloride stress corrosion cracking is a risk above roughly 60 °C. Review a higher alloy with your materials engineer; for acid service, see [SS 904L electropolished pipes and tubes](/ss-904l-electropolished-pipes/).'
         ]
       },
       {
@@ -232,7 +232,7 @@ export const SPEC_GUIDES = {
         bullets: [
           'Grade designation required on the certificate: 316L, 316/316L dual, or EN 1.4404 / 1.4435.',
           'Sulphur range if the material will be orbitally welded (ASME BPE: 0.005–0.017%).',
-          'Tube OD and wall or pipe NPS and schedule; finish designation (SF4 is typical for pharma).',
+          'Tube OD and wall or pipe NPS and schedule; finish designation (SF4 is typical for pharma). For tube, see [316L electropolished tubes](/ss-316l-electropolished-tubes/).',
           'Ferrite or Mo minimum limits if the owner specifies them.',
           'Certificates: EN 10204 3.1 traced to heat number, PMI per length, measured Ra report per electropolished lot.'
         ],
@@ -244,6 +244,212 @@ export const SPEC_GUIDES = {
       { q: 'What is the difference between EN 1.4404 and 1.4435?', a: 'Both are 316L-type steels. 1.4435 requires higher molybdenum and nickel, which lowers delta ferrite and slightly improves corrosion resistance. Many European pharma owners specify it; a 316L heat qualifies only if its certified chemistry falls within the 1.4435 ranges.' },
       { q: 'Why does sulphur content matter for 316L tube?', a: 'Sulphur changes how the weld pool flows. When two heats with different sulphur are orbitally welded, penetration shifts toward the lower-sulphur side. ASME BPE limits 316L tube sulphur to 0.005–0.017% so welds are consistent across heats.' },
       { q: 'How can I confirm I received 316L and not 304L?', a: 'By PMI. XRF analysis detects the molybdenum that 316L contains and 304L does not. Every length we supply is PMI-checked and recorded against its heat number on the EN 10204 3.1 certificate.' }
+    ]
+  },
+
+  '/ss-316l-electropolished-tubes/': {
+    updated: '2026-12-11',
+    sections: [
+      {
+        h2: "SS 316L Electropolished Tube: Which Standard for Which Line",
+        paragraphs: [
+          "316L electropolished tube is sized by its actual outside diameter and wall, not by NPS and schedule. Hygienic and pharmaceutical lines order it to ASTM A270, usually with ASME BPE dimensions and an SF1 or SF4 finish. Instrument and sample lines use ASTM A269, and welded tube to a heat-exchanger specification uses ASTM A249. The order must name one.",
+          "Tube and pipe do not mix: a 2 in tube has a 2.000 in OD; a 2 in pipe has a 2.375 in OD. OD x wall sizes are listed on our [EP size chart](/resources/ep-pipe-size-chart/). For 316L ordered by schedule, and for the grade's chemistry limits, see [SS 316L electropolished pipes](/ss-316l-electropolished-pipes/)."
+        ]
+      },
+      {
+        h2: "Pick the Standard by Duty",
+        table: {
+          caption: "Which standard and finish to name for 316L electropolished tube, by the line it goes into",
+          head: ["Duty", "Standard to name", "Finish to name", "Read more"],
+          rows: [
+            ["Dairy, food and beverage product lines", "ASTM A270", "SF1, or a maximum Ra; SF4 where the owner asks for electropolish", "[ASTM A270](/astm-a270-electropolished-tubes/)"],
+            ["Pharma and biotech: WFI, clean steam, buffer and product lines", "ASTM A270 with the pharmaceutical quality supplementary requirement, plus ASME BPE dimensions", "SF4", "[ASME BPE](/asme-bpe-electropolished-tubes/)"],
+            ["Instrument, sample and utility gas lines", "ASTM A269", "ID electropolished to a maximum Ra; OD to suit the fitting maker", "[ASTM A269](/astm-a269-electropolished-tubing/)"],
+            ["Welded tube to a heat-exchanger or condenser specification", "ASTM A249", "SF1, SF4 or a maximum Ra, plus an ID weld-bead limit", "[ASTM A249](/astm-a249-electropolished-tubes/)"]
+          ]
+        },
+        paragraphs: [
+          "A270 is the only one of the four written for sanitary tubing with special surface finishes. A269 and A249 say nothing about the bore finish, so on those orders the finish line carries the whole requirement."
+        ]
+      },
+      {
+        h2: "The A269 Carbon Footnote on Small 316L Tube",
+        paragraphs: [
+          "Footnote B to the chemistry table of ASTM A269-15a says that for small diameters or thin walls, or both, where many drawing passes are needed, a carbon maximum of 0.040% is necessary in TP304L, TP304LN, 316L and 316LN. Small OD means under 0.500 in (12.7 mm); light wall means under 0.049 in (1.2 mm) minimum wall. Most instrument tube falls inside one of the two limits."
+        ],
+        table: {
+          caption: "Does the A269 0.040% carbon footnote apply? (small OD: under 0.500 in; light wall: under 0.049 in)",
+          head: ["Tube OD x wall (in)", "OD under 0.500 in?", "Wall under 0.049 in?", "Footnote applies?"],
+          rows: [
+            ["1/4 x 0.035", "Yes", "Yes", "Yes"],
+            ["3/8 x 0.049", "Yes", "No", "Yes, by OD"],
+            ["1/2 x 0.035", "No (0.500 is not under 0.500)", "Yes", "Yes, by wall"],
+            ["1/2 x 0.049", "No", "No", "No"],
+            ["3/4 x 0.065", "No", "No", "No"]
+          ]
+        },
+        subsections: [
+          {
+            h3: "What to Write If You Need 0.030% Carbon",
+            paragraphs: [
+              "If your piping specification needs the 0.030% carbon maximum of UNS S31603 on small A269 tube, write it on the order line, for example \"C 0.030% max\", so the quotation and the 3.1 certificate are checked against it. The footnote is part of A269; for A270 or A249 tube, the carbon limit is the one in that standard's own table."
+            ]
+          }
+        ]
+      },
+      {
+        h2: "Sulphur, Orbital Welding and 316L Tube",
+        paragraphs: [
+          "ASME BPE limits sulphur in 316L tube to 0.005–0.017%. The reason is the weld pool: when two heats with different sulphur are orbitally welded, penetration shifts toward the lower-sulphur side, and a weld procedure set up on one heat may not fully penetrate the next. For tube that will be orbitally welded, ask for the sulphur range on the order and check it on the certificate. Our article on [316L sulphur content and orbital welding](/blog/316l-sulfur-content-orbital-welding/) explains the effect in more detail."
+        ]
+      },
+      {
+        h2: "316L, 304L or 904L Tube?",
+        bullets: [
+          "316L: the usual choice where chlorides are present, and for WFI, clean steam, hot purified water, brines and acidic food products. Its molybdenum is what 304L lacks.",
+          "304L: often accepted for plain milk and beverage lines and for ambient purified water, where the owner allows it. See [SS 304L electropolished pipes](/ss-304l-electropolished-pipes/).",
+          "904L: for acid service where 316L corrodes too fast. See [SS 904L electropolished pipes and tubes](/ss-904l-electropolished-pipes/) for test data against 316.",
+          "Mixed grades on one project: PMI tells 316L from 304L by its molybdenum. We PMI every length and record the result against the heat number."
+        ]
+      },
+      {
+        h2: "RFQ Lines for 316L EP Tube, by Use",
+        bullets: [
+          "Pharma: ASTM A270 pharmaceutical quality / ASME BPE, TP316L welded, 1.5 in OD x 0.065 in wall, ID SF4, S 0.005–0.017%, EN 10204 3.1.",
+          "Dairy: ASTM A270 TP316L welded, 2 in OD x 0.065 in wall, ID SF1, EN 10204 3.1.",
+          "Instrument: ASTM A269 TP316L seamless, 1/4 in OD x 0.035 in wall, annealed, C 0.030% max, ID electropolished Ra 0.38 µm max.",
+          "Exchanger tube: ASTM A249 TP316L welded, 3/4 in OD x 0.065 in wall, ID SF4, ID weld bead to drawing.",
+          "Add length per piece and total metres per size. Every lot comes with an EN 10204 3.1 certificate traced to heat number, NABL-lab chemistry, PMI on every length and an Ra report per EP lot.",
+          "Send it through the contact page; we reply with a quotation within 30 minutes, 24x7."
+        ],
+        cta: { label: "Request a 316L EP tube quotation", href: "/contact-us/" }
+      }
+    ],
+    faqs: [
+      { q: "Which standard is 316L electropolished tube made to?", a: "It depends on the line. Hygienic and pharmaceutical tube is ordered to ASTM A270, usually with ASME BPE dimensions. Instrument and sample tubing is ordered to ASTM A269, and welded tube to a heat-exchanger specification to ASTM A249." },
+      { q: "What is the difference between 316L tube and 316L pipe?", a: "Tube is sized by actual OD and wall; pipe is sized by NPS and schedule. A 2 in tube has a 2.000 in OD, while a 2 in pipe has a 2.375 in OD, so the fittings and clamps for one do not fit the other." },
+      { q: "Which finish should I order for pharmaceutical 316L tube?", a: "SF4 is the usual choice for pharmaceutical product, WFI and clean steam lines: mechanically polished and electropolished, Ra 0.38 µm (15 µin) maximum. SF1, mechanically polished to Ra 0.51 µm (20 µin) maximum, suits many dairy and food lines." },
+      { q: "Does ASTM A269 allow more carbon in small 316L tube?", a: "Yes. A footnote to the A269-15a chemistry table allows a carbon maximum of 0.040% in 316L for tube under 0.500 in OD or under 0.049 in wall, or both. If you need 0.030% maximum, write it on the order." },
+      { q: "Why does sulphur matter for 316L tube that will be orbitally welded?", a: "Sulphur changes how the weld pool flows. When heats with different sulphur are welded together, penetration shifts toward the lower-sulphur side. ASME BPE limits 316L tube sulphur to 0.005–0.017% to keep heats consistent." }
+    ],
+    sources: ['https://store.astm.org/a0269_a0269m-15a.html', 'https://store.astm.org/a0270_a0270m-24.html']
+  },
+
+  '/ss-904l-electropolished-pipes/': {
+    updated: '2026-12-11',
+    sections: [
+      {
+        h2: "SS 904L Electropolished Pipe and Tube: When 316L Is Not Enough",
+        paragraphs: [
+          "904L (UNS N08904) is a low-carbon superaustenitic stainless steel: 19–23% chromium, 23–28% nickel, 4–5% molybdenum and 1–2% copper. Against 316 it resists chloride pitting and crevice corrosion better, and its copper helps in reducing acids such as dilute sulphuric. It is not immune: hot strong acids and aerated seawater can still attack it.",
+          "Sakshi Forge supplies 904L pipe and tube electropolished. This page is about choosing and ordering it for an electropolished line: what the test data shows against 316, where 316L is still the better buy, and what to put on the RFQ. For the mill-finish product, see [SS 904L seamless pipe](/seamless-pipes/ss-904l-seamless-pipe/)."
+        ]
+      },
+      {
+        h2: "904L Chemistry: ASTM Range and a Typical Heat",
+        table: {
+          caption: "UNS N08904 composition, % by weight: ASTM range and typical values (ATI 904L technical data sheet)",
+          head: ["Element", "ASTM range (N08904)", "Typical heat", "What it does"],
+          rows: [
+            ["Carbon", "0.020 max", "0.015", "Kept low so the alloy can be used in the welded condition"],
+            ["Chromium", "19.00–23.00", "20.50", "With Mo and Ni, gives pitting resistance above 316 and 317 in many media"],
+            ["Nickel", "23.00–28.00", "24.5", "Main reason for better chloride stress corrosion cracking resistance than 304"],
+            ["Molybdenum", "4.00–5.00", "4.50", "Chloride pitting and crevice resistance; also helps against stress corrosion cracking"],
+            ["Copper", "1.00–2.00", "1.50", "Added resistance to reducing media such as hot phosphoric and dilute sulphuric acid"],
+            ["Manganese", "2.00 max", "1.60", "Residual limit"],
+            ["Silicon", "1.00 max", "0.50", "Residual limit"],
+            ["Phosphorus", "0.045 max", "0.035", "Residual limit"],
+            ["Sulphur", "0.035 max", "0.003", "Residual limit"]
+          ]
+        },
+        paragraphs: [
+          "Compare the nickel and molybdenum with 316L (10–14% Ni, 2–3% Mo): 904L carries roughly twice as much of each, which is where both its resistance and its higher cost come from. Our [PREN guide](/blog/pren-corrosion-resistance-stainless-grades/) works out the pitting resistance number for 304, 316L and 904L."
+        ]
+      },
+      {
+        h2: "Acid Test Data: 904L Against 316",
+        table: {
+          caption: "Corrosion rate in boiling laboratory solutions, mpy (mm/a). Typical ATI data, not design values",
+          head: ["Boiling solution", "316", "904L"],
+          rows: [
+            ["10% sulphuric acid", "636 (16.2)", "101 (2.57)"],
+            ["1% hydrochloric acid", "226 (5.74)", "21.6 (0.55)"],
+            ["50% sodium hydroxide", ">100 (>2.5)", "9.6 (0.24)"],
+            ["10% sulfamic acid", "63.6 (1.62)", "9.1 (0.23)"],
+            ["10% sodium bisulfate", "41.5 (1.06)", "8.9 (0.23)"],
+            ["10% oxalic acid", "40.1 (1.02)", "27.1 (0.69)"],
+            ["45% formic acid", "10.9 (0.28)", "7.7 (0.20)"],
+            ["20% phosphoric acid", "0.20 (<0.01)", "0.5 (0.01)"],
+            ["20% acetic acid", "0.1 (<0.01)", "0.6 (0.02)"]
+          ]
+        },
+        subsections: [
+          {
+            h3: "How to Read These Numbers",
+            paragraphs: [
+              "In boiling 10% sulphuric acid, 904L corrodes about six times slower than 316, but 101 mpy (2.57 mm a year) is still far too fast for a thin-wall tube. Better than 316 is not the same as suitable. In boiling 20% acetic and 20% phosphoric acid both alloys are below 1 mpy, so those tests do not separate them.",
+              "These are short laboratory tests in pure, boiling solutions. Plant streams carry impurities, chlorides and temperature swings that change the rate. ATI states that its data are typical and not for final design, so for a new acid duty, base the choice on a corrosion test in your own medium or on documented service experience."
+            ]
+          }
+        ]
+      },
+      {
+        h2: "Chlorides: Crevice Corrosion and Stress Corrosion Cracking",
+        table: {
+          caption: "Temperature at which crevice attack starts, ASTM G48 10% ferric chloride test (ATI and Rolled Alloys data sheets)",
+          head: ["Alloy", "Onset of crevice attack", "Reading"],
+          rows: [
+            ["316", "27 °F (−3 °C)", "Attacked below room temperature in this test"],
+            ["317", "35 °F (2 °C)", "Only slightly better than 316"],
+            ["904L", "65 °F (18 °C)", "Clearly better, but still attacked at a moderate temperature"]
+          ]
+        },
+        paragraphs: [
+          "In ATI's U-bend tests over 1,000 hours, 316 cracked in boiling 42% magnesium chloride, 33% lithium chloride and 26% sodium chloride. 904L also cracked in the magnesium and lithium chloride solutions, but did not crack in boiling 26% sodium chloride. That is good resistance to chloride stress corrosion cracking, not total resistance.",
+          "ATI also states that 904L is not totally resistant to environments such as aerated seawater. In high-conductivity water such as seawater, 904L is the more noble metal and can cause galvanic corrosion of a less resistant metal joined to it. For seawater duty, review a higher alloy with your materials engineer."
+        ]
+      },
+      {
+        h2: "When 904L Earns Its Cost, and When 316L Is the Better Buy",
+        bullets: [
+          "904L: acid service where 316L corrodes too fast in testing, such as dilute sulphuric acid, chloride-bearing acids, sulfamic acid and bisulfate solutions. ATI lists utility scrubbers, and acid and fertilizer production, among the services where it has performed well.",
+          "316L: WFI, purified water, clean steam, dairy, food and CIP service. There 316L with an SF4 finish is the usual specification, and 904L adds cost without a benefit. See [SS 316L electropolished pipes](/ss-316l-electropolished-pipes/) and [316L electropolished tubes](/ss-316l-electropolished-tubes/).",
+          "Neither: aerated seawater and hot concentrated chlorides. Review a higher alloy.",
+          "Welded systems: the low carbon gives 904L resistance to intergranular corrosion in the welded condition. ASTM A262 Practice E or ASTM A708 are the tests most often applied to N08904. If your specification needs one, name it on the order."
+        ]
+      },
+      {
+        h2: "Standards That Cover 904L Tube and Pipe",
+        paragraphs: [
+          "N08904 appears in the chemistry table of ASTM A269, the general-service tubing standard, with carbon at 0.020% maximum. Rolled Alloys lists ASME SB-625, SB-673, SB-674, SB-677 and SB-649 as specifications for the alloy. Which one applies depends on the product form and on your piping class, so name the standard your piping class calls for, and we confirm it in the quotation.",
+          "If a drawing gives only \"904L\" with no standard, the chemistry is not in doubt but the dimensions, tests and tolerances are. Settle the standard before comparing quotations."
+        ]
+      },
+      {
+        h2: "Ordering 904L Electropolished",
+        bullets: [
+          "Product form and standard: tube by OD x wall, or pipe by NPS x schedule, with the standard named.",
+          "Finish: SF1 or SF4, or a maximum Ra in µm, and whether it applies to the ID, the OD or both.",
+          "Intergranular corrosion test (A262 Practice E or A708) if your specification requires one.",
+          "Length per piece and total metres per size.",
+          "Documents: EN 10204 3.1 certificate traced to heat number, NABL-lab chemistry, PMI on every length (it tells 904L from 316L by its nickel and copper) and an Ra report per EP lot.",
+          "Send it through the contact page; we reply with a quotation within 30 minutes, 24x7."
+        ],
+        cta: { label: "Request a 904L EP pipe or tube quotation", href: "/contact-us/" }
+      }
+    ],
+    faqs: [
+      { q: "What is 904L stainless steel?", a: "904L (UNS N08904) is a low-carbon superaustenitic stainless steel with 19–23% chromium, 23–28% nickel, 4–5% molybdenum and 1–2% copper. It is used where 316L does not resist the acid or chloride content of the process." },
+      { q: "Is 904L better than 316L?", a: "For chloride pitting, crevice corrosion and many acids, yes. In ATI's boiling 10% sulphuric acid test, 904L corroded at 101 mpy against 636 mpy for 316. For WFI, dairy and food service, 316L is normally enough and costs less." },
+      { q: "Can 904L be used in seawater?", a: "Not as a safe default. ATI states that 904L is not totally resistant to environments such as aerated seawater, and in the G48 ferric chloride test crevice attack starts at about 18 °C. Review a higher alloy for seawater duty." },
+      { q: "Which standards cover 904L tube and pipe?", a: "N08904 is listed in ASTM A269 for tubing. Rolled Alloys lists ASME SB-625, SB-673, SB-674, SB-677 and SB-649 for the alloy. Name the standard your piping class calls for on the order." },
+      { q: "How do I confirm I received 904L and not 316L?", a: "By PMI. 904L carries about twice the nickel of 316L, plus copper, so an XRF reading separates them. We PMI every length and record it against the heat number on the EN 10204 3.1 certificate." }
+    ],
+    sources: [
+      'https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/superaustenitic/ati_904l_tds_en_v1.pdf',
+      'https://www.rolledalloys.ca/wp-content/uploads/904L_Datasheet_rolled-alloyso.pdf',
+      'https://store.astm.org/a0269_a0269m-15a.html'
     ]
   },
 

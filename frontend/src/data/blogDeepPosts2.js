@@ -147,7 +147,7 @@ ${cta('Want tube that arrives inspection-ready?', 'Every length we supply is PMI
 </ul>
 
 <h2>6. Surface Roughness (Ra) Measurement</h2>
-<p>Measure internal Ra with a stylus profilometer on a sample of lengths from each lot, reaching into the bore at the ends. Use the cut-off length and evaluation length your specification names; 0.8 mm is the common cut-off for polished tube. Measure in the axial direction, take several readings around the circumference and record them. Compare the results with the lot's Ra report and the ordered designation: SF4 to ASME BPE means 0.38 µm (15 µin) maximum on the bore, SF1 means 0.51 µm (20 µin) maximum without electropolishing. Our article on <a href="/blog/ra-value-ep-pipes-surface-finish/">Ra values for EP pipes</a> explains the designations.</p>
+<p>Measure internal Ra with a stylus profilometer on a sample of lengths from each lot, reaching into the bore at the ends. Use the cut-off length and evaluation length your specification names; 0.8 mm is the common cut-off for polished tube. Measure in the axial direction, take several readings around the circumference and record them. Compare the results with the lot's Ra report and the ordered designation: SF4 to ASME BPE means 0.38 µm (15 µin) maximum on the bore, SF1 means 0.51 µm (20 µin) maximum without electropolishing. Our article on <a href="/blog/ra-value-ep-pipes-surface-finish/">Ra values for EP pipes</a> explains the designations, and our guide on <a href="/blog/how-to-read-surface-roughness-report/">how to read a surface roughness report</a> covers cut-off, direction and the acceptance rule.</p>
 <p>Ra is an average and can hide isolated defects. A low Ra reading does not clear a scratch or a pit that you can see; the visual inspection below is a separate check.</p>
 
 <h2>7. Visual and Borescope Inspection of the Bore</h2>
@@ -2192,6 +2192,184 @@ ${cta("Send the drawing note, not a guess", "Paste the tube and fitting notes fr
       { q: "Does DIN 11866 H3 mean electropolished?", a: "No. In Alfa Laval's table, H3 asks for an inner Ra below 0.8 µm, including the weld area, with a pickled or polished outside. Electropolishing has to be ordered separately, for example as ASME BPE SF4 at 0.38 µm Ra maximum." },
       { q: "Can I order a DIN 11850 line in ASTM A270 tube?", a: "Only if the line is redesigned. DIN 11850 and EN 10357-A use metric outside diameters, such as 29 mm at DN25, while a 1 inch A270 / BPE tube is 25.40 mm. Fittings, clamps and weld heads follow the series, so nearest-size swaps do not work." },
       { q: "Which EN 10357 series matches ASME BPE?", a: "Series C. Alfa Laval's overview states that EN 10357-C follows ASME BPE sizes, while series A follows the old DIN 11850 sizes and series D follows ISO 2037." }
+    ]
+  },
+  {
+    id: "how-to-read-surface-roughness-report",
+    slug: "how-to-read-surface-roughness-report",
+    seoTitle: "How to Read a Surface Roughness Report for EP Tube",
+    title: "How to Read a Surface Roughness Report for Electropolished Tube: Cut-off, Stylus, Direction, the 16% Rule and a Worked SF4 Example",
+    category: "Surface Finish & EP",
+    date: "December 11, 2026",
+    readTime: "12 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "Read an Ra report line by line: cut-off, evaluation length, stylus tip, direction, the 16% rule vs the max rule, Rz vs Ra, and a worked SF4 pass/fail example.",
+    image: "",
+    tags: ["Surface Roughness", "Ra Report", "ISO 4288", "ISO 4287", "Cut-off", "Rz", "ASME BPE", "SF4", "Receiving Inspection"],
+    keyTakeaways: [
+      "Read the header before the numbers: standard, cut-off (λc), evaluation length, stylus tip radius, measuring direction and the location of each trace.",
+      "In the ISO 4288 setup table, an Ra between 0.1 and 2 µm calls for a 0.8 mm cut-off, a 4 mm evaluation length and a 2 µm stylus tip. Below 0.1 µm Ra the table moves to a 0.25 mm cut-off.",
+      "A limit written as plain \"Ra 0.38\" is judged by the 16% rule; \"Ra max 0.38\" is judged by the max rule. The same set of readings can pass one and fail the other.",
+      "Rz does not mean the same thing on every report. Ask which standard the instrument follows before you compare Rz values from two labs.",
+      "A roughness trace does not see cracks, scratches or pits. Visual inspection of the bore is a separate check."
+    ],
+    content: `
+<p><strong>Quick answer:</strong> A roughness report is only as good as its header. Before you look at the Ra value, check the standard, the cut-off (λc), the evaluation length, the stylus tip, the direction and the location of each trace, and whether acceptance follows the max rule or the ISO 4288 16% rule. Then judge every reading, not the average.</p>
+
+<p>This article is for the quality engineer or buyer who has an Ra report in hand, for a lot of electropolished tube or fittings, and has to decide whether to accept it. It does not repeat what Ra is or which Ra each finish needs. For that, see our article on <a href="/blog/ra-value-ep-pipes-surface-finish/">Ra values and the ASME BPE finish chart</a> and the <a href="/blog/sf1-vs-sf4-surface-finish/">SF1 vs SF4 comparison</a>. Here we deal with the report itself: what each field means, what it should say for polished tube, and how the acceptance rule changes the verdict.</p>
+
+<p>The measuring rules quoted below come from Mitutoyo's <em>Quick Guide to Surface Roughness Measurement</em>, which summarises EN ISO 4287 (parameters), EN ISO 4288 (measuring conditions and evaluation), EN ISO 16610-21 (filters) and EN ISO 1302 (drawing symbols). The SF1 and SF4 limits are the ASME BPE values: SF1 at 0.51 µm (20 µin) Ra maximum, mechanically polished, and SF4 at 0.38 µm (15 µin) Ra maximum, mechanically polished and electropolished.</p>
+
+<h2>1. What the Instrument Actually Measures</h2>
+<p>A stylus profilometer drags a diamond tip across the surface and records its height. Per Mitutoyo's guide, the tip itself filters the trace (it cannot enter a valley narrower than itself); a λs filter then gives the primary profile (P), and a λc filter strips out waviness to leave the roughness profile (R), on which Ra and Rz are computed.</p>
+<p>Two consequences matter to a buyer. First, the cut-off λc decides what counts as roughness: change it, and the same surface gives a different Ra. Second, the guide says that surface imperfections such as cracks, scratches and dents are not part of the profile and should not be included in the recording. A roughness report is therefore not a defect report. Pits, haze and weld defects on an electropolished bore are found by looking, which is why our <a href="/blog/ep-pipe-inspection-checklist/">EP pipe inspection checklist</a> treats visual examination as its own step.</p>
+
+<h2>2. The Header: Ten Fields to Check Before the Numbers</h2>
+<p>Most disputes about Ra are disputes about the measuring conditions. A good report states them all. Use this table as a reading guide; the "what it should say" column is what we would expect for polished or electropolished tube with an Ra limit of 0.38 or 0.51 µm.</p>
+<table>
+<thead><tr><th>Report field</th><th>What it should say</th><th>Why it matters</th><th>Red flag</th></tr></thead>
+<tbody>
+<tr><td>Standard</td><td>The standard and edition the instrument follows, e.g. ISO 4287/4288 or ASME B46.1</td><td>Parameter definitions and default conditions come from it</td><td>No standard named</td></tr>
+<tr><td>Parameter</td><td>Ra (and Rz or others only if ordered)</td><td>The order names the parameter that is judged</td><td>A different parameter reported than ordered</td></tr>
+<tr><td>Cut-off λc</td><td>0.8 mm for Ra over 0.1 µm (see section 4)</td><td>Sets the line between roughness and waviness</td><td>Missing, or 2.5 mm on a polished bore</td></tr>
+<tr><td>Evaluation length ln</td><td>Normally 5 × λc, i.e. 4 mm at 0.8 mm cut-off</td><td>Fewer sampling lengths give a less stable result</td><td>Shorter than 5 × λc with no note why</td></tr>
+<tr><td>Filter</td><td>The filter type, e.g. Gaussian (the filter Mitutoyo's guide describes for separating roughness from waviness)</td><td>The filter shapes the roughness profile the parameters are computed on</td><td>Not stated</td></tr>
+<tr><td>Stylus tip radius</td><td>2 µm for this Ra range</td><td>The tip radius filters the profile: a larger tip cannot follow fine valleys</td><td>5 µm or larger on an EP bore</td></tr>
+<tr><td>Direction</td><td>At right angles to the polishing lay</td><td>Traces along the lay read lower than the surface really is</td><td>Direction not recorded</td></tr>
+<tr><td>Location</td><td>Which piece, which end, how far in, which clock position, weld zone or parent metal</td><td>Lets you repeat the trace and see whether the worst spot was measured</td><td>One reading with no location</td></tr>
+<tr><td>Acceptance rule</td><td>Max rule or 16% rule, matching the order</td><td>Decides pass or fail on the same data (section 5)</td><td>Pass/fail stated with no rule</td></tr>
+<tr><td>Traceability</td><td>Lot or heat number, instrument, calibration date, operator</td><td>Ties the report to the material and the material to its <a href="/en-10204-31-mtc/">EN 10204 3.1 certificate</a></td><td>No link to a heat or lot number</td></tr>
+</tbody>
+</table>
+
+<h2>3. The Parameters You May See, and Which One to Judge</h2>
+<p>Instruments print many parameters at once. The table below covers the ones that appear on tube and fitting reports. The definitions follow ISO 4287 as described by Mitutoyo, Keyence and the Wikipedia summary of profile roughness parameters.</p>
+<table>
+<thead><tr><th>Parameter</th><th>In plain words</th><th>What it tells an EP buyer</th></tr></thead>
+<tbody>
+<tr><td>Ra</td><td>The average distance of the profile from its mean line</td><td>The number ASME BPE finishes are written in. Stable, but blind to a single deep scratch</td></tr>
+<tr><td>Rq</td><td>The root-mean-square of the same deviations</td><td>Close to Ra on a uniform surface. Rarely ordered for tube</td></tr>
+<tr><td>Rz (ISO)</td><td>The mean of the peak-to-valley heights of the five sampling lengths</td><td>Reacts more to individual peaks and valleys than Ra does</td></tr>
+<tr><td>Rz1max</td><td>The largest of those five peak-to-valley heights</td><td>Picks up the single worst groove in the trace</td></tr>
+<tr><td>Rt</td><td>Highest peak to deepest valley over the whole evaluation length</td><td>The harshest height figure. Always at least as large as Rz1max</td></tr>
+<tr><td>RSm</td><td>The mean spacing of the profile elements</td><td>A spacing figure, not a height. Useful only when the order asks for it</td></tr>
+</tbody>
+</table>
+<p>Because Ra is the mean of the whole profile, it is hardly affected by individual peaks or valleys; Mitutoyo's guide calls it "only of minor importance" and recommends Rz1max where single deviations matter, such as sealing surfaces. Wikipedia notes that Ra dominates because early meters could only measure Ra. ASME BPE writes its finishes in Ra, so Ra is the number you judge. If isolated deep scratches on a clamp face matter to you, order Rz or Rz1max as a second criterion.</p>
+<p><strong>Watch the name Rz.</strong> It has not always meant the same thing. The Wikipedia summary lists R<sub>z DIN</sub> (the average of the per-sampling-length peak-to-valley heights, the same idea as the current ISO Rz) and R<sub>z JIS</sub>, the Japanese Industrial Standard definition based on the five highest peaks and five lowest valleys. Two labs that both print "Rz" can be computing different things. Before you compare Rz values from a supplier and from your own lab, check that both name the same standard.</p>
+
+<h2>4. Cut-off, Evaluation Length and Stylus Tip: the Setup Table</h2>
+<p>EN ISO 4288 links the expected roughness to the measuring setup. The rows of Mitutoyo's setup table that cover polished and electropolished surfaces are reproduced below (the non-periodic column, which the table gives for ground, honed and lapped surfaces):</p>
+<table>
+<thead><tr><th>Ra range (µm)</th><th>Rz range (µm)</th><th>Max. stylus tip r<sub>tip</sub> (µm)</th><th>Cut-off λc = lr (mm)</th><th>Evaluation length ln (mm)</th><th>Stylus travel lt (mm)</th></tr></thead>
+<tbody>
+<tr><td>over 0.006 to 0.02</td><td>over 0.025 to 0.1</td><td>2</td><td>0.08</td><td>0.4</td><td>0.48</td></tr>
+<tr><td>over 0.02 to 0.1</td><td>over 0.1 to 0.5</td><td>2</td><td>0.25</td><td>1.25</td><td>1.5</td></tr>
+<tr><td>over 0.1 to 2</td><td>over 0.5 to 10</td><td>2 (see note)</td><td>0.8</td><td>4</td><td>4.8</td></tr>
+<tr><td>over 2 to 10</td><td>over 10 to 50</td><td>5</td><td>2.5</td><td>12.5</td><td>15</td></tr>
+</tbody>
+</table>
+<p><em>Source: Mitutoyo, Quick Guide to Surface Roughness Measurement, setups to EN ISO 4288. Note: the guide adds that a 5 µm tip may be used when Rz is over 3 µm or Ra over 0.5 µm.</em></p>
+<p>What this means for electropolished tube:</p>
+<ul>
+<li><strong>SF1 and SF4 limits sit in the 0.1–2 µm row.</strong> For a lot that reads around 0.2–0.4 µm, the table gives a 0.8 mm cut-off, a 4 mm evaluation length (five sampling lengths of 0.8 mm), 4.8 mm of stylus travel and a 2 µm tip. This matches the 0.8 mm cut-off commonly used for polished tube.</li>
+<li><strong>Very smooth readings move to the next row.</strong> If a well electropolished bore reads 0.1 µm or less, the table points to a 0.25 mm cut-off and a 1.25 mm evaluation length. A report that shows 0.08 µm at a 0.8 mm cut-off is not wrong on its face, but it is worth asking the lab how it chose the cut-off.</li>
+<li><strong>The 5 µm tip note does not apply to an SF4 bore.</strong> It is allowed only above Ra 0.5 µm or Rz 3 µm. A bore that must stay at or below 0.38 µm Ra should be traced with a 2 µm tip.</li>
+<li><strong>Short pieces need a note.</strong> The guide's first practical tip says that if there is not enough room for the full stylus travel, the number of sampling lengths must be reduced and recorded. Short fittings and the ends of small-bore tube are typical cases. A report that measured three sampling lengths instead of five should say so.</li>
+</ul>
+<p>On tube the stylus usually traces a short distance inside each end. For readings deeper in the bore or inside a fitting, write the location into the order; our <a href="/blog/electropolished-fittings-buyers-guide/">guide to electropolished fittings</a> covers which shapes allow it.</p>
+
+<h2>5. The 16% Rule and the Max Rule: Same Readings, Different Verdict</h2>
+<p>Roughness values vary from trace to trace. Mitutoyo's guide puts the spread of the vertical parameters (Rt, Rz, Rz1max and Ra) at roughly −20% to +30%, so one trace does not prove compliance. EN ISO 4288, Annex A, gives two ways to judge a set of traces:</p>
+<ul>
+<li><strong>Max rule.</strong> Applies to limits written with the suffix "max", such as "Ra max 0.38". Measure at least three positions on the surface where the highest values are expected. No trace may exceed the limit.</li>
+<li><strong>16% rule.</strong> Applies to limits written without "max", such as "Ra 0.38". Up to 16% of the measured values may exceed the limit. The guide gives a step-by-step procedure for it, shown below for an SF4 limit of 0.38 µm.</li>
+</ul>
+<table>
+<thead><tr><th>Step (16% rule)</th><th>What you do</th><th>Passes if</th><th>For an Ra limit of 0.38 µm</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Take one trace</td><td>It is below 70% of the limit</td><td>First trace below 0.266 µm</td></tr>
+<tr><td>2</td><td>Otherwise take two more traces at other points</td><td>All three are below the limit</td><td>Three traces all below 0.38 µm</td></tr>
+<tr><td>3</td><td>Otherwise take nine more traces at other points</td><td>No more than two of the twelve exceed the limit</td><td>At most two of twelve traces above 0.38 µm</td></tr>
+</tbody>
+</table>
+<p>The rule counts full traces, not sampling lengths.</p>
+<p><strong>Which rule does ASME BPE use?</strong> ASME BPE gives its Ra figures as maximum values, and the pages on our site that explain the BPE chart treat them that way: a single reading over the limit fails. A purchase order that only says "SF4" or "Ra 0.38 µm" leaves room for argument, because a lab working to ISO 4288 conventions may read an unsuffixed figure under the 16% rule. The cure is one word on the order: write "Ra max 0.38 µm (15 µin), max rule" and the question goes away. Our article on <a href="/blog/how-to-specify-electropolished-pipe/">how to specify electropolished pipe</a> shows where this goes in a full specification line.</p>
+
+<h2>6. Direction and Location</h2>
+<p>Mitutoyo's guide defines the actual profile in the direction that gives the highest roughness value, normally at right angles to the lay of the machining marks. On polished tube the lay comes from the polishing heads, and a trace that runs along the polishing lines reads lower than one across them. The report should state the direction. If it does not, ask.</p>
+<p>Location matters for the same reason: the max rule asks for traces where the highest values are expected, which on welded tube can be the weld zone and on a formed fitting the inside of the bend. For how weld zones behave on EP tube, see our article on <a href="/blog/orbital-welding-ep-tube/">orbital welding of EP tube</a>.</p>
+
+<h2>7. Worked Example: Reading Two Reports for the Same SF4 Lot</h2>
+<p>The figures below are illustrative. They are not from a real lot. They show how the acceptance rule changes the result. Order: 316L tube to ASTM A270, bore ASME BPE SF4, Ra 0.38 µm (15 µin). Both reports name ISO 4288, a 0.8 mm cut-off, a 4 mm evaluation length, a Gaussian filter, a 2 µm tip and traces across the lay.</p>
+<table>
+<thead><tr><th>Trace</th><th>Location</th><th>Report A, Ra (µm)</th><th>Report B, Ra (µm)</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>End 1, 12 o'clock, parent</td><td>0.30</td><td>0.30</td></tr>
+<tr><td>2</td><td>End 1, 6 o'clock, weld zone</td><td>0.27</td><td>0.41</td></tr>
+<tr><td>3</td><td>End 2, 3 o'clock, parent</td><td>0.34</td><td>0.33</td></tr>
+<tr><td>4–12</td><td>Further positions, both ends</td><td>not needed</td><td>0.29, 0.31, 0.35, 0.28, 0.36, 0.32, 0.30, 0.37, 0.33</td></tr>
+</tbody>
+</table>
+<p><strong>Report A.</strong> Trace 1 at 0.30 µm is above 70% of the limit (0.266 µm), so step 1 does not settle it. Traces 2 and 3 are taken; all three are below 0.38 µm. Under the 16% rule the lot complies at step 2. Under the max rule it also complies: three positions, none over the limit, one of them in the weld zone. Accept.</p>
+<p><strong>Report B.</strong> Trace 2, in the weld zone, reads 0.41 µm. Step 2 fails, so nine more traces are taken. Of the twelve, only one is above the limit, so under the 16% rule the lot complies. Under the max rule it fails, because one trace is over 0.38 µm. A buyer who ordered "Ra max" rejects or holds the lot; a buyer whose order said only "Ra 0.38" may find the supplier's lab has accepted it. The data is the same. The wording of the order decided the outcome.</p>
+<p>Report B also shows why location matters: had the first three traces all been on parent metal, nobody would have seen the weld-zone value.</p>
+
+${cta("Need EP tube with an Ra report you can check?", "Send the grade, OD × wall, finish and your acceptance rule. We quote within 30 minutes, 24×7, and each EP lot carries an internal Ra report alongside its EN 10204 3.1 certificate.")}
+
+<h2>8. Decision Rule</h2>
+<ul>
+<li><strong>Header incomplete</strong> (no cut-off, no direction or no location): do not judge the numbers yet. Ask for the missing fields first.</li>
+<li><strong>Setup outside the ISO 4288 table</strong> for the Ra range (for example a 2.5 mm cut-off or a 5 µm tip on an SF4 bore): ask for a re-measure with the table setup before you accept.</li>
+<li><strong>Order says "max"</strong>: every trace must be at or below the limit. One trace over fails.</li>
+<li><strong>Order has no "max"</strong>: apply the 16% rule step by step, and only if your contract allows it. For pharma and BPE work, change the order wording rather than rely on it.</li>
+<li><strong>Rz or Rz1max ordered</strong>: check that the report and your lab use the same Rz definition before comparing values.</li>
+<li><strong>All traces pass</strong>: still examine the bore visually. A passing trace does not rule out pits or scratches.</li>
+</ul>
+
+<h2>9. Worked RFQ Line</h2>
+<p>To get a report you can judge, put the measuring conditions into the enquiry. An example line for SF4 tube:</p>
+<blockquote><p>316L tube to ASTM A270, ASME BPE dimensions, 1.5 in OD × 0.065 in wall. Bore finish ASME BPE SF4, Ra max 0.38 µm (15 µin), max rule. Measure to ISO 4287/4288 or ASME B46.1: cut-off 0.8 mm, evaluation length 4 mm (5 × λc), 2 µm stylus tip, at right angles to the lay. At least three traces per sampled length, at both ends, including the weld zone. Report to state instrument, calibration date, filter, direction, location and every individual reading, and to reference the heat number on the EN 10204 3.1 certificate.</p></blockquote>
+<p>Use the same structure for SF1 (Ra max 0.51 µm / 20 µin). If your drawing gives the limit in microinches, our <a href="/resources/ra-surface-finish-converter/">Ra converter</a> turns it into micrometres (1 µin = 0.0254 µm). If the drawing gives a grit number instead of an Ra, read our article on <a href="/blog/180-vs-240-vs-320-grit-finish-ra/">180, 240 and 320 grit versus Ra</a> before you write the line.</p>
+
+<h2>10. Receiving Check</h2>
+<ol>
+<li>Match the report to the delivery: lot or heat number on the report, the tube markings and the 3.1 certificate.</li>
+<li>Check the header against section 2: standard, parameter, cut-off, evaluation length, filter, tip, direction, location, rule.</li>
+<li>Read every individual trace, not only the summary line. Look for the highest value and where it was taken.</li>
+<li>Apply the rule your order names. Record the verdict and the rule on your inspection sheet.</li>
+<li>Re-measure a sample at the same setup; if values differ, compare setups first.</li>
+<li>Examine the bore visually in good light, independent of the Ra result.</li>
+</ol>
+
+<h2>11. Common Mistakes</h2>
+<ul>
+<li><strong>Judging the average:</strong> one mean Ra for the lot hides the trace that fails the max rule.</li>
+<li><strong>Comparing labs with different setups:</strong> cut-off and tip size change Ra on the same bore.</li>
+<li><strong>Measuring along the lay:</strong> the value reads low and won't match a re-measure.</li>
+<li><strong>Leaving the rule out of the order:</strong> "SF4" alone doesn't tell an ISO-trained lab which rule to use.</li>
+<li><strong>Comparing "Rz" across standards:</strong> a JIS Rz and an ISO Rz are different calculations.</li>
+</ul>
+
+<h2>What We Supply</h2>
+<p>Sakshi Forge, Mumbai, supplies electropolished tube and pipe in 304L and 316L to ASTM A270, A269, A249 and A312, in SF1 and SF4, with 904L supplied electropolished. Every heat carries an EN 10204 3.1 certificate traced to its heat number, PMI is done on every length, and each EP lot has an internal Ra report. If your acceptance needs a stated rule, cut-off or number of traces, put it in the enquiry so the report is drawn up against it. For other grades, ask in your RFQ. See our <a href="/low-ra-electropolished-pipes/">low-Ra electropolished pipes</a>, <a href="/electropolished-tubes/">electropolished tubes</a> and <a href="/asme-bpe-electropolished-tubes/">ASME BPE electropolished tubes</a> pages for the product range.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.mitutoyo.com/webfoo/wp-content/uploads/1984_Surf_Roughness_PG.pdf" target="_blank" rel="noopener">Mitutoyo: Quick Guide to Surface Roughness Measurement (profiles and filters, parameters, EN ISO 4288 setups, max rule and 16% rule, EN ISO 1302 symbols)</a></li>
+<li><a href="https://www.keyence.com/ss/products/microscope/roughness/line/parameters.jsp" target="_blank" rel="noopener">Keyence: Surface roughness parameters (Ra and the ISO 4287:1997 P, R and W parameter groups)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Surface_roughness" target="_blank" rel="noopener">Wikipedia: Surface roughness (profile parameters, Rz DIN and Rz JIS)</a></li>
+<li><a href="https://www.steelobrien.com/wp-content/uploads/2024/04/BPE-Catalog-2024.pdf" target="_blank" rel="noopener">Steel &amp; O'Brien: BPE Products Catalog 2024 (SF1 and SF4 Ra limits)</a></li>
+<li><a href="https://www.asme.org/codes-standards/find-codes-standards/bpe-bioprocessing-equipment" target="_blank" rel="noopener">ASME BPE: Bioprocessing Equipment (standard overview)</a></li>
+</ul>
+`,
+    faqs: [
+      { q: "What cut-off should an Ra report for SF4 tube show?", a: "Usually 0.8 mm. In the ISO 4288 setup table, an Ra between 0.1 and 2 µm calls for a 0.8 mm cut-off, a 4 mm evaluation length and a 2 µm stylus tip. If the bore reads 0.1 µm or less, the table moves to a 0.25 mm cut-off, so ask the lab how it chose." },
+      { q: "What is the difference between the 16% rule and the max rule?", a: "Under the max rule, used for limits written with \"max\", no trace may exceed the limit, measured at three or more positions where the highest values are expected. Under the 16% rule, used for limits without \"max\", up to 16% of traces may exceed it, checked in up to three steps." },
+      { q: "Does ASME BPE SF4 use the max rule?", a: "ASME BPE gives its Ra values as maximums, so treat a single reading over 0.38 µm as a failure. To avoid argument with a lab that works to ISO conventions, write \"Ra max 0.38 µm, max rule\" on the order." },
+      { q: "Why do two labs get different Ra on the same tube?", a: "Usually because the setup differs: cut-off, stylus tip, filter, direction or location. Mitutoyo also puts normal trace-to-trace variation at roughly −20% to +30%. Compare setups first, then numbers." },
+      { q: "Does a passing Ra report mean the bore has no defects?", a: "No. A roughness trace leaves out cracks, scratches and dents by definition, and Ra is hardly affected by a single deep groove. The bore still needs a visual examination." }
     ]
   }
 ];

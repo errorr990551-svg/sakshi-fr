@@ -903,7 +903,7 @@ export const SPEC_GUIDES = {
           {
             h3: 'Measurement Method',
             paragraphs: [
-              'Ra is measured with a stylus profilometer following ASME B46.1 (or ISO equivalents), with a defined cut-off length, commonly 0.8 mm, and traverse length. Readings are taken in the direction that gives the most meaningful result, usually across the polishing lay. The specification should state the cut-off, the number of readings, where on each length they are taken and whether acceptance is on the maximum single reading or an average.'
+              'Ra is measured with a stylus profilometer following ASME B46.1 (or ISO equivalents), with a defined cut-off length, commonly 0.8 mm, and traverse length. Readings are taken in the direction that gives the most meaningful result, usually across the polishing lay. The specification should state the cut-off, the number of readings, where on each length they are taken and whether acceptance is on the maximum single reading or an average. Our guide on [reading a surface roughness report](/blog/how-to-read-surface-roughness-report/) explains each field and the max and 16% rules.'
             ]
           }
         ]

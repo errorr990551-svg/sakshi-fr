@@ -840,7 +840,7 @@ export const blogPosts = [
     keyTakeaways: ["Ra (Roughness Average) measures microscopic peak-to-valley deviations from the mean line over an evaluated length.", "Do not confuse units: 1 µm equals approximately 39.4 µin. A spec for '20 Ra' means 20 microinches (approx 0.5 µm), whereas '0.5 Ra' means micrometres.", "Pharma WFI loops typically specify internal Ra ≤ 0.38 µm (15 µin) to Ra ≤ 0.5 µm (20 µin), while food & dairy process lines commonly accept Ra ≤ 0.8 µm (32 µin).", "High-purity specifications combine mechanical pre-polishing with electropolishing to achieve low, consistent Ra without micro-grooves."],
     content: `
 <h2>1. What Ra Actually Means</h2>
-<p>Ra stands for roughness average. A profilometer drags a fine stylus across the pipe surface and records the peaks and valleys. Ra is the average height of those deviations from the mean line over a measured length.</p>
+<p>Ra stands for roughness average. A profilometer drags a fine stylus across the pipe surface and records the peaks and valleys. Ra is the average height of those deviations from the mean line over a measured length. To check the cut-off, stylus and acceptance rule on a lab report, see <a href="/blog/how-to-read-surface-roughness-report/">how to read a surface roughness report</a>.</p>
 <p>Think of it as a single number summarising how rough a surface is. A mirror-like surface has a very low Ra; a brushed surface has a higher one. Ra doesn't describe the shape of the scratches or the depth of the deepest pit, which is why standards combine Ra limits with visual and other requirements.</p>
 
 <h2>2. Micrometres vs Microinches: Reading the Numbers</h2>

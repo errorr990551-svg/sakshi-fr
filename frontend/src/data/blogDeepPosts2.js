@@ -162,7 +162,7 @@ ${cta('Want tube that arrives inspection-ready?', 'Every length we supply is PMI
 </ul>
 
 <h2>8. Packing, Storage and Release</h2>
-<p>Check that end caps are intact and that lengths have not been in contact with carbon steel, chloride-bearing materials or standing water. Re-cap any length opened for inspection. Store electropolished tube indoors on non-metallic or stainless supports, separated from carbon steel, with heat numbers visible. Release to fabrication only after documents, PMI, dimensions, Ra and visual checks are recorded. Our guide to <a href="/blog/ep-pipe-packing-transport/">packing and transport of EP pipe</a> covers what to specify for delivery.</p>
+<p>Check that end caps are intact and that lengths have not been in contact with carbon steel, chloride-bearing materials or standing water. Re-cap any length opened for inspection. Store electropolished tube indoors on non-metallic or stainless supports, separated from carbon steel, with heat numbers visible. Release to fabrication only after documents, PMI, dimensions, Ra and visual checks are recorded. Our guide to <a href="/blog/ep-pipe-packing-transport/">packing and transport of EP pipe</a> covers what to specify for delivery, and our guide to <a href="/blog/ep-tube-site-handling-installation/">EP tube site installation</a> covers what happens after release.</p>
 
 <h2>9. A Printable Checklist</h2>
 <table>
@@ -412,7 +412,7 @@ ${cta('Ordering electropolished tube for a distant site?', 'Tell us the delivery
 </ul>
 
 <h2>7. Handling in the Fabrication Shop</h2>
-<p>Use dedicated stainless tools: stainless or non-metallic clamps, stainless wire brushes reserved for stainless, saw blades and facing tools used only on stainless. Cover benches with clean, non-metallic sheet. Cut and face tube with methods that do not leave burrs or heat tint, and keep the bore clean after facing; swarf inside a tube ends up in the system. Wear clean gloves when handling electropolished surfaces, because fingerprints leave salts and oils on the surface.</p>
+<p>Use dedicated stainless tools: stainless or non-metallic clamps, stainless wire brushes reserved for stainless, saw blades and facing tools used only on stainless. Cover benches with clean, non-metallic sheet. Cut and face tube with methods that do not leave burrs or heat tint, and keep the bore clean after facing; swarf inside a tube ends up in the system. Wear clean gloves when handling electropolished surfaces, because fingerprints leave salts and oils on the surface. Our guide to <a href="/blog/ep-tube-site-handling-installation/">installing electropolished tube on site</a> covers cutting, purge set-up, protecting installed lines and hydrotest water.</p>
 
 <h2>8. What to Write in the Order</h2>
 <table>
@@ -2370,6 +2370,165 @@ ${cta("Need EP tube with an Ra report you can check?", "Send the grade, OD × wa
       { q: "Does ASME BPE SF4 use the max rule?", a: "ASME BPE gives its Ra values as maximums, so treat a single reading over 0.38 µm as a failure. To avoid argument with a lab that works to ISO conventions, write \"Ra max 0.38 µm, max rule\" on the order." },
       { q: "Why do two labs get different Ra on the same tube?", a: "Usually because the setup differs: cut-off, stylus tip, filter, direction or location. Mitutoyo also puts normal trace-to-trace variation at roughly −20% to +30%. Compare setups first, then numbers." },
       { q: "Does a passing Ra report mean the bore has no defects?", a: "No. A roughness trace leaves out cracks, scratches and dents by definition, and Ra is hardly affected by a single deep groove. The bore still needs a visual examination." }
+    ]
+  },
+  {
+    id: "ep-tube-site-handling-installation",
+    slug: "ep-tube-site-handling-installation",
+    seoTitle: "EP Tube Site Installation: Keep the Bore Clean to Handover",
+    title: "Installing Electropolished Tube on Site: Cutting, Fit-up, Purge Set-up, Protecting Installed Lines, Hydrotest Water and Handover",
+    category: "Surface Finish & EP",
+    date: "December 12, 2026",
+    readTime: "12 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "Site steps for electropolished tube: cutting and facing, purge set-up, protecting installed lines from other trades, hydrotest water, drain and dry, handover.",
+    image: "",
+    tags: ["Site Installation", "Electropolished Tube", "Orbital Welding", "Contamination Control", "Hydrotest", "ASTM A380", "Fabrication", "Commissioning"],
+    keyTakeaways: [
+      "An electropolished bore cannot be re-electropolished on site. Anything that damages it during construction is either cleaned chemically, cut out, or lived with.",
+      "Keep each length closed until the moment it is cut, and close the open ends of installed spools again until the line is complete.",
+      "Tube ends for orbital welding are cut square, flat, burr-free and clean. Swarf left in the bore ends up in the system.",
+      "Grinding carbon steel near installed stainless spreads fine iron particles unless there is local extraction. Cover the line or stop the grinding.",
+      "Hydrotest with low-chloride water free of suspended solids, then drain and dry the line completely."
+    ],
+    content: `
+<p><strong>Quick answer:</strong> On site, an electropolished bore is damaged in four ways: iron from carbon steel tools, supports and nearby grinding; swarf left inside after cutting; crevices under tape and markers; and test water left standing. Keep every open end closed, cut and face in a clean area, isolate the line from carbon steel, and drain and dry after testing.</p>
+
+<p>This article is for the site engineer, the piping contractor and the owner's quality lead on a pharma, dairy or food project. It starts where our guide to <a href="/blog/ep-pipe-packing-transport/">packing, transport and storage of EP pipe</a> stops: the tube is on the rack, accepted at receiving, and about to be cut. It ends at handover. The welding itself (purge targets, heat tint, HAZ metallurgy) is covered in our <a href="/blog/orbital-welding-ep-tube/">orbital welding guidelines for electropolished tube</a>, so this article only covers what happens around the weld.</p>
+
+<p>The rules below come from the Specialty Steel Industry of North America (SSINA), two Australian Stainless Steel Development Association (ASSDA) articles, a fitting maker's field bulletin and a tube maker's packing note, all listed at the end. Where a rule is our own judgement, we say so.</p>
+
+<h2>1. Why Site Work Matters More for EP Tube Than for Ordinary Pipe</h2>
+<p>Electropolishing is done in a controlled process at the supplier's works. After the tube leaves, nothing on site can put that surface back. A scratch on the bore, a rust spot from embedded iron or a stain under a label stays in the system unless the length is replaced or the area is cleaned chemically. Our orbital welding article makes the same point about welds: field welds are not electropolished, so the system is cleaned and passivated after installation.</p>
+<p>SSINA calls contamination the number one problem in unsuccessful stainless fabrication, and its guidance and ASSDA's say the same thing in different words: the passive film protects stainless steel only if the surface is kept clean. On an ordinary process line, a few handling marks may never matter. On a WFI or purified water loop, they are where <a href="/blog/rouge-in-stainless-steel-pharma-systems/">rouge</a> and pitting start, and they are exactly what the owner's inspector will look for at handover.</p>
+
+<h2>2. The Site Sequence: Step, Risk, Control</h2>
+<p>This table follows one length of tube from the rack to a commissioned line. It is our own arrangement of the sources' guidance; the last column says where each control comes from.</p>
+<table>
+<thead><tr><th>Site step</th><th>What goes wrong</th><th>Control</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Moving lengths to the workface</td><td>Chain slings slip and mark the surface; fork tines and metal rack supports scratch it; small tubes kink without support</td><td>Synthetic slings; padded or non-metallic supports; support small tubes along their length, e.g. in boxes</td><td>SSINA; ASSDA (storage and handling)</td></tr>
+<tr><td>Handling by hand</td><td>Finger marks leave salts and oils on the surface</td><td>Clean gloves or cloths</td><td>SSINA</td></tr>
+<tr><td>Marking cut lines and spool numbers</td><td>Pencil and other carbon-based marks can cause sensitisation when welded over; crayon and grease leave crevices</td><td>Mark away from weld zones with non-aggressive markers; tie-on tags for offcuts</td><td>ASSDA (both articles)</td></tr>
+<tr><td>Cutting and facing</td><td>Carbon steel tools embed iron; burrs and chamfers spoil fit-up; swarf enters the bore</td><td>Tools used on stainless only; ends square, flat, burr-free and clean; remove swarf before the next step</td><td>ASSDA; LOKRING bulletin</td></tr>
+<tr><td>Fit-up and purge set-up</td><td>Air enters the purge; rubber parts in the purge kit release moisture and oxygen</td><td>High-purity purge equipment throughout, no rubber components; oxygen measured at the purge exit</td><td>Wikipedia (orbital welding); our orbital welding article</td></tr>
+<tr><td>Installed spools waiting for the next weld</td><td>Dust, insects and grinding debris enter open ends</td><td>Close every open end until the next joint is made</td><td>ASSDA (end caps where dust is a risk)</td></tr>
+<tr><td>Other trades working nearby</td><td>Carbon steel grinding spreads fine particles that embed and rust</td><td>Local extraction, screens or covers; or no carbon steel grinding near installed stainless</td><td>ASSDA (storage and handling)</td></tr>
+<tr><td>Supports, clamps and straps</td><td>Carbon steel contact transfers iron; galvanised straps leave zinc, which can embrittle a weld</td><td>Stainless or isolated clamps; no galvanised straps near welds</td><td>ASSDA; SSINA</td></tr>
+<tr><td>Labels and protective film</td><td>Adhesive tape creates a crevice; film left in the sun hardens and is hard to remove</td><td>No tape on the finished surface; remove film early and limit sunlight on plastic wrap</td><td>ASSDA; SSINA</td></tr>
+<tr><td>Hydrotest</td><td>Chloride or solids in the test water; water left standing in low points</td><td>Low-chloride water free of suspended solids; full drainage and drying</td><td>ASSDA (storage and handling)</td></tr>
+<tr><td>Before handover</td><td>Embedded iron, heat tint, chloride residue found late</td><td>Clean and passivate to the owner's procedure; cut out welds that fail tint acceptance</td><td>ASSDA (contamination); our orbital welding article</td></tr>
+</tbody>
+</table>
+
+<h2>3. At the Workface: Moving, Handling and Marking</h2>
+<p>The rack is usually clean. The trouble starts when lengths are carried to the workface. SSINA notes that chain slings tend to slip and mark the surface, and recommends slings of heavy-duty synthetic material instead. ASSDA lists scratches and burrs from unprotected metallic rack supports, rough handling and forklift tines, and says thin sheets and small-diameter tubes need external support, such as boxes, to prevent kinking, flattening or deformation. On site, that means a timber or padded trestle at the workface, not the nearest steel beam.</p>
+<p>SSINA's advice to wear clean gloves (linen in its text) applies to every person who handles the tube, not just the welder.</p>
+<p>Marking needs more thought than it gets. ASSDA warns that carbon-based marks (pencil, sooty flames, even boot marks) can cause sensitisation during welding, which reduces corrosion resistance at the weld. The second ASSDA article adds that grease and crayon marks form crevices, just as tape does. Our practical rule: mark cut lines and spool numbers only on parts of the outside surface that will not be welded, with a marker your fabrication procedure allows, and use tie-on tags for loose offcuts, as ASSDA suggests.</p>
+
+<h2>4. Cutting and Facing Without Contaminating the Bore</h2>
+<p>Keep the end caps on until the moment the length is cut. Every hour the bore is open on a construction site is an hour of dust and debris. For comparison, one tube maker's technical note describes high-purity tubing that is purged with filtered nitrogen, capped and double-bagged in heat-sealed polyethylene. Whatever protection your order asked for, the site's job is to keep it intact until the length is cut. Cut in a dedicated area: ASSDA recommends that mark-up tables and the platens of cutting and bending equipment be covered with cardboard or plastic that is cleaned or replaced often, so carbon steel particles from earlier work are not pressed into stainless.</p>
+<p>Use cutting and facing tools reserved for stainless. ASSDA is direct about this: carbon steel tools should not be used on stainless steel, because they leave iron behind. The same applies to wire brushes and abrasive discs.</p>
+<p>For orbital welding, the end preparation is strict. LOKRING's field bulletin states that the tube end must be cut at 90 degrees, with a "zero" face, zero chamfer, zero burrs, and be stringently clean, and that failing any one of these gives a suspect or rejected weld. Hygienic tube is faced square, not bevelled; our orbital welding article explains why.</p>
+<p>The step most often missed is removing the swarf. Facing leaves fine chips at the end and, if the length is tilted, inside the bore. Before fit-up, look into the bore, remove all chips and dust by a method your cleaning procedure allows, and re-cap the length if it is not welded straight away. A chip left in the bore is a contamination point in the finished system.</p>
+
+${cta('Need tube for a hygienic line?', 'We supply 316L and 304L electropolished tube with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. Send your line list for a quote within 30 minutes.')}
+
+<h2>5. Fit-up and Purge Set-up on Site</h2>
+<p>Field purge is harder than shop purge. LOKRING's bulletin, written by a maker of mechanical fittings, says that the slightest loss of purge concentration gives poor or rejected welds, that keeping oxygen below 2% in the field is seldom actually achieved, and that larger tube (1-1/2 to 2 in) and longer runs make a constant purge very difficult to hold. Hygienic and pharma work aims far lower than 2%; our <a href="/blog/orbital-welding-ep-tube/">orbital welding article</a> gives the oxygen targets and how to measure them. The bulletin's point for site planning is that purge difficulty grows with diameter and run length, so plan purge dams and weld sequence before the first spool goes up.</p>
+<p>The purge kit matters as much as the gas. The Wikipedia article on orbital welding notes that high-purity argon needs high-purity purge equipment throughout, including valves, regulators and flow control, and that rubber components are not used for purge gas apparatus, because rubber absorbs and releases moisture and oxygen into the argon. On site, check that the hoses, fittings and dams actually used match the ones in the qualified procedure.</p>
+<p>The bulletin also notes what happens when weld quality is in doubt: post-weld examination can rise from a statistical sample (it gives 5 to 10%) to 100%, with the cost and schedule impact that follows. Getting end preparation and purge right is cheaper than re-inspection.</p>
+<p>Joining tube and fittings from different heats? Our article on <a href="/blog/316l-sulfur-content-orbital-welding/">316L sulfur content for orbital welding</a> explains what to check on each 3.1 certificate.</p>
+
+<h2>6. Protecting Installed Lines from Other Trades</h2>
+<p>An installed spool can sit for weeks while structural, electrical and HVAC work goes on around it. This is where many EP systems pick up most of their contamination.</p>
+<ul>
+<li><strong>Close the open ends.</strong> ASSDA says end caps may be necessary where residual dust is a risk in tubes or pipes. On a construction site, it always is. Close every open end of an installed spool until the next joint is welded.</li>
+<li><strong>Control grinding nearby.</strong> ASSDA warns that grinding or polishing carbon steel produces fine particles that spread unless there is proper local extraction. Agree with the site manager that carbon steel grinding near installed stainless is either stopped, screened or done with extraction, and cover the stainless line when it cannot be avoided.</li>
+<li><strong>Isolate supports and clamps.</strong> SSINA explains that carbon steel particles picked up from shared equipment embed in stainless and rust, and ASSDA warns against carbon steel tools and straps. Where a carbon steel support carries the line, use a stainless or isolated clamp so the two metals do not touch. ASSDA also warns that galvanised straps leave zinc deposits that can cause corrosion and, in welding, liquid metal embrittlement, so keep galvanised items away from weld zones.</li>
+<li><strong>No tape on the finished surface.</strong> The second ASSDA article calls adhesive tape the classic crevice: the area under it is low in oxygen, moisture gets in, and corrosion can start. SSINA adds that many adhesive papers and films age quickly and become very hard to remove. Use tie-on tags for line numbers and test status.</li>
+<li><strong>Watch for chlorides.</strong> ASSDA lists seawater, sweat, hydrochloric acid fumes from brick cleaning, and food and drink residues as common chloride sources, and says that above 55% relative humidity, chlorides can absorb moisture and break down the passive film. On a coastal or monsoon site, wash any contamination promptly with low-chloride water and dry the surface.</li>
+</ul>
+
+<h2>7. Hydrotest Water, Drainage and Drying</h2>
+<p>A pressure test is often the first time water goes through the finished line, and the water choice is the site's decision. ASSDA's guidance is to hydrotest with low-chloride water free of suspended solids, and to design for complete drainage and drying after the test, because water left standing is a long-term corrosion risk.</p>
+<p>Two practical points follow. First, the low points of the line must be drainable: the slope and drain points that a hygienic design already needs (see our article on the <a href="/blog/dead-leg-ld-rule-hygienic-piping/">dead leg L/D rule</a>) also decide whether hydrotest water can leave. Second, "drained" is not "dry". Plan how the line will be dried and how you will confirm it before the line is closed up or left idle.</p>
+<p>Test medium, pressure and acceptance come from the design code and the owner's procedure.</p>
+
+<h2>8. When Contamination Is Found: Decision Rule</h2>
+<p>Things will still go wrong. The question is what to do with a length or a weld that shows a mark, a stain or a tint. Use this rule, in this order:</p>
+<table>
+<thead><tr><th>Finding</th><th>Likely cause</th><th>Action</th><th>Basis</th></tr></thead>
+<tbody>
+<tr><td>Light surface rust spots, early</td><td>Free iron from tools, supports or grinding dust</td><td>ASSDA notes that at an early stage such marks can be cleaned with a mild abrasive with little damage; confirm free iron with a ferroxyl test as described in ASTM A380</td><td>ASSDA (contamination); ASTM A380</td></tr>
+<tr><td>Embedded iron confirmed</td><td>Iron pressed into the surface</td><td>Nitric acid (paste or immersion) for small particles; nitric/hydrofluoric treatment for heavier contamination, per the owner's procedure</td><td>ASSDA (contamination)</td></tr>
+<tr><td>Residue or crevice under tape, labels or markers</td><td>Adhesive, crayon or grease left on the surface</td><td>Remove residue, clean, then inspect for staining underneath</td><td>ASSDA; SSINA</td></tr>
+<tr><td>Heat tint on a weld beyond acceptance</td><td>Purge loss</td><td>Cut out and re-weld; passivation does not remove heat tint</td><td>Our orbital welding article</td></tr>
+<tr><td>Scratch, dent or pit in the electropolished bore</td><td>Mechanical damage</td><td>Replace the length or section. The EP surface cannot be restored on site</td><td>Our judgement; see section 1</td></tr>
+</tbody>
+</table>
+<p>Our rule of thumb: chemical cleaning fixes chemistry (free iron, residues); it does not fix geometry (scratches, dents, bead profile). Anything that changed the shape of the bore is a replacement, not a cleaning job. The difference between cleaning, passivation and electropolishing is explained in our article on <a href="/blog/passivation-after-electropolishing/">passivation after electropolishing</a>.</p>
+
+<h2>9. Worked Example: Site Instruction and RFQ Lines for a Purified Water Line</h2>
+<p>A contractor is installing a purified water line in 1-1/2 in OD × 0.065 in wall 316L tube, SF4, with orbital welds. Here is how the points above turn into two short documents.</p>
+<p><strong>RFQ lines to the tube supplier</strong> (what the supplier can control):</p>
+<ul>
+<li>Tube: 316L, 1-1/2 in OD × 0.065 in wall, bore finish SF4 (Ra max 0.38 µm, max rule), to the dimensional standard named on the drawing.</li>
+<li>Documents: EN 10204 3.1 certificate per heat, traced to the heat number on each length; PMI record; Ra report for each electropolished lot.</li>
+<li>Protection: both ends capped; any extra sleeve or bagging stated here, so it is in the quote.</li>
+<li>Delivery point and packing requirements as in our guide to <a href="/blog/how-to-specify-electropolished-pipe/">how to specify electropolished pipe</a>.</li>
+</ul>
+<p><strong>Site instruction excerpt</strong> (what the site controls):</p>
+<ul>
+<li>Lengths stay capped until cut. Cut and face in the stainless area only, on covered benches, with stainless-only tools.</li>
+<li>Ends square, flat, burr-free and clean. Bore inspected and cleared of swarf before fit-up. Re-cap if not welded the same shift.</li>
+<li>Purge kit as qualified; no rubber parts; oxygen read at the purge exit before each weld.</li>
+<li>Open ends of installed spools closed at the end of each shift. No carbon steel grinding within the agreed distance of installed stainless without extraction or screening.</li>
+<li>Line identification by tie-on tags only. No tape, crayon or pencil on weld zones or on the finished surface.</li>
+<li>Hydrotest with low-chloride water free of suspended solids; drain from all low points and dry; dryness confirmed and recorded.</li>
+</ul>
+<p>Put each requirement in the document of the party who controls it.</p>
+
+<h2>10. Stage-Gate Checklist from Receiving to Handover</h2>
+<ol>
+<li><strong>Receiving:</strong> documents, heat numbers, PMI, Ra and visual checks done, as in our <a href="/blog/ep-pipe-inspection-checklist/">EP pipe inspection checklist</a>. The Ra report is read as in our guide on <a href="/blog/how-to-read-surface-roughness-report/">how to read a surface roughness report</a>.</li>
+<li><strong>Before cutting:</strong> caps intact, stainless-only tools issued, benches covered.</li>
+<li><strong>Before fit-up:</strong> ends square, flat, burr-free and clean; bore free of swarf; heat numbers recorded on the weld map.</li>
+<li><strong>Before each weld:</strong> purge kit as qualified; oxygen reading recorded.</li>
+<li><strong>Each shift end:</strong> open ends closed; no new carbon steel contact or grinding marks on installed lines.</li>
+<li><strong>After hydrotest:</strong> water quality recorded; line drained at all low points; dryness confirmed.</li>
+<li><strong>Before handover:</strong> visual check of the outside surface for rust spots, tape residue and marks; welds checked against tint acceptance; cleaning and passivation done to the owner's procedure where required.</li>
+</ol>
+
+<h2>11. Common Mistakes</h2>
+<ul>
+<li><strong>Removing caps at receiving and never putting them back.</strong> The bore then collects dust for weeks before welding.</li>
+<li><strong>Using the general site grinder on stainless.</strong> One carbon steel disc is enough to embed iron along a whole cut.</li>
+<li><strong>Labelling spools with tape.</strong> It is quick, and it leaves a crevice and residue that must be removed later.</li>
+<li><strong>Testing with whatever water is on site.</strong> Chloride and solids in the test water can do more damage than months of service.</li>
+<li><strong>Treating a bore scratch as a cleaning job.</strong> Passivation restores the passive film; it does not restore an electropolished surface.</li>
+</ul>
+
+<h2>Supply for Site Projects</h2>
+<p>Sakshi Forge, Mumbai, supplies <a href="/electropolished-tubes/">electropolished tubes</a>, <a href="/electropolished-pipes/">electropolished pipes</a> and <a href="/blog/electropolished-fittings-buyers-guide/">electropolished fittings</a> in 304, 304L, 316, 316L and 904L, with SF1 and SF4 finishes. Every heat has an <a href="/en-10204-31-mtc/">EN 10204 3.1 certificate</a> traced to the heat number, chemistry is checked in a NABL lab, every length is PMI tested, and each electropolished lot comes with an Ra report. For <a href="/sanitary-hygienic-ep-pipes/">sanitary and hygienic lines</a> or a <a href="/blog/wfi-loop-piping-design/">WFI loop</a>, <a href="/contact-us/">send your line list</a> and we quote within 30 minutes, 24×7.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.ssina.com/education/fabrication/care-and-use-in-shop/" target="_blank" rel="noopener">SSINA: Care and Use in the Shop (contamination, slings, gloves, protective films, ASTM A380 note)</a></li>
+<li><a href="https://www.assda.asn.au/blog/370-storage-and-handling-of-stainless-steel" target="_blank" rel="noopener">ASSDA: Storage and Handling of Stainless Steel (support of small tubes, grinding particles, galvanised straps, carbon marks, end caps, chlorides above 55% RH, hydrotest water, tags)</a></li>
+<li><a href="https://assda.asn.au/blog/94-keep-contamination-out-and-quality-in" target="_blank" rel="noopener">ASSDA: Keep Contamination Out and Quality In (covered tables and platens, tape and crayon crevices, UV-hardened films, nitric and nitric/hydrofluoric cleaning)</a></li>
+<li><a href="https://www.lokring.com/wp-content/uploads/tech-bulletin/LOKRING-Orbital-Welding-Tech-Bulletin.pdf" target="_blank" rel="noopener">LOKRING: Orbital Weld Field Preparation/Completion Issues (tube end preparation, field purge, inspection rates)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Orbital_welding" target="_blank" rel="noopener">Wikipedia: Orbital welding (purge equipment, no rubber components)</a></li>
+<li><a href="https://punchout.hipco.com/images/additional/Cardinal%20Tech10.pdf" target="_blank" rel="noopener">Cardinal Tech10: high-purity tubing cleaning and packaging (nitrogen purge, caps, heat-sealed polyethylene bags)</a></li>
+</ul>
+`,
+    faqs: [
+      { q: "Can a scratched electropolished bore be repaired on site?", a: "Not to its original condition. Electropolishing is done at the supplier's works, and site cleaning or passivation restores the passive film but not the surface geometry. A scratch, dent or pit in the bore of a product-contact line is normally a replacement." },
+      { q: "When should end caps come off electropolished tube?", a: "At the moment the length is cut, not at receiving. After cutting and facing, clear the bore of swarf and re-cap if the length is not welded the same shift. Close the open ends of installed spools until the next joint is made." },
+      { q: "How should EP tube ends be prepared for orbital welding?", a: "Cut square at 90 degrees with a flat face, no chamfer, no burrs and a clean surface. LOKRING's field bulletin says missing any one of these gives a suspect or rejected weld. Hygienic tube is faced square, not bevelled." },
+      { q: "What water should be used to hydrotest a stainless line?", a: "ASSDA advises low-chloride water free of suspended solids, with the line designed for complete drainage and drying afterwards. Water left in low points is a long-term corrosion risk." },
+      { q: "Can labels or tape be used to mark stainless spools?", a: "Avoid them on the finished surface. Adhesive tape creates a low-oxygen crevice where corrosion can start, and many adhesives age and become hard to remove. Use tie-on tags instead." }
     ]
   }
 ];

@@ -79,6 +79,9 @@ const STANDARDS = [
   [/\bBPE\b/, 'https://www.asme.org/codes-standards/find-codes-standards/bpe-bioprocessing-equipment', 'ASME BPE: Bioprocessing Equipment standard (ASME)'],
 ];
 const SOURCE_TITLES = {
+  'https://my.fike.com/phoenix/api/files/download/?did=6411': 'Fike Technical Bulletin TB8106 (May 2019): ASME B16.5 (2017) pressure-temperature ratings, 316 (Group 2.2) and 304 (Group 2.1)',
+  'https://www.wermac.org/flanges/flanges_pressure-temperature-ratings_astm_asme.html': 'Flanges: pressure-temperature ratings, ASTM and ASME (Wermac)',
+  'https://www.wermac.org/flanges/marking_requirements_flanges_fittings_pipes_valves_fasteners.html': 'Marking requirements for flanges, fittings, pipes, valves and fasteners (Wermac)',
   'https://atlassteels.com.au/stainless-steel-310-310s-310h-grade-data-sheet-23-04-21': 'Stainless steel grade 310, 310S and 310H data sheet (Atlas Steels)',
   'https://store.astm.org/b0564-25.html': 'ASTM B564-25: Nickel alloy forgings (ASTM)',
   'https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24': 'ASTM A182/A182M-24: Forged or rolled alloy and stainless steel pipe flanges, forged fittings, and valves and parts (iTeh preview)',
@@ -109,6 +112,12 @@ const SOURCE_TITLES = {
   'https://en.wikipedia.org/wiki/ISO_13485': 'ISO 13485 (Wikipedia)',
   'https://en.wikipedia.org/wiki/ISO_14644': 'ISO 14644 cleanroom standards (Wikipedia)',
   'https://en.wikipedia.org/wiki/Water_for_injection': 'Water for injection (Wikipedia)',
+  'https://store.astm.org/a0249_a0249m-24ae01.html': 'ASTM A249/A249M-24e1: Welded austenitic steel boiler, superheater, heat-exchanger and condenser tubes',
+  'https://store.astm.org/a0270_a0270m-24.html': 'ASTM A270/A270M-24: Austenitic stainless steel sanitary tubing',
+  'https://store.astm.org/a0269_a0269m-15a.html': 'ASTM A269/A269M-15a: Seamless and welded austenitic stainless steel tubing for general service',
+  'https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/superaustenitic/ati_904l_tds_en_v1.pdf': 'ATI 904L technical data sheet (ATI)',
+  'https://www.rolledalloys.ca/wp-content/uploads/904L_Datasheet_rolled-alloyso.pdf': '904L data sheet (Rolled Alloys)',
+  'https://pods.okstate.edu/fact-sheets/FAPC-127pod.pdf': 'FAPC-127: Sanitary piping, standards and finishes (Oklahoma State University)',
 };
 
 function references(guide) {

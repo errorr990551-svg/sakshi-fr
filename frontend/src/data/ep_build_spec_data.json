@@ -4338,5 +4338,158 @@
         "answer": "You can fill out our online quote form, call +91 82913 66340, or email info@steelmanufacturer.in. Our engineering team responds with complete technical offers within 30 minutes."
       }
     ]
+  },
+  {
+    "id": "SF-107",
+    "priority": "P2",
+    "phase": 2.0,
+    "page_type": "Standard",
+    "url": "/astm-a249-electropolished-tubes/",
+    "h1": "ASTM A249 Electropolished Tubes",
+    "title": "ASTM A249 Electropolished Tubes | Welded TP304L & TP316L",
+    "meta": "ASTM A249 welded tube explained: scope, sizes, required tests, A249 vs A269, and how to order the weld bead and an SF1 or SF4 electropolished bore.",
+    "primary_kw": "astm a249 electropolished tubes",
+    "secondary_kws": [
+      "astm a249 tubing",
+      "a249 tp316l",
+      "a249 vs a269"
+    ],
+    "word_count": 1300,
+    "schema_types": [
+      "Article",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "parent": "/standards/",
+    "internal_links_out": "/astm-a269-electropolished-tubing/, /astm-a270-electropolished-tubes/, /astm-a312-electropolished-pipes/, /blog/astm-a270-vs-a269-vs-a249-vs-a312/",
+    "cta": "Request an ASTM A249 EP tube quotation",
+    "image_alt": "astm-a249-electropolished-welded-tube",
+    "notes": "Standard facts from ASTM A249/A249M-24e1 summary only. No claim of heat-exchanger tube supply.",
+    "faqs": [
+      {
+        "question": "What is ASTM A249 used for?",
+        "answer": "ASTM A249 covers welded austenitic stainless steel tubes intended for boiler, superheater, heat-exchanger and condenser service. It is the standard to name when a design calls for welded tube to that kind of specification."
+      },
+      {
+        "question": "Is ASTM A249 tube seamless or welded?",
+        "answer": "Welded only. A249 covers nominal-wall-thickness welded tube and heavily cold worked (HCW) welded tube. If the line must be seamless, use a standard that covers seamless tube, such as A269 or A270."
+      },
+      {
+        "question": "What sizes does ASTM A249 cover?",
+        "answer": "The sizes usually furnished are 1/8 in (3.2 mm) inside diameter to 12 in (304.8 mm) outside diameter, with walls of 0.015 to 0.320 in (0.4 to 8.1 mm). Other dimensions may be furnished if the tube meets all other requirements of the standard."
+      },
+      {
+        "question": "What is the difference between ASTM A249 and A269?",
+        "answer": "A249 is welded tube for boiler, superheater, heat-exchanger and condenser service. A269 covers seamless and welded tubing for general corrosion-resisting and low- or high-temperature service, and is the usual standard for instrument tubing."
+      },
+      {
+        "question": "Does ASTM A249 specify an electropolished finish?",
+        "answer": "No. A249 does not define a surface finish. For electropolished tube, add the finish (SF1 or SF4, or a maximum Ra in µm), say whether it applies to the ID, the OD or both, and state the ID weld bead acceptance."
+      },
+      {
+        "question": "Which tests does ASTM A249 require?",
+        "answer": "Tension, flattening, flange, reverse-bend and hardness tests, a hydrostatic or non-destructive electric test, and a grain size determination for the grades that need it. The test used for a lot is shown on its EN 10204 3.1 certificate."
+      }
+    ]
+  },
+  {
+    "id": "SF-108",
+    "priority": "P2",
+    "phase": 2.0,
+    "page_type": "Product (Money)",
+    "url": "/ss-904l-electropolished-pipes/",
+    "h1": "SS 904L Electropolished Pipes & Tubes",
+    "title": "SS 904L Electropolished Pipes & Tubes | UNS N08904 EP",
+    "meta": "904L (UNS N08904) electropolished pipe and tube: chemistry, acid and chloride test data against 316, when 316L is enough, standards and RFQ checklist.",
+    "primary_kw": "ss 904l electropolished pipes",
+    "secondary_kws": [
+      "904l pipe specification",
+      "904l tube",
+      "904l vs 316l"
+    ],
+    "word_count": 1400,
+    "schema_types": [
+      "Product",
+      "BreadcrumbList",
+      "FAQPage",
+      "Organization"
+    ],
+    "parent": "/products/",
+    "internal_links_out": "/ss-316l-electropolished-pipes/, /ss-316l-electropolished-tubes/, /seamless-pipes/ss-904l-seamless-pipe/, /blog/pren-corrosion-resistance-stainless-grades/",
+    "cta": "Request a 904L EP pipe or tube quotation",
+    "image_alt": "ss-904l-electropolished-pipe-tube",
+    "notes": "Data from ATI and Rolled Alloys 904L data sheets, labelled typical, not design values.",
+    "faqs": [
+      {
+        "question": "What is 904L stainless steel?",
+        "answer": "904L (UNS N08904) is a low-carbon superaustenitic stainless steel with 19–23% chromium, 23–28% nickel, 4–5% molybdenum and 1–2% copper. It is used where 316L does not resist the acid or chloride content of the process."
+      },
+      {
+        "question": "Is 904L better than 316L?",
+        "answer": "For chloride pitting, crevice corrosion and many acids, yes. In ATI's boiling 10% sulphuric acid test, 904L corroded at 101 mpy against 636 mpy for 316. For WFI, dairy and food service, 316L is normally enough and costs less."
+      },
+      {
+        "question": "Can 904L be used in seawater?",
+        "answer": "Not as a safe default. ATI states that 904L is not totally resistant to environments such as aerated seawater, and in the G48 ferric chloride test crevice attack starts at about 18 °C. Review a higher alloy for seawater duty."
+      },
+      {
+        "question": "Which standards cover 904L tube and pipe?",
+        "answer": "N08904 is listed in ASTM A269 for tubing. Rolled Alloys lists ASME SB-625, SB-673, SB-674, SB-677 and SB-649 for the alloy. Name the standard your piping class calls for on the order."
+      },
+      {
+        "question": "How do I confirm I received 904L and not 316L?",
+        "answer": "By PMI. 904L carries about twice the nickel of 316L, plus copper, so an XRF reading separates them. We PMI every length and record it against the heat number on the EN 10204 3.1 certificate."
+      }
+    ]
+  },
+  {
+    "id": "SF-109",
+    "priority": "P2",
+    "phase": 2.0,
+    "page_type": "Product (Money)",
+    "url": "/ss-316l-electropolished-tubes/",
+    "h1": "SS 316L Electropolished Tubes",
+    "title": "SS 316L Electropolished Tubes | A270, A269, A249 by Duty",
+    "meta": "316L electropolished tube: which standard and finish to name by duty (A270, BPE, A269, A249), the A269 small-tube carbon note, sulphur, and RFQ lines.",
+    "primary_kw": "ss 316l electropolished tubes",
+    "secondary_kws": [
+      "ss 316l tube",
+      "316l tube dimensions",
+      "316l ep tube"
+    ],
+    "word_count": 1300,
+    "schema_types": [
+      "Product",
+      "BreadcrumbList",
+      "FAQPage",
+      "Organization"
+    ],
+    "parent": "/products/",
+    "internal_links_out": "/ss-316l-electropolished-pipes/, /resources/ep-pipe-size-chart/, /astm-a270-electropolished-tubes/, /blog/316l-sulfur-content-orbital-welding/",
+    "cta": "Request a 316L EP tube quotation",
+    "image_alt": "ss-316l-electropolished-tube",
+    "notes": "Facts from ASTM A269-15a and A270-24 summaries; BPE sulphur and SF limits as used elsewhere on the site.",
+    "faqs": [
+      {
+        "question": "Which standard is 316L electropolished tube made to?",
+        "answer": "It depends on the line. Hygienic and pharmaceutical tube is ordered to ASTM A270, usually with ASME BPE dimensions. Instrument and sample tubing is ordered to ASTM A269, and welded tube to a heat-exchanger specification to ASTM A249."
+      },
+      {
+        "question": "What is the difference between 316L tube and 316L pipe?",
+        "answer": "Tube is sized by actual OD and wall; pipe is sized by NPS and schedule. A 2 in tube has a 2.000 in OD, while a 2 in pipe has a 2.375 in OD, so the fittings and clamps for one do not fit the other."
+      },
+      {
+        "question": "Which finish should I order for pharmaceutical 316L tube?",
+        "answer": "SF4 is the usual choice for pharmaceutical product, WFI and clean steam lines: mechanically polished and electropolished, Ra 0.38 µm (15 µin) maximum. SF1, mechanically polished to Ra 0.51 µm (20 µin) maximum, suits many dairy and food lines."
+      },
+      {
+        "question": "Does ASTM A269 allow more carbon in small 316L tube?",
+        "answer": "Yes. A footnote to the A269-15a chemistry table allows a carbon maximum of 0.040% in 316L for tube under 0.500 in OD or under 0.049 in wall, or both. If you need 0.030% maximum, write it on the order."
+      },
+      {
+        "question": "Why does sulphur matter for 316L tube that will be orbitally welded?",
+        "answer": "Sulphur changes how the weld pool flows. When heats with different sulphur are welded together, penetration shifts toward the lower-sulphur side. ASME BPE limits 316L tube sulphur to 0.005–0.017% to keep heats consistent."
+      }
+    ]
   }
 ]

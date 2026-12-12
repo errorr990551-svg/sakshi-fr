@@ -1503,42 +1503,82 @@
     "Category": "SS Flanges",
     "Product Name": "316 Stainless Steel Flange",
     "URL Slug": "316-stainless-steel-flange",
-    "Meta Title (<=60 chars)": "316 SS Flange Manufacturer Mumbai | ASTM A182 F316",
-    "Meta Description (<=160 chars)": "Marine-grade ASTM A182 F316 SS flanges. Mo content for superior chloride & pitting resistance. Sakshi Forge Mumbai.",
-    "H1 Tag": "316 Stainless Steel Flange - ASTM A182 F316",
+    "Meta Title (<=60 chars)": "316 SS Flange in Mumbai | A182 F316 Ratings | Sakshi Forge",
+    "Meta Description (<=160 chars)": "ASTM A182 F316 flanges to ASME B16.5, with F316 vs F316L pressure ratings in bar by class and temperature. EN 10204 3.1 certificate. Quote in 30 minutes.",
+    "H1 Tag": "316 Stainless Steel Flange – ASTM A182 F316",
     "Primary Keyword": "316 SS flange manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "ASTM A182 F316 flange, 1.4401 flange, marine grade SS flange, 316 weld neck flange India",
-    "Target Industries": "Marine | Chemical | Oil & Gas | Pharma | Offshore",
-    "Key Specs": "Grade: F316 | Mo: 2-3% | Class: 150-2500# | Facing: RF/FF/RTJ | Std: ASTM A182/ASME B16.5",
+    "Secondary Keywords (3-5)": "ASTM A182 F316 flange, 316 flange pressure rating, F316 vs F316L flange, 316 weld neck flange India",
+    "Target Industries": "Chemical | Pharmaceutical | Food & Dairy | Water Treatment",
+    "Key Specs": "Specification | Value\nProduct | Stainless steel pipe flange\nGrade | ASTM A182 F316 (UNS S31600)\nDimensions | ASME B16.5\nTypes | Weld neck, slip-on, blind, socket weld, threaded, lap joint\nPressure class | Name it in your RFQ; check it against the B16.5 rating for your design temperature\nFacing | Raised face (RF), flat face (FF) or ring type joint (RTJ)\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number; PMI check on every piece\nSupply condition | Dispatch and transit confirmed in writing on the quotation",
     "Schema Type": "Product",
     "Internal Links": "316L SS Flange | 316 SS Pipe | 316 SS Pipe Fittings",
-    "CTA": "Send Inquiry",
-    "Product Description": "316 Stainless Steel Flange are manufactured using quality raw materials to deliver excellent durability, corrosion resistance and dimensional accuracy. Suitable for demanding industries including oil & gas, chemical processing, power generation, fabrication and infrastructure.",
-    "Key Features": "High strength; Corrosion resistant; Precision engineered; Custom sizes; Quality tested",
-    "Applications": "Oil & Gas, Petrochemical, Chemical, Marine, Power, Engineering, Construction",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/316 Stainless Steel Flange.webp"
+    "CTA": "Get a Quote",
+    "Product Description": "Sakshi Forge, Mumbai, supplies ASTM A182 F316 flanges to ASME B16.5 dimensions. F316 carries 2.00 to 3.00% molybdenum for chloride service and, in B16.5 Group 2.2, a higher pressure rating than F316L in the same class. Send the type, size, class, facing and design temperature: sizes and delivery are confirmed in writing on the quotation.",
+    "Key Features": "Forged to ASTM A182 F316, dimensions to ASME B16.5; 2.00 to 3.00% molybdenum; B16.5 Group 2.2 rating; RF, FF or RTJ facing; EN 10204 3.1 certificate traced to heat number; PMI check on every piece; Quotation within 30 minutes, 24×7",
+    "Applications": "Chloride-bearing process lines, Brine and cooling water, Coastal plant piping, Chemical dosing, Pump and vessel nozzles, Blind flanges in 316 lines",
+    "Standards": "ASME B16.5, ASTM A182",
+    "Image": "/316 Stainless Steel Flange.webp",
+    "TL;DR": "ASTM A182 F316 flanges to ASME B16.5. F316 (Group 2.2) is rated 19.0 bar in Class 150 at ambient against 15.9 bar for F316L, so the grade can change the class you need. Each lot has an EN 10204 3.1 certificate traced to heat number. Quote within 30 minutes: +91 82913 66340.",
+    "Available Grades": "F316 (UNS S31600), F316L (UNS S31603)",
+    "FAQs": [
+      {
+        "q": "What pressure is a Class 150 F316 flange rated for?",
+        "a": "Under ASME B16.5 (Group 2.2) a Class 150 F316 flange is rated 19.0 bar from -29 to 38 °C, 16.2 bar at 100 °C, 13.7 bar at 200 °C and 6.5 bar at 400 °C. Check the rating at your highest design temperature, not at room temperature."
+      },
+      {
+        "q": "Is a 316L flange rated the same as a 316 flange?",
+        "a": "No. F316L is in B16.5 Group 2.3 and is rated lower: 15.9 bar against 19.0 bar in Class 150 at ambient. In Class 300 and 600 it stays 16 to 19% lower across the table; in Class 150 the two meet from 325 °C up."
+      },
+      {
+        "q": "Can I interpolate a flange rating between temperatures or classes?",
+        "a": "Between two temperatures in the B16.5 table, yes: straight-line interpolation is allowed. Between classes, no. If your pressure falls between two classes, use the higher class."
+      },
+      {
+        "q": "Does a 316 flange keep more rating than a 304 flange when hot?",
+        "a": "Yes. Both are rated 19.0 bar in Class 150 at ambient, but F304 drops faster as it heats. At 400 °C a Class 300 flange is rated 29.4 bar in F316 and 28.4 bar in F304 under ASME B16.5."
+      }
+    ]
   },
   {
     "S.No": "65",
     "Category": "SS Flanges",
     "Product Name": "316L Stainless Steel Flange",
     "URL Slug": "316l-stainless-steel-flange",
-    "Meta Title (<=60 chars)": "316L SS Flange Manufacturer | Low Carbon Marine Grade",
-    "Meta Description (<=160 chars)": "Low-carbon ASTM A182 F316L SS flanges for welded piping in marine & chemical service. Sakshi Forge Mumbai.",
-    "H1 Tag": "316L Stainless Steel Flange - Low Carbon Weld Grade",
+    "Meta Title (<=60 chars)": "316L SS Flange in Mumbai | A182 F316L Ratings | Sakshi Forge",
+    "Meta Description (<=160 chars)": "ASTM A182 F316L flanges to ASME B16.5, with the Group 2.3 pressure-temperature table in bar, Class 150 to 2500. 3.1 certificate. Quote in 30 minutes.",
+    "H1 Tag": "316L Stainless Steel Flange – ASTM A182 F316L",
     "Primary Keyword": "316L SS flange manufacturer",
-    "Secondary Keywords (3-5)": "ASTM A182 F316L flange, 1.4404 flange, low carbon 316 flange, 316L weld flange India",
-    "Target Industries": "Marine | Chemical | Pharma | Nuclear | Offshore",
-    "Key Specs": "Grade: F316L | C <=0.03% | Class: 150-2500# | Std: ASTM A182/ASME B16.5",
+    "Secondary Keywords (3-5)": "ASTM A182 F316L flange, 316L flange pressure rating, Group 2.3 flange rating, 316L weld neck flange India",
+    "Target Industries": "Pharmaceutical | Food & Dairy | Chemical | Water Treatment",
+    "Key Specs": "Specification | Value\nProduct | Stainless steel pipe flange\nGrade | ASTM A182 F316L (UNS S31603)\nDimensions | ASME B16.5\nTypes | Weld neck, slip-on, blind, socket weld, threaded, lap joint\nPressure class | Name it in your RFQ; check it against the B16.5 rating for your design temperature\nFacing | Raised face (RF), flat face (FF) or ring type joint (RTJ)\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number; PMI check on every piece\nSupply condition | Dispatch and transit confirmed in writing on the quotation",
     "Schema Type": "Product",
     "Internal Links": "316 SS Flange | 316L SS Pipe | 316L SS Pipe Fittings",
     "CTA": "Get a Quote",
-    "Product Description": "316L Stainless Steel Flange are manufactured using quality raw materials to deliver excellent durability, corrosion resistance and dimensional accuracy. Suitable for demanding industries including oil & gas, chemical processing, power generation, fabrication and infrastructure.",
-    "Key Features": "High strength; Corrosion resistant; Precision engineered; Custom sizes; Quality tested",
-    "Applications": "Oil & Gas, Petrochemical, Chemical, Marine, Power, Engineering, Construction",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/316L Stainless Steel Flange.webp"
+    "Product Description": "Sakshi Forge, Mumbai, supplies ASTM A182 F316L flanges to ASME B16.5 dimensions. F316L holds carbon to 0.030% for welded joints and is rated under B16.5 Group 2.3, lower than F316. Send the type, size, class, facing and design temperature, including cleaning cycles: sizes and delivery are confirmed in writing on the quotation.",
+    "Key Features": "Forged to ASTM A182 F316L, dimensions to ASME B16.5; Carbon 0.030% max for welded flanges; B16.5 Group 2.3 rating; RF, FF or RTJ facing; EN 10204 3.1 certificate traced to heat number; PMI check on every piece; Quotation within 30 minutes, 24×7",
+    "Applications": "Weld neck and slip-on flanges on welded lines, Pharmaceutical and food utilities, Chemical process piping, Water and effluent treatment, Pump and vessel nozzles",
+    "Standards": "ASME B16.5, ASTM A182",
+    "Image": "/316L Stainless Steel Flange.webp",
+    "TL;DR": "ASTM A182 F316L flanges to ASME B16.5. F316L is rated under Group 2.3: Class 150 gives 15.9 bar at ambient and 12.0 bar at 150 °C. Each lot has an EN 10204 3.1 certificate traced to heat number. Quote within 30 minutes: +91 82913 66340.",
+    "Available Grades": "F316L (UNS S31603), F316 (UNS S31600)",
+    "FAQs": [
+      {
+        "q": "Which ASME B16.5 material group is an F316L flange in?",
+        "a": "Group 2.3, together with F304L and F317L. F316 is in Group 2.2, which has higher ratings, so an F316L flange cannot use the F316 numbers."
+      },
+      {
+        "q": "What is a Class 150 F316L flange rated at 150 °C?",
+        "a": "12.0 bar under ASME B16.5 Group 2.3. The same flange in Class 300 is rated 31.4 bar. At ambient the Class 150 rating is 15.9 bar."
+      },
+      {
+        "q": "Why is an F316L flange rated lower than F316?",
+        "a": "Because its specified strength is lower. ASTM A182 sets F316L at 485 MPa tensile and 170 MPa yield minimum, against 515 and 205 MPa for F316, as a result of its 0.030% carbon limit."
+      },
+      {
+        "q": "What should be marked on a 316L flange?",
+        "a": "Under ASME B16.5: the maker's name or trademark, the ASTM specification and grade (A182 F316L), the class, B16 or B16.5, and the NPS. An RTJ flange also carries the letter R and the ring groove number on its edge."
+      }
+    ]
   },
   {
     "S.No": "66",
@@ -3255,84 +3295,152 @@
     "Category": "SS Forged Fittings",
     "Product Name": "Stainless Steel Forged Fittings",
     "URL Slug": "stainless-steel-forged-fittings",
-    "Meta Title (<=60 chars)": "SS Forged Fittings Manufacturer Mumbai | ASME B16.11",
-    "Meta Description (<=160 chars)": "High-pressure SS forged fittings - socket weld & threaded, all grades. ASME B16.11. Sakshi Forge Mumbai.",
-    "H1 Tag": "Stainless Steel Forged Fittings - ASME B16.11",
+    "Meta Title (<=60 chars)": "SS Forged Fittings in Mumbai | ASME B16.11 | Sakshi Forge",
+    "Meta Description (<=160 chars)": "Stainless forged fittings to ASME B16.11 in F304, F304L, F316 and F316L: elbows, tees, couplings, unions, olets and plugs. 3.1 certificate. Quote in 30 minutes.",
+    "H1 Tag": "Stainless Steel Forged Fittings Manufacturer in Mumbai",
     "Primary Keyword": "SS forged fittings manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "SS socket weld fittings, SS threaded fittings, 3000lb SS fittings, forged SS elbow India",
-    "Target Industries": "Oil & Gas | High-Pressure Systems | Chemical | Power | Instrumentation",
-    "Key Specs": "Grades: 304/316/316L | Class: 3000#/6000#/9000# | Std: ASME B16.11 | Type: SW/Threaded",
+    "Secondary Keywords (3-5)": "SS socket weld fittings, SS threaded fittings, ASME B16.11 stainless fittings, A182 F316L forged fittings",
+    "Target Industries": "Chemical | Pharmaceutical | Food & Dairy | Water Treatment",
+    "Key Specs": "Specification | Value\nProduct | Socket weld and threaded forged pipe fittings\nGrades | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nDimensions | ASME B16.11; unions to MSS SP-83; branch outlets to MSS SP-97\nEnds | Socket weld, or female NPT to ASME B1.20.1\nClass | Name it in your RFQ, or the pipe schedule it must match\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number; PMI check on every piece\nSupply condition | Dispatch and transit confirmed in writing on the quotation",
     "Schema Type": "Product",
     "Internal Links": "304 SS Forged Fittings | 316 SS Forged Fittings | SS Pipe Fittings",
     "CTA": "Get a Quote",
-    "Product Description": "Stainless Steel Forged Fittings are precision manufactured using quality raw materials to provide superior strength, corrosion resistance and long-term reliability. Suitable for oil & gas, chemical processing, marine, pharmaceutical, food processing, engineering and fabrication industries. Custom dimensions and specifications are available.",
-    "Key Features": "Excellent corrosion resistance; Precision engineered; Durable finish; High strength; Custom sizes",
-    "Applications": "Oil & Gas, Chemical Processing, Marine, Pharmaceutical, Food Processing, Engineering, Construction",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/threadedforgedfittingd.webp"
+    "Product Description": "Sakshi Forge, Mumbai, supplies stainless forged fittings to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L, with socket weld or threaded ends. Pick the fitting by its job in the line and the grade by the joint: an L grade where the fitting is welded, 316 or 316L where chlorides are present. Sizes and delivery are confirmed in writing on the quotation.",
+    "Key Features": "Dimensions to ASME B16.11; Socket weld or female NPT ends; Grades F304, F304L, F316 and F316L; Unions to MSS SP-83, outlets to MSS SP-97; EN 10204 3.1 certificate traced to heat number; PMI check on every piece; Quotation within 30 minutes, 24×7",
+    "Applications": "Small-bore process and utility lines, Instrument and gauge connections, Vents and drains, Branch outlets on headers, Pump and vessel connections",
+    "Standards": "ASME B16.11, MSS SP-83, MSS SP-97, ASME B1.20.1, ASTM A182",
+    "Image": "/threadedforgedfittingd.webp",
+    "TL;DR": "Stainless forged fittings to ASME B16.11 in F304, F304L, F316 and F316L: elbows, tees, crosses, couplings, unions, caps, plugs, bushings and olets, socket weld or threaded. Each lot has an EN 10204 3.1 certificate traced to heat number. Quote within 30 minutes: +91 82913 66340.",
+    "Available Grades": "F304 (UNS S30400), F304L (UNS S30403), F316 (UNS S31600), F316L (UNS S31603)",
+    "FAQs": [
+      {
+        "q": "Which grade should I order for a stainless forged fitting?",
+        "a": "Decide by the joint and the fluid. Threaded fittings are not welded, so F304 or F316 is fine. Socket weld fittings and olets are welded, so order F304L or F316L. Where chlorides are present, use 316 or 316L."
+      },
+      {
+        "q": "Does Class 3000 mean the fitting is rated 3000 psi?",
+        "a": "No. A B16.11 class links the fitting to a pipe wall. A Class 3000 socket weld fitting goes with Sch 80 pipe and Class 6000 with Sch 160, and the fitting takes the rating of that pipe. Unions to MSS SP-83 have their own table."
+      },
+      {
+        "q": "What markings should a forged fitting carry?",
+        "a": "Under ASME B16.11: the maker's name or trademark, the ASTM material grade, \"WP\" or \"B16\", and the class. Where the fitting is too small for all of them, marks may be left off in reverse order, so the class goes first."
+      },
+      {
+        "q": "Are forged fittings used in hygienic product lines?",
+        "a": "They are not the usual choice for product-contact lines. The socket gap and the threads leave crevices that are hard to clean, so those lines are usually orbital-welded electropolished tube and fittings. Forged fittings serve the utility and instrument lines around them."
+      }
+    ]
   },
   {
     "S.No": "129",
     "Category": "SS Forged Fittings",
     "Product Name": "304 Stainless Steel Forged Fittings",
     "URL Slug": "304-stainless-steel-forged-fittings",
-    "Meta Title (<=60 chars)": "304 SS Forged Fittings Manufacturer | ASME B16.11",
-    "Meta Description (<=160 chars)": "SS 304 ASME B16.11 forged fittings - socket weld & threaded, 3000# to 6000#. Sakshi Forge Mumbai.",
-    "H1 Tag": "304 Stainless Steel Forged Fittings - ASME B16.11",
+    "Meta Title (<=60 chars)": "304 SS Forged Fittings in Mumbai | F304 & F304L | Sakshi Forge",
+    "Meta Description (<=160 chars)": "ASTM A182 F304 and F304L forged fittings to ASME B16.11: which grade for threaded and which for socket weld joints. 3.1 certificate. Quote in 30 minutes.",
+    "H1 Tag": "304 Stainless Steel Forged Fittings – ASTM A182 F304 / F304L",
     "Primary Keyword": "304 SS forged fittings manufacturer",
-    "Secondary Keywords (3-5)": "ASTM A182 F304 forged fittings, 304 socket weld elbow, 304 threaded union, 304 forged tee India",
-    "Target Industries": "Chemical | Food Processing | Engineering | Instrumentation | Oil & Gas",
-    "Key Specs": "Grade: 304 (F304) | Class: 3000#/6000# | Std: ASME B16.11/ASTM A182 | Type: SW/Threaded",
+    "Secondary Keywords (3-5)": "ASTM A182 F304 fittings, F304L socket weld fittings, SS 304 threaded fittings, 304 forged elbow",
+    "Target Industries": "Food & Dairy | Water Treatment | Chemical | Pharmaceutical",
+    "Key Specs": "Specification | Value\nProduct | Socket weld and threaded forged pipe fittings\nGrades | ASTM A182 F304 (UNS S30400), F304L (UNS S30403)\nDimensions | ASME B16.11; unions to MSS SP-83; branch outlets to MSS SP-97\nEnds | Socket weld, or female NPT to ASME B1.20.1\nClass | Name it in your RFQ, or the pipe schedule it must match\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number; PMI check on every piece\nSupply condition | Dispatch and transit confirmed in writing on the quotation",
     "Schema Type": "Product",
     "Internal Links": "316 SS Forged Fittings | SS Forged Fittings parent | 304 SS Pipe Fittings",
-    "CTA": "Send Inquiry",
-    "Product Description": "304 Stainless Steel Forged Fittings are precision manufactured using quality raw materials to provide superior strength, corrosion resistance and long-term reliability. Suitable for oil & gas, chemical processing, marine, pharmaceutical, food processing, engineering and fabrication industries. Custom dimensions and specifications are available.",
-    "Key Features": "Excellent corrosion resistance; Precision engineered; Durable finish; High strength; Custom sizes",
-    "Applications": "Oil & Gas, Chemical Processing, Marine, Pharmaceutical, Food Processing, Engineering, Construction",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/threadedforgedfittingd.webp"
+    "CTA": "Get a Quote",
+    "Product Description": "Sakshi Forge, Mumbai, supplies ASTM A182 F304 and F304L forged fittings to ASME B16.11. Order F304 for threaded fittings, which are not welded, and F304L for socket weld fittings and olets, whose low carbon protects the weld zone. For chloride service move to 316 or 316L. Sizes and delivery are confirmed in writing on the quotation.",
+    "Key Features": "ASTM A182 F304 and F304L; Dimensions to ASME B16.11; Socket weld or female NPT ends; F304L carbon 0.030% max for welded joints; EN 10204 3.1 certificate traced to heat number; PMI check on every piece; Quotation within 30 minutes, 24×7",
+    "Applications": "Water and air utility lines, Mild chemical service, Instrument and gauge connections, Vents and drains, Food plant utilities",
+    "Standards": "ASME B16.11, MSS SP-83, ASME B1.20.1, ASTM A182",
+    "Image": "/threadedforgedfittingd.webp",
+    "TL;DR": "ASTM A182 F304 and F304L forged fittings to ASME B16.11. F304 for threaded joints, F304L where the fitting is welded. Each lot has an EN 10204 3.1 certificate traced to heat number. Quote within 30 minutes: +91 82913 66340.",
+    "Available Grades": "F304 (UNS S30400), F304L (UNS S30403)",
+    "FAQs": [
+      {
+        "q": "Should I order F304 or F304L forged fittings?",
+        "a": "F304 for threaded fittings, which are screwed on and never welded. F304L for socket weld fittings, socket weld unions and olets, which are welded in place: its 0.030% carbon limit protects the weld zone."
+      },
+      {
+        "q": "Is an F304L fitting rated lower than F304?",
+        "a": "Where a standard rates by grade, yes. A Class 3000 union to MSS SP-83 is rated 2915 psi in F304 and 2430 psi in F304L at 100 °F. B16.11 fittings take the rating of the pipe they match."
+      },
+      {
+        "q": "When is 304 the wrong grade for a fitting?",
+        "a": "When chlorides are present (brine, seawater, coastal air, chloride cleaners), or when the line itself is 316 or 316L. A 304 fitting in a 316L line is the first part to pit."
+      }
+    ]
   },
   {
     "S.No": "130",
     "Category": "SS Forged Fittings",
     "Product Name": "316 Stainless Steel Forge Fittings",
     "URL Slug": "316-stainless-steel-forge-fittings",
-    "Meta Title (<=60 chars)": "316 SS Forged Fittings Manufacturer Mumbai | Marine",
-    "Meta Description (<=160 chars)": "Marine-grade SS 316 ASME B16.11 forged fittings for high-pressure corrosive service. Sakshi Forge Mumbai.",
-    "H1 Tag": "316 Stainless Steel Forged Fittings - ASME B16.11",
+    "Meta Title (<=60 chars)": "316 SS Forged Fittings in Mumbai | ASTM A182 F316 | Sakshi Forge",
+    "Meta Description (<=160 chars)": "ASTM A182 F316 forged fittings to ASME B16.11 for chloride service, with F304 vs F316 union ratings when hot. 3.1 certificate. Quote in 30 minutes.",
+    "H1 Tag": "316 Stainless Steel Forged Fittings – ASTM A182 F316",
     "Primary Keyword": "316 SS forged fittings manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "ASTM A182 F316 forged fittings, 316 socket weld elbow, 316 threaded union, marine forged SS India",
-    "Target Industries": "Marine | Chemical | Oil & Gas | Pharma | Offshore",
-    "Key Specs": "Grade: 316 (F316) | Class: 3000#/6000# | Std: ASME B16.11/ASTM A182",
+    "Secondary Keywords (3-5)": "ASTM A182 F316 fittings, SS 316 threaded fittings, 316 forged union, F316 socket weld fittings",
+    "Target Industries": "Chemical | Pharmaceutical | Food & Dairy | Water Treatment",
+    "Key Specs": "Specification | Value\nProduct | Socket weld and threaded forged pipe fittings\nGrades | ASTM A182 F316 (UNS S31600); F316L (UNS S31603) for welded joints\nDimensions | ASME B16.11; unions to MSS SP-83; branch outlets to MSS SP-97\nEnds | Socket weld, or female NPT to ASME B1.20.1\nClass | Name it in your RFQ, or the pipe schedule it must match\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number; PMI check on every piece\nSupply condition | Dispatch and transit confirmed in writing on the quotation",
     "Schema Type": "Product",
     "Internal Links": "316L SS Forged Fittings | SS Forged Fittings parent | 316 SS Pipe Fittings",
     "CTA": "Get a Quote",
-    "Product Description": "316 Stainless Steel Forge Fittings are precision manufactured using quality raw materials to provide superior strength, corrosion resistance and long-term reliability. Suitable for oil & gas, chemical processing, marine, pharmaceutical, food processing, engineering and fabrication industries. Custom dimensions and specifications are available.",
-    "Key Features": "Excellent corrosion resistance; Precision engineered; Durable finish; High strength; Custom sizes",
-    "Applications": "Oil & Gas, Chemical Processing, Marine, Pharmaceutical, Food Processing, Engineering, Construction",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/socketweldfittings.webp"
+    "Product Description": "Sakshi Forge, Mumbai, supplies ASTM A182 F316 forged fittings to ASME B16.11. F316 carries 2.00 to 3.00% molybdenum against chloride pitting and is the usual grade for threaded fittings in chloride service; welded fittings go to F316L. Sizes and delivery are confirmed in writing on the quotation.",
+    "Key Features": "ASTM A182 F316, 2.00 to 3.00% molybdenum; Dimensions to ASME B16.11; Socket weld or female NPT ends; Unions to MSS SP-83; EN 10204 3.1 certificate traced to heat number; PMI check on every piece; Quotation within 30 minutes, 24×7",
+    "Applications": "Brine and cooling water lines, Coastal plant utilities, Chloride-bearing chemical service, Instrument and gauge connections, Vents and drains",
+    "Standards": "ASME B16.11, MSS SP-83, ASME B1.20.1, ASTM A182",
+    "Image": "/socketweldfittings.webp",
+    "TL;DR": "ASTM A182 F316 forged fittings to ASME B16.11 for chloride service. Under MSS SP-83 an F316 Class 3000 union keeps more rating than F304 when hot: 1830 against 1680 psi at 600 °F. Each lot has an EN 10204 3.1 certificate traced to heat number. Quote within 30 minutes: +91 82913 66340.",
+    "Available Grades": "F316 (UNS S31600), F316L (UNS S31603)",
+    "FAQs": [
+      {
+        "q": "Why choose 316 forged fittings over 304?",
+        "a": "For chlorides. F316 adds 2.00 to 3.00% molybdenum, which resists the pitting that attacks 304 in brine, seawater, coastal air and chloride-bearing chemicals."
+      },
+      {
+        "q": "Is a 316 fitting rated higher than a 304 fitting?",
+        "a": "At room temperature MSS SP-83 rates Class 3000 unions the same in both grades, 2915 psi. When hot, F316 keeps more: 2265 against 2140 psi at 300 °F and 1470 against 1300 psi at 1000 °F."
+      },
+      {
+        "q": "Should socket weld fittings be F316 or F316L?",
+        "a": "F316L. Socket weld fittings are welded in place, and F316L holds carbon to 0.030% to protect the weld zone. Keep F316 for threaded fittings."
+      }
+    ]
   },
   {
     "S.No": "131",
     "Category": "SS Forged Fittings",
     "Product Name": "316L Stainless Steel Forge Fittings",
     "URL Slug": "316l-stainless-steel-forge-fittings",
-    "Meta Title (<=60 chars)": "316L SS Forged Fittings Manufacturer | Low Carbon",
-    "Meta Description (<=160 chars)": "Low-carbon SS 316L ASME B16.11 forged fittings. Sensitisation-free after welding. Sakshi Forge Mumbai.",
-    "H1 Tag": "316L Stainless Steel Forged Fittings - ASME B16.11",
+    "Meta Title (<=60 chars)": "316L SS Forged Fittings in Mumbai | A182 F316L | Sakshi Forge",
+    "Meta Description (<=160 chars)": "ASTM A182 F316L forged fittings to ASME B16.11 for welded joints: class vs pipe schedule, rating vs F316, receiving check. 3.1 certificate. Quote in 30 minutes.",
+    "H1 Tag": "316L Stainless Steel Forged Fittings – ASTM A182 F316L",
     "Primary Keyword": "316L SS forged fittings manufacturer",
-    "Secondary Keywords (3-5)": "ASTM A182 F316L forged fittings, 316L socket weld fittings, low carbon 316 forged fittings India",
-    "Target Industries": "Marine | Chemical | Pharma | Nuclear | Offshore",
-    "Key Specs": "Grade: 316L (F316L) | C <=0.03% | Class: 3000#/6000# | Std: ASME B16.11/ASTM A182",
+    "Secondary Keywords (3-5)": "ASTM A182 F316L fittings, 316L socket weld fittings, SS 316L forged elbow, F316L threaded fittings",
+    "Target Industries": "Pharmaceutical | Food & Dairy | Chemical | Water Treatment",
+    "Key Specs": "Specification | Value\nProduct | Socket weld and threaded forged pipe fittings\nGrades | ASTM A182 F316L (UNS S31603)\nDimensions | ASME B16.11; unions to MSS SP-83; branch outlets to MSS SP-97\nEnds | Socket weld, or female NPT to ASME B1.20.1\nClass | Name it in your RFQ, or the pipe schedule it must match\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number; PMI check on every piece\nSupply condition | Dispatch and transit confirmed in writing on the quotation",
     "Schema Type": "Product",
     "Internal Links": "316 SS Forged Fittings | 316L SS Pipe Fittings | 316L SS Pipe",
-    "CTA": "Send Inquiry",
-    "Product Description": "316L Stainless Steel Forge Fittings are precision manufactured using quality raw materials to provide superior strength, corrosion resistance and long-term reliability. Suitable for oil & gas, chemical processing, marine, pharmaceutical, food processing, engineering and fabrication industries. Custom dimensions and specifications are available.",
-    "Key Features": "Excellent corrosion resistance; Precision engineered; Durable finish; High strength; Custom sizes",
-    "Applications": "Oil & Gas, Chemical Processing, Marine, Pharmaceutical, Food Processing, Engineering, Construction",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/socketweldfittings.webp"
+    "CTA": "Get a Quote",
+    "Product Description": "Sakshi Forge, Mumbai, supplies ASTM A182 F316L forged fittings to ASME B16.11. F316L is the grade for fittings welded into chloride-bearing or corrosive lines: socket weld elbows, tees, couplings, caps, unions and olets. Order the class that matches the pipe wall. Sizes and delivery are confirmed in writing on the quotation.",
+    "Key Features": "ASTM A182 F316L, carbon 0.030% max; 2.00 to 3.00% molybdenum; Dimensions to ASME B16.11; Socket weld or female NPT ends; EN 10204 3.1 certificate traced to heat number; PMI check on every piece; Quotation within 30 minutes, 24×7",
+    "Applications": "Socket weld utility and process lines, Instrument lines, Branch outlets on 316L headers, Vents and drains, Lines around pharma and food equipment",
+    "Standards": "ASME B16.11, MSS SP-83, MSS SP-97, ASME B1.20.1, ASTM A182",
+    "Image": "/socketweldfittings.webp",
+    "TL;DR": "ASTM A182 F316L forged fittings to ASME B16.11 for welded joints. Class 3000 socket weld goes with Sch 80 pipe, Class 6000 with Sch 160. Each lot has an EN 10204 3.1 certificate traced to heat number. Quote within 30 minutes: +91 82913 66340.",
+    "Available Grades": "F316L (UNS S31603), F316 (UNS S31600)",
+    "FAQs": [
+      {
+        "q": "Which socket weld class goes with which pipe schedule?",
+        "a": "Under ASME B16.11, a Class 3000 socket weld fitting goes with Sch 80 pipe and a Class 6000 fitting with Sch 160. A mismatch leaves a step in the bore."
+      },
+      {
+        "q": "Is an F316L fitting rated lower than F316?",
+        "a": "Where a standard rates by grade, yes. A Class 3000 union to MSS SP-83 is rated 2430 psi in F316L and 2915 psi in F316 at 100 °F, and the table gives no L-grade rating above 850 °F."
+      },
+      {
+        "q": "How do I check a 316L fitting when it arrives?",
+        "a": "Check the grade stamp reads F316L, the WP or B16 mark and class where the size allows, and that the heat number matches the EN 10204 3.1 certificate showing carbon at 0.030% or less."
+      }
+    ]
   },
   {
     "S.No": "133",

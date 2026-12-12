@@ -74,7 +74,7 @@ ${cta('Supplying a WFI or purified water loop?', 'We supply 316L tube to ASME BP
 </ul>
 
 <h2>7. Rouge: Why It Forms and How Electropolishing Helps</h2>
-<p>Rouge is an iron-oxide film that forms on stainless steel in hot water and clean steam systems. It is commonly described in three classes: Class I, a migratory film of loose particles from upstream sources; Class II, formed in place on the surface by oxidation; and Class III, a dark, tenacious magnetite layer typical of high-temperature clean steam. Rouge is not a sign that the steel is failing, but it can shed particles, and an unexpected change in rouge is a deviation that has to be investigated.</p>
+<p>Rouge is an iron-oxide film that forms on stainless steel in hot water and clean steam systems. It is commonly described in three classes: Class I, a migratory film of loose particles from upstream sources; Class II, formed in place on the surface by oxidation; and Class III, a dark, tenacious magnetite layer typical of <a href="/blog/clean-steam-piping-material-finish/">high-temperature clean steam</a>. Rouge is not a sign that the steel is failing, but it can shed particles, and an unexpected change in rouge is a deviation that has to be investigated.</p>
 <p>An electropolished bore slows rouge because its passive film is enriched in chromium and its surface has less area for the film to grow on. It does not stop rouge. Plan a monitoring programme, define action levels and schedule derouging and re-passivation with suitable chemistry when needed. Our article on <a href="/blog/passivation-after-electropolishing/">passivation after electropolishing</a> covers re-passivation chemistry.</p>
 <p>How to classify a finding, when it becomes a product risk and how to investigate it are covered in <a href="/blog/rouge-in-stainless-steel-pharma-systems/">rouge in stainless steel pharma systems</a>.</p>
 
@@ -313,7 +313,7 @@ ${cta('Specifying CIP or SIP lines?', 'We supply 304L and 316L tube with SF1 or 
 <p>CIP works by chemistry, temperature, time and mechanical action. In piping, mechanical action comes from flow: designers commonly aim for at least about 1.5 m/s (5 ft/s) in the largest line of a circuit so the flow scours the wall. A line that never reaches that velocity cleans poorly, and soil left behind becomes a site for corrosion under deposits. Dead legs that the CIP flow cannot sweep are a cleaning and a corrosion problem at once; the ASME BPE 2D guidance for branch length applies to CIP circuits too.</p>
 
 <h2>5. SIP and Clean Steam: Temperature and Condensate</h2>
-<p>SIP lines and clean steam distribution run at saturated steam temperature, typically 121–134 °C. The challenges are thermal and hydraulic rather than chemical:</p>
+<p>SIP lines and <a href="/blog/clean-steam-piping-material-finish/">clean steam distribution</a> run at saturated steam temperature, typically 121–134 °C. The challenges are thermal and hydraulic rather than chemical:</p>
 <ul>
 <li><strong>Condensate removal.</strong> Condensate collects at low points and keeps them below sterilising temperature. Lines slope to steam traps, and temperature is monitored at the coldest points.</li>
 <li><strong>Air removal.</strong> Air pockets insulate surfaces from steam; vent points and steam flow direction must be designed for it.</li>
@@ -2686,6 +2686,181 @@ ${cta("Have a Cr/Fe line in your specification?", "Send the clause and your line
       { q: "Does passing ASTM A967 prove the Cr/Fe ratio?", a: "No. A967 tests confirm that a passivation treatment removed free iron. In Astro Pak's data, an ambient citric treatment would pass A967 tests but still measured Cr/Fe of 1.2, below 1.3. Surface chemistry needs XPS or AES." },
       { q: "Why do two labs report different Cr/Fe values for the same part?", a: "They may use different methods (XPS or AES), different sensitivity factors, different definitions (total or oxide-only) and different depths. One study reported 3.65 oxide-only and 2.63 total on the same electropolished sample." },
       { q: "Does welding change the Cr/Fe ratio of electropolished tube?", a: "Yes. The weld and heat-affected zone lose surface chromium. In an Astro Pak study on electropolished 316L sanitary tube, every unpassivated orbital weld measured below 1.3; nitric-passivated welds averaged 1.96." }
+    ]
+  },
+  {
+    id: "clean-steam-piping-material-finish",
+    slug: "clean-steam-piping-material-finish",
+    seoTitle: "Clean Steam Piping: Material, Finish, Slope and Traps",
+    title: "Clean Steam Piping: Material, Interior Finish, Slope, Traps and How to Specify the Tube",
+    category: "Surface Finish & EP",
+    date: "December 12, 2026",
+    readTime: "12 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "Clean (pure) steam piping explained: condensate quality limits, EN 285 dryness, gas and superheat tests, 316L, slope and traps, and SF1, SF4 or mill finish.",
+    image: "",
+    tags: ["Clean Steam", "Pure Steam", "EN 285", "316L", "Steam Traps", "SIP", "Surface Finish", "Pharma Piping"],
+    keyTakeaways: [
+      "Clean (pure) steam is judged by its condensate. ISPE describes the target as WFI quality, without the microbiological limits but with endotoxins.",
+      "EN 285, as summarised by ISPE, asks for a dryness value of at least 0.95, no more than 3.5 ml of gas per 100 ml of condensate, and superheat below 25 °C on expansion to atmosphere.",
+      "Most dryness and gas failures trace back to the pipework layout: slope, trap spacing, sagging, dead legs, damaged insulation, venting and pressure reduction.",
+      "NHS Scotland guidance names low-carbon 316L for clean steam generators and says iron, mild steel and copper steam-contact surfaces should be avoided in new machines.",
+      "Interior finish is an owner decision. One published university specification uses mill-finish 316 tube for clean steam; other owners name SF1 or SF4. Write it on the RFQ."
+    ],
+    content: `
+<p><strong>Quick answer:</strong> Clean steam piping is normally 316L stainless tube, sloped at least 1:100 in the direction of flow, with traps in drain pockets every 30–50 m, air vents at branch ends and high points, and a separator before each sterilizer. The interior finish (mill, SF1 or SF4) is set by the owner's specification and should be written on the RFQ.</p>
+
+<p>This article is for project engineers, validation leads and buyers in pharma and biotech plants who have to specify, order or check clean steam distribution pipework. It sits beside our posts on <a href="/blog/wfi-loop-piping-design/">WFI loop piping design</a> and <a href="/blog/cip-sip-piping-material-selection/">CIP and SIP piping material selection</a>, which cover the water side and the cleaning cycles. Here the subject is the steam line itself: what the steam must achieve at the point of use, which features of the pipework decide whether it does, and how to turn that into a clear tube and fitting order.</p>
+
+<h2>Three Kinds of Steam in a Pharma Plant</h2>
+<p>An ISPE Pharmaceutical Engineering article on steam quality sorts pharmaceutical steam into three types. Getting the type right is the first decision, because material and finish follow from it.</p>
+<ul>
+<li><strong>Plant steam</strong> comes from an industrial boiler fed with potable water. Additives raise the boiler water pH to 9.5–10.5 to protect carbon steel. It is used where the steam never touches product or product-contact equipment, for example heat exchangers and HVAC coils.</li>
+<li><strong>Chemical-free steam</strong> is also used for indirect duties, but it is made from pretreated (usually softened) water without volatile additives.</li>
+<li><strong>Pure steam</strong>, also called clean steam, is made from water that meets drinking water rules, USP Purified Water or WFI, and carries no amines or hydrazines. It is used for sterilization in autoclaves, sterilize-in-place of tanks, freeze dryers and pipework, and other direct-contact duties.</li>
+</ul>
+<p>Only the third type is the subject here. A plant steam header in carbon steel and a clean steam header in 316L may run side by side in the same pipe rack, and they must never be cross-connected.</p>
+
+<h2>What Makes Steam "Clean": the Condensate Limits</h2>
+<p>Clean steam is defined by what you find when you condense it. ISPE states that pure steam condensate must meet the relevant WFI specification, excluding the microbiological requirements but including endotoxins. NHS Scotland's SHTM 2031, written for hospital sterilizers, gives a worked table of limits for clean steam condensate, based on the British Pharmacopoeia test for Sterilized Water for Injections plus two limits taken from BS EN 285.</p>
+<table>
+<thead><tr><th>Determinand (condensate)</th><th>SHTM 2031 limit</th><th>Why the pipework engineer cares</th></tr></thead>
+<tbody>
+<tr><td>Ammonium</td><td>0.2 mg/l</td><td>Signals feedwater treatment carry-over</td></tr>
+<tr><td>Heavy metals</td><td>0.1 mg/l</td><td>Copper or brass in the steam path can show up here</td></tr>
+<tr><td>Chloride</td><td>0.5 mg/l</td><td>With oxygen, chlorides pit stainless steel</td></tr>
+<tr><td>Nitrate</td><td>0.2 mg/l</td><td>Feedwater quality indicator</td></tr>
+<tr><td>Residue on evaporation</td><td>30 mg/l</td><td>Particles and dissolved solids carried to the load</td></tr>
+<tr><td>Pyrogens (endotoxin)</td><td>0.25 EU/ml</td><td>Same endotoxin concern as WFI</td></tr>
+<tr><td>Phosphate</td><td>0.1 mg/l (from BS EN 285)</td><td>Concentrates chloride at the wall</td></tr>
+<tr><td>Silicate</td><td>0.1 mg/l (from BS EN 285)</td><td>Concentrates chloride; forms deposits</td></tr>
+<tr><td>Conductivity at 25 °C</td><td>35 µS/cm (routine monitoring only)</td><td>Quick trend check, not a release test</td></tr>
+</tbody>
+</table>
+<p>Two points matter for piping. First, these limits apply at the point of use, so anything the distribution system adds counts against them. Second, SHTM 2031 explains why several of them exist: iron, in metallic or ionic form, is corrosive to stainless steel; chlorides in the presence of oxygen cause pitting and, to a lesser extent, crevice corrosion; and phosphates and silicates concentrate chloride ions and so promote their effect. It also notes that low-pH steam dissolves metals, that a pH around 7 is ideal, and that a drift towards alkaline, to about pH 8, is acceptable. Your plant's own pharmacopoeia limits take precedence over this hospital table; it is shown because it lists the numbers in one place.</p>
+
+<h2>The Three Steam Quality Tests and What the Pipework Does to Them</h2>
+<p>Chemistry is half the story. The other half is physical: whether the steam arrives dry, free of air and at saturation. ISPE summarises the EN 285:2015 limits used by the pharma industry. The table below pairs each limit with the pipework causes ISPE lists for a failure. This pairing is the most useful thing a piping designer can take from the standard.</p>
+<table>
+<thead><tr><th>Test</th><th>EN 285 limit (as summarised by ISPE)</th><th>Pipework causes of failure</th><th>Design response</th></tr></thead>
+<tbody>
+<tr><td>Dryness value</td><td>Not less than 0.95 (laboratory autoclaves: above 0.90 accepted)</td><td>Damaged insulation; too little fall; pipe sagging; dead legs; header slope; faulty, missing or badly placed traps and separators; clogged filters</td><td>Slope 1:100, supports close enough to stop sag, traps in pockets, separator before the user, intact insulation</td></tr>
+<tr><td>Non-condensable gases</td><td>No more than 3.5 ml of gas per 100 ml of condensate</td><td>Air drawn in when a cold system forms a vacuum; poor venting; poor feedwater de-aeration; leaking valve glands admitting actuator air</td><td>Thermostatic traps and air vents at main ends, branch ends and high points; a steam flush before use</td></tr>
+<tr><td>Superheat</td><td>Below 25 °C when expanded to atmospheric pressure</td><td>Large pressure drop in one stage with too little pipe after it to settle</td><td>Pressure reduction of no more than 2:1 per stage, with enough pipe length before the control valve</td></tr>
+</tbody>
+</table>
+<p>ISPE gives a worked superheat example. Dry steam at 7.0 barg passed through a reducing valve to 1.037 barg comes out at 149.76 °C, against a saturation temperature of 120.8 °C at that pressure: nearly 29 °C of superheat. That heat is less than 3% of the energy available on condensing, but ISPE notes superheated steam can be up to 11 times less effective than saturated steam as a heating agent. A short pipe run between a big reducing valve and a sterilizer is a layout problem, not a steam generator problem.</p>
+<p>ISPE also points out two traps for the unwary. Gas levels may be higher after a period without use, for example overnight, and gas that collects in the distribution system can be pushed out as a large volume at start-up. And the sample point matters: a sample taken from the centre of the pipe gives a "dryness value"; only a static mixer, which mixes the wall condensate back in, gives the true dryness fraction.</p>
+
+<h2>Layout Rules for the Distribution Main</h2>
+<p>The ISPE article describes a well-designed distribution system in some detail. Collected in one place, the rules are:</p>
+<ul>
+<li><strong>Fall.</strong> Not less than 100 mm per 10 m of pipe (1:100), in the direction of steam flow.</li>
+<li><strong>Drain points.</strong> Steam traps in drain pockets at 30–50 m (90–150 ft) intervals. Condensate runs as a small rivulet along the bottom of the pipe, so the trap is fitted in a small tee off the bottom of the pipe.</li>
+<li><strong>Headers.</strong> Installed with the correct drainage angle to a trap so condensate cannot pool.</li>
+<li><strong>Separators.</strong> One just before the connection to each sterilizer. Separators typically remove more than 99% of condensate.</li>
+<li><strong>Air removal.</strong> Thermostatic traps where air collects, such as the ends of the main and of large branches, plus air vents at the ends of branches and at high points.</li>
+<li><strong>Pressure reduction.</strong> No more than 2:1 per stage, with pipe length after each stage for the steam to reach equilibrium.</li>
+<li><strong>No dead legs.</strong> ISPE lists dead legs among the causes of low dryness. Our <a href="/blog/dead-leg-ld-rule-hygienic-piping/">dead-leg L/D guide</a> explains how branch length is judged in hygienic systems.</li>
+</ul>
+<p>Every one of these rules lands on the tube and fitting list. Drain pockets mean equal or reducing tees in the main and short drops to the trap. Separators and traps arrive with their own end connections, which the tube must match. Slope over a long run means more supports, and supports at the wrong spacing allow sag, which ISPE lists as its own cause of wet steam.</p>
+
+<h2>Material: Why 316L Is the Default</h2>
+<p>The sources agree on austenitic stainless steel for anything clean steam touches. SHTM 2031 says a dedicated clean steam system must be built from materials resistant to corrosion and particle shedding, such as low-carbon 316L stainless steel; that generator parts in contact with feedwater or steam should be 316L; and that the pipework from generator to sterilizer should also be stainless. It calls re-using sections of an existing steam supply "a false economy", and says steam-contact surfaces of iron, mild steel or copper should be avoided in new machines.</p>
+<p>The reasons are in the condensate table above. Clean steam carries no pH-raising additives, so it is more aggressive towards carbon steel than plant steam, and any iron or copper it picks up appears in the condensate tests and on the load. Low carbon matters because the line is welded: 316L keeps its corrosion resistance in the heat-affected zone better than 316. Sulphur content also matters for orbital welding; see our post on <a href="/blog/316l-sulfur-content-orbital-welding/">316L sulphur content and orbital welds</a>.</p>
+<p>One caution from SHTM 2031: stainless steel generator vessels carry the same stress corrosion cracking risk as stainless sterilizer chambers, and the maker's feedwater guidance should be followed. The material choice does not replace good feedwater.</p>
+
+<h2>Interior Finish: Mill, SF1 or SF4?</h2>
+<p>This is where specifications differ most, and where a buyer is most likely to receive tube that does not match the owner's intent. The evidence points in two directions:</p>
+<ul>
+<li>The University of Houston master specification for clean steam (Section 23 57 10) calls for Type 316 tube to ASTM A269 and A270, fully annealed after welding, with a <strong>standard mill finish inside</strong>. Its clean steam traps are 316L with a 180-grit internal finish.</li>
+<li>Other owner specifications carry the WFI finish into the clean steam system and name an ASME BPE surface designation such as SF1 (mechanically polished) or SF4 (electropolished). The ISPE article confirms that surface finish is one of the items set by engineering specifications such as ASME and the ISPE Baseline Guide for Water and Steam Systems.</li>
+</ul>
+<p>The arguments for a polished or electropolished bore in clean steam are cleanability, drainage of condensate film and a slower start to rouge. The argument for mill finish is that steam at sterilizing temperature is self-sanitizing and the line is not a product-contact surface in the same way as a WFI loop. Neither side is wrong. The point is that "clean steam" alone does not tell a supplier which finish to deliver. Our <a href="/blog/sf1-vs-sf4-surface-finish/">SF1 vs SF4 guide</a> explains what each designation means, and the <a href="/blog/hygienic-tube-standards-compared/">hygienic tube standards comparison</a> shows where A269, A270 and BPE differ.</p>
+<table>
+<thead><tr><th>Situation</th><th>Finish usually named</th><th>What to write on the RFQ</th></tr></thead>
+<tbody>
+<tr><td>Owner specification names a BPE designation for steam</td><td>SF1 or SF4, as stated</td><td>The designation, the Ra limit and whether welds are included</td></tr>
+<tr><td>Clean steam feeds SIP of a product vessel or line already in SF4</td><td>SF4 to match, if the owner asks for it</td><td>SF4 on tube and fittings; Ra report per EP lot</td></tr>
+<tr><td>Hospital or lab sterilizer supply, owner silent on finish</td><td>Mill finish is used in at least one published specification</td><td>Ask the owner in writing before ordering</td></tr>
+<tr><td>Uninsulated tube in a finished or classified area</td><td>Exterior polish (180 grit in the UH spec)</td><td>Exterior finish as a separate line from the bore</td></tr>
+</tbody>
+</table>
+
+<h2>Joints: Orbital Butt Welds, Clamps Only Where Needed</h2>
+<p>The University of Houston specification allows only automatic machine butt-welded joints and clamp (Tri-Clamp type) joints. Clamps are used at valves, equipment and accessories with clamp ends; everything else is welded. Flanges are used only where unavoidable, and threaded joints only at clamp-to-thread adapters. The high-pressure condensate from its generator goes to a flash tank.</p>
+<p>That pattern suits clean steam well. Every clamp joint is a gasket exposed to repeated heating and cooling, and every flange is a crevice. An orbital butt weld on matched tube leaves a smooth, drainable bore if the ends are square and the purge is right; our posts on <a href="/blog/orbital-welding-ep-tube/">orbital welding electropolished tube</a> and <a href="/blog/ep-tube-site-handling-installation/">site handling of EP tube</a> cover cutting, facing and purging.</p>
+
+<h2>Wall Thickness: One Published Example</h2>
+<p>The University of Houston specification sets a minimum design condition of 80 psig at 250 °F (both bracketed for the project to edit) and lists these walls for its 316 clean steam tube:</p>
+<table>
+<thead><tr><th>Tube OD</th><th>Wall</th></tr></thead>
+<tbody>
+<tr><td>1/4" and 3/8"</td><td>0.035"</td></tr>
+<tr><td>1/2" to 3"</td><td>0.065"</td></tr>
+<tr><td>4"</td><td>0.083"</td></tr>
+</tbody>
+</table>
+<p>This is one owner's choice, shown as an example of what a complete line looks like, not as a rule. Your piping class sets the design pressure, temperature and wall. For OD and wall series in ASTM A270 and ASME BPE, see our <a href="/astm-a270-electropolished-tubes/">ASTM A270 electropolished tube page</a> and <a href="/asme-bpe-electropolished-tubes/">ASME BPE tube page</a>.</p>
+
+<h2>Rouge in Clean Steam Lines</h2>
+<p>Clean steam systems form rouge, and the high-temperature kind is usually the dark, tenacious Class III film. A smoother, chromium-rich surface slows its onset but does not stop it. Our posts on <a href="/blog/rouge-in-stainless-steel-pharma-systems/">rouge in stainless steel pharma systems</a> and on the <a href="/blog/electropolishing-cr-fe-ratio-surface-chemistry/">Cr/Fe ratio after electropolishing</a> explain the mechanism and what a surface chemistry requirement means. For the steam line, the practical points are: plan sample points and spool removal for inspection, keep feedwater within the generator maker's limits, and agree the derouging approach in the maintenance plan before handover.</p>
+
+<h2>Decision Rule</h2>
+<p>Before any clean steam tube is ordered, the following five items should be written down, each with its source:</p>
+<ol>
+<li><strong>Steam type.</strong> Confirm the line carries pure (clean) steam, not plant or chemical-free steam.</li>
+<li><strong>Grade.</strong> 316L unless the owner's specification says otherwise. No carbon steel, copper or brass in the steam path.</li>
+<li><strong>Bore finish.</strong> Taken from the owner's specification: mill, SF1 or SF4. If the specification is silent, ask; do not default.</li>
+<li><strong>Standard and wall.</strong> A270 or A269 (with BPE if named), OD and wall from the piping class.</li>
+<li><strong>Layout items.</strong> Tees for drain pockets every 30–50 m, separator and trap connections, vent points, and the 1:100 fall shown on the isometrics.</li>
+</ol>
+<p>If any item has no written source, the order is not ready.</p>
+
+<h2>Worked RFQ Example</h2>
+<p>A biotech plant is adding a clean steam main from a new generator to two autoclaves and an SIP skid. The owner's specification names 316L and SF1 for clean steam. A clear enquiry reads:</p>
+<ul>
+<li>Service: pure (clean) steam distribution, generator to two autoclaves and one SIP skid.</li>
+<li>Material: 316L tube, ASTM A270, with ASME BPE dimensions where stated on the line list.</li>
+<li>Bore finish: SF1 per owner specification. Ra report for each lot requested.</li>
+<li>Sizes and walls: per attached line list (OD × wall, lengths). Walls per piping class.</li>
+<li>Fittings: equal tees for drain pockets at each trap location on the isometrics; reducing tees at branches; elbows and reducers per line list, same grade and finish.</li>
+<li>End connections at traps, separators and valves: [confirm in quote], as the trap and separator data sheets require.</li>
+<li>Documents: EN 10204 3.1 certificate traced to heat number; PMI record per length.</li>
+<li>Packing: ends capped, bores kept clean; [confirm in quote].</li>
+</ul>
+<p>Note what the enquiry does not do: it does not say "clean steam grade" and leave the finish to the supplier, and it does not mix plant steam items into the same line list. Our guide on <a href="/blog/how-to-specify-electropolished-pipe/">how to specify electropolished pipe</a> covers the remaining RFQ lines.</p>
+
+${cta("Specifying a clean steam main?", "Send the line list and the owner's finish clause. We quote 316L tube and fittings within 30 minutes, 24×7, in SF1 or SF4 as specified, with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each EP lot.")}
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Treating clean steam as plant steam.</strong> Carbon steel, copper or brass items from the plant steam stores end up in the clean steam main. SHTM 2031 says to avoid these surfaces.</li>
+<li><strong>Re-using old steam pipework.</strong> SHTM 2031 calls this a false economy for a new clean steam supply.</li>
+<li><strong>Assuming a finish.</strong> Ordering SF4 because the WFI loop is SF4, or mill finish because "it's only steam", without checking the owner's specification.</li>
+<li><strong>Flat runs and missing pockets.</strong> A line with no fall or with traps at the wrong spacing produces wet steam however good the generator is.</li>
+<li><strong>A single large pressure drop next to the user.</strong> This produces superheat, which ISPE shows can reach nearly 29 °C in a realistic case.</li>
+<li><strong>No air vents at high points.</strong> Gas collects there, especially after an overnight shutdown.</li>
+<li><strong>Testing only at the generator.</strong> The EN 285 tests are made at the point of use because the pipework changes the steam.</li>
+</ul>
+
+<h2>Supply for Clean Steam Projects</h2>
+<p>Sakshi Forge, Mumbai, supplies 304, 304L, 316 and 316L electropolished pipe, tube and fittings, with SF1 and SF4 finishes, and 904L supplied electropolished. Each order carries an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each EP lot. We work under ISO 9001:2015 with a NABL lab. Browse <a href="/ss-316l-electropolished-tubes/">316L electropolished tubes</a>, the <a href="/electropolished-tubes/">electropolished tubes range</a>, the <a href="/blog/electropolished-fittings-buyers-guide/">EP fittings buyer's guide</a>, <a href="/en-10204-31-mtc/">what a 3.1 certificate shows</a> and our <a href="/industries/pharmaceutical-electropolished-pipes/">pharmaceutical piping page</a>. Generator design, steam quality testing and system qualification remain with the plant's engineering and validation teams.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://ispe.org/pharmaceutical-engineering/july-august-2022/introduction-steam-quality-and-testing" target="_blank" rel="noopener">ISPE Pharmaceutical Engineering, July–August 2022: Introduction to Steam Quality and Testing (steam types, WFI condensate, EN 285 limits, layout, causes of failure, superheat example)</a></li>
+<li><a href="https://www.nss.nhs.scot/media/1785/shtm-2031-part-1-v20-jun-2001.pdf" target="_blank" rel="noopener">NHS Scotland, SHTM 2031 Clean Steam for Sterilization, v2.0, June 2001 (condensate limits, contaminants, 316L, materials to avoid)</a></li>
+<li><a href="https://www.uh.edu/facilities-services/departments/fpc/master-specs/23-57-10-clean-steam-generators-and-access.pdf" target="_blank" rel="noopener">University of Houston Master Specification 23 57 10, Clean Steam Generators and Accessories, rev. 1/29/2014 (tube, walls, finish, joints, traps)</a></li>
+</ul>
+`,
+    faqs: [
+      { q: "What material is used for clean steam piping?", a: "Normally 316L stainless steel tube and fittings. NHS Scotland's SHTM 2031 names low-carbon 316L for clean steam systems and says iron, mild steel and copper steam-contact surfaces should be avoided in new machines." },
+      { q: "Does clean steam piping need an electropolished finish?", a: "Not always. One published university specification uses mill-finish 316 tube for clean steam, while other owner specifications name SF1 or SF4. The finish is an owner decision and should be written on the RFQ, not assumed." },
+      { q: "What slope should a clean steam main have?", a: "ISPE describes a well-designed system as falling not less than 100 mm per 10 m (1:100) in the direction of steam flow, with steam traps in drain pockets every 30–50 m." },
+      { q: "What are the EN 285 steam quality limits?", a: "As summarised by ISPE: a dryness value of at least 0.95, no more than 3.5 ml of non-condensable gas per 100 ml of condensate, and superheat below 25 °C when expanded to atmospheric pressure." },
+      { q: "What is the difference between plant steam and clean steam?", a: "Plant steam comes from a boiler dosed to pH 9.5–10.5 to protect carbon steel and is used only where steam does not touch product. Clean steam is made from purified water without amines or hydrazines, and its condensate must meet WFI quality without the microbiological limits." }
     ]
   }
 ];

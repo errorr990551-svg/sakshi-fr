@@ -1331,7 +1331,7 @@ Problems found after installation are expensive to fix.<br />
 <p>Sakshi Forge subjects every batch of electropolished stainless steel pipes and fittings to stringent quality assurance verification:</p>
 <ol>
   <li><strong>Stylus Surface Profilometry:</strong> Multi-point contact profilometer scans along the inner longitudinal axis to verify Ra values ≤ 0.38 µm.</li>
-  <li><strong>Auger Electron Spectroscopy (AES) & XPS:</strong> Verification of passive oxide layer depth and Cr/Fe elemental ratio.</li>
+  <li><strong>Auger Electron Spectroscopy (AES) & XPS:</strong> Verification of passive oxide layer depth and <a href="/blog/electropolishing-cr-fe-ratio-surface-chemistry/">Cr/Fe elemental ratio</a>.</li>
   <li><strong>Ferroxyl Test & Salt Spray (ASTM B117):</strong> 100-hour exposure test ensuring zero free iron contamination or pinhole pitting.</li>
   <li><strong>Borescope ID Inspection:</strong> Optical video borescope audit across 100% of pipe interior lengths to ensure no chemical stains, pitting, or uneven oxidation.</li>
 </ol>

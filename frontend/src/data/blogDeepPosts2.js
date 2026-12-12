@@ -1621,7 +1621,7 @@ ${cta("Building or replacing a PW, WFI or steam line?", "Send the sizes, grade a
 
 <h2>6. Derouging, Passivation and Electropolishing</h2>
 <p>Rouge is removed with derouging treatments, usually followed by restoring a suitable surface condition such as passivation. ECA's summary is candid: experience shows it comes back after a while. For that reason, derouging is a maintenance task with a schedule, not a one-off repair. ECA also notes a view from the literature that stainless water distribution systems may not need chemical passivation at all, because the oxygen in the water repassivates the surface within minutes. Sites differ on this, so follow your own validated procedure.</p>
-<p>On materials, the honest position is this: passivation and electropolishing can reduce the risk of rouge or delay its onset. They do not make a hot system rouge-free. An electropolished bore starts with a smoother, chromium-enriched surface and less area for a film to grow on; our <a href="/blog/passivation-after-electropolishing/">passivation after electropolishing</a> article covers the chemistry. Process control, mainly temperature, remains the strongest lever, and ECA notes that it always has to be balanced against microbial control.</p>
+<p>On materials, the honest position is this: passivation and electropolishing can reduce the risk of rouge or delay its onset. They do not make a hot system rouge-free. An electropolished bore starts with a smoother, <a href="/blog/electropolishing-cr-fe-ratio-surface-chemistry/">chromium-enriched surface</a> and less area for a film to grow on; our <a href="/blog/passivation-after-electropolishing/">passivation after electropolishing</a> article covers the chemistry. Process control, mainly temperature, remains the strongest lever, and ECA notes that it always has to be balanced against microbial control.</p>
 
 <h2>7. What This Means for the Tube Order</h2>
 <table>
@@ -2529,6 +2529,163 @@ ${cta('Need tube for a hygienic line?', 'We supply 316L and 304L electropolished
       { q: "How should EP tube ends be prepared for orbital welding?", a: "Cut square at 90 degrees with a flat face, no chamfer, no burrs and a clean surface. LOKRING's field bulletin says missing any one of these gives a suspect or rejected weld. Hygienic tube is faced square, not bevelled." },
       { q: "What water should be used to hydrotest a stainless line?", a: "ASSDA advises low-chloride water free of suspended solids, with the line designed for complete drainage and drying afterwards. Water left in low points is a long-term corrosion risk." },
       { q: "Can labels or tape be used to mark stainless spools?", a: "Avoid them on the finished surface. Adhesive tape creates a low-oxygen crevice where corrosion can start, and many adhesives age and become hard to remove. Use tie-on tags instead." }
+    ]
+  },
+  {
+    id: "electropolishing-cr-fe-ratio-surface-chemistry",
+    slug: "electropolishing-cr-fe-ratio-surface-chemistry",
+    seoTitle: "Cr/Fe Ratio After Electropolishing: What XPS Really Shows",
+    title: "Cr/Fe Ratio and Surface Chemistry of Electropolished Stainless Steel: What XPS and AES Measure, Published Values, and How to Specify It",
+    category: "Surface Finish & EP",
+    date: "December 12, 2026",
+    readTime: "12 min read",
+    author: AUTHOR,
+    authorRole: "Technical Sales Division",
+    desc: "Why electropolishing raises the Cr/Fe ratio of stainless steel, published XPS values, the 1.3 BPE figure, and how to write a surface chemistry line in an RFQ.",
+    image: "",
+    tags: ["Cr/Fe Ratio", "XPS", "AES", "Passive Film", "Electropolishing", "316L", "ASME BPE", "Surface Chemistry"],
+    keyTakeaways: [
+      "The passive film on stainless steel is only about 1 to 3 nm thick. The Cr/Fe ratio describes the chemistry of that film, not of the bulk steel.",
+      "Electropolishing and acid passivation both raise Cr/Fe mainly by removing iron from the surface, not by adding chromium.",
+      "Published XPS values differ by method, by ratio definition and by sample. A number without its method and definition cannot be compared.",
+      "The acceptance figure quoted from ASME BPE's non-mandatory appendix is Cr/Fe of at least 1.3 by XPS or AES, with an oxide layer of at least 15 Å.",
+      "A weld made after electropolishing loses that chemistry locally. Welds are where surface chemistry is most often checked."
+    ],
+    content: `
+<p><strong>Quick answer:</strong> Electropolishing dissolves iron faster than chromium, so the thin passive film left on stainless steel is richer in chromium. In one published XPS study the Cr/Fe ratio rose from 0.82–0.86 on as-received sheet to 1.41–1.88 after electropolishing. The acceptance figure usually quoted from ASME BPE is at least 1.3, measured by XPS or AES.</p>
+
+<p>This article is for quality leads, validation engineers and buyers who see "Cr/Fe" in a specification and need to know what it means, what values are realistic, and how to ask for it without writing a line nobody can meet. It goes deeper than our general <a href="/blog/electropolishing-stainless-steel-pipes-guide/">guide to electropolishing stainless steel pipes</a> and our post on <a href="/blog/passivation-after-electropolishing/">passivation after electropolishing</a>, which explain the processes. Here the subject is the measurement itself.</p>
+
+<p>Every number below comes from a paper or technical note we opened and list under Sources. Where we give our own reading, we say so. Sakshi Forge does not run surface analysis itself; XPS and AES are done by specialist laboratories.</p>
+
+<h2>What the Cr/Fe Ratio Describes</h2>
+<p>Stainless steel resists corrosion because of a passive film on its surface. The ISPE article listed below describes it as a naturally formed layer 1–3 nm thick, made of chromium-rich oxide and hydroxide phases. That is a few hundred-thousandths of the wall thickness of a typical hygienic tube. Bulk chemistry from a mill certificate tells you nothing about it.</p>
+<p>A study of 316L by Wang, Marcus and co-workers (listed below) found the film on a freshly prepared surface to be about 2 nm thick and made of two layers. The inner layer, next to the metal, was highly enriched in chromium(III). The outer layer was less enriched and held the molybdenum. Nickel was present only at trace level. The inner, chromium-rich layer is the barrier.</p>
+<p>The Cr/Fe ratio is a single number for how much chromium the analysed surface holds compared with iron. Iron is the main element of the bulk alloy and chromium a minor one, so even an as-received surface reading 0.8 is already enriched compared with the metal underneath. Treatments push the ratio further. The higher it is, the more the film is dominated by chromium oxide rather than iron oxide.</p>
+
+<h2>Why Electropolishing Raises It</h2>
+<p>In an electropolishing bath the part is the anode. Metal leaves the surface as ions, and the peaks of the surface profile dissolve faster than the valleys, which is why the surface becomes smoother. The metals in the alloy do not dissolve at the same rate. Iron goes into solution more readily, and chromium oxide dissolves slowly in acid, so the surface that remains is richer in chromium.</p>
+<p>The Wang and Marcus paper explains the same effect for acid passivation: in acid, iron and chromium oxides dissolve in competition, chromium(III) oxide dissolves slowly, and the film becomes enriched in chromium. In alkaline solutions the lower solubility of iron oxides weakens this enrichment. In their tests, passivation in sulfuric acid preferentially dissolved iron(III) and increased polarization resistance by a factor of about 4.</p>
+<p>Astro Pak's white paper on passivation puts it plainly: the major change in surface chemistry after passivation is the reduction of iron at the surface, not an increase in chromium. The same is true of electropolishing. Nothing adds chromium. Iron is taken away.</p>
+
+<h2>Published Values Side by Side</h2>
+<p>The table collects every Cr/Fe value we found in sources we could open. They come from different alloys, labs, instruments and definitions, so read each row on its own. Do not rank one process against another from this table alone.</p>
+
+<table>
+<caption>Published Cr/Fe values on stainless steel surfaces (each row from the source named)</caption>
+<thead><tr><th>Surface condition</th><th>Material and sample</th><th>Cr/Fe reported</th><th>Method and note</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>As received, 2B finish</td><td>304 and 316 sheet, 1.5 mm, cold rolled</td><td>0.82–0.86</td><td>XPS, outer surface</td><td>Charazińska et al., 2024</td></tr>
+<tr><td>Electropolished</td><td>Same 304 and 316 sheet</td><td>1.41–1.88</td><td>XPS; the highest value was 304 in a fresh bath, the lowest 304 in a bath holding 6 wt.% iron</td><td>Charazińska et al., 2024</td></tr>
+<tr><td>As received, cleaned</td><td>316L coupons</td><td>0.7</td><td>XPS per SEMI F60; mean of 5 coupons</td><td>Astro Pak white paper</td></tr>
+<tr><td>Nitric acid passivated</td><td>316L coupons</td><td>2.0</td><td>Same method</td><td>Astro Pak white paper</td></tr>
+<tr><td>Citric-based passivation, hot or gelled (5 groups)</td><td>316L coupons</td><td>2.0–2.5</td><td>Same method</td><td>Astro Pak white paper</td></tr>
+<tr><td>Commercial citric blend at ambient temperature</td><td>316L coupons</td><td>1.2</td><td>Same method; below the 1.3 figure</td><td>Astro Pak white paper</td></tr>
+<tr><td>Orbital weld on EP tube, cleaned, not passivated</td><td>316L sanitary tube, inside surface</td><td>Below 1.3 in every sample</td><td>XPS on weld areas</td><td>Astro Pak weld study</td></tr>
+<tr><td>Orbital weld on EP tube, nitric passivated</td><td>Same tube</td><td>1.96 (mean)</td><td>XPS on weld areas</td><td>Astro Pak weld study</td></tr>
+<tr><td>Electropolished in a magnetic field (laboratory process)</td><td>316L</td><td>2.63 total; 3.65 for oxide compounds only</td><td>XPS; the same sample gives two numbers</td><td>Rokosz and Hryniewicz, 2012</td></tr>
+</tbody>
+</table>
+
+<p>Three things stand out. First, the as-received surface sits well below 1 in both studies that measured it. Second, both electropolishing and a good acid passivation lift the ratio well above 1.3. Third, the spread inside each process is wide. Bath condition, temperature, time and the way the ratio is calculated all move the number.</p>
+
+<h2>Which Ratio Was Reported?</h2>
+<p>The last row of the table is the most useful one for a buyer. Rokosz and Hryniewicz measured one electropolished 316L sample and reported two ratios. Counting only the chromium and iron present as oxides and hydroxides gave 3.65. Counting all chromium and iron in the analysed layer, metal included, gave 2.63. Same surface, same instrument, and the oxide-only figure is 39% higher.</p>
+<p>They also converted raw XPS peak areas using a sensitivity factor of 1.37 for the chromium-to-iron pair. Different labs and instruments use different factors and fitting routines. That is why Astro Pak names the method it followed, SEMI F60, and why a comparison between two reports is only fair if both used the same method.</p>
+<p>The Charazińska paper adds a further point: the Cr/Fe atomic ratio, the chromium oxide to iron oxide ratio and the total oxide thickness are separate indicators. A report can show a good figure on one and a weak figure on another. If your specification names only "Cr/Fe", it does not say which.</p>
+<p>So a Cr/Fe line in a specification needs four parts to be testable:</p>
+<ul>
+<li>the method (XPS or AES) and the standard or procedure the lab follows;</li>
+<li>the definition (total Cr/Fe in the analysed layer, or oxide-only, often written CrOx/FeOx);</li>
+<li>where the ratio is taken (at the outer surface, or the maximum within the depth profile);</li>
+<li>the acceptance value and, if needed, a minimum oxide thickness.</li>
+</ul>
+
+<h2>Surface Versus Depth Profile</h2>
+<p>XPS reads only the top few nanometres. To see deeper, the lab removes material with an argon ion beam and measures again, building a depth profile. In the Charazińska study, after 2–3 minutes of argon sputtering the chromium content fell and the nickel content rose, especially on the electropolished samples. The enrichment is real, but it is a surface effect measured in nanometres.</p>
+<p>Astro Pak's weld study gives the same order of magnitude from the passivation side: the chromium enhancement reaches a depth of 20–50 Å, that is 2–5 nm. This is why a mechanical scratch, a grinding mark or a weld removes or disturbs the enriched layer completely, and why a Cr/Fe result always refers to the condition of the surface on the day the coupon was cut.</p>
+
+<h2>The 1.3 Figure and Where It Comes From</h2>
+<p>Astro Pak's white paper states that a compliant passive surface for BPE shall have a minimum Cr/Fe, measured by AES or XPS, of 1.3, with a minimum oxide layer thickness of 15 Å, and calls this the chromium enrichment recommendation in BPE's Nonmandatory Appendix E. Its weld study names the table: Table E-1, Minimum Surface Requirements for Process Qualification Samples, in the appendix on passivation procedure qualification.</p>
+<p>Two points follow. The figure belongs to a non-mandatory appendix written for qualifying a passivation procedure, so it applies to your project only if your specification adopts it. And it is a minimum on a test coupon, not a promise about every square centimetre of an installed system. We have not opened the current ASME BPE text ourselves, so check the edition named in your specification for the exact wording. Our <a href="/blog/hygienic-tube-standards-compared/">comparison of hygienic tube standards</a> explains where ASME BPE sits next to ASTM A270 and the European series.</p>
+
+<h3>A967 pass is not a Cr/Fe pass</h3>
+<p>The most useful finding in the Astro Pak paper is about the ambient-temperature citric blend. Its surfaces had all free iron removed and would pass any of the verification tests of ASTM A967, but the iron content was still too high relative to chromium to meet the 1.3 figure. ASTM A967 itself describes its tests, such as water immersion, high humidity, salt spray and copper sulfate, as confirmation that a passivation treatment worked; they do not measure surface chemistry. If your specification needs a Cr/Fe value, an A967 test report alone does not show it.</p>
+
+<h2>Welds: Where the Chemistry Is Lost</h2>
+<p>Electropolishing is done to the tube before it reaches site. Every orbital weld made afterwards heats the bore, and the weld and heat-affected zone lose chromium at the surface. Astro Pak's study on electropolished 316L sanitary tube showed it directly: every orbital weld sample that was cleaned but not passivated measured below 1.3. Nitric-passivated welds averaged 1.96, and a proprietary citric process averaged 2.87.</p>
+<p>For a buyer this is the practical core of the subject. The Cr/Fe of the tube as supplied and the Cr/Fe of the finished system are different questions. The first depends on the electropolishing. The second depends on welding, purge quality and what treatment the system receives after installation. Our <a href="/blog/orbital-welding-ep-tube/">orbital welding guide for EP tube</a> covers heat tint and purge, and the <a href="/blog/316l-sulfur-content-orbital-welding/">316L sulphur range for orbital welding</a> covers weld pool behaviour.</p>
+
+<h2>Higher Cr/Fe Does Not Mean Best Corrosion Result</h2>
+<p>It is tempting to treat Cr/Fe as a score where higher always wins. The published data are more careful than that. The ISPE article measured film thickness by impedance on 316L and found mechanically polished surfaces at 2.1–2.3 nm, electropolished surfaces at 1.5–2.1 nm and passivated surfaces thinnest at about 0.9–1.4 nm. In a cyclic polarization test in 3.5% sodium chloride at 30 °C, the ground and electropolished samples pitted, at 300–600 mV and 600–900 mV respectively, while the passivated samples stayed free of pits.</p>
+<p>The same article found a parabolic relation between Cr/Fe and polarization resistance, and good agreement between impedance and XPS film thickness, within about 0.2 nm. It notes that ASME BPE describes electrochemical techniques as an advanced inspection method, not yet ready for field use.</p>
+<p>Our reading: electropolishing gives a smooth, chromium-enriched surface with a small real area, which is why it is chosen for product-contact bores. Acid passivation can reach similar or higher Cr/Fe on a clean surface. One process is not a substitute for the other, and a single ratio does not rank them. For rouge, which is where surface chemistry matters most in pharma water, see our post on <a href="/blog/rouge-in-stainless-steel-pharma-systems/">rouge in stainless steel pharma systems</a>.</p>
+
+<h2>Process Variables That Move the Number</h2>
+<ul>
+<li><strong>Electrolyte composition and current density.</strong> Rokosz and co-workers tested phosphoric/sulfuric baths in three mixes at 50 and 1000 A/dm² and concluded that both the solution and the current density strongly influence the structure and composition of the passive layer.</li>
+<li><strong>Bath iron content.</strong> In the Charazińska study a bath holding 6 wt.% iron ions still electropolished and still gave a better film than the as-received 2B surface, but the ratio was lower than in a fresh bath.</li>
+<li><strong>Time after polishing.</strong> Wang and Marcus found that ageing in the passive state promotes chromium enrichment in the inner layer. Our reading: a coupon tested the same day may not read the same as one tested weeks later.</li>
+<li><strong>Starting surface.</strong> A surface with heavy cold work, embedded particles or heat tint starts from a worse point. The surface finish target itself is covered in <a href="/blog/sf1-vs-sf4-surface-finish/">SF1 vs SF4 surface finish</a>.</li>
+</ul>
+
+<h2>Decision Rule: When to Ask for Surface Chemistry</h2>
+<table>
+<caption>When a Cr/Fe line belongs in the RFQ (our judgement)</caption>
+<thead><tr><th>Situation</th><th>Ask for Cr/Fe?</th><th>What usually carries the requirement instead</th></tr></thead>
+<tbody>
+<tr><td>Dairy, food or beverage line, SF1 or mechanical finish</td><td>Usually not</td><td>Ra limit, visual standard, EN 10204 3.1 certificate</td></tr>
+<tr><td>Pharma product-contact tube, SF4, project spec adopts ASME BPE surface chemistry</td><td>Yes, on qualification coupons, with method and definition stated</td><td>Ra report per EP lot plus a named surface-analysis lab</td></tr>
+<tr><td>Installed WFI or pure steam system after welding</td><td>Yes, but it is a system passivation question, not a tube supply question</td><td>Owner's passivation and verification procedure</td></tr>
+</tbody>
+</table>
+<p>If you are unsure, start with the finish and the Ra report. Our guides on <a href="/blog/how-to-specify-electropolished-pipe/">how to specify electropolished pipe</a> and <a href="/blog/how-to-read-surface-roughness-report/">how to read a surface roughness report</a> cover those lines. Add surface chemistry only when a document in your project asks for it.</p>
+
+<h2>Worked RFQ Example</h2>
+<p>A validation lead needs 316L tube for a product-contact line. The project specification adopts ASME BPE surface finish and asks for surface chemistry evidence on the tube as supplied. A clear set of RFQ lines could read:</p>
+<ul>
+<li><strong>Item:</strong> <a href="/ss-316l-electropolished-tubes/">316L electropolished tube</a> to ASTM A270, OD × wall per line list, internal finish SF4.</li>
+<li><strong>Documents:</strong> <a href="/en-10204-31-mtc/">EN 10204 3.1 certificate</a> traced to heat number; Ra report per EP lot; PMI on every length.</li>
+<li><strong>Surface chemistry (qualification coupons):</strong> Cr/Fe, total, in the outer analysed layer, by XPS following the procedure named by the buyer, minimum 1.3; oxide thickness minimum 15 Å. [confirm in quote]</li>
+<li><strong>Sampling:</strong> one coupon cut from the bore of a length from each EP lot, identified by heat number and lot. [confirm in quote]</li>
+<li><strong>Laboratory:</strong> independent surface-analysis laboratory agreed between buyer and supplier; report to state instrument, sensitivity factors and sputter rate if a depth profile is given. [confirm in quote]</li>
+</ul>
+<p>The items marked [confirm in quote] are where the quotation states how and by whom each requirement is met. Our own testing facts are the 3.1 certificate, PMI on every length and the Ra report per EP lot; surface analysis is arranged with a specialist laboratory. If your specification also requires passivation, state it on the RFQ as a separate line, with the standard and the verification test.</p>
+
+${cta("Have a Cr/Fe line in your specification?", "Send the clause and your line list. We quote 316L and 304L electropolished tube within 30 minutes, 24×7, with a 3.1 certificate traced to heat number, PMI on every length and an Ra report for each EP lot, and we state in writing how each surface chemistry requirement will be met.")}
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Writing "Cr/Fe ≥ 1.3" with no method.</strong> XPS and AES, total and oxide-only, outer surface and depth maximum all give different numbers.</li>
+<li><strong>Comparing two reports from different labs as if they were one scale.</strong> Sensitivity factors and fitting routines differ.</li>
+<li><strong>Accepting an A967 report as proof of Cr/Fe.</strong> Astro Pak showed a surface that would pass A967 and still fail 1.3.</li>
+<li><strong>Assuming the tube value survives welding.</strong> Unpassivated orbital welds in the Astro Pak study were below 1.3 every time.</li>
+<li><strong>Treating a higher ratio as a guarantee against corrosion.</strong> The ISPE data show that film thickness, uniformity and surface condition matter alongside the ratio.</li>
+<li><strong>Asking for a word with many meanings.</strong> ASTM A380 notes that the purchaser may need to define precisely what is meant by passivation. The same applies to surface chemistry.</li>
+</ul>
+
+<h2>Supply for Projects That Specify Surface Chemistry</h2>
+<p>Sakshi Forge, Mumbai, supplies <a href="/electropolished-tubes/">electropolished tubes</a> and <a href="/electropolished-pipes/">electropolished pipes</a> in 304, 304L, 316, 316L and <a href="/ss-904l-electropolished-pipes/">904L</a>, with SF1 and SF4 finishes. Every heat has an EN 10204 3.1 certificate traced to the heat number, every length is PMI tested, and each electropolished lot has an Ra report. Our test and inspection steps are listed on the <a href="/testing-inspection/">testing and inspection page</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11678228/" target="_blank" rel="noopener">Charazińska et al., Reconstruction of the Passive Layer of AISI 304 and 316 Steel After Scratching, Materials 2024, 17(24):6238 (XPS Cr/Fe before and after electropolishing, bath iron up to 6 wt.%, argon sputter profile)</a></li>
+<li><a href="https://astropak.com/white-paper/passivation-methods-chromium-enhancement-requirements/" target="_blank" rel="noopener">Astro Pak: Passivation Methods to Meet Chromium Enhancement Requirements (Cr/Fe 1.3 and 15 Å, Nonmandatory Appendix E, SEMI F60, Cr/Fe by process, A967 vs BPE)</a></li>
+<li><a href="https://astropak.com/white-paper/ultrapass-passivation-efficacy-on-sanitary-tube-welds/" target="_blank" rel="noopener">Astro Pak: UltraPass Passivation Efficacy on Sanitary Tube Welds (orbital welds on EP 316L tube, Table E-1, enhancement depth 20–50 Å)</a></li>
+<li><a href="https://scispace.com/pdf/xps-measurements-of-passive-film-formed-on-aisi-316l-ss-3ci1o3ta62.pdf" target="_blank" rel="noopener">Rokosz and Hryniewicz, XPS measurements of passive film formed on AISI 316L SS after electropolishing in a magnetic field, Advances in Materials Science 12(4), 2012 (total vs oxide-only Cr/Fe, sensitivity factor 1.37)</a></li>
+<li><a href="https://hrcak.srce.hr/file/203536" target="_blank" rel="noopener">Rokosz, Hryniewicz, Rzadkiewicz and Raaen, High-current-density electropolishing (HDEP) of AISI 316L, Tehnički vjesnik (electrolyte and current density effects)</a></li>
+<li><a href="https://arxiv.org/pdf/1906.05544" target="_blank" rel="noopener">Wang, Di-Franco, Seyeux, Zanna, Maurice and Marcus, Passivation-induced physicochemical alterations of the native surface oxide film on 316L, J. Electrochem. Soc. (bi-layer film, Cr enrichment in acid, ageing)</a></li>
+<li><a href="https://ispe.org/pharmaceutical-engineering/march-april-2024/electrochemical-techniques-onsite-surface-qualification" target="_blank" rel="noopener">ISPE Pharmaceutical Engineering, March–April 2024: Electrochemical Techniques for Onsite Surface Qualification (1–3 nm film, EIS thickness by finish, pitting results)</a></li>
+<li><a href="https://store.astm.org/a0967_a0967m-25.html" target="_blank" rel="noopener">ASTM A967/A967M-25: Chemical Passivation Treatments for Stainless Steel Parts (scope)</a></li>
+<li><a href="https://store.astm.org/a0380_a0380m-17.html" target="_blank" rel="noopener">ASTM A380/A380M-17: Cleaning, Descaling, and Passivation of Stainless Steel Parts, Equipment, and Systems (scope)</a></li>
+</ul>
+`,
+    faqs: [
+      { q: "What is the Cr/Fe ratio of electropolished stainless steel?", a: "It depends on the alloy, the bath and how the ratio is measured. In one published XPS study, 304 and 316 sheet measured 0.82–0.86 as received and 1.41–1.88 after electropolishing. Always ask which method and which ratio definition a reported value uses." },
+      { q: "What Cr/Fe value does ASME BPE require?", a: "The figure quoted from BPE's Nonmandatory Appendix E is a minimum Cr/Fe of 1.3, measured by XPS or AES, with a minimum oxide thickness of 15 Å, for passivation procedure qualification samples. It applies to your project only if your specification adopts it." },
+      { q: "Does passing ASTM A967 prove the Cr/Fe ratio?", a: "No. A967 tests confirm that a passivation treatment removed free iron. In Astro Pak's data, an ambient citric treatment would pass A967 tests but still measured Cr/Fe of 1.2, below 1.3. Surface chemistry needs XPS or AES." },
+      { q: "Why do two labs report different Cr/Fe values for the same part?", a: "They may use different methods (XPS or AES), different sensitivity factors, different definitions (total or oxide-only) and different depths. One study reported 3.65 oxide-only and 2.63 total on the same electropolished sample." },
+      { q: "Does welding change the Cr/Fe ratio of electropolished tube?", a: "Yes. The weld and heat-affected zone lose surface chromium. In an Astro Pak study on electropolished 316L sanitary tube, every unpassivated orbital weld measured below 1.3; nitric-passivated welds averaged 1.96." }
     ]
   }
 ];

@@ -79,6 +79,9 @@ const STANDARDS = [
   [/\bBPE\b/, 'https://www.asme.org/codes-standards/find-codes-standards/bpe-bioprocessing-equipment', 'ASME BPE: Bioprocessing Equipment standard (ASME)'],
 ];
 const SOURCE_TITLES = {
+  'https://my.fike.com/phoenix/api/files/download/?did=6411': 'Fike Technical Bulletin TB8106 (May 2019): ASME B16.5 (2017) pressure-temperature ratings, 316 (Group 2.2) and 304 (Group 2.1)',
+  'https://www.wermac.org/flanges/flanges_pressure-temperature-ratings_astm_asme.html': 'Flanges: pressure-temperature ratings, ASTM and ASME (Wermac)',
+  'https://www.wermac.org/flanges/marking_requirements_flanges_fittings_pipes_valves_fasteners.html': 'Marking requirements for flanges, fittings, pipes, valves and fasteners (Wermac)',
   'https://atlassteels.com.au/stainless-steel-310-310s-310h-grade-data-sheet-23-04-21': 'Stainless steel grade 310, 310S and 310H data sheet (Atlas Steels)',
   'https://store.astm.org/b0564-25.html': 'ASTM B564-25: Nickel alloy forgings (ASTM)',
   'https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24': 'ASTM A182/A182M-24: Forged or rolled alloy and stainless steel pipe flanges, forged fittings, and valves and parts (iTeh preview)',

@@ -1381,8 +1381,9 @@ Problems found after installation are expensive to fix.<br />
 <ul>
   <li><strong>Group 1.1 (Carbon Steel):</strong> ASTM A105, ASTM A350 Gr. LF2, ASTM A515 Gr. 70.</li>
   <li><strong>Group 1.9 (Alloy Steel):</strong> ASTM A182 Gr. F11, ASTM A182 Gr. F22 (High temperature steam lines).</li>
-  <li><strong>Group 2.1 (Austenitic SS):</strong> ASTM A182 Gr. F304, F304L.</li>
-  <li><strong>Group 2.2 (Austenitic SS):</strong> ASTM A182 Gr. F316, F316L, F317L.</li>
+  <li><strong>Group 2.1 (Austenitic SS):</strong> ASTM A182 Gr. F304.</li>
+  <li><strong>Group 2.2 (Austenitic SS):</strong> ASTM A182 Gr. F316.</li>
+  <li><strong>Group 2.3 (Austenitic SS, low carbon):</strong> ASTM A182 Gr. F304L, F316L, F317L. These are rated lower than the straight grades.</li>
   <li><strong>Group 2.8 (Duplex SS):</strong> ASTM A182 Gr. F51 (UNS S31803), F53 (UNS S32750 Super Duplex).</li>
 </ul>
 
@@ -1471,7 +1472,7 @@ Problems found after installation are expensive to fix.<br />
 </div>
 
 <h2>4. Maximum Allowable Working Pressure (MAWP) vs Temperature</h2>
-<p>For ASTM A182 F316L (Group 2.2), maximum working pressure drops as temperature increases:</p>
+<p>For ASTM A182 F316 (Group 2.2), maximum working pressure drops as temperature increases. F316L is in Group 2.3 and rated lower; its table is on the <a href="/316l-stainless-steel-flange/">316L flange page</a>.</p>
 
 <div className="table-responsive">
   <table className="tech-table">
@@ -1502,16 +1503,16 @@ Problems found after installation are expensive to fix.<br />
       <tr>
         <td>200 °C (392 °F)</td>
         <td>13.7 bar</td>
-        <td>35.6 bar</td>
+        <td>35.7 bar</td>
         <td>71.3 bar</td>
-        <td>178.2 bar</td>
+        <td>178.3 bar</td>
       </tr>
       <tr>
         <td>300 °C (572 °F)</td>
         <td>10.2 bar</td>
         <td>31.6 bar</td>
         <td>63.2 bar</td>
-        <td>158.0 bar</td>
+        <td>158.1 bar</td>
       </tr>
       <tr>
         <td>400 °C (752 °F)</td>

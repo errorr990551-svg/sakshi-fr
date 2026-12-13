@@ -7,7 +7,7 @@ export const andhraPradeshCityData = {
     "pageUrl": "/market-area/visakhapatnam",
     "pageTitle": "Electropolished Pipe Supplier Visakhapatnam | Sakshi Forge",
     "metaDescription": "Electropolished 316L & 304L SS pipes for Visakhapatnam SEZ pharma, port and coastal-plant clean utilities. ASTM A270, MTC EN 10204 3.1.",
-    "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Visakhapatnam",
+    "h1": "Flanges & Electropolished Pipes Manufacturer and Supplier in Visakhapatnam",
     "subHeadline": "Visakhapatnam is Andhra Pradesh's port and industrial capital, with a pharma SEZ at Duvvada, a coastal steel, refining and port belt, and the country's densest bulk-drug region south of the city. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Vizag's plants, contractors and fabricators directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",
@@ -1543,7 +1543,7 @@ export const andhraPradeshCityData = {
     "pageUrl": "/market-area/visakhapatnam",
     "pageTitle": "Electropolished Pipe Supplier Visakhapatnam | Sakshi Forge",
     "metaDescription": "Electropolished 316L & 304L SS pipes for Visakhapatnam SEZ pharma, port and coastal-plant clean utilities. ASTM A270, MTC EN 10204 3.1.",
-    "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Visakhapatnam",
+    "h1": "Flanges & Electropolished Pipes Manufacturer and Supplier in Visakhapatnam",
     "subHeadline": "Visakhapatnam is Andhra Pradesh's port and industrial capital, with a pharma SEZ at Duvvada, a coastal steel, refining and port belt, and the country's densest bulk-drug region south of the city. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Vizag's plants, contractors and fabricators directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",

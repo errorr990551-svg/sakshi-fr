@@ -92,7 +92,7 @@ ${cta('Specifying a new dairy or food line?', 'Send us the line list with produc
 </ul>
 
 <h2>Procurement: Sanitary EP Tube and Fittings from Sakshi Forge</h2>
-<p>We are a Mumbai-based manufacturer of sanitary tube and electropolished fittings, supplying dairy, beverage and food plants across India and in export markets. Every lot ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and a measured Ra report for electropolished material. Send your line list, sizes, grades and CIP chemistry, and we will confirm the specification, dispatch and transit in writing with the quotation.</p>
+<p>We are a Mumbai-based manufacturer of sanitary tube and electropolished fittings, supplying dairy, beverage and food plants across India. Every lot ships with an EN 10204 3.1 certificate traced to heat number, PMI on every length and a measured Ra report for electropolished material. Send your line list, sizes, grades and CIP chemistry, and we will confirm the specification, dispatch and transit in writing with the quotation.</p>
 `,
     faqs: [
       { q: "Is 304L or 316L better for dairy CIP circuits?", a: "304L is adequate for most milk and cream lines. 316L is the safer choice for hot caustic CIP supply, salted products, whey and acidic flavours, because its molybdenum content improves resistance to chloride pitting and crevice corrosion at temperature." },

@@ -705,4 +705,66 @@ export const FLANGE_GUIDES = {
       },
     ],
   },
+  // Merged page: /321-stainless-steel-flange-2/ (all types) now 301s here (src/data/redirects.js).
+  '321-stainless-steel-flange-1': {
+    updated: '2026-12-13',
+    sources: [
+      'https://www.rolledalloys.com/wp-content/uploads/321_Data-sheet-rolled-alloys.pdf',
+      'https://www.smithmetal.com/pdf/stainless/321-stainless.pdf',
+    ],
+    sections: [
+      {
+        h2: 'Why 321: Titanium Holds the Carbon',
+        paragraphs: [
+          'Type 321 is 304-type stainless with titanium added as a stabiliser. Titanium ties up carbon, so chromium carbides do not form in the weld heat-affected zone and the flange keeps its resistance to intergranular corrosion after welding.',
+          'Producer data put its main use in the 1000–1600 °F range (about 540–870 °C), where plain 304 would sensitise. For service up to about 1600 °F, a stabilising treatment at 1550–1650 °F followed by air cooling may be used for the best resistance to intergranular corrosion and to polythionic acid stress corrosion cracking.',
+        ],
+        table: {
+          caption: '321 (UNS S32100, EN 1.4541): composition limits, weight %',
+          head: ['Element', 'Min', 'Max'],
+          rows: [
+            ['Chromium', '17.0', '19.0'],
+            ['Nickel', '9.0', '12.0'],
+            ['Titanium', '5 × (C + N)', '0.70'],
+            ['Carbon', '–', '0.08'],
+            ['Manganese', '–', '2.0'],
+            ['Nitrogen', '–', '0.10'],
+          ],
+        },
+      },
+      {
+        h2: 'Flange Types in 321',
+        paragraphs: [
+          'Forged 321 flanges are ordered to ASTM A182 grade F321 with dimensions to ASME B16.5. The standard covers NPS 1/2 to 24 in Classes 150, 300, 400, 600, 900 and 1500, and NPS 1/2 to 12 in Class 2500; larger sizes fall under ASME B16.47. The common types are listed below; each links to the page that explains it in detail.',
+        ],
+        bullets: [
+          '[Weld neck](/flanges/weld-neck-flanges/): butt-welded, the usual choice for hot, cycling lines where 321 is chosen.',
+          '[Slip-on](/flanges/slip-on-flanges/): fillet-welded, easier to align, for lower-severity service.',
+          '[Socket weld](/flanges/socket-weld-flanges/): small-bore lines.',
+          '[Blind](/flanges/blind-flanges/): line ends, spare nozzles and test closures.',
+        ],
+      },
+      {
+        h2: 'Welding and Mistakes to Avoid',
+        bullets: [
+          'Filler: producer data name AWS ER347 bare wire and E347 covered electrodes for 321. Titanium does not transfer well across the arc, so niobium-stabilised 347 filler is used.',
+          'Do not substitute 304 or 304L for a hot line specified as 321; the stabilised grade was chosen for the temperature, not for corrosion at room temperature.',
+          'Name the UNS number, S32100, so the certificate shows the right grade; 321H (S32109) is a different, higher-carbon grade.',
+        ],
+      },
+      {
+        h2: 'What to Send for a 321 Flange Quotation',
+        bullets: [
+          'Type, NPS, class and facing (RF, FF or RTJ).',
+          'Bore or pipe schedule for weld neck and socket weld flanges.',
+          'Grade: ASTM A182 F321 (UNS S32100), and any stabilising heat treatment your specification calls for.',
+          'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with a PMI check on every piece.',
+        ],
+        paragraphs: [
+          'Matching 321 material: [321 seamless pipe](/seamless-pipes/ss-321-seamless-pipe/), [321 pipe fittings](/321-stainless-steel-pipe-fittings/) and [321 coil](/ss-321-stainless-steel-coil/). The niobium-stabilised alternative is [347 flanges](/347-stainless-steel-flange/). Other grades: [stainless steel flanges](/stainless-steel-flanges/).',
+        ],
+        cta: CTA,
+      },
+    ],
+  },
 };

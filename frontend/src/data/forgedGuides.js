@@ -22,8 +22,24 @@ export const FORGED_GUIDES = {
         h2: 'Which Fitting Does "Bull Plug" Mean on Your Drawing?',
         paragraphs: [
           'The name is used for two different parts. In threaded small-bore piping it usually means the round head plug of ASME B16.11: a solid forged plug with a male NPT thread and a plain round head with no wrench flats. In larger lines it can mean a bull plug to MSS SP-95, a separate standard that covers swaged nipples and bull plugs.',
-          'The two are not interchangeable, so check which standard the drawing or data sheet names before you send the enquiry. This page covers the B16.11 round head plug. If your line calls for MSS SP-95, put that on the RFQ and send the drawing.',
+          'The two are not interchangeable, so check which standard the drawing or data sheet names before you send the enquiry. The table below sets out the types buyers ask for; the dimensions further down are for the B16.11 round head plug.',
         ],
+      },
+      {
+        h2: 'Bull Plug Types: Round, Hex, Hollow and Threaded',
+        paragraphs: [
+          'Four closures are sold under this name or next to it. They differ in whether the body is solid or hollow, how the open end meets the line, and which standard governs them. MSS SP-95 covers swage nipples and bull plugs from NPS 1/8 to 12.',
+        ],
+        table: {
+          caption: 'Bull plug and threaded plug types compared',
+          head: ['Type', 'Body', 'End to the line', 'Standard', 'Use it for'],
+          rows: [
+            ['Round head (bull) plug', 'Solid', 'Male NPT thread', 'ASME B16.11', 'A threaded small-bore end meant to stay closed'],
+            ['Hex head plug', 'Solid', 'Male NPT, hex for a spanner', 'ASME B16.11', 'A port opened often; see the [hex plug](/forged-fittings/hex-plug/)'],
+            ['Hollow bull plug, bevel end', 'Hollow', 'Bevel, butt-welded to the pipe', 'MSS SP-95', 'Welded closure of a pipe end'],
+            ['Hollow bull plug, threaded and tapped', 'Hollow, head drilled and threaded', 'Male thread; tapped hole for a gauge, vent or drain', 'MSS SP-95', 'A closure that also carries an instrument or drain connection'],
+          ],
+        },
       },
       {
         h2: 'Round Head (Bull) Plug Dimensions, ASME B16.11 (mm)',

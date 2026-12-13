@@ -37,19 +37,43 @@
       ]
     },
     {
-      "heading": "Flanges and Forged Fittings from Mumbai",
+      "heading": "Forged and Stainless Steel Flanges from Mumbai",
       "paragraphs": [
-        "Electropolished tube is our main line, but a Mumbai project seldom needs tube alone. The same order can carry stainless flanges to ASME B16.5 and forged fittings to ASME B16.11, such as elbows, crosses and couplings, plus bull plugs, which are usually ordered to MSS SP-95. We supply them in 304, 304L, 316 and 316L; for any other grade, ask in your RFQ.",
-        "Flanges and fittings are chosen by type, pressure rating and size rather than by surface finish, so their enquiry needs different details. For a flange, name the type (weld neck, slip-on, blind and so on), the facing, the pressure class and the pipe schedule it must match. For a B16.11 fitting, give the end type (socket weld or threaded), the pressure class and the nominal size. Ask for the EN 10204 3.1 certificate traced to heat number on these items too, so their papers match the tube."
+        "Sakshi Forge supplies forged flanges and forged fittings from Kumbharwada, Mumbai, alongside electropolished tube. Flanges come in weld neck, slip-on, blind, socket weld, threaded and lap joint types, forged to ASTM A182 in stainless grades such as F304L, F316L and F321, and in nickel alloys such as Inconel, Monel and Hastelloy to ASTM B564. Forged socket weld and threaded fittings to ASME B16.11 include elbows, tees, crosses, couplings and bull plugs.",
+        "Flanges and fittings are chosen by type, pressure rating and size rather than by surface finish, so their enquiry needs different details. For a flange, name the type, the facing (RF, FF or RTJ), the pressure class and the pipe schedule it must match. For a B16.11 fitting such as a forged coupling, give the end type (socket weld or threaded), the class and the nominal size. Every lot carries an EN 10204 3.1 certificate traced to heat number and a PMI check on every piece, so the papers match the tube."
       ],
       "links": [
         {
-          "label": "Stainless steel flanges",
+          "label": "Flanges",
           "href": "/flanges/"
+        },
+        {
+          "label": "Stainless steel flanges",
+          "href": "/stainless-steel-flanges/"
+        },
+        {
+          "label": "316 stainless steel flange",
+          "href": "/316-stainless-steel-flange/"
+        },
+        {
+          "label": "Weld neck flanges",
+          "href": "/flanges/weld-neck-flanges/"
+        },
+        {
+          "label": "Blind flanges",
+          "href": "/flanges/blind-flanges/"
         },
         {
           "label": "Forged fittings",
           "href": "/forged-fittings/"
+        },
+        {
+          "label": "Forged couplings",
+          "href": "/forged-fittings/coupling/"
+        },
+        {
+          "label": "Bull plugs",
+          "href": "/forged-fittings/bull-plug/"
         },
         {
           "label": "Guide: flange types, faces and classes",
@@ -59,6 +83,12 @@
           "label": "Guide: ASME B16.11 forged fittings",
           "href": "/blog/asme-b16-11-forged-fittings-guide/"
         }
+      ],
+      "bullets": [
+        "ASME B16.5 covers pipe flanges from NPS 1/2 to 24 in Classes 150, 300, 400, 600, 900 and 1500, and Class 2500 from NPS 1/2 to 12.",
+        "ASME B16.47 covers sizes above NPS 24 in two series, A and B, which do not bolt to each other; name the series.",
+        "ASME B16.11 covers forged fittings from NPS 1/8 to 4: Classes 2000, 3000 and 6000 for threaded ends, 3000, 6000 and 9000 for socket weld.",
+        "Bull plugs are usually ordered to MSS SP-95; hollow and threaded (tapped) bull plugs are also supplied."
       ]
     },
     {
@@ -78,9 +108,9 @@
       ]
     },
     {
-      "heading": "Delivery Across Mumbai, Thane and Navi Mumbai",
+      "heading": "Our Mumbai Address and Delivery Across the Region",
       "paragraphs": [
-        "Our address is Shop No. 05, Ground Floor, 113/117, Dr. MG Mahimtura Marg, 3rd Kumbharwada, Mumbai 400004, and we deliver across the city and the wider region.",
+        "Sakshi Forge is at Shop No. 05, Ground Floor, 113/117, Dr. MG Mahimtura Marg, 3rd Kumbharwada, Mumbai 400004. Call +91 82913 66340 or email info@steelmanufacturer.in; a quotation follows within 30 minutes, 24×7. We deliver across the city and the wider region, and delivery time is confirmed in writing with each quotation.",
         "Nearby pages:"
       ],
       "links": [
@@ -96,7 +126,8 @@
           "label": "Pune",
           "href": "/market-area/pune/"
         }
-      ]
+      ],
+      "map": "Shop No. 05, 113/117, Dr. MG Mahimtura Marg, 3rd Kumbharwada, Mumbai 400004"
     }
   ],
   "sources": [

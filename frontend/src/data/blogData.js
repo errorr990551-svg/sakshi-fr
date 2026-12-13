@@ -1818,7 +1818,8 @@ Problems found after installation are expensive to fix.<br />
     readTime: "7 min read",
     author: "Piping Design Consultant",
     authorRole: "Industrial Piping Systems Team",
-    desc: "Compare ASME B16.9 butt weld fittings against ASME B16.11 Class 3000/6000 socket weld and threaded fittings for high-pressure, high-vibration hydrocarbon lines.",
+    seoTitle: "Butt Weld vs Forged Fittings: B16.9 vs B16.11",
+    desc: "Butt weld (ASME B16.9) vs forged socket weld and threaded (ASME B16.11) fittings: joint type, classes, inspection, crevice risk and where each one fits.",
     image: "/socketweldfittings.webp",
     tags: ["Butt Weld Fittings", "ASME B16.9", "ASME B16.11", "Socket Weld", "Threaded Fittings", "Forged Fittings"],
     keyTakeaways: [
@@ -1882,6 +1883,14 @@ Problems found after installation are expensive to fix.<br />
 <p>When installing <strong>Socket Weld fittings</strong>, piping fitters must insert the pipe into the socket hub until it bottoms out, and then retract the pipe by approximately 1.6 mm (1/16 in) before applying the fillet weld. Failing to leave this thermal expansion gap causes high axial stress at the fillet root when the pipeline heats up during operation, leading to premature fatigue cracking.</p>
 
 <p>Conversely, <strong>Butt Weld fittings</strong> require precise bevel preparation (37.5° ± 2.5° bevel angle per ASME B16.25) and root gap alignment. Full-penetration butt welds offer superior fatigue life under cyclic thermal expansion and severe water hammer vibrations.</p>
+
+<div class="blog-mid-cta">
+  <div class="blog-mid-cta-content">
+    <p class="blog-mid-cta-title">Buying forged or butt weld fittings?</p>
+    <p>Forged socket weld and threaded fittings to ASME B16.11 in A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate for every lot.</p>
+  </div>
+  <a href="/forged-fittings/" class="btn btn-primary blog-mid-cta-btn">See Forged Fittings</a>
+</div>
 `,
     faqs: [
       {

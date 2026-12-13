@@ -9,6 +9,7 @@ import { visibleProductFaqs } from './src/utils/productFaqs.js';
 import { formatTitle, formatMetaDesc } from './src/utils/titles.js';
 import { CATEGORY_GUIDES } from './src/data/categoryGuides.js';
 import { ELBOW_GUIDE } from './src/data/elbowGuide.js';
+import { standardPages } from './src/data/seo_master_data.js';
 import { PHONE, EMAIL, GBP, localBusinessSchema } from './src/data/business.js';
 import { EP_PROCESS_VIDEO } from './src/data/videos.js';
 
@@ -161,8 +162,8 @@ async function runPrerender() {
     { url: `${BASE_URL}/duplex-2205-products/`, type: 'grade', slug: 'duplex-2205-products', title: 'Duplex 2205 Flanges & Fittings | Sakshi Forge', description: 'Duplex 2205 (UNS S31803 / S32205) flanges, pipe fittings and forged fittings from Sakshi Forge for chloride-rich, high-strength process service.', data: null },
     { url: `${BASE_URL}/super-duplex-2507-products/`, type: 'grade', slug: 'super-duplex-2507-products', title: 'Super Duplex 2507 Products | Sakshi Forge', description: 'Super duplex 2507 (UNS S32750) flanges, pipe fittings and forged fittings from Sakshi Forge for offshore, desalination and severe chloride duty.', data: null },
     { url: `${BASE_URL}/inconel-625-flanges/`, type: 'grade', slug: 'inconel-625-flanges', title: 'Inconel 625 Flanges Supplier in Mumbai | ASTM B564 N06625', description: 'Inconel 625 flanges to ASTM B564 (UNS N06625, 2.4856) from Mumbai: Grade 1 or 2, ASME B16.5 types, 3.1 certificate and PMI on every piece. Quote in 30 min.', data: null },
-    { url: `${BASE_URL}/asme-b16-11-forged-fittings/`, type: 'standard', slug: 'asme-b16-11-forged-fittings', title: 'ASME B16.11 Forged Fittings | SW & NPT Class 2000–9000', description: 'B16.11 socket weld and NPT fittings in A182 F304/F316L: which class exists for each end, pipe wall per class, unions and olets. 3.1 cert, PMI. Quote in 30 min.', data: null },
-    { url: `${BASE_URL}/asme-b16-5-flanges/`, type: 'standard', slug: 'asme-b16-5-flanges', title: 'ASME B16.5 Flanges: Classes 150-2500 & Dimensions', description: 'ASME B16.5 flanges in pressure classes 150 to 2500: types, dimensions and materials, manufactured and supplied by Sakshi Forge in Mumbai, India.', data: null },
+    { url: `${BASE_URL}/asme-b16-11-forged-fittings/`, type: 'standard', slug: 'asme-b16-11-forged-fittings', title: 'ASME B16.11 Forged Fittings Manufacturer | Class 2000–9000', description: 'B16.11 socket weld and NPT fittings in A182 F304/F316L: which class exists for each end, pipe wall per class, unions, olets. 3.1 MTC, PMI. Quote in 30 min.', data: null },
+    { url: `${BASE_URL}/asme-b16-5-flanges/`, type: 'standard', slug: 'asme-b16-5-flanges', title: 'ASME B16.5 Flanges Manufacturer in Mumbai | Sakshi Forge', description: 'ASME B16.5 flanges in A182 F304/F304L/F316/F316L: classes and sizes the standard covers, rating by material group, RFQ list. 3.1 MTC, quote in 30 min.', data: null },
     { url: `${BASE_URL}/astm-a105-flanges/`, type: 'standard', slug: 'astm-a105-flanges', title: 'ASTM A105 Carbon Steel Flanges Manufacturer', description: 'ASTM A105 carbon steel forged flanges from Sakshi Forge: weld neck, slip-on, blind and socket weld flanges to ASME B16.5 dimensions.', data: null },
     { url: `${BASE_URL}/astm-a270-sanitary-tube/`, type: 'standard', slug: 'astm-a270-sanitary-tube', title: 'ASTM A270 Sanitary Tubes | EP & BA Finish', description: 'ASTM A270 sanitary stainless steel tubing in 304L and 316L with electropolished (EP) and bright annealed (BA) finishes for food, dairy and pharma lines.', data: null },
     { url: `${BASE_URL}/flange-dimension-chart/`, type: 'chart-tool', slug: 'flange-dimension-chart', title: 'ASME B16.5 Class 150 Flange Dimensions in mm', description: 'ASME B16.5 Class 150 flange dimensions in mm, NPS 1/2 to 12: outside diameter, bolt circle, bolt holes and hole size. NPS 2 is 152 mm OD, 4 holes.', data: { toolType: 'flange-dimension-chart' } },
@@ -362,6 +363,13 @@ async function runPrerender() {
           "mainEntity": guide.faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
         });
       }
+    }
+
+    if (route.type === 'standard' && standardPages[route.slug]?.faqs?.length) {
+      schemasGraph.push({
+        "@type": "FAQPage",
+        "mainEntity": standardPages[route.slug].faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
+      });
     }
 
     if (route.type === 'stainless-steel-elbow') {

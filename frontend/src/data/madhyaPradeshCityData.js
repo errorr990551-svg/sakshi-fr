@@ -7,7 +7,7 @@ export const madhyaPradeshCityData = {
     "pageUrl": "/market-area/indore",
     "pageTitle": "Electropolished Pipe Manufacturer Indore | Sakshi Forge",
     "metaDescription": "Electropolished 316L & 304L SS pipes for Indore Sanwer Road, Rau and Pigdamber pharma and food plants. ASTM A270, MTC EN 10204 3.1, PMI tested.",
-    "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Indore",
+    "h1": "Flanges & Electropolished Pipes Manufacturer and Supplier in Indore",
     "subHeadline": "Indore is Madhya Pradesh's commercial and pharma capital, with industrial estates ringing the city and the Pithampur–Dewas–Ujjain belt next door. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Indore's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",
@@ -602,7 +602,7 @@ export const madhyaPradeshCityData = {
     "pageUrl": "/market-area/bhopal",
     "pageTitle": "Electropolished Pipe Manufacturer Bhopal | Sakshi Forge",
     "metaDescription": "Electropolished 316L & 304L SS pipes for Bhopal Govindpura, hospital, food and engineering clean-utility lines. ASTM A270, MTC EN 10204 3.1.",
-    "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Bhopal",
+    "h1": "Flanges & Electropolished Pipes Manufacturer and Supplier in Bhopal",
     "subHeadline": "Bhopal is Madhya Pradesh's capital, with a large heavy-electrical and engineering base, the older Govindpura industrial estate, and hospitals, universities and laboratories that buy through formal procurement. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Bhopal's plants, institutions and fabricators directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",
@@ -1502,7 +1502,7 @@ export const madhyaPradeshCityData = {
     "pageUrl": "/market-area/indore",
     "pageTitle": "Electropolished Pipe Manufacturer Indore | Sakshi Forge",
     "metaDescription": "Electropolished 316L & 304L SS pipes for Indore Sanwer Road, Rau and Pigdamber pharma and food plants. ASTM A270, MTC EN 10204 3.1, PMI tested.",
-    "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Indore",
+    "h1": "Flanges & Electropolished Pipes Manufacturer and Supplier in Indore",
     "subHeadline": "Indore is Madhya Pradesh's commercial and pharma capital, with industrial estates ringing the city and the Pithampur–Dewas–Ujjain belt next door. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Indore's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",
@@ -1957,7 +1957,7 @@ export const madhyaPradeshCityData = {
     "pageUrl": "/market-area/bhopal",
     "pageTitle": "Electropolished Pipe Manufacturer Bhopal | Sakshi Forge",
     "metaDescription": "Electropolished 316L & 304L SS pipes for Bhopal Govindpura, hospital, food and engineering clean-utility lines. ASTM A270, MTC EN 10204 3.1.",
-    "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Bhopal",
+    "h1": "Flanges & Electropolished Pipes Manufacturer and Supplier in Bhopal",
     "subHeadline": "Bhopal is Madhya Pradesh's capital, with a large heavy-electrical and engineering base, the older Govindpura industrial estate, and hospitals, universities and laboratories that buy through formal procurement. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Bhopal's plants, institutions and fabricators directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",

@@ -11,7 +11,7 @@ export const telanganaCityData = {
     "pageUrl": "/market-area/hyderabad",
     "pageTitle": "Electropolished Pipe Manufacturer Hyderabad | Sakshi Forge",
     "metaDescription": "Electropolished 316L & 304L SS pipes for Hyderabad Jeedimetla, Bachupally and Cherlapally pharma plants. ASTM A270, MTC EN 10204 3.1, PMI tested.",
-    "h1": "Electropolished Pipes & Tubes Manufacturer and Supplier in Hyderabad",
+    "h1": "Flanges & Electropolished Pipes Manufacturer and Supplier in Hyderabad",
     "subHeadline": "Hyderabad is India's bulk-drug and life-sciences capital, with pharma, food and engineering plants spread across industrial estates around the city. We manufacture and electropolish SS 316L and 304L pipes and tubes and supply Hyderabad's plants directly, with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report on every order.",
     "trustStrip": [
       "ISO 9001:2015",

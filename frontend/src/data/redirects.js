@@ -76,7 +76,9 @@ const intentMerges = {
   '/industries/mango-pulp-electropolished-pipes/': ['/blog/mango-pulp-plant-piping/'],
   '/industries/brewery-electropolished-pipes/': ['/blog/brewery-piping-hygienic-design/'],
   '/seamless-pipes/ss-904l-seamless-pipe/': ['/904l-stainless-steel-seamless-pipe/'],
-  '/seamless-pipes/duplex-2205-seamless-pipe/': ['/duplex-2205-steel-pipe/']
+  '/seamless-pipes/duplex-2205-seamless-pipe/': ['/duplex-2205-steel-pipe/'],
+  // 13 Dec 2026: two template pages for the same grade; -1 ranked better (Search Console pos 15.6 vs 59)
+  '/321-stainless-steel-flange-1/': ['/321-stainless-steel-flange-2/']
 };
 
 export const REDIRECTED_PATHS = { ...CITY_DUPLICATES };

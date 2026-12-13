@@ -548,7 +548,7 @@ ${cta('Not sure which standard your line list needs?', 'Send the service, sizes 
     readTime: "10 min read",
     author: AUTHOR,
     authorRole: "Technical Sales Division",
-    desc: "Industrial flanges explained: 10 flange types and where each fits, RF vs FF vs RTJ faces, B16.5 vs B16.47 classes, A182 stainless grades and an RFQ checklist.",
+    desc: "Industrial flanges explained: 10 flange types and where each fits, RF vs FF vs RTJ faces, B16.5 vs B16.47 classes, A182 grades and an RFQ checklist.",
     image: "",
     tags: ["Flanges", "ASME B16.5", "ASME B16.47", "Flange Types", "ASTM A182"],
     keyTakeaways: [
@@ -619,6 +619,7 @@ ${cta('Need flanges to a piping class?', 'Send the flange type, size, class, fac
 </tbody>
 </table>
 <p>The "L" grades have a lower carbon limit, which reduces the risk of corrosion along the weld after welding. That is why welded stainless systems usually call for F304L or F316L. Match the flange grade to the pipe grade: a 316L line needs F316L flanges, not F304. For any other grade, name it in your enquiry and we confirm before quoting.</p>
+<p>Pressure ratings differ by grade within one class: see the <a href="/316-stainless-steel-flange/">316 stainless steel flange</a> page for F316 against F316L in bar, and <a href="/asme-b16-5-flanges/">ASME B16.5 flanges</a> for the classes and sizes the standard covers.</p>
 
 <h2>6. How to Choose: Five Questions</h2>
 <ol>
@@ -641,6 +642,14 @@ ${cta('Need flanges to a piping class?', 'Send the flange type, size, class, fac
 
 <h2>8. Supply and Documents</h2>
 <p>Sakshi Forge, Mumbai, supplies stainless steel flanges in A182 F304, F304L, F316 and F316L. Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemistry from a NABL-accredited laboratory, and every piece is PMI tested. Our quality system is certified to ISO 9001:2015. Browse the <a href="/flanges/">flanges range</a> or <a href="/stainless-steel-flanges/">stainless steel flanges</a>, then send your list through the <a href="/contact-us/">contact page</a>; we quote within 30 minutes of a complete enquiry.</p>
+
+<div class="blog-mid-cta">
+  <div class="blog-mid-cta-content">
+    <p class="blog-mid-cta-title">Need stainless steel flanges?</p>
+    <p>Weld neck, slip-on, blind, socket weld, threaded and lap joint flanges in A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate for every lot.</p>
+  </div>
+  <a href="/stainless-steel-flanges/" class="btn btn-primary blog-mid-cta-btn">See Stainless Steel Flanges</a>
+</div>
 `,
     faqs: [
       { q: "What are the main types of flanges?", a: "Weld neck, slip-on, socket weld, threaded, lap joint and blind flanges are the six basic types in ASME B16.5. Long weld neck, orifice (ASME B16.36) and line blanks such as spectacle blinds, paddle blinds and spacers (ASME B16.48) are used for special duties." },
@@ -734,7 +743,15 @@ ${cta('Ordering forged fittings?', 'Send the fitting type, NPS, class, end type 
 </ul>
 
 <h2>10. Supply and Documents</h2>
-<p>Sakshi Forge, Mumbai, supplies ASME B16.11 forged fittings in A182 F304, F304L, F316 and F316L. Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemistry from a NABL-accredited laboratory, and every piece is PMI tested. Our quality system is certified to ISO 9001:2015. See the <a href="/asme-b16-11-forged-fittings/">B16.11 fittings page</a> and the <a href="/forged-fittings/">forged fittings range</a>, or send your list through the <a href="/contact-us/">contact page</a>.</p>
+<p>Sakshi Forge, Mumbai, supplies ASME B16.11 forged fittings in A182 F304, F304L, F316 and F316L. Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemistry from a NABL-accredited laboratory, and every piece is PMI tested. Our quality system is certified to ISO 9001:2015. See the <a href="/asme-b16-11-forged-fittings/">B16.11 fittings page</a> and the range of <a href="/forged-fittings/">high pressure forged steel fittings</a>, or send your list through the <a href="/contact-us/">contact page</a>.</p>
+
+<div class="blog-mid-cta">
+  <div class="blog-mid-cta-content">
+    <p class="blog-mid-cta-title">Need B16.11 forged fittings?</p>
+    <p>Elbows, tees, couplings, caps, plugs, unions and outlets in A182 F304, F304L, F316 and F316L. Quote in 30 minutes, 24×7.</p>
+  </div>
+  <a href="/forged-fittings/" class="btn btn-primary blog-mid-cta-btn">See Forged Fittings</a>
+</div>
 `,
     faqs: [
       { q: "What sizes does ASME B16.11 cover?", a: "NPS 1/8 to NPS 4 (DN 6 to DN 100). Socket weld Class 6000 and Class 9000 fittings stop at NPS 2." },

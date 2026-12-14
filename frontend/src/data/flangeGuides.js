@@ -194,7 +194,7 @@ export const FLANGE_GUIDES = {
     ],
   },
   'flanges/threaded-flanges': {
-    updated: '2026-11-28',
+    updated: '2026-12-14',
     sections: [
       {
         h2: 'When a Threaded Flange Is the Right Joint',
@@ -239,6 +239,9 @@ export const FLANGE_GUIDES = {
           'Thread form: NPT to ASME B1.20.1 unless otherwise stated.',
           'Grade: ASTM A182 F304 or F316 to suit the pipe.',
           'Quantity and certificate requirement.',
+        ],
+        paragraphs: [
+          'Related: [socket weld flanges](/flanges/socket-weld-flanges/), [slip-on flanges](/flanges/slip-on-flanges/) and [weld neck flanges](/flanges/weld-neck-flanges/). For flange sizes see the [flange dimension chart](/flange-dimension-chart/).',
         ],
         cta: CTA,
       },

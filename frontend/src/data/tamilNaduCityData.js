@@ -371,8 +371,8 @@ export const tamilNaduCityData = {
     city: 'Hosur',
     state: 'Tamil Nadu',
     country: 'India',
-    pageTitle: 'Electropolished Pipe Supplier in Hosur | SS 316L, 304 EP Pipes | Sakshi Forge',
-    metaDescription: 'Electropolished SS 316L and 304 pipes for Hosur SIPCOT pharma, electronics and process plants. Ra ≤0.4 µm, 100% PMI tested, 3.1 MTC. Also supplying the Bengaluru belt. Quote within 30 minutes.',
+    pageTitle: 'Electropolished Pipe Supplier in Hosur | SS 316L & 304L EP Pipes',
+    metaDescription: 'Electropolished SS 316L and 304 pipes for Hosur SIPCOT pharma, electronics and process plants. SF1/SF4 finish, PMI on every length, 3.1 MTC. Quote in 30 minutes.',
     isTamilNaduRich: true,
     h1: "Electropolished Pipes & Tubes Manufacturer and Supplier in Hosur",
     heroIntro: "Hosur is where Bengaluru's manufacturing spills over the state line: electronics, auto, pharma and precision engineering in one industrial belt. Sakshi Forge supplies SS 316L and 304L electropolished pipes to plants across Hosur, delivered factory-direct from Mumbai with the paperwork your quality team asks for.",
@@ -380,13 +380,13 @@ export const tamilNaduCityData = {
       {
         title: "SS 316L Electropolished Pipes",
         subtitle: "Pharma Plants in SIPCOT Hosur",
-        desc: "WFI and purified water lines, Ra ≤0.4 µm with surface report.",
+        desc: "WFI and purified water lines, SF4 finish (Ra max 0.38 µm) with an Ra report per lot.",
         actions: [{ text: "Get Quote for Hosur", type: "quote" }]
       },
       {
-        title: "High-Purity Electropolished Tubes",
+        title: "SS 316L Electropolished Tubes",
         subtitle: "Electronics & Precision Manufacturing",
-        desc: "Ultra-pure water and high-purity gas delivery lines.",
+        desc: "Purified and DM-water lines to ASTM A270.",
         actions: [{ text: "Get Quote for Hosur", type: "quote" }]
       },
       {
@@ -398,16 +398,16 @@ export const tamilNaduCityData = {
       {
         title: "ASME BPE Electropolished Tubes",
         subtitle: "Bioprocess Tubing for Hosur Pharma",
-        desc: "Certified bioprocess tubing for pharmaceutical formulations.",
+        desc: "Tubing to the ASME BPE standard, SF1 or SF4, for pharmaceutical formulation lines.",
         actions: [{ text: "Get Quote for Hosur", type: "quote" }]
       }
     ],
-    trustStrip: ["Factory Direct", "ISO 9001:2015", "100% PMI Tested", "EN 10204 3.1 MTC", "Quote within 30 Minutes"],
+    trustStrip: ["ISO 9001:2015", "PMI on Every Length", "EN 10204 3.1 MTC", "Quote within 30 Minutes"],
     whyBuyersTrust: {
       title: "Why Hosur-Region Buyers Choose Sakshi Forge",
       paragraphs: [
         "SIPCOT Hosur hosts a mix that few Indian industrial estates match: electrical and electronics units, automobile manufacturers, pharma plants and floriculture. Auto majors such as TVS and Ashok Leyland run factories in the area, and logistics developers have been adding large industrial parks, because Hosur works as Bengaluru's manufacturing backyard.",
-        "For a piping supplier, that mix means three buyer types in one town: pharma teams who audit surface finish and documents, electronics and precision plants who care about ultra-pure water and particle control, and auto and engineering plants who need clean utility and coolant lines. We serve all three from one document system."
+        "For a piping supplier, that mix means three buyer types in one town: pharma teams who audit surface finish and documents, electronics and precision plants who run purified and DM-water lines, and auto and engineering plants who need clean utility and coolant lines. We serve all three from one document system."
       ]
     },
     productRange: {
@@ -425,8 +425,8 @@ export const tamilNaduCityData = {
       title: "What Hosur Plants Actually Deal With",
       points: [
         {
-          title: "Electronics and precision plants need particle control",
-          desc: "Ultra-pure water and high-purity gas lines are sensitive to particles and ions. An electropolished internal surface (Ra ≤0.4 µm) minimises particle adhesion, which is why it's specified for semiconductor-type service."
+          title: "Electronics and precision plants run purified-water lines",
+          desc: "Purified and DM-water lines need a bore that cleans easily and does not trap residue. Specify the finish as a maximum Ra: SF1 (Ra max 0.51 µm) or SF4 (Ra max 0.38 µm, electropolished) to ASME BPE."
         },
         {
           title: "Pharma plants in the SIPCOT estate",
@@ -448,8 +448,8 @@ export const tamilNaduCityData = {
       rows: [
         { feature: "Type", col1: "Welded / Seamless", col2: "Welded / Seamless" },
         { feature: "Standard", col1: "ASTM A269 / A270, ASME BPE", col2: "ASTM A269 / A270" },
-        { feature: "Finish", col1: "Internal Ra ≤0.4 µm, electropolished inside and out", col2: "Internal Ra ≤0.4 µm, electropolished inside and out" },
-        { feature: "Sizes", col1: "Standard plus custom", col2: "½\" to 12\" (welded) plus custom" },
+        { feature: "Finish", col1: "SF1 or SF4 (Ra max 0.38 µm)", col2: "SF1 or SF4 (Ra max 0.38 µm)" },
+        { feature: "Sizes", col1: "Name OD × wall or NPS × schedule in your RFQ", col2: "Name OD × wall or NPS × schedule in your RFQ" },
         { feature: "Hosur fit", col1: "Pharma, purified water", col2: "Utility and food lines" },
         { feature: "Documents", col1: "MTC 3.1, Ra report, PMI", col2: "MTC 3.1, Ra report, PMI" }
       ]
@@ -458,7 +458,7 @@ export const tamilNaduCityData = {
       title: "Where Our Pipes Go to Work in Hosur",
       items: [
         { title: "Pharmaceutical and Biotech", desc: "WFI, purified water, sterile process lines." },
-        { title: "Electronics and Semiconductor", desc: "Purified and DM-water lines." },
+        { title: "Electronics", desc: "Purified and DM-water lines." },
         { title: "Auto and Precision Engineering", desc: "Clean utility and process lines." },
         { title: "Food and Beverage", desc: "Hygienic transfer lines." },
         { title: "Cosmetics and Laboratories", desc: "Formulation and sterile testing suites." }
@@ -504,14 +504,14 @@ export const tamilNaduCityData = {
     },
     faqs: [
       { q: "Do you have a Hosur warehouse?", a: "No. We dispatch from Mumbai, and delivery time depends on size, quantity and stock; it is confirmed in writing with each quotation." },
-      { q: "Can you supply electropolished tubes for ultra-pure water?", a: "Yes. Internal Ra ≤0.4 µm, with surface report." },
+      { q: "Which finish should a Hosur pharma line specify?", a: "Write it as a maximum Ra: SF4 (Ra max 0.38 µm, electropolished) for WFI and critical lines, SF1 (Ra max 0.51 µm) where your specification allows. Each electropolished lot ships with its Ra report." },
       { q: "Which grade for pharma in SIPCOT Hosur?", a: "SS 316L, with ASME BPE tubing where specified." },
       { q: "Can one order serve my Hosur and Bengaluru sites?", a: "Yes, with the same document format." },
       { q: "What documents come with the pipes?", a: "MTC EN 10204 3.1 traced to heat number, PMI on every length and an Ra report for each electropolished lot. If your validation file needs another document, name it in your RFQ and we confirm in writing what we can supply." }
     ],
     cta: {
       title: "Ready to Specify Electropolished Pipe for Your Hosur Plant?",
-      desc: "Send your requirements for direct factory pricing with 30-minute quote turnaround.",
+      desc: "Send grade, size, finish and quantity for a quotation within 30 minutes, 24×7.",
       phones: ["+91 82913 66340"],
       email: "info@steelmanufacturer.in",
       address: "Shop No. 05, Ground Floor, 113/117, Dr. MG Mahimtura Marg, 3rd Kumbharwada, Mumbai, Maharashtra 400004"

@@ -10,6 +10,7 @@ import { formatTitle, formatMetaDesc } from './src/utils/titles.js';
 import { CATEGORY_GUIDES } from './src/data/categoryGuides.js';
 import { ELBOW_GUIDE } from './src/data/elbowGuide.js';
 import { QUALITY_FAQS } from './src/data/qualityPage.js';
+import { CERT_FAQS, MARKET_FAQS } from './src/data/trustPages.js';
 import { standardPages } from './src/data/seo_master_data.js';
 import { PHONE, EMAIL, GBP, localBusinessSchema } from './src/data/business.js';
 import { EP_PROCESS_VIDEO } from './src/data/videos.js';
@@ -129,10 +130,10 @@ async function runPrerender() {
     url: `${BASE_URL}/market-area/`,
     type: 'market-area',
     slug: 'market-area',
-    title: 'Market Area | Electropolished Pipes & Tubes Across India | Sakshi Forge',
-    description: 'States and cities across India where Sakshi Forge supplies electropolished stainless steel pipes and tubes, listed state by state with a page for each city.',
+    title: 'EP Pipes, Flanges & Fittings Supply Across India | Sakshi Forge',
+    description: 'Cities and states across India where Sakshi Forge supplies electropolished pipes, tubes and fittings, ASME B16.5 flanges and forged fittings from Mumbai.',
     robots: 'index, follow',
-    keywords: 'electropolished pipes market area, electropolished tubes supplier India, electropolished pipe cities',
+    keywords: 'electropolished pipe supplier India, flange supplier India, electropolished pipe cities, Sakshi Forge market area',
     data: null
   });
 
@@ -370,6 +371,22 @@ async function runPrerender() {
       schemasGraph.push({
         "@type": "FAQPage",
         "mainEntity": standardPages[route.slug].faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
+      });
+    }
+
+    const TRUST_FAQS = { certifications: [CERT_FAQS, 'Certifications'], 'market-area': [MARKET_FAQS, 'Market Area'] };
+    if (TRUST_FAQS[route.type]) {
+      const [faqs, crumb] = TRUST_FAQS[route.type];
+      schemasGraph.push({
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": `${BASE_URL}/` },
+          { "@type": "ListItem", "position": 2, "name": crumb, "item": route.url }
+        ]
+      });
+      schemasGraph.push({
+        "@type": "FAQPage",
+        "mainEntity": faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
       });
     }
 

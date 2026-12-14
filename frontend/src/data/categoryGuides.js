@@ -6,7 +6,7 @@ import { HUB_GUIDES } from './hubGuides.js';
 
 export const CATEGORY_GUIDES = {
   'electropolished-pipes': {
-    updated: '2026-10-29',
+    updated: '2026-12-14',
     sections: [
       {
         h2: 'Electropolished Stainless Steel Pipes: Metallurgy and Process Overview',
@@ -127,19 +127,13 @@ export const CATEGORY_GUIDES = {
           {
             h3: 'Positive Material Identification (PMI)',
             paragraphs: [
-              'PMI by X-ray fluorescence confirms the alloy of each length before and after finishing, so a 304L length cannot end up in a 316L loop. Results are recorded against the heat number on the certificate.'
+              'PMI confirms the alloy of each length, so a 304L length cannot end up in a 316L loop. Results are recorded against the heat number on the certificate.'
             ]
           },
           {
-            h3: 'Eddy Current and Hydrostatic Testing',
+            h3: 'Hydrostatic or Electric Test Required by ASTM',
             paragraphs: [
               'ASTM A269 and A270 require each tube to pass a hydrostatic or non-destructive electric test. Eddy current testing scans the full length for seam and wall defects; hydrostatic testing proves pressure integrity. The method used is stated on the certificate.'
-            ]
-          },
-          {
-            h3: 'Ultrasonic Testing',
-            paragraphs: [
-              'Ultrasonic testing is applied where the specification calls for volumetric inspection, typically on seamless pipe and heavier walls, to detect laminations and internal discontinuities that a surface test cannot find.'
             ]
           },
           {
@@ -153,12 +147,24 @@ export const CATEGORY_GUIDES = {
             bullets: [
               'EN 10204 3.1 mill test certificate traced to heat number, with chemical analysis and mechanical properties.',
               'PMI record for every length.',
-              'Ra surface report with measured values for each electropolished lot.',
-              'Hydrostatic or eddy current test result, and ultrasonic test report where specified.',
-              'Passivation record where passivation is part of the order.'
+              'Ra surface report with measured values for each electropolished lot.'
             ]
           }
         ]
+      },
+      {
+        h2: 'Buying SS Electropolished Pipes from a Mumbai Supplier',
+        paragraphs: [
+          'Sakshi Forge supplies SS 304L and 316L electropolished pipes and tubes from Shop No. 05, 3rd Kumbharwada, Mumbai 400004, to plants across India. Every length is PMI checked, every electropolished lot ships with its Ra report, and every lot carries an EN 10204 3.1 certificate traced to the heat number. Chemical analysis is done in a NABL-accredited lab, and the quality system is ISO 9001:2015.',
+          'A complete enquiry gets a quotation within 30 minutes, 24×7. Call +91 82913 66340 or write to info@steelmanufacturer.in.',
+        ],
+        bullets: [
+          'Grade: 304L or 316L (904L is also supplied electropolished).',
+          'Size: tube OD × wall, or pipe NPS × schedule. The [EP pipe size chart](/resources/ep-pipe-size-chart/) lists both.',
+          'Standard: [ASTM A270](/astm-a270-electropolished-tubes/) for sanitary tube, or ASME BPE where your specification asks for it.',
+          'Finish: SF1 or SF4, written as a maximum Ra.',
+          'Quantity in metres and delivery city, plus matching [EP fittings](/electropolished-pipe-fittings/) if needed.',
+        ],
       },
       {
         h2: 'Why Buyers Choose SteelManufacturer.in for Electropolished Pipes',
@@ -166,8 +172,8 @@ export const CATEGORY_GUIDES = {
           'We manufacture and finish electropolished pipe and tube and supply it from Mumbai to buyers across India.'
         ],
         bullets: [
-          'Custom cut lengths and custom sizes, in small lots as well as large ones, with heat-number traceability that survives fabrication.',
-          'EN 10204 3.1 certification on every dispatch, written so it can be filed directly in a validation or customer-audit package.',
+          'Custom cut lengths and sizes, with heat-number traceability that survives fabrication.',
+          'An EN 10204 3.1 certificate with every lot, traced to the heat number, ready to file in a validation or customer-audit package.',
           'Matching [electropolished pipe fittings](/electropolished-pipe-fittings/), so bends, tees and reducers carry the same finish and documentation as the tube; [stainless steel flanges](/flanges/) and [buttweld fittings](/buttweld-fittings/) for process connections.',
           'Packing: PVC end caps, polyethylene sleeves and wooden boxes.',
           'Dispatch and transit confirmed in writing with each quotation, for delivery to your site or your fabricator\'s shop.'
@@ -176,6 +182,10 @@ export const CATEGORY_GUIDES = {
       }
     ],
     faqs: [
+      {
+        q: 'Where can I buy SS electropolished pipes in Mumbai?',
+        a: 'Sakshi Forge, Shop No. 05, 3rd Kumbharwada, Mumbai 400004, supplies SS 304L and 316L electropolished pipes and tubes to ASTM A270 with SF1 or SF4 finish. Each lot has an Ra report and an EN 10204 3.1 certificate traced to the heat number, and every length is PMI checked. Send grade, size, finish and quantity for a quotation within 30 minutes, 24×7.'
+      },
       {
         q: 'Can electropolished pipe be welded without losing its finish?',
         a: 'Yes. Electropolished 316L tube is joined by autogenous orbital GTA welding with inert gas purge on the ID, which keeps the weld bead smooth and free of heavy oxide. ASME BPE controls the sulphur content of 316L tube, typically to 0.005 to 0.017 percent, so that weld penetration is consistent between heats. The heat-affected zone loses its electropolished passive film, so welds are inspected and the system is passivated after installation. Specify matched heats or a sulphur range if your fabricator welds tube from different lots together.'

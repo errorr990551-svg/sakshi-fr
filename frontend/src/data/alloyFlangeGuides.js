@@ -13,6 +13,9 @@ const VDM_59 = 'https://vdm-metals.com/fileadmin/user_upload/Downloads/Data_Shee
 const UPM_X = 'https://www.upmet.com/sites/default/files/datasheets/alloy-x.pdf';
 const RA_B2 = 'https://www.rolledalloys.ca/wp-content/uploads/HASTELLOY-B-2_Datasheet-rolled-alloys.pdf';
 
+const SMC_600 = 'https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-600.pdf';
+const SMC_800 = 'https://www.specialmetals.com/documents/technical-bulletins/incoloy/incoloy-alloy-800.pdf';
+
 const CHEM_HEAD = ['Element', 'Min %', 'Max %'];
 
 export const ALLOY_FLANGE_GUIDES = {
@@ -468,6 +471,117 @@ export const ALLOY_FLANGE_GUIDES = {
         ],
         paragraphs: [
           'Compare [Inconel 625 flanges](/flanges/inconel-625-flange/), [Hastelloy C-276 flanges](/flanges/hastelloy-c276-flange/), [Hastelloy C-22 flanges](/flanges/hastelloy-c22-flange/) and [alloy 59 flanges](/flanges/alloy-59-flange/). Flange types start at [weld neck flanges](/flanges/weld-neck-flanges/).',
+        ],
+        cta: CTA,
+      },
+    ],
+  },
+  'flanges/inconel-600-flange': {
+    updated: '2026-12-14',
+    sources: [SMC_600],
+    sections: [
+      {
+        h2: 'Inconel 600 Is a Nickel-Chromium Alloy for Heat and Chlorides',
+        paragraphs: [
+          'Inconel 600 (UNS N06600, W.Nr. 2.4816) has at least 72% nickel and 14–17% chromium. Special Metals says the high nickel makes it virtually immune to chloride-ion stress-corrosion cracking, while the chromium resists sulfur compounds and oxidizing conditions at high temperature. The datasheet lists uses from cryogenic temperatures to above 2000 °F (1095 °C).',
+        ],
+        table: {
+          caption: 'Inconel 600 (N06600) limiting chemistry, Special Metals datasheet',
+          head: CHEM_HEAD,
+          rows: [
+            ['Nickel (plus cobalt)', '72.0', '–'],
+            ['Chromium', '14.0', '17.0'],
+            ['Iron', '6.00', '10.00'],
+            ['Carbon', '–', '0.15'],
+            ['Manganese', '–', '1.00'],
+            ['Silicon', '–', '0.50'],
+            ['Copper', '–', '0.50'],
+            ['Sulfur', '–', '0.015'],
+          ],
+        },
+      },
+      {
+        h2: 'Where Engineers Pick Inconel 600 Flanges',
+        bullets: [
+          'Lines where 300-series stainless may crack from chlorides under stress. Nickel content is the reason 600 resists this.',
+          'Hot, sulfur-bearing or oxidizing process gas, where chromium gives the protection.',
+          'Chemical plant duty named in the datasheet: fatty-acid stills and condensers, sodium sulfide evaporators, and abietic acid handling in paper pulp.',
+          'Pressure equipment: the datasheet notes ASME Boiler and Pressure Vessel Code approval under Sections I, III and VIII.',
+        ],
+        paragraphs: [
+          'Inconel 600 is not precipitation hardenable. Special Metals states it is strengthened only by cold work, so the flange is normally supplied annealed.',
+        ],
+      },
+      {
+        h2: 'Specifications on the Order',
+        paragraphs: [
+          'Special Metals lists ASTM B 564 / ASME SB 564 for forgings and ASTM B 166 / ASME SB 166 for rod and bar. Name ASTM B564 UNS N06600 on the purchase order, plus ASME B16.5 for dimensions. The EN 10204 3.1 certificate then shows the heat chemistry against the table above.',
+        ],
+      },
+      {
+        h2: 'What to Send for an Inconel 600 Flange Quotation',
+        bullets: [
+          'Grade by UNS number, N06600, so the certificate cannot show Inconel 601 or 625 instead.',
+          'Flange type, NPS and pressure class, with RF, FF or RTJ facing.',
+          'Bore or pipe schedule for weld neck and socket weld flanges.',
+          'Forging specification (ASTM B564) and any extra tests your specification calls for.',
+          'Quantity per size. Each lot comes with an EN 10204 3.1 certificate traced to the heat number and a PMI check on every piece.',
+        ],
+        paragraphs: [
+          'Compare [Inconel 601 flanges](/flanges/inconel-601-flange/), [Inconel 625 flanges](/flanges/inconel-625-flange/), [Inconel 690 flanges](/flanges/inconel-690-flange/) and [Incoloy 800 flanges](/flanges/incoloy-800-flange/). Flange types start at [weld neck flanges](/flanges/weld-neck-flanges/).',
+        ],
+        cta: CTA,
+      },
+    ],
+  },
+
+  'flanges/incoloy-800-flange': {
+    updated: '2026-12-14',
+    sources: [SMC_800],
+    sections: [
+      {
+        h2: 'Incoloy 800 Is a Nickel-Iron-Chromium Alloy for Service up to 816 °C',
+        paragraphs: [
+          'Incoloy 800 (UNS N08800, W.Nr. 1.4876) has 30–35% nickel, 19–23% chromium and at least 39.5% iron. Special Metals describes it for equipment needing corrosion resistance, heat resistance, strength and stability up to 1500 °F (816 °C). Its nickel resists stress-corrosion cracking, and at high temperature it resists oxidation, carburization and sulfidation.',
+        ],
+      },
+      {
+        h2: '800, 800H or 800HT: Pick the Right One for the Temperature',
+        paragraphs: [
+          'The three grades share the same nickel, chromium and iron. They differ in carbon, aluminium plus titanium and grain size. Special Metals says that above 1500 °F (816 °C), where creep and stress-rupture strength matter, 800H and 800HT are used instead of 800.',
+        ],
+        table: {
+          caption: 'Incoloy 800 / 800H / 800HT limiting chemistry, Special Metals Table 1',
+          head: ['Element, %', '800 (N08800)', '800H (N08810)', '800HT (N08811)'],
+          rows: [
+            ['Nickel', '30.0–35.0', '30.0–35.0', '30.0–35.0'],
+            ['Chromium', '19.0–23.0', '19.0–23.0', '19.0–23.0'],
+            ['Iron', '39.5 min', '39.5 min', '39.5 min'],
+            ['Carbon', '0.10 max', '0.05–0.10', '0.06–0.10'],
+            ['Aluminium', '0.15–0.60', '0.15–0.60', '0.25–0.60'],
+            ['Titanium', '0.15–0.60', '0.15–0.60', '0.25–0.60'],
+            ['Aluminium + titanium', '0.30–1.20', '0.30–1.20', '0.85–1.20'],
+            ['ASTM grain size', 'Not specified', '5 or coarser', '5 or coarser'],
+          ],
+        },
+      },
+      {
+        h2: 'A Common Mistake: Ordering "800" for a High-Temperature Line',
+        paragraphs: [
+          'A flange certified only as N08800 may not meet the carbon and grain-size limits that an 800H or 800HT design relies on. Special Metals notes that material cannot be certified as N08811 unless it meets that grade\'s chemistry and heat treatment, which is at least 2100 °F (1149 °C). Copy the UNS number from your piping specification exactly.',
+        ],
+      },
+      {
+        h2: 'What to Send for an Incoloy 800 Flange Quotation',
+        bullets: [
+          'Grade by UNS number: N08800, N08810 or N08811.',
+          'Forging specification: Special Metals lists ASTM B 564 / ASME SB 564 for forgings.',
+          'Flange type, NPS and pressure class, with RF, FF or RTJ facing.',
+          'Bore or pipe schedule for weld neck and socket weld flanges.',
+          'Quantity per size. Each lot comes with an EN 10204 3.1 certificate traced to the heat number and a PMI check on every piece.',
+        ],
+        paragraphs: [
+          'For high-temperature lines see [Incoloy 800H flanges](/flanges/incoloy-800h-flange/) and [Incoloy 800HT flanges](/flanges/incoloy-800ht-flange/). Compare [Incoloy 825 flanges](/flanges/incoloy-825-flange/) and [Inconel 600 flanges](/flanges/inconel-600-flange/). Flange types start at [weld neck flanges](/flanges/weld-neck-flanges/).',
         ],
         cta: CTA,
       },

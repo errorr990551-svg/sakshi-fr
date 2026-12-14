@@ -9,6 +9,7 @@ import { visibleProductFaqs } from './src/utils/productFaqs.js';
 import { formatTitle, formatMetaDesc } from './src/utils/titles.js';
 import { CATEGORY_GUIDES } from './src/data/categoryGuides.js';
 import { ELBOW_GUIDE } from './src/data/elbowGuide.js';
+import { QUALITY_FAQS } from './src/data/qualityPage.js';
 import { standardPages } from './src/data/seo_master_data.js';
 import { PHONE, EMAIL, GBP, localBusinessSchema } from './src/data/business.js';
 import { EP_PROCESS_VIDEO } from './src/data/videos.js';
@@ -369,6 +370,20 @@ async function runPrerender() {
       schemasGraph.push({
         "@type": "FAQPage",
         "mainEntity": standardPages[route.slug].faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
+      });
+    }
+
+    if (route.type === 'quality-assurance') {
+      schemasGraph.push({
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": `${BASE_URL}/` },
+          { "@type": "ListItem", "position": 2, "name": "Quality Assurance", "item": route.url }
+        ]
+      });
+      schemasGraph.push({
+        "@type": "FAQPage",
+        "mainEntity": QUALITY_FAQS.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
       });
     }
 

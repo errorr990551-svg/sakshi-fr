@@ -62,7 +62,7 @@ export const HUB_GUIDES = {
           'Any internal finish, such as SF1 or SF4 for hygienic or electropolished lines.'
         ],
         paragraphs: [
-          'Every lot is supplied with an EN 10204 3.1 certificate traced to heat number and PMI on every length. The quotation follows within 30 minutes, and dispatch and transit are confirmed in writing with it.'
+          'Every lot is supplied with an EN 10204 3.1 certificate traced to heat number and PMI on every length. The quotation follows within 24 hours, and dispatch and transit are confirmed in writing with it.'
         ],
         cta: CTA
       }
@@ -165,7 +165,7 @@ export const HUB_GUIDES = {
           'Quantity in pieces or kilograms.'
         ],
         paragraphs: [
-          'Every lot is supplied with an EN 10204 3.1 certificate traced to heat number and PMI on every length, and the quotation follows within 30 minutes.'
+          'Every lot is supplied with an EN 10204 3.1 certificate traced to heat number and PMI on every length, and the quotation follows within 24 hours.'
         ],
         cta: CTA
       }
@@ -224,7 +224,7 @@ export const HUB_GUIDES = {
           'Any cut-to-size pieces, with a drawing or dimensions.'
         ],
         paragraphs: [
-          'Each lot carries an EN 10204 3.1 certificate traced to heat number, with PMI on every piece. The quotation follows within 30 minutes.'
+          'Each lot carries an EN 10204 3.1 certificate traced to heat number, with PMI on every piece. The quotation follows within 24 hours.'
         ],
         cta: CTA
       }

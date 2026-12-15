@@ -84,7 +84,7 @@ export default function RfqForm({ formType, product = '', prefill = null, onDone
       <div className="success-banner rfq-success" role="status">
         <div className="success-icon-circle"><CheckCircle2 size={40} style={{ color: 'var(--primary-yellow)' }} /></div>
         <h3>Got it, {data.name.trim()}.</h3>
-        <p>Your quote is on its way within 30 minutes.</p>
+        <p>You will get a written quote within 24 hours.</p>
         <div className="rfq-contact">
           <div><Phone size={16} /> <a href="tel:+918291366340">+91 82913 66340</a></div>
           <div><Mail size={16} /> <a href="mailto:info@steelmanufacturer.in">info@steelmanufacturer.in</a> · <a href="mailto:sakshiforge1737@gmail.com">sakshiforge1737@gmail.com</a></div>
@@ -109,7 +109,7 @@ export default function RfqForm({ formType, product = '', prefill = null, onDone
   return (
     <div className="rfq">
       <div className="rfq-badges">
-        <span className="rfq-badge"><Clock size={14} /> Quote in 30 minutes, 24×7</span>
+        <span className="rfq-badge"><Clock size={14} /> Written quote within 24 hours</span>
         <span className="rfq-badge"><Gift size={14} /> ₹500 Amazon gift card when your RFQ becomes an order</span>
       </div>
 
@@ -139,7 +139,7 @@ export default function RfqForm({ formType, product = '', prefill = null, onDone
           <input id={id('website')} name="website" type="text" tabIndex={-1} autoComplete="off" value={data.website} onChange={onChange} />
         </div>
         <button type="submit" disabled={isSubmitting} className="btn btn-primary rfq-submit">
-          {isSubmitting ? <><Loader2 size={18} className="rfq-spin" /> Sending...</> : <>Get my quote in 30 minutes <ArrowRight size={16} /></>}
+          {isSubmitting ? <><Loader2 size={18} className="rfq-spin" /> Sending...</> : <>Get my quote in 24 hours <ArrowRight size={16} /></>}
         </button>
         <p className="rfq-fine">Gift card: paid by email after the order is confirmed. One card per order.</p>
       </form>

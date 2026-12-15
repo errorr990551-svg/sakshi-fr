@@ -2,7 +2,7 @@
 // (a blog post takes precedence over the template route, so the URL and its history are kept);
 // the sixth is a new standards comparison. Company claims are limited to facts confirmed by the owner:
 // EN 10204 3.1 per heat, NABL-lab chemistry, PMI on every length, internal Ra report per EP lot,
-// ISO 9001:2015, quotation within 30 minutes, dispatch and transit confirmed in writing.
+// ISO 9001:2015, quotation within 24 hours, dispatch and transit confirmed in writing.
 
 const cta = (heading, text) => `
 <div class="blog-mid-cta">
@@ -84,7 +84,7 @@ ${cta('Supplying a WFI or purified water loop?', 'We supply 316L tube to ASME BP
 
 <h2>9. The Material File for Validation</h2>
 <p>Installation qualification reviews the materials behind every product-contact component. For the tube, that means a certificate for each heat, a heat number on every length that matches it, and a surface finish record for the lot. Indian plants working to the revised Schedule M, and those exporting to regulated markets, are asked for exactly this trail.</p>
-<p>For WFI and purified water tube, Sakshi Forge supplies 316L to ASME BPE dimensions with an EN 10204 3.1 certificate traced to each heat number and chemical analysis from a NABL-accredited laboratory. Every length is PMI tested, each electropolished lot has our internal Ra report, and our quality system is certified to ISO 9001:2015. Send the line list with OD, wall, length and finish, and we quote within 30 minutes of a complete enquiry. More on pharmaceutical systems is on our <a href="/industries/pharmaceutical-electropolished-pipes/">pharmaceutical industry page</a>.</p>
+<p>For WFI and purified water tube, Sakshi Forge supplies 316L to ASME BPE dimensions with an EN 10204 3.1 certificate traced to each heat number and chemical analysis from a NABL-accredited laboratory. Every length is PMI tested, each electropolished lot has our internal Ra report, and our quality system is certified to ISO 9001:2015. Send the line list with OD, wall, length and finish, and we quote within 24 hours of a complete enquiry. More on pharmaceutical systems is on our <a href="/industries/pharmaceutical-electropolished-pipes/">pharmaceutical industry page</a>.</p>
 `,
     faqs: [
       { q: "Which grade and finish is standard for WFI loop tube?", a: "316L to ASME BPE dimensions with an SF4 bore: mechanically polished and electropolished to an Ra of 0.38 µm (15 µin) maximum. ASME BPE also controls sulphur in 316L tube so orbital welds penetrate consistently." },
@@ -229,7 +229,7 @@ ${cta('Want tube that arrives inspection-ready?', 'Every length we supply is PMI
 <h2>4. Grade</h2>
 <p>The common choices are 304L and 316L, often dual-certified as 304/304L or 316/316L. The L grades limit carbon to 0.030% so the weld heat-affected zone does not sensitise. 316L adds molybdenum for pitting resistance and is the default for product contact in pharma and biotech, for salted, acidic or chloride-bearing food products and for hot CIP. For tube to ASME BPE, the sulphur range for 316L should be stated so welds penetrate consistently. Our <a href="/blog/304-vs-316l-ep-pipes-india/">304 versus 316L guide</a> covers the choice in detail. For acid and chloride service beyond 316L, 904L is an option and can be supplied electropolished.</p>
 
-${cta('Send us your line list', 'We quote electropolished tube and pipe in 304, 304L, 316, 316L and 904L within 30 minutes of a complete enquiry.')}
+${cta('Send us your line list', 'We quote electropolished tube and pipe in 304, 304L, 316, 316L and 904L within 24 hours of a complete enquiry.')}
 
 <h2>5. Size, Length and Quantity</h2>
 <p>For tube, give OD and wall for each line, in inches or millimetres as your drawings use them, and the dimension series (ASME BPE, DIN or SMS). For pipe, give NPS and schedule. State lengths, fixed or random, and quantities in metres or number of lengths. Mention any cut-to-length requirement and end preparation: square-cut and deburred ends for orbital welding, or bevelled ends for buttwelding heavier-wall pipe.</p>
@@ -254,7 +254,7 @@ ${cta('Send us your line list', 'We quote electropolished tube and pipe in 304, 
 
 <h2>10. Example Specification Line</h2>
 <p>"Tube, ASTM A270 S2 and ASME BPE, TP316L with sulphur 0.005–0.017%, seamless, 1.5 in OD × 0.065 in wall, 6 m random lengths, 240 m; bore SF4 (Ra 0.38 µm max, electropolished), OD polished; ends square-cut, deburred and capped; EN 10204 3.1 per heat, PMI every length, Ra report per lot; heat number on each length; packed in crates separated from carbon steel."</p>
-<p>A line like that can be quoted the same way by every supplier. Send yours, with quantities and delivery address, through our <a href="/contact-us/">contact page</a>; we quote within 30 minutes of a complete enquiry and confirm dispatch and transit in writing.</p>
+<p>A line like that can be quoted the same way by every supplier. Send yours, with quantities and delivery address, through our <a href="/contact-us/">contact page</a>; we quote within 24 hours of a complete enquiry and confirm dispatch and transit in writing.</p>
 `,
     faqs: [
       { q: "What is the difference between ordering tube and pipe?", a: "Tube is ordered by actual OD and wall thickness and is used in hygienic systems with orbital welds or clamp fittings. Pipe is ordered by nominal pipe size and schedule under ASME B36.19M and is used with flanges and buttweld fittings. A 2 in tube has a 2.000 in OD; a 2 in pipe has a 2.375 in OD." },
@@ -426,7 +426,7 @@ ${cta('Ordering electropolished tube for a distant site?', 'Tell us the delivery
 <tr><td>Handling</td><td>Non-metallic slings; no chains</td></tr>
 </tbody>
 </table>
-<p>For a quotation on <a href="/electropolished-tubes/">electropolished tubes</a> or <a href="/electropolished-pipes/">electropolished pipes</a>, include these packing lines with sizes, grade and finish; we quote within 30 minutes of a complete enquiry.</p>
+<p>For a quotation on <a href="/electropolished-tubes/">electropolished tubes</a> or <a href="/electropolished-pipes/">electropolished pipes</a>, include these packing lines with sizes, grade and finish; we quote within 24 hours of a complete enquiry.</p>
 `,
     faqs: [
       { q: "Why does stainless steel tube rust in storage?", a: "Most often because iron from carbon steel chains, racks, tools or nearby stock has been embedded in the surface and rusts in humid air. Condensation and chloride deposits also stain and can pit stainless steel." },
@@ -524,7 +524,7 @@ ${cta('Not sure which standard your line list needs?', 'Send the service, sizes 
 </ul>
 
 <h2>9. Supply and Documents</h2>
-<p>Sakshi Forge supplies sanitary tube to ASTM A270, seamless and welded tube to ASTM A269 and A249, and pipe to ASTM A312 in grades 304, 304L, 316 and 316L, with 904L supplied electropolished for acid and chloride service. Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemical analysis from a NABL-accredited laboratory; every length is PMI tested, and each electropolished lot has our internal Ra report. Our quality system is certified to ISO 9001:2015. Send your line list through the <a href="/contact-us/">contact page</a> and we quote within 30 minutes of a complete enquiry.</p>
+<p>Sakshi Forge supplies sanitary tube to ASTM A270, seamless and welded tube to ASTM A269 and A249, and pipe to ASTM A312 in grades 304, 304L, 316 and 316L, with 904L supplied electropolished for acid and chloride service. Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemical analysis from a NABL-accredited laboratory; every length is PMI tested, and each electropolished lot has our internal Ra report. Our quality system is certified to ISO 9001:2015. Send your line list through the <a href="/contact-us/">contact page</a> and we quote within 24 hours of a complete enquiry.</p>
 `,
     faqs: [
       { q: "What is the difference between ASTM A270 and A269?", a: "A270 is sanitary tubing for dairy and food service, with supplement S2 for pharmaceutical quality, and is usually paired with ASME BPE. A269 is general-service tubing for corrosion-resisting and low- or high-temperature service and is the usual standard for instrument tubing." },
@@ -582,7 +582,7 @@ ${cta('Not sure which standard your line list needs?', 'Send the service, sizes 
 </table>
 <p>A simple rule covers most choices. Use weld neck flanges wherever the line is in pressure or temperature cycling, or where the piping specification asks for full radiography. Use slip-on flanges for utility water, air and low-pressure service. Keep socket weld and threaded flanges to small bores, and keep threaded joints away from vibration.</p>
 
-${cta('Need flanges to a piping class?', 'Send the flange type, size, class, facing and grade. We reply with a quotation within 30 minutes of a complete enquiry.')}
+${cta('Need flanges to a piping class?', 'Send the flange type, size, class, facing and grade. We reply with a quotation within 24 hours of a complete enquiry.')}
 
 <h2>3. Flange Facings: RF, FF and RTJ</h2>
 <p>The facing is the part of the flange the gasket sits on. It must suit the gasket.</p>
@@ -641,7 +641,7 @@ ${cta('Need flanges to a piping class?', 'Send the flange type, size, class, fac
 </ul>
 
 <h2>8. Supply and Documents</h2>
-<p>Sakshi Forge, Mumbai, supplies stainless steel flanges in A182 F304, F304L, F316 and F316L. Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemistry from a NABL-accredited laboratory, and every piece is PMI tested. Our quality system is certified to ISO 9001:2015. Browse the <a href="/flanges/">flanges range</a> or <a href="/stainless-steel-flanges/">stainless steel flanges</a>, then send your list through the <a href="/contact-us/">contact page</a>; we quote within 30 minutes of a complete enquiry.</p>
+<p>Sakshi Forge, Mumbai, supplies stainless steel flanges in A182 F304, F304L, F316 and F316L. Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemistry from a NABL-accredited laboratory, and every piece is PMI tested. Our quality system is certified to ISO 9001:2015. Browse the <a href="/flanges/">flanges range</a> or <a href="/stainless-steel-flanges/">stainless steel flanges</a>, then send your list through the <a href="/contact-us/">contact page</a>; we quote within 24 hours of a complete enquiry.</p>
 
 <div class="blog-mid-cta">
   <div class="blog-mid-cta-content">
@@ -707,7 +707,7 @@ ${cta('Need flanges to a piping class?', 'Send the flange type, size, class, fac
 </table>
 <p>For threaded fittings, published guides do not agree, so take the pairing from the correlation table in your copy of B16.11 and from your piping class, not from a supplier blog, including this one. The <a href="/pipe-schedule-chart/">pipe schedule chart</a> gives the B36.19M walls for Schedules 5S to XXS.</p>
 
-${cta('Ordering forged fittings?', 'Send the fitting type, NPS, class, end type and grade. We reply with a quotation within 30 minutes of a complete enquiry.')}
+${cta('Ordering forged fittings?', 'Send the fitting type, NPS, class, end type and grade. We reply with a quotation within 24 hours of a complete enquiry.')}
 
 <h2>4. When Class 6000 Is Worth It</h2>
 <p>Class 3000 is the default for most small-bore process and utility piping. Choose Class 6000 when:</p>
@@ -748,7 +748,7 @@ ${cta('Ordering forged fittings?', 'Send the fitting type, NPS, class, end type 
 <div class="blog-mid-cta">
   <div class="blog-mid-cta-content">
     <p class="blog-mid-cta-title">Need B16.11 forged fittings?</p>
-    <p>Elbows, tees, couplings, caps, plugs, unions and outlets in A182 F304, F304L, F316 and F316L. Quote in 30 minutes, 24×7.</p>
+    <p>Elbows, tees, couplings, caps, plugs, unions and outlets in A182 F304, F304L, F316 and F316L. Quote in 24 hours.</p>
   </div>
   <a href="/forged-fittings/" class="btn btn-primary blog-mid-cta-btn">See Forged Fittings</a>
 </div>
@@ -807,7 +807,7 @@ ${cta('Ordering forged fittings?', 'Send the fitting type, NPS, class, end type 
 </table>
 <p>Many piping specifications limit socket weld fittings to NPS 2 and threaded fittings to about NPS 1 1/2. Your project specification decides; follow it rather than any general rule.</p>
 
-${cta('Need SW or threaded fittings?', 'Send the fitting list with NPS, class, end type and grade. We quote within 30 minutes of a complete enquiry.')}
+${cta('Need SW or threaded fittings?', 'Send the fitting list with NPS, class, end type and grade. We quote within 24 hours of a complete enquiry.')}
 
 <h2>4. When Threaded Is the Right Choice</h2>
 <ul>
@@ -847,7 +847,7 @@ ${cta('Need SW or threaded fittings?', 'Send the fitting list with NPS, class, e
 </ul>
 
 <h2>9. Supply and Documents</h2>
-<p>Sakshi Forge, Mumbai, supplies <a href="/forged-fittings/socket-weld-fittings/">socket weld fittings</a> and <a href="/forged-fittings/threaded-fittings/">threaded fittings</a> to ASME B16.11 in A182 F304, F304L, F316 and F316L. Each heat carries an EN 10204 3.1 certificate traced to its heat number, and every piece is PMI tested. Send your list through the <a href="/contact-us/">contact page</a> and we quote within 30 minutes of a complete enquiry.</p>
+<p>Sakshi Forge, Mumbai, supplies <a href="/forged-fittings/socket-weld-fittings/">socket weld fittings</a> and <a href="/forged-fittings/threaded-fittings/">threaded fittings</a> to ASME B16.11 in A182 F304, F304L, F316 and F316L. Each heat carries an EN 10204 3.1 certificate traced to its heat number, and every piece is PMI tested. Send your list through the <a href="/contact-us/">contact page</a> and we quote within 24 hours of a complete enquiry.</p>
 `,
     faqs: [
       { q: "Which is stronger, socket weld or threaded?", a: "A socket weld joint is sealed by a fillet weld and handles vibration and thermal cycling better. A threaded joint relies on the thread and sealant, so it is more likely to leak or loosen under vibration." },
@@ -911,7 +911,7 @@ ${cta('Need SW or threaded fittings?', 'Send the fitting list with NPS, class, e
 <p class="source-note">Values as published by projectmaterials.com in its ASME vs DIN vs JIS comparison. Check the current edition of each standard before design use.</p>
 <p>A 1.3 mm difference in bolt circle and a switch from inch to metric threads is enough to make a joint impossible to bolt properly, or worse, possible to force. Bolts forced through mismatched holes load the flange unevenly and the gasket does not seat.</p>
 
-${cta('Bolting to an ASME valve or nozzle?', 'Send the flange type, NPS, class, facing and grade. We quote ASME B16.5 flanges within 30 minutes of a complete enquiry.')}
+${cta('Bolting to an ASME valve or nozzle?', 'Send the flange type, NPS, class, facing and grade. We quote ASME B16.5 flanges within 24 hours of a complete enquiry.')}
 
 <h2>4. Ratings Line Up Only Roughly</h2>
 <table>
@@ -997,7 +997,7 @@ ${cta('Bolting to an ASME valve or nozzle?', 'Send the flange type, NPS, class, 
 <p>If a drawing says "2 inch" and the buyer orders pipe while the designer meant tube, the parts will not fit the ferrules, compression fittings or weld fittings on site. Always write the OD in millimetres next to the nominal size.</p>
 <p>The walls change with schedule too. An NPS 2 pipe has a 2.77 mm wall in Schedule 10S and 3.91 mm in Schedule 40S, so the same pipe size can carry very different pressures.</p>
 
-${cta('Not sure if you need pipe or tube?', 'Send the drawing line or the OD × wall you measured. We confirm the standard and quote within 30 minutes of a complete enquiry.')}
+${cta('Not sure if you need pipe or tube?', 'Send the drawing line or the OD × wall you measured. We confirm the standard and quote within 24 hours of a complete enquiry.')}
 
 <h2>4. Which Standards Apply</h2>
 <table>
@@ -1088,7 +1088,7 @@ ${cta('Not sure if you need pipe or tube?', 'Send the drawing line or the OD × 
 </table>
 <p>Two lessons follow. First, moving from Schedule 10S to 40S on NPS 2 adds almost 40% more metal, so the price per metre rises even if the price per kg does not. Second, a buyer comparing a per-metre offer with a per-kg offer must convert one into the other with these weights before deciding which is cheaper.</p>
 
-${cta('Comparing pipe offers?', 'Send the grade, standard, size and length list. We quote within 30 minutes of a complete enquiry and state what the rate includes.')}
+${cta('Comparing pipe offers?', 'Send the grade, standard, size and length list. We quote within 24 hours of a complete enquiry and state what the rate includes.')}
 
 <h2>4. What Moves the Rate per Kg</h2>
 <table>
@@ -1131,14 +1131,14 @@ ${cta('Comparing pipe offers?', 'Send the grade, standard, size and length list.
 </ul>
 
 <h2>8. Supply and Documents</h2>
-<p>Sakshi Forge, Mumbai, supplies stainless pipe in 304, 304L, 316 and 316L, with 904L supplied electropolished. Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemistry from a NABL-accredited laboratory, and every length is PMI tested. Send your list through the <a href="/contact-us/">contact page</a>; we quote within 30 minutes of a complete enquiry.</p>
+<p>Sakshi Forge, Mumbai, supplies stainless pipe in 304, 304L, 316 and 316L, with 904L supplied electropolished. Each heat carries an EN 10204 3.1 certificate traced to its heat number, with chemistry from a NABL-accredited laboratory, and every length is PMI tested. Send your list through the <a href="/contact-us/">contact page</a>; we quote within 24 hours of a complete enquiry.</p>
 `,
     faqs: [
       { q: "How do I calculate the weight of a stainless steel pipe?", a: "Use kg/m = (OD − wall) × wall × 0.02491, with OD and wall in millimetres. For example, NPS 2 Schedule 10S (60.33 × 2.77 mm) weighs about 3.97 kg/m." },
       { q: "Why is 316L pipe dearer than 304L?", a: "316L contains molybdenum, and both grades contain nickel. These are costly alloying elements, so the higher alloy content of 316L raises its metal cost." },
       { q: "Is seamless pipe more expensive than welded?", a: "Usually, because seamless pipe goes through more forming steps. Choose by the standard and service your design calls for, not by price alone." },
       { q: "What is the difference between theoretical and actual weight?", a: "Theoretical weight is calculated at nominal wall. Actual weight is what the pipe weighs. Because the wall can be under nominal within tolerance, the two can differ, so agree the basis in the quotation." },
-      { q: "Do you publish a price list?", a: "No. Rates depend on the metal market and the full specification. Send your grade, standard, sizes and finish and we quote within 30 minutes of a complete enquiry." }
+      { q: "Do you publish a price list?", a: "No. Rates depend on the metal market and the full specification. Send your grade, standard, sizes and finish and we quote within 24 hours of a complete enquiry." }
     ]
   },
   {
@@ -1193,7 +1193,7 @@ ${cta('Comparing pipe offers?', 'Send the grade, standard, size and length list.
 </table>
 <p>That spread of about 7 points inside one grade is why a buyer with a demanding chloride service should look at the heat's actual chemistry on the EN 10204 3.1 certificate, not only at the grade name. Two 316L heats can sit at opposite ends of the range.</p>
 
-${cta('Chloride service on your line?', 'Send the grade, size and service conditions. We quote within 30 minutes of a complete enquiry, with a 3.1 certificate showing the heat chemistry.')}
+${cta('Chloride service on your line?', 'Send the grade, size and service conditions. We quote within 24 hours of a complete enquiry, with a 3.1 certificate showing the heat chemistry.')}
 
 <h2>5. What PREN Does Not Tell You</h2>
 <ul>
@@ -1279,7 +1279,7 @@ ${cta('Chloride service on your line?', 'Send the grade, size and service condit
 </tbody>
 </table>
 
-${cta('Seamless or welded on your spec?', 'Send the standard, grade, size and route. We quote within 30 minutes of a complete enquiry.')}
+${cta('Seamless or welded on your spec?', 'Send the standard, grade, size and route. We quote within 24 hours of a complete enquiry.')}
 
 <h2>5. Weld Joint Factor: Do Not Assume a Thicker Wall Fixes It</h2>
 <p>Where a design code applies a weld joint factor, the allowed stress of welded pipe is reduced compared with seamless. Some buyers assume that going up one schedule makes up the difference. That may or may not be true for a given size, pressure and temperature, and it does not change what the specification allows. The pipe designer must check it against the code.</p>
@@ -1387,7 +1387,7 @@ ${cta('Seamless or welded on your spec?', 'Send the standard, grade, size and ro
 </ul>
 <p>Our <a href="/blog/ep-pipe-inspection-checklist/">EP pipe inspection checklist</a> covers the receiving checks in detail, and the <a href="/resources/ra-surface-finish-converter/">Ra converter</a> shows which designation a measured value falls under.</p>
 
-${cta("Need SF1 or SF4 tube?", "Send the size, grade and designation. We quote within 30 minutes, 24×7, with the 3.1 certificate and Ra report per lot.")}
+${cta("Need SF1 or SF4 tube?", "Send the size, grade and designation. We quote within 24 hours, with the 3.1 certificate and Ra report per lot.")}
 
 <h2>7. RFQ Lines</h2>
 <ul>
@@ -1474,7 +1474,7 @@ ${cta("Need SF1 or SF4 tube?", "Send the size, grade and designation. We quote w
 </ul>
 <p>See our <a href="/blog/ep-pipe-inspection-checklist/">EP pipe inspection checklist</a> for the full receiving routine.</p>
 
-${cta("Ordering EP tube?", "Tell us the size, grade and finish designation. Quote within 30 minutes, 24×7, with the 3.1 certificate and Ra report per EP lot.")}
+${cta("Ordering EP tube?", "Tell us the size, grade and finish designation. Quote within 24 hours, with the 3.1 certificate and Ra report per EP lot.")}
 
 <h2>7. What We Supply</h2>
 <p>Sakshi Forge, Mumbai, supplies electropolished tube and pipe to ASTM A270, A269, A249 and A312 in 304L and 316L, with 904L supplied electropolished, in SF1 and SF4. Every heat carries an EN 10204 3.1 certificate traced to its heat number, PMI is done on every length, and each EP lot has an internal Ra report. Start with <a href="/electropolished-tubes/">electropolished tubes</a> or <a href="/astm-a270-electropolished-tubes/">ASTM A270 tubes</a>.</p>
@@ -1542,7 +1542,7 @@ ${cta("Ordering EP tube?", "Tell us the size, grade and finish designation. Quot
 <li>Expect to adjust the program a little when a new heat arrives, and record the change.</li>
 </ul>
 
-${cta("Need 316L with controlled sulfur?", "Send the size, wall, finish and the sulfur band on your specification. Quote within 30 minutes, 24×7, with an EN 10204 3.1 certificate traced to each heat.")}
+${cta("Need 316L with controlled sulfur?", "Send the size, wall, finish and the sulfur band on your specification. Quote within 24 hours, with an EN 10204 3.1 certificate traced to each heat.")}
 
 <h2>5. Where the Number Appears in Specifications</h2>
 <p>Alfa Laval and Steel &amp; O'Brien both cite ASME BPE for the 0.005–0.017% range in tubes and fittings. Henon's article ties the same range to the pharmaceutical-quality supplementary requirement of ASTM A270, which is why the A270 order and the BPE requirement often carry the same limit. Some semiconductor bar specifications go the other way, with very low sulfur caps, and need their own weld development. The standard itself is sold by ASME; check the current edition named in your piping class before quoting a table number.</p>
@@ -1634,7 +1634,7 @@ ${cta("Need 316L with controlled sulfur?", "Send the size, wall, finish and the 
 <li><strong>Decide on risk.</strong> ECA describes a lifecycle approach: monitor, analyse the risk, then take targeted action.</li>
 </ol>
 
-${cta("Building or replacing a PW, WFI or steam line?", "Send the sizes, grade and finish. Quote within 30 minutes, 24×7, with an EN 10204 3.1 certificate per heat and an internal Ra report per EP lot.")}
+${cta("Building or replacing a PW, WFI or steam line?", "Send the sizes, grade and finish. Quote within 24 hours, with an EN 10204 3.1 certificate per heat and an internal Ra report per EP lot.")}
 
 <h2>6. Derouging, Passivation and Electropolishing</h2>
 <p>Rouge is removed with derouging treatments, usually followed by restoring a suitable surface condition such as passivation. ECA's summary is candid: experience shows it comes back after a while. For that reason, derouging is a maintenance task with a schedule, not a one-off repair. ECA also notes a view from the literature that stainless water distribution systems may not need chemical passivation at all, because the oxygen in the water repassivates the surface within minutes. Sites differ on this, so follow your own validated procedure.</p>
@@ -1720,7 +1720,7 @@ ${cta("Building or replacing a PW, WFI or steam line?", "Send the sizes, grade a
 </ul>
 <p>Two practical points follow. Length is not the only variable: orientation decides whether air or liquid gets trapped. And within the flow range tested, the long downward branches still did not clear in good time.</p>
 
-${cta("Building a PW or WFI loop?", "Send the loop and branch sizes, grade and finish. Quote within 30 minutes, 24×7, with an EN 10204 3.1 certificate per heat.")}
+${cta("Building a PW or WFI loop?", "Send the loop and branch sizes, grade and finish. Quote within 24 hours, with an EN 10204 3.1 certificate per heat.")}
 
 <h2>5. Design Checks Before Welding</h2>
 <ol>
@@ -1793,7 +1793,7 @@ ${cta("Building a PW or WFI loop?", "Send the loop and branch sizes, grade and f
 <p>Grit is the number of abrasive grains in a given area: the higher the number, the finer the abrasive, much like sandpaper. It tells you what the polisher used, not what the surface measures. The OSU sheet says the grit-to-Ra comparison depends on variables such as the polishing equipment, the materials and the technique. Two shops polishing with the same 240 grit belt can leave different Ra values on the same tube.</p>
 <p>Ra, the roughness average, is measured. The OSU sheet describes it as an arithmetic average of surface roughness, measured by the stylus motion of an instrument, as defined in ANSI/ASME B46.1. Because it is a number from an instrument, it can be checked on receipt, written on a report and compared against the order. A grit number cannot. Our article on <a href="/blog/ra-value-ep-pipes-surface-finish/">Ra values for EP pipes</a> explains how Ra is read and reported.</p>
 
-${cta("Not sure which finish to write?", "Send the drawing note as it stands (for example \"180 grit ID\") with the size and grade, and we will quote it with the Ra figure it corresponds to. Quotation within 30 minutes, 24x7.")}
+${cta("Not sure which finish to write?", "Send the drawing note as it stands (for example \"180 grit ID\") with the size and grade, and we will quote it with the Ra figure it corresponds to. Quotation within 24 hours.")}
 
 <h2>4. What ASTM A270 Lets You Specify</h2>
 <p>ASTM A270 covers sanitary tubing for the dairy and food industry with special surface finishes. Its summary lists the finishes that may be specified:</p>
@@ -1925,7 +1925,7 @@ ${cta("Not sure which finish to write?", "Send the drawing note as it stands (fo
 </table>
 <p>Hose connections (<a href="/electropolished-pipe-fittings/electropolished-hose-barb/">hose barbs</a>, <a href="/electropolished-pipe-fittings/electropolished-hose-adapter/">hose adapters</a>) and <a href="/electropolished-pipe-fittings/electropolished-male-adapter/">male</a> and <a href="/electropolished-pipe-fittings/electropolished-female-adapter/">female adapters</a> sit at the edge of the system, where a tube line meets equipment. Name both ends on the order: the tube side and the equipment side.</p>
 
-${cta("Not sure which fitting your line needs?", "Send the isometric or a line list. We reply with the fitting, the standard and the order wording within 30 minutes, 24×7.")}
+${cta("Not sure which fitting your line needs?", "Send the isometric or a line list. We reply with the fitting, the standard and the order wording within 24 hours.")}
 
 <h2>3. Elbows: the Radius Is Not Always 1.5D</h2>
 <p>Buyers who know pipe fittings expect a long-radius elbow to have a centreline radius (CLR) of 1.5 times the nominal size. ASME BPE tube elbows follow a different pattern at the small end. The dimension table that the Steel &amp; O'Brien 2024 BPE catalogue reproduces from ASME BPE Part DT gives these radii:</p>
@@ -2021,7 +2021,7 @@ ${cta("Not sure which fitting your line needs?", "Send the isometric or a line l
 <h2>11. What We Supply</h2>
 <p>Sakshi Forge, Mumbai, supplies electropolished tube and pipe in 304L and 316L to ASTM A270, A269, A249 and A312, in SF1 and SF4, with 904L supplied electropolished. Every heat carries an EN 10204 3.1 certificate traced to its heat number, PMI is done on every length, and each EP lot has an internal Ra report. The fittings in the table above are listed on our <a href="/electropolished-pipe-fittings/electropolished-bpe-fittings/">ASME BPE fittings</a> page and the pages it links to. For other grades, ask in your RFQ.</p>
 
-${cta("Send your fittings list", "Paste the list as you have it. We return it in the seven-point format above, with a quotation, within 30 minutes.")}
+${cta("Send your fittings list", "Paste the list as you have it. We return it in the seven-point format above, with a quotation, within 24 hours.")}
 
 <h2>Sources</h2>
 <ul>
@@ -2085,7 +2085,7 @@ ${cta("Send your fittings list", "Paste the list as you have it. We return it in
 </table>
 <p><em>Sources: Alfa Laval DIN 11850/EN 10357 overview and DIN EN 10357-A fittings leaflet; DIN 11866:2016-11 product page at DIN Media; ASME BPE overview.</em></p>
 
-${cta("Have a European drawing on your desk?", "Send the tube and fitting notes as they appear on the drawing. We reply within 30 minutes with the ASTM / ASME BPE lines we can quote and the points your engineer must confirm.")}
+${cta("Have a European drawing on your desk?", "Send the tube and fitting notes as they appear on the drawing. We reply within 24 hours with the ASTM / ASME BPE lines we can quote and the points your engineer must confirm.")}
 
 <h2>2. EN 10357 Replaced DIN 11850: What Changed</h2>
 <p>DIN 11850 was replaced by the European standard EN 10357 at the beginning of 2014, so that EU countries share one hygienic tube standard instead of several national ones. Old drawings still say DIN 11850. The two are close, but not identical: according to Alfa Laval, EN 10357 defines a tolerance for 254 mm tube, which DIN 11850 did not, and both limit straightness to 0.0015 × length, with no more than 2 mm per metre.</p>
@@ -2190,7 +2190,7 @@ ${cta("Have a European drawing on your desk?", "Send the tube and fitting notes 
 <h2>10. What We Supply</h2>
 <p>Sakshi Forge, Mumbai, supplies electropolished tube and pipe in 304L and 316L to ASTM A270, A269, A249 and A312, in SF1 and SF4, with 904L supplied electropolished. Every heat carries an EN 10204 3.1 certificate traced to its heat number, PMI is done on every length, and each EP lot has an internal Ra report. DIN and EN tube standards appear in this article for comparison only. For inch sizes, see our <a href="/resources/ep-pipe-size-chart/">EP size chart</a> and the <a href="/electropolished-tubes/">electropolished tubes</a> page. For other grades, ask in your RFQ.</p>
 
-${cta("Send the drawing note, not a guess", "Paste the tube and fitting notes from your drawing. We reply within 30 minutes with the RFQ lines we can quote and the questions for your OEM.")}
+${cta("Send the drawing note, not a guess", "Paste the tube and fitting notes from your drawing. We reply within 24 hours with the RFQ lines we can quote and the questions for your OEM.")}
 
 <h2>Sources</h2>
 <ul>
@@ -2333,7 +2333,7 @@ ${cta("Send the drawing note, not a guess", "Paste the tube and fitting notes fr
 <p><strong>Report B.</strong> Trace 2, in the weld zone, reads 0.41 µm. Step 2 fails, so nine more traces are taken. Of the twelve, only one is above the limit, so under the 16% rule the lot complies. Under the max rule it fails, because one trace is over 0.38 µm. A buyer who ordered "Ra max" rejects or holds the lot; a buyer whose order said only "Ra 0.38" may find the supplier's lab has accepted it. The data is the same. The wording of the order decided the outcome.</p>
 <p>Report B also shows why location matters: had the first three traces all been on parent metal, nobody would have seen the weld-zone value.</p>
 
-${cta("Need EP tube with an Ra report you can check?", "Send the grade, OD × wall, finish and your acceptance rule. We quote within 30 minutes, 24×7, and each EP lot carries an internal Ra report alongside its EN 10204 3.1 certificate.")}
+${cta("Need EP tube with an Ra report you can check?", "Send the grade, OD × wall, finish and your acceptance rule. We quote within 24 hours, and each EP lot carries an internal Ra report alongside its EN 10204 3.1 certificate.")}
 
 <h2>8. Decision Rule</h2>
 <ul>
@@ -2450,7 +2450,7 @@ ${cta("Need EP tube with an Ra report you can check?", "Send the grade, OD × wa
 <p>For orbital welding, the end preparation is strict. LOKRING's field bulletin states that the tube end must be cut at 90 degrees, with a "zero" face, zero chamfer, zero burrs, and be stringently clean, and that failing any one of these gives a suspect or rejected weld. Hygienic tube is faced square, not bevelled; our orbital welding article explains why.</p>
 <p>The step most often missed is removing the swarf. Facing leaves fine chips at the end and, if the length is tilted, inside the bore. Before fit-up, look into the bore, remove all chips and dust by a method your cleaning procedure allows, and re-cap the length if it is not welded straight away. A chip left in the bore is a contamination point in the finished system.</p>
 
-${cta('Need tube for a hygienic line?', 'We supply 316L and 304L electropolished tube with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. Send your line list for a quote within 30 minutes.')}
+${cta('Need tube for a hygienic line?', 'We supply 316L and 304L electropolished tube with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each electropolished lot. Send your line list for a quote within 24 hours.')}
 
 <h2>5. Fit-up and Purge Set-up on Site</h2>
 <p>Field purge is harder than shop purge. LOKRING's bulletin, written by a maker of mechanical fittings, says that the slightest loss of purge concentration gives poor or rejected welds, that keeping oxygen below 2% in the field is seldom actually achieved, and that larger tube (1-1/2 to 2 in) and longer runs make a constant purge very difficult to hold. Hygienic and pharma work aims far lower than 2%; our <a href="/blog/orbital-welding-ep-tube/">orbital welding article</a> gives the oxygen targets and how to measure them. The bulletin's point for site planning is that purge difficulty grows with diameter and run length, so plan purge dams and weld sequence before the first spool goes up.</p>
@@ -2528,7 +2528,7 @@ ${cta('Need tube for a hygienic line?', 'We supply 316L and 304L electropolished
 </ul>
 
 <h2>Supply for Site Projects</h2>
-<p>Sakshi Forge, Mumbai, supplies <a href="/electropolished-tubes/">electropolished tubes</a>, <a href="/electropolished-pipes/">electropolished pipes</a> and <a href="/blog/electropolished-fittings-buyers-guide/">electropolished fittings</a> in 304, 304L, 316, 316L and 904L, with SF1 and SF4 finishes. Every heat has an <a href="/en-10204-31-mtc/">EN 10204 3.1 certificate</a> traced to the heat number, chemistry is checked in a NABL lab, every length is PMI tested, and each electropolished lot comes with an Ra report. For <a href="/sanitary-hygienic-ep-pipes/">sanitary and hygienic lines</a> or a <a href="/blog/wfi-loop-piping-design/">WFI loop</a>, <a href="/contact-us/">send your line list</a> and we quote within 30 minutes, 24×7.</p>
+<p>Sakshi Forge, Mumbai, supplies <a href="/electropolished-tubes/">electropolished tubes</a>, <a href="/electropolished-pipes/">electropolished pipes</a> and <a href="/blog/electropolished-fittings-buyers-guide/">electropolished fittings</a> in 304, 304L, 316, 316L and 904L, with SF1 and SF4 finishes. Every heat has an <a href="/en-10204-31-mtc/">EN 10204 3.1 certificate</a> traced to the heat number, chemistry is checked in a NABL lab, every length is PMI tested, and each electropolished lot comes with an Ra report. For <a href="/sanitary-hygienic-ep-pipes/">sanitary and hygienic lines</a> or a <a href="/blog/wfi-loop-piping-design/">WFI loop</a>, <a href="/contact-us/">send your line list</a> and we quote within 24 hours.</p>
 
 <h2>Sources</h2>
 <ul>
@@ -2669,7 +2669,7 @@ ${cta('Need tube for a hygienic line?', 'We supply 316L and 304L electropolished
 </ul>
 <p>The items marked [confirm in quote] are where the quotation states how and by whom each requirement is met. Our own testing facts are the 3.1 certificate, PMI on every length and the Ra report per EP lot; surface analysis is arranged with a specialist laboratory. If your specification also requires passivation, state it on the RFQ as a separate line, with the standard and the verification test.</p>
 
-${cta("Have a Cr/Fe line in your specification?", "Send the clause and your line list. We quote 316L and 304L electropolished tube within 30 minutes, 24×7, with a 3.1 certificate traced to heat number, PMI on every length and an Ra report for each EP lot, and we state in writing how each surface chemistry requirement will be met.")}
+${cta("Have a Cr/Fe line in your specification?", "Send the clause and your line list. We quote 316L and 304L electropolished tube within 24 hours, with a 3.1 certificate traced to heat number, PMI on every length and an Ra report for each EP lot, and we state in writing how each surface chemistry requirement will be met.")}
 
 <h2>Common Mistakes</h2>
 <ul>
@@ -2849,7 +2849,7 @@ ${cta("Have a Cr/Fe line in your specification?", "Send the clause and your line
 </ul>
 <p>Note what the enquiry does not do: it does not say "clean steam grade" and leave the finish to the supplier, and it does not mix plant steam items into the same line list. Our guide on <a href="/blog/how-to-specify-electropolished-pipe/">how to specify electropolished pipe</a> covers the remaining RFQ lines.</p>
 
-${cta("Specifying a clean steam main?", "Send the line list and the owner's finish clause. We quote 316L tube and fittings within 30 minutes, 24×7, in SF1 or SF4 as specified, with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each EP lot.")}
+${cta("Specifying a clean steam main?", "Send the line list and the owner's finish clause. We quote 316L tube and fittings within 24 hours, in SF1 or SF4 as specified, with an EN 10204 3.1 certificate traced to heat number, PMI on every length and an Ra report for each EP lot.")}
 
 <h2>Common Mistakes</h2>
 <ul>

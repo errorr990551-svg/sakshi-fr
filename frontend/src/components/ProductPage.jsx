@@ -384,7 +384,7 @@ export default function ProductPage({ product, relatedProducts = [], onEnquireCl
 
                 <div style={{ textAlign: 'center' }}>
                   <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-                    Quotation within 30 minutes
+                    Quotation within 24 hours
                   </span>
                 </div>
               </div>

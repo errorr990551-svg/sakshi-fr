@@ -62,7 +62,7 @@ export const ELBOW_GUIDE = {
   faqs: [
     {
       q: 'Do you supply stainless steel elbows in Mumbai?',
-      a: 'Yes. Sakshi Forge, Mumbai, supplies buttweld elbows to ASME B16.9 and forged elbows to ASME B16.11 in 304, 304L, 316 and 316L, to buyers in Mumbai and across India. Send the type, angle, size, schedule or class, grade and quantity, and we quote within 30 minutes.',
+      a: 'Yes. Sakshi Forge, Mumbai, supplies buttweld elbows to ASME B16.9 and forged elbows to ASME B16.11 in 304, 304L, 316 and 316L, to buyers in Mumbai and across India. Send the type, angle, size, schedule or class, grade and quantity, and we quote within 24 hours.',
     },
     {
       q: 'What is the difference between a long radius and a short radius elbow?',

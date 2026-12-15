@@ -68,7 +68,7 @@ export default function HomePage({ onEnquireClick }) {
     },
     {
       q: "How fast can I get a formal quote?",
-      a: "Within 30 minutes, 24×7, from our technical sales team."
+      a: "Within 24 hours of a complete enquiry, in writing. The delivery time is confirmed in writing with the quote."
     }
   ];
 
@@ -263,7 +263,7 @@ export default function HomePage({ onEnquireClick }) {
                 <div style={{ fontSize: '0.85rem', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.06em', marginTop: '0.35rem', fontWeight: '600' }}>Accredited Lab Chemical Analysis</div>
               </div>
               <div>
-                <div style={{ fontSize: '2.3rem', fontWeight: '800', color: 'var(--primary-yellow)', lineHeight: '1.1' }}>30 Minutes</div>
+                <div style={{ fontSize: '2.3rem', fontWeight: '800', color: 'var(--primary-yellow)', lineHeight: '1.1' }}>24 Hours</div>
                 <div style={{ fontSize: '0.85rem', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.06em', marginTop: '0.35rem', fontWeight: '600' }}>Quote Turnaround</div>
               </div>
             </div>
@@ -296,7 +296,7 @@ export default function HomePage({ onEnquireClick }) {
 
             <div className="feature-card" style={{ backgroundColor: 'var(--bg-dark-800)', padding: '2.25rem 1.75rem', borderRadius: '12px', border: '1px solid var(--border-color)', textAlign: 'center' }}>
               <div style={{ color: 'var(--primary-yellow)', marginBottom: '1.25rem', display: 'flex', justifyContent: 'center' }}><Clock size={38} /></div>
-              <h3 style={{ fontSize: '1.2rem', color: '#fff', marginBottom: '0.75rem' }}>A quote within 30 minutes</h3>
+              <h3 style={{ fontSize: '1.2rem', color: '#fff', marginBottom: '0.75rem' }}>A quote within 24 hours</h3>
               <p style={{ color: 'var(--text-secondary)', fontSize: '0.92rem', lineHeight: '1.6', margin: 0 }}>
                 Send grade, size and quantity. You get a priced quote from an engineer who can discuss metallurgical and dimensional specs on the same call.
               </p>
@@ -746,7 +746,7 @@ export default function HomePage({ onEnquireClick }) {
               {
                 icon: "/6th card.webp",
                 title: "Quotes in minutes",
-                desc: "Our 30-minute quote turnaround ensures your plant shutdown, maintenance, or project procurement timeline never waits."
+                desc: "Our 24-hour quote turnaround ensures your plant shutdown, maintenance, or project procurement timeline never waits."
               }
             ].map((card, idx) => (
               <div key={idx} className="utility-plant-card">
@@ -1202,17 +1202,17 @@ export default function HomePage({ onEnquireClick }) {
         </div>
       </section>
 
-      {/* 16. 30-MINUTE GUARANTEE (Hide direct phone, email, address + Google Maps Link) */}
+      {/* 16. 24-HOUR GUARANTEE (Hide direct phone, email, address + Google Maps Link) */}
       <section className="section-padding" style={{ backgroundColor: 'var(--bg-dark-800)' }}>
         <div className="container">
           <div style={{ maxWidth: '1050px', margin: '0 auto' }}>
             <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
-              <span className="hero-tag" style={{ border: 'none', backgroundColor: 'rgba(255, 193, 7, 0.08)' }}>30-Minute Quote</span>
+              <span className="hero-tag" style={{ border: 'none', backgroundColor: 'rgba(255, 193, 7, 0.08)' }}>24-Hour Quote</span>
               <h2 style={{ fontSize: '2.4rem', margin: '0.75rem 0' }}>
-                Tell Us What You Need. Get Your Quote in 30 Minutes.
+                Tell Us What You Need. Get Your Quote in 24 Hours.
               </h2>
               <p style={{ color: 'var(--text-secondary)', fontSize: '1.08rem', maxWidth: '750px', margin: '0 auto' }}>
-                Tell us the product, grade and quantity. Your quote arrives within 30 minutes, 24×7.
+                Tell us the product, grade and quantity. Your quote arrives within 24 hours.
               </p>
             </div>
 

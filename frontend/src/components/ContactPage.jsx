@@ -37,7 +37,7 @@ export default function ContactPage({ onEnquireClick, hasUnlockedContact = false
             Contact <span>Sakshi Forge</span>
           </h1>
           <p style={{ color: 'var(--text-secondary)', maxWidth: '700px', margin: '0 auto', fontSize: '1.1rem', lineHeight: '1.6' }}>
-            Get a firm commercial quotation within 30 minutes. Contact our Mumbai sales desk or send your details using the form below.
+            Get a firm commercial quotation within 24 hours. Contact our Mumbai sales desk or send your details using the form below.
           </p>
         </div>
       </section>

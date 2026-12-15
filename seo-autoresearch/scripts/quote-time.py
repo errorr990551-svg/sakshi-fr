@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Change the quote-time promise from 24 hours to 30 minutes (owner decision, 28 Nov 2026: 30 minutes, 24x7).
 
+SUPERSEDED 15 Dec 2026: the 14 Dec plan doc sets "written quote within 24 hours of a complete enquiry"
+and the site was switched back to it. Do not run --write unless the owner confirms 30 minutes again.
+
 Only hits near a quote/reply word change; technical "24 hours" (soak, hydrotest, operation) stay.
   python3 seo-autoresearch/scripts/quote-time.py --list    # print quote hits and other hits
   python3 seo-autoresearch/scripts/quote-time.py --write   # replace quote hits in place

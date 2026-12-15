@@ -96,7 +96,7 @@ export const gradePages = {
     h1: 'Inconel 625 Flanges Supplier in Mumbai (ASTM B564, UNS N06625)',
     gradeCode: 'Inconel 625 (UNS N06625 / 2.4856)',
     category: 'Nickel-Chromium-Molybdenum Alloy',
-    desc: 'Sakshi Forge, Mumbai, supplies Inconel 625 flanges forged to ASTM B564 (UNS N06625, W.Nr. 2.4856) and made to ASME B16.5 dimensions, with an EN 10204 3.1 certificate traced to heat number and a PMI check on every piece. Send your list and we quote within 30 minutes.',
+    desc: 'Sakshi Forge, Mumbai, supplies Inconel 625 flanges forged to ASTM B564 (UNS N06625, W.Nr. 2.4856) and made to ASME B16.5 dimensions, with an EN 10204 3.1 certificate traced to heat number and a PMI check on every piece. Send your list and we quote within 24 hours.',
     chemistryTable: [
       {
         grade: 'Inconel 625 (N06625)',
@@ -128,7 +128,7 @@ export const gradePages = {
     faqs: [
       {
         q: 'Who supplies Inconel 625 flanges in Mumbai?',
-        a: 'Sakshi Forge, Kumbharwada, Mumbai, supplies Inconel 625 flanges to ASTM B564 (UNS N06625) in ASME B16.5 types such as weld neck, slip-on, blind and socket weld. Send the type, NPS, class, facing and quantity, and we quote within 30 minutes, 24×7.',
+        a: 'Sakshi Forge, Kumbharwada, Mumbai, supplies Inconel 625 flanges to ASTM B564 (UNS N06625) in ASME B16.5 types such as weld neck, slip-on, blind and socket weld. Send the type, NPS, class, facing and quantity, and we quote within 24 hours.',
       },
       {
         q: 'Which ASTM specification covers Inconel 625 flanges?',

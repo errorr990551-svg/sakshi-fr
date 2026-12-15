@@ -1,5 +1,5 @@
 // Country layer for foreign market-area pages (F2). Every fact below comes from the source
-// listed with it; nothing here is about Sakshi Forge except the allowed facts (30-minute quote 24x7,
+// listed with it; nothing here is about Sakshi Forge except the allowed facts (written quote within 24 hours,
 // ASTM A270/A269/A249/A312, SF1/SF4, dispatch and transit confirmed in writing).
 
 const W = 'https://en.wikipedia.org/wiki/';
@@ -137,7 +137,7 @@ function timeBlock(city, z, note) {
     paras.push(`${city}${where} is on ${z.name}: ${utc(z.std)} in standard time and ${utc(z.dst)} during ${z.dstInfo.name}${rule}. Mumbai stays on Indian Standard Time, ${utc(IST)}, all year, because India does not observe daylight saving time. So ${ahead(z.std, city)} in standard time, and the gap is ${gap(IST - z.dst)} during ${z.dstInfo.name}.`);
     paras.push(`An RFQ sent from ${city} at 10:00 local time reaches Mumbai at ${mumbaiAt10(z.std)} in standard time, or ${mumbaiAt10(z.dst)} during ${z.dstInfo.name}.`);
   }
-  paras.push(`Quotes go out within 30 minutes, 24×7, so the Mumbai hour does not matter: a 10:00 enquiry from ${city} is answered by 10:30 your time.`);
+  paras.push(`Quotes go out within 24 hours, so the Mumbai hour does not matter: a 10:00 enquiry from ${city} is answered by 10:30 your time.`);
   return { title: `${city} time vs Mumbai time`, paras };
 }
 

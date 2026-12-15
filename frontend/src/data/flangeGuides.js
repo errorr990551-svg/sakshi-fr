@@ -601,7 +601,7 @@ export const FLANGE_GUIDES = {
           'Class (150 to 2500) and facing (RF, FF or RTJ).',
           'Bore or pipe schedule for weld neck and socket weld flanges.',
           'Grade: F304, F304L, F316 or F316L, or dual-certified 316/316L if your specification accepts it.',
-          'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with a PMI check on every piece.',
+          'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with chemistry from a NABL-accredited laboratory.',
         ],
         paragraphs: [
           'For chloride, high-temperature and nickel alloy service, see [duplex 2205 flanges](/duplex-2205-f51-f60-flange/), [SS 310S flanges](/flanges/ss-310s-flange/) and [Inconel 625 flanges](/inconel-625-flanges/). Every type and material is listed on the [flanges](/flanges/) page.',
@@ -720,7 +720,7 @@ export const FLANGE_GUIDES = {
           'Bore or pipe schedule for weld neck and socket weld flanges.',
           'Grade: 310S (UNS S31008), or 310H if creep strength matters.',
           'Design temperature, if you want the quotation to note it.',
-          'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with a PMI check on every piece.',
+          'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with chemistry from a NABL-accredited laboratory.',
         ],
         paragraphs: [
           'Matching material: [SS 310S pipe](/310s-stainless-steel-pipe/), [SS 310S round bar](/310s-stainless-steel-round-bar/) and [SS 310S coil](/ss-310s-stainless-steel-coil/). For other grades, see [stainless steel flanges](/stainless-steel-flange/) or all [flanges](/flanges/).',

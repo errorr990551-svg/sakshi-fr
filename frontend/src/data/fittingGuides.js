@@ -9,6 +9,7 @@ import { BRONZE_GUIDES } from './bronzeGuides.js';
 import { FORGED_GUIDES } from './forgedGuides.js';
 import { GRADE_GUIDES } from './gradeGuides.js';
 import { ALLOY_FLANGE_GUIDES } from './alloyFlangeGuides.js';
+import { FASTENER_GUIDES } from './fastenerGuides.js';
 
 export const FITTING_GUIDES = {
   "electropolished-pipe-fittings/electropolished-elbow": {
@@ -1782,3 +1783,4 @@ Object.assign(FITTING_GUIDES, BRONZE_GUIDES);
 Object.assign(FITTING_GUIDES, FORGED_GUIDES);
 Object.assign(FITTING_GUIDES, GRADE_GUIDES);
 Object.assign(FITTING_GUIDES, ALLOY_FLANGE_GUIDES);
+Object.assign(FITTING_GUIDES, FASTENER_GUIDES);

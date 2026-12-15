@@ -7,6 +7,8 @@ import { FLANGE_GUIDES } from './flangeGuides.js';
 import { PIPE_GUIDES } from './pipeGuides.js';
 import { BRONZE_GUIDES } from './bronzeGuides.js';
 import { FORGED_GUIDES } from './forgedGuides.js';
+import { GRADE_GUIDES } from './gradeGuides.js';
+import { ALLOY_FLANGE_GUIDES } from './alloyFlangeGuides.js';
 
 export const FITTING_GUIDES = {
   "electropolished-pipe-fittings/electropolished-elbow": {
@@ -16,7 +18,7 @@ export const FITTING_GUIDES = {
         "h2": "Choosing the Angle and Radius of an Electropolished Elbow",
         "paragraphs": [
           "An elbow is the most common fitting in a hygienic tube system and the one most often bought wrongly. Hygienic elbows to ASME BPE are made from tube with straight tangents at each end, so the orbital weld head can clamp on a straight section and the weld sits away from the bend. A fabricated short-radius elbow without tangents puts the weld in the bend, where it is hardest to make and inspect.",
-          "Choose the angle for the route, not for convenience: a [90° elbow](/electropolished-pipe-fittings/electropolished-90-degree-elbow/) for a right-angle turn, a [45° elbow](/electropolished-pipe-fittings/electropolished-45-degree-elbow/) where a gentler change of direction keeps a line draining, and a [180° return bend](/electropolished-pipe-fittings/electropolished-180-degree-return-bend/) for coils and U-turns in heat-exchange and sampling loops."
+          "Choose the angle for the route, not for convenience: a [90° elbow](/electropolished-pipe-fittings/electropolished-90-degree-elbow/) for a right-angle turn, a [45° elbow](/electropolished-pipe-fittings/electropolished-45-degree-elbow/) where a gentler change of direction keeps a line draining, and a [180° return bend](/electropolished-pipe-fittings/electropolished-180-degree-return-bend/) for coils and U-turns in heat-exchange and sampling loops. Small BPE elbows do not all follow 1.5D: a 1/2\" and a 3/4\" elbow share one radius. See the [BPE elbow radius table](/blog/electropolished-fittings-buyers-guide/)."
         ]
       },
       {
@@ -1546,7 +1548,7 @@ export const FITTING_GUIDES = {
         "h2": "What Makes a Fitting an ASME BPE Fitting",
         "paragraphs": [
           "ASME BPE fittings are hygienic tube fittings made to the dimensional tables, tolerances and surface finish designations of the ASME BPE standard. Elbows, tees, reducers, ferrules and caps have straight weld tangents for automatic orbital welding, the bore is finished to a designation such as SF1 (mechanically polished) or SF4 (electropolished, Ra 0.38 µm), and the fitting is marked so it can be traced to its heat.",
-          "The point of buying to BPE is interchangeability: a BPE elbow from one source lines up with BPE tube and ferrules from another. See [ASME BPE electropolished tubes](/asme-bpe-electropolished-tubes/) for the finish designations and tube requirements."
+          "The point of buying to BPE is interchangeability: a BPE elbow from one source lines up with BPE tube and ferrules from another. See [ASME BPE electropolished tubes](/asme-bpe-electropolished-tubes/) for the finish designations and tube requirements. For which fitting suits which job, and the BPE wall and squareness tolerances to check on arrival, see the [electropolished fittings buyer's guide](/blog/electropolished-fittings-buyers-guide/)."
         ]
       },
       {
@@ -1778,3 +1780,5 @@ Object.assign(FITTING_GUIDES, FLANGE_GUIDES);
 Object.assign(FITTING_GUIDES, PIPE_GUIDES);
 Object.assign(FITTING_GUIDES, BRONZE_GUIDES);
 Object.assign(FITTING_GUIDES, FORGED_GUIDES);
+Object.assign(FITTING_GUIDES, GRADE_GUIDES);
+Object.assign(FITTING_GUIDES, ALLOY_FLANGE_GUIDES);

@@ -840,7 +840,7 @@ export const blogPosts = [
     keyTakeaways: ["Ra (Roughness Average) measures microscopic peak-to-valley deviations from the mean line over an evaluated length.", "Do not confuse units: 1 µm equals approximately 39.4 µin. A spec for '20 Ra' means 20 microinches (approx 0.5 µm), whereas '0.5 Ra' means micrometres.", "Pharma WFI loops typically specify internal Ra ≤ 0.38 µm (15 µin) to Ra ≤ 0.5 µm (20 µin), while food & dairy process lines commonly accept Ra ≤ 0.8 µm (32 µin).", "High-purity specifications combine mechanical pre-polishing with electropolishing to achieve low, consistent Ra without micro-grooves."],
     content: `
 <h2>1. What Ra Actually Means</h2>
-<p>Ra stands for roughness average. A profilometer drags a fine stylus across the pipe surface and records the peaks and valleys. Ra is the average height of those deviations from the mean line over a measured length.</p>
+<p>Ra stands for roughness average. A profilometer drags a fine stylus across the pipe surface and records the peaks and valleys. Ra is the average height of those deviations from the mean line over a measured length. To check the cut-off, stylus and acceptance rule on a lab report, see <a href="/blog/how-to-read-surface-roughness-report/">how to read a surface roughness report</a>.</p>
 <p>Think of it as a single number summarising how rough a surface is. A mirror-like surface has a very low Ra; a brushed surface has a higher one. Ra doesn't describe the shape of the scratches or the depth of the deepest pit, which is why standards combine Ra limits with visual and other requirements.</p>
 
 <h2>2. Micrometres vs Microinches: Reading the Numbers</h2>
@@ -1331,7 +1331,7 @@ Problems found after installation are expensive to fix.<br />
 <p>Sakshi Forge subjects every batch of electropolished stainless steel pipes and fittings to stringent quality assurance verification:</p>
 <ol>
   <li><strong>Stylus Surface Profilometry:</strong> Multi-point contact profilometer scans along the inner longitudinal axis to verify Ra values ≤ 0.38 µm.</li>
-  <li><strong>Auger Electron Spectroscopy (AES) & XPS:</strong> Verification of passive oxide layer depth and Cr/Fe elemental ratio.</li>
+  <li><strong>Auger Electron Spectroscopy (AES) & XPS:</strong> Verification of passive oxide layer depth and <a href="/blog/electropolishing-cr-fe-ratio-surface-chemistry/">Cr/Fe elemental ratio</a>.</li>
   <li><strong>Ferroxyl Test & Salt Spray (ASTM B117):</strong> 100-hour exposure test ensuring zero free iron contamination or pinhole pitting.</li>
   <li><strong>Borescope ID Inspection:</strong> Optical video borescope audit across 100% of pipe interior lengths to ensure no chemical stains, pitting, or uneven oxidation.</li>
 </ol>
@@ -1381,8 +1381,9 @@ Problems found after installation are expensive to fix.<br />
 <ul>
   <li><strong>Group 1.1 (Carbon Steel):</strong> ASTM A105, ASTM A350 Gr. LF2, ASTM A515 Gr. 70.</li>
   <li><strong>Group 1.9 (Alloy Steel):</strong> ASTM A182 Gr. F11, ASTM A182 Gr. F22 (High temperature steam lines).</li>
-  <li><strong>Group 2.1 (Austenitic SS):</strong> ASTM A182 Gr. F304, F304L.</li>
-  <li><strong>Group 2.2 (Austenitic SS):</strong> ASTM A182 Gr. F316, F316L, F317L.</li>
+  <li><strong>Group 2.1 (Austenitic SS):</strong> ASTM A182 Gr. F304.</li>
+  <li><strong>Group 2.2 (Austenitic SS):</strong> ASTM A182 Gr. F316.</li>
+  <li><strong>Group 2.3 (Austenitic SS, low carbon):</strong> ASTM A182 Gr. F304L, F316L, F317L. These are rated lower than the straight grades.</li>
   <li><strong>Group 2.8 (Duplex SS):</strong> ASTM A182 Gr. F51 (UNS S31803), F53 (UNS S32750 Super Duplex).</li>
 </ul>
 
@@ -1471,7 +1472,7 @@ Problems found after installation are expensive to fix.<br />
 </div>
 
 <h2>4. Maximum Allowable Working Pressure (MAWP) vs Temperature</h2>
-<p>For ASTM A182 F316L (Group 2.2), maximum working pressure drops as temperature increases:</p>
+<p>For ASTM A182 F316 (Group 2.2), maximum working pressure drops as temperature increases. F316L is in Group 2.3 and rated lower; its table is on the <a href="/316l-stainless-steel-flange/">316L flange page</a>.</p>
 
 <div className="table-responsive">
   <table className="tech-table">
@@ -1502,16 +1503,16 @@ Problems found after installation are expensive to fix.<br />
       <tr>
         <td>200 °C (392 °F)</td>
         <td>13.7 bar</td>
-        <td>35.6 bar</td>
+        <td>35.7 bar</td>
         <td>71.3 bar</td>
-        <td>178.2 bar</td>
+        <td>178.3 bar</td>
       </tr>
       <tr>
         <td>300 °C (572 °F)</td>
         <td>10.2 bar</td>
         <td>31.6 bar</td>
         <td>63.2 bar</td>
-        <td>158.0 bar</td>
+        <td>158.1 bar</td>
       </tr>
       <tr>
         <td>400 °C (752 °F)</td>
@@ -1817,7 +1818,8 @@ Problems found after installation are expensive to fix.<br />
     readTime: "7 min read",
     author: "Piping Design Consultant",
     authorRole: "Industrial Piping Systems Team",
-    desc: "Compare ASME B16.9 butt weld fittings against ASME B16.11 Class 3000/6000 socket weld and threaded fittings for high-pressure, high-vibration hydrocarbon lines.",
+    seoTitle: "Butt Weld vs Forged Fittings: B16.9 vs B16.11",
+    desc: "Butt weld (ASME B16.9) vs forged socket weld and threaded (ASME B16.11) fittings: joint type, classes, inspection, crevice risk and where each one fits.",
     image: "/socketweldfittings.webp",
     tags: ["Butt Weld Fittings", "ASME B16.9", "ASME B16.11", "Socket Weld", "Threaded Fittings", "Forged Fittings"],
     keyTakeaways: [
@@ -1881,6 +1883,14 @@ Problems found after installation are expensive to fix.<br />
 <p>When installing <strong>Socket Weld fittings</strong>, piping fitters must insert the pipe into the socket hub until it bottoms out, and then retract the pipe by approximately 1.6 mm (1/16 in) before applying the fillet weld. Failing to leave this thermal expansion gap causes high axial stress at the fillet root when the pipeline heats up during operation, leading to premature fatigue cracking.</p>
 
 <p>Conversely, <strong>Butt Weld fittings</strong> require precise bevel preparation (37.5° ± 2.5° bevel angle per ASME B16.25) and root gap alignment. Full-penetration butt welds offer superior fatigue life under cyclic thermal expansion and severe water hammer vibrations.</p>
+
+<div class="blog-mid-cta">
+  <div class="blog-mid-cta-content">
+    <p class="blog-mid-cta-title">Buying forged or butt weld fittings?</p>
+    <p>Forged socket weld and threaded fittings to ASME B16.11 in A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate for every lot.</p>
+  </div>
+  <a href="/forged-fittings/" class="btn btn-primary blog-mid-cta-btn">See Forged Fittings</a>
+</div>
 `,
     faqs: [
       {

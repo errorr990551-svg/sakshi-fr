@@ -1,16 +1,9 @@
 import React from 'react';
-import { ShieldCheck, CheckCircle, FileText, Zap, Award, Users } from 'lucide-react';
+import { ShieldCheck, CheckCircle, FileText, Users } from 'lucide-react';
+import { QUALITY_CHECKS, RECEIVING_CHECKS, QUALITY_FAQS } from '../data/qualityPage';
+import { handleLinkClick } from '../utils/router';
 
 export default function QualityPage({ onEnquireClick }) {
-  const tests = [
-    { name: 'Positive Material Identification (PMI)', desc: 'Handheld XRF/OES analysis to verify chemical composition (Cr, Ni, Mo, etc.) before and after manufacturing.' },
-    { name: 'Hydrostatic Testing', desc: 'Pressure testing of pipes up to 10,000 PSI to ensure zero leakage and structure integrity under operating conditions.' },
-    { name: 'Ultrasonic Testing (UT)', desc: 'Volumetric NDT scan to detect internal defects, voids, or inclusions in forged bars and heavy flanges.' },
-    { name: 'Dye Penetrant Testing (DP)', desc: 'Surface defect detection on weld areas, bevel edges, and machined surfaces of pipe fittings.' },
-    { name: 'Radiography Testing (RT)', desc: 'X-ray inspection of butt weld joints to guarantee 100% penetration and defect-free welding.' },
-    { name: 'Ra Roughness Profilometer', desc: 'Direct stylus measurement of electropolished bore surfaces to confirm roughness is Ra <= 0.4 um.' }
-  ];
-
   return (
     <div className="quality-page-wrapper" style={{ backgroundColor: 'var(--bg-dark-900)', color: 'var(--text-primary)', paddingBottom: '6rem', paddingTop: '5.5rem' }}>
       
@@ -40,10 +33,10 @@ export default function QualityPage({ onEnquireClick }) {
             Quality Management
           </span>
           <h1 style={{ fontSize: '2.8rem', fontWeight: '800', marginBottom: '1rem', lineHeight: '1.2' }}>
-            Quality <span>Assurance & Testing</span>
+            Quality Assurance: <span>3.1 Certificates, PMI and Ra Reports</span>
           </h1>
           <p style={{ color: 'var(--text-secondary)', maxWidth: '700px', margin: '0 auto', fontSize: '1.1rem', lineHeight: '1.6' }}>
-            Zero-defect compliance. Every order from Sakshi Forge is shipped with complete traceability, EN 10204 3.1 Mill Test Certificates, and certified testing.
+            Every lot from Sakshi Forge, Mumbai, ships with an EN 10204 3.1 certificate traced to the heat number. Every length is PMI checked, and every electropolished lot carries its Ra report. ISO 9001:2015.
           </p>
         </div>
       </section>
@@ -57,15 +50,15 @@ export default function QualityPage({ onEnquireClick }) {
               <FileText size={32} style={{ color: 'var(--primary-yellow)', marginBottom: '1rem' }} />
               <h2 style={{ fontSize: '1.25rem', fontWeight: '700', marginBottom: '0.75rem' }}>EN 10204 3.1 Traceability</h2>
               <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: '1.5' }}>
-                We provide Mill Test Certificates (MTC) conforming to EN 10204 3.1 standards, logging exact chemical composition, physical attributes, and heat code identity.
+                Every lot carries an EN 10204 3.1 certificate showing the heat number, chemistry and mechanical results against the specification on your order.
               </p>
             </div>
 
             <div style={{ backgroundColor: 'var(--bg-dark-800)', border: '1px solid var(--border-color)', borderRadius: '8px', padding: '2rem' }}>
               <ShieldCheck size={32} style={{ color: 'var(--primary-yellow)', marginBottom: '1rem' }} />
-              <h2 style={{ fontSize: '1.25rem', fontWeight: '700', marginBottom: '0.75rem' }}>In-House Testing Lab</h2>
+              <h2 style={{ fontSize: '1.25rem', fontWeight: '700', marginBottom: '0.75rem' }}>NABL-Accredited Lab Analysis</h2>
               <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: '1.5' }}>
-                Equipped with dynamic raw material analysis, pressure loops, hardness testers, and calibrated roughness profilometers to verify every specification.
+                Chemical analysis is done in a NABL-accredited laboratory, and the quality system runs to ISO 9001:2015.
               </p>
             </div>
 
@@ -85,18 +78,19 @@ export default function QualityPage({ onEnquireClick }) {
       <section style={{ padding: '3rem 0' }}>
         <div className="container">
           <div className="section-header" style={{ marginBottom: '3rem' }}>
-            <h2>Testing <span>Methods & NDT Protocols</span></h2>
-            <p>Our quality control process implements strict non-destructive testing at multiple stages.</p>
+            <h2>What Is Checked <span>on Every Order</span></h2>
+            <p>Five checks that apply to every order, and the document you receive for each.</p>
             <div className="accent-line"></div>
           </div>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(320px, 100%), 1fr))', gap: '2rem' }}>
-            {tests.map((t, idx) => (
+            {QUALITY_CHECKS.map((t, idx) => (
               <div key={idx} style={{ display: 'flex', gap: '1rem', backgroundColor: 'var(--bg-dark-800)', border: '1px solid var(--border-color)', borderRadius: '8px', padding: '1.5rem' }}>
                 <CheckCircle size={20} style={{ color: 'var(--primary-yellow)', flexShrink: 0, marginTop: '0.15rem' }} />
                 <div>
                   <h3 style={{ fontSize: '1.05rem', fontWeight: '700', color: 'var(--text-primary)', marginBottom: '0.4rem' }}>{t.name}</h3>
                   <p style={{ color: 'var(--text-secondary)', fontSize: '0.85rem', lineHeight: '1.5' }}>{t.desc}</p>
+                  {t.link && <a href={t.link.href} onClick={(e) => handleLinkClick(e, t.link.href)} style={{ color: 'var(--primary-yellow)', fontSize: '0.85rem' }}>{t.link.label} →</a>}
                 </div>
               </div>
             ))}
@@ -104,9 +98,25 @@ export default function QualityPage({ onEnquireClick }) {
 
           <div style={{ textAlign: 'center', marginTop: '3.5rem' }}>
             <button onClick={() => onEnquireClick('Quality Assurance Enquiry')} className="btn btn-primary btn-lg">
-              Download Sample MTC <FileText size={18} style={{ marginLeft: '0.5rem' }} />
+              Request a Quotation <FileText size={18} style={{ marginLeft: '0.5rem' }} />
             </button>
           </div>
+        </div>
+      </section>
+
+      <section style={{ padding: '2rem 0' }}>
+        <div className="container" style={{ maxWidth: '860px' }}>
+          <h2>What to Check When the Material Arrives</h2>
+          <ul style={{ color: 'var(--text-secondary)', lineHeight: '1.7' }}>
+            {RECEIVING_CHECKS.map((c, i) => <li key={i}>{c}</li>)}
+          </ul>
+          <h2 style={{ marginTop: '2.5rem' }}>Quality Questions Buyers Ask</h2>
+          {QUALITY_FAQS.map((f, i) => (
+            <div key={i} style={{ borderBottom: '1px solid var(--border-color)', padding: '1rem 0' }}>
+              <h3 style={{ fontSize: '1.05rem', fontWeight: '700' }}>{f.q}</h3>
+              <p style={{ color: 'var(--text-secondary)', lineHeight: '1.6' }}>{f.a}</p>
+            </div>
+          ))}
         </div>
       </section>
 

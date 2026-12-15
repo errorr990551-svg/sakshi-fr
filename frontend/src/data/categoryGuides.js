@@ -7,7 +7,7 @@ import { ADDRESS_LINE, PHONE } from './business.js';
 
 export const CATEGORY_GUIDES = {
   'electropolished-pipes': {
-    updated: '2026-10-29',
+    updated: '2026-12-14',
     sections: [
       {
         h2: 'Electropolished Stainless Steel Pipes: Metallurgy and Process Overview',
@@ -128,19 +128,13 @@ export const CATEGORY_GUIDES = {
           {
             h3: 'Positive Material Identification (PMI)',
             paragraphs: [
-              'PMI by X-ray fluorescence confirms the alloy of each length before and after finishing, so a 304L length cannot end up in a 316L loop. Results are recorded against the heat number on the certificate.'
+              'PMI confirms the alloy of each length, so a 304L length cannot end up in a 316L loop. Results are recorded against the heat number on the certificate.'
             ]
           },
           {
-            h3: 'Eddy Current and Hydrostatic Testing',
+            h3: 'Hydrostatic or Electric Test Required by ASTM',
             paragraphs: [
               'ASTM A269 and A270 require each tube to pass a hydrostatic or non-destructive electric test. Eddy current testing scans the full length for seam and wall defects; hydrostatic testing proves pressure integrity. The method used is stated on the certificate.'
-            ]
-          },
-          {
-            h3: 'Ultrasonic Testing',
-            paragraphs: [
-              'Ultrasonic testing is applied where the specification calls for volumetric inspection, typically on seamless pipe and heavier walls, to detect laminations and internal discontinuities that a surface test cannot find.'
             ]
           },
           {
@@ -154,29 +148,45 @@ export const CATEGORY_GUIDES = {
             bullets: [
               'EN 10204 3.1 mill test certificate traced to heat number, with chemical analysis and mechanical properties.',
               'PMI record for every length.',
-              'Ra surface report with measured values for each electropolished lot.',
-              'Hydrostatic or eddy current test result, and ultrasonic test report where specified.',
-              'Passivation record where passivation is part of the order.'
+              'Ra surface report with measured values for each electropolished lot.'
             ]
           }
         ]
       },
       {
-        h2: 'Why Buyers Choose SteelManufacturer.in for Electropolished Pipes',
+        h2: 'Buying SS Electropolished Pipes from a Mumbai Supplier',
         paragraphs: [
-          'We manufacture and finish electropolished pipe and tube and supply it from Mumbai to buyers across India and in export markets.'
+          'Sakshi Forge supplies SS 304L and 316L electropolished pipes and tubes from Shop No. 05, 3rd Kumbharwada, Mumbai 400004, to plants across India. Every length is PMI checked, every electropolished lot ships with its Ra report, and every lot carries an EN 10204 3.1 certificate traced to the heat number. Chemical analysis is done in a NABL-accredited lab, and the quality system is ISO 9001:2015.',
+          'A complete enquiry gets a quotation within 30 minutes, 24×7. Call +91 82913 66340 or write to info@steelmanufacturer.in.',
         ],
         bullets: [
-          'Custom cut lengths and custom sizes, in small lots as well as large ones, with heat-number traceability that survives fabrication.',
-          'EN 10204 3.1 certification on every dispatch, written so it can be filed directly in a validation or customer-audit package.',
+          'Grade: 304L or 316L (904L is also supplied electropolished).',
+          'Size: tube OD × wall, or pipe NPS × schedule. The [EP pipe size chart](/resources/ep-pipe-size-chart/) lists both.',
+          'Standard: [ASTM A270](/astm-a270-electropolished-tubes/) for sanitary tube, or ASME BPE where your specification asks for it.',
+          'Finish: SF1 or SF4, written as a maximum Ra.',
+          'Quantity in metres and delivery city, plus matching [EP fittings](/electropolished-pipe-fittings/) if needed.',
+        ],
+      },
+      {
+        h2: 'Why Buyers Choose SteelManufacturer.in for Electropolished Pipes',
+        paragraphs: [
+          'We manufacture and finish electropolished pipe and tube and supply it from Mumbai to buyers across India.'
+        ],
+        bullets: [
+          'Custom cut lengths and sizes, with heat-number traceability that survives fabrication.',
+          'An EN 10204 3.1 certificate with every lot, traced to the heat number, ready to file in a validation or customer-audit package.',
           'Matching [electropolished pipe fittings](/electropolished-pipe-fittings/), so bends, tees and reducers carry the same finish and documentation as the tube; [stainless steel flanges](/flanges/) and [buttweld fittings](/buttweld-fittings/) for process connections.',
-          'Export-grade packing: PVC end caps, polyethylene sleeves and seaworthy wooden boxes, with export documentation prepared in-house.',
+          'Packing: PVC end caps, polyethylene sleeves and wooden boxes.',
           'Dispatch and transit confirmed in writing with each quotation, for delivery to your site or your fabricator\'s shop.'
         ],
         cta: { label: 'Request a quotation for electropolished pipes', href: '/contact-us/' }
       }
     ],
     faqs: [
+      {
+        q: 'Where can I buy SS electropolished pipes in Mumbai?',
+        a: 'Sakshi Forge, Shop No. 05, 3rd Kumbharwada, Mumbai 400004, supplies SS 304L and 316L electropolished pipes and tubes to ASTM A270 with SF1 or SF4 finish. Each lot has an Ra report and an EN 10204 3.1 certificate traced to the heat number, and every length is PMI checked. Send grade, size, finish and quantity for a quotation within 30 minutes, 24×7.'
+      },
       {
         q: 'Can electropolished pipe be welded without losing its finish?',
         a: 'Yes. Electropolished 316L tube is joined by autogenous orbital GTA welding with inert gas purge on the ID, which keeps the weld bead smooth and free of heavy oxide. ASME BPE controls the sulphur content of 316L tube, typically to 0.005 to 0.017 percent, so that weld penetration is consistent between heats. The heat-affected zone loses its electropolished passive film, so welds are inspected and the system is passivated after installation. Specify matched heats or a sulphur range if your fabricator welds tube from different lots together.'
@@ -338,7 +348,7 @@ export const CATEGORY_GUIDES = {
               'The EN 10204 3.1 certificate names a forging specification and grade, for example ASTM A182 F316L, not a plate specification such as ASTM A240.',
               'The heat number marked on each flange matches the heat number on the certificate.',
               'The certificate records the heat treatment the specification requires; for A182 austenitic stainless grades that is solution treatment and quenching.',
-              'A PMI check confirms the alloy. We check every piece by PMI.',
+              'If your specification calls for PMI, a handheld analyser confirms the alloy. It shows the grade, not whether the flange was forged.',
             ],
           },
         ],
@@ -389,8 +399,8 @@ export const CATEGORY_GUIDES = {
         bullets: [
           'EN 10204 3.1 certificate traced to the heat number marked on each flange.',
           'Chemical analysis from a NABL-accredited laboratory.',
-          'PMI check on every piece, so the alloy matches the certificate.',
           'Quality system certified to ISO 9001:2015.',
+          'Delivery time confirmed in writing with each quotation.',
         ],
       },
       {
@@ -402,7 +412,7 @@ export const CATEGORY_GUIDES = {
           'Quantity per size, and any extra tests your specification names.',
         ],
         paragraphs: [
-          'We quote within 30 minutes, 24×7, and confirm the delivery date in writing with each quotation.',
+          'We send a written quotation within 24 hours of a complete enquiry and confirm the delivery time in writing with it.',
         ],
         cta: {
           label: 'Request a flange quotation',
@@ -413,7 +423,7 @@ export const CATEGORY_GUIDES = {
     faqs: [
       {
         q: 'Where can I buy forged flanges in Mumbai?',
-        a: `Sakshi Forge supplies forged flanges from ${ADDRESS_LINE}, to buyers in Mumbai and across India. Call ${PHONE} or send your list through the contact page; we quote within 30 minutes, 24×7, and confirm delivery with each quotation.`,
+        a: `Sakshi Forge supplies forged flanges from ${ADDRESS_LINE}, to buyers in Mumbai and across India. Call ${PHONE} or send your list through the contact page; we send a written quotation within 24 hours of a complete enquiry and confirm the delivery time in writing with it.`,
       },
       {
         q: 'Are your flanges forged?',
@@ -437,102 +447,84 @@ export const CATEGORY_GUIDES = {
       },
       {
         q: 'What documents come with the flanges?',
-        a: 'An EN 10204 3.1 certificate traced to heat number, with chemical analysis from a NABL-accredited laboratory, and a PMI check on every piece. Our quality system is certified to ISO 9001:2015.',
+        a: 'An EN 10204 3.1 certificate traced to heat number, with chemical analysis from a NABL-accredited laboratory. Our quality system is certified to ISO 9001:2015.',
       },
     ],
   },
-  // /forged-fittings/ hub, written 9 Dec 2026 for "high pressure forged steel fittings". Class facts match
-  // the /asme-b16-11-forged-fittings/ page; grades are the ones that page and the fitting pages already state.
   'forged-fittings': {
-    updated: '2026-12-09',
+    updated: '2026-12-15',
     sources: [
+      'https://www.asme.org/codes-standards/find-codes-standards/b16-11-forged-fittings-socket-welding-threaded',
       'https://webstore.ansi.org/standards/mss/msssp832025',
       'https://webstore.ansi.org/standards/mss/msssp952024',
-      'https://store.accuristech.com/mss/products/2932051',
     ],
     sections: [
       {
-        h2: 'What "High Pressure" Means for Forged Fittings',
+        h2: 'High Pressure Forged Steel Fittings: Why Small Bore Lines Use Them',
         paragraphs: [
-          'Small-bore forged fittings are made to ASME B16.11 and rated by class, and the class ties each fitting to a pipe wall. A fitting is rated as if it were a piece of the straight pipe it matches, so its allowable pressure follows from that pipe wall, the material and the design temperature under ASME B31.3 or your plant code. The heavier the class, the heavier the pipe it suits.',
-          'The class is not a pressure in psi: a Class 3000 fitting is not rated for 3000 psi. Dimensions for every class are on our [ASME B16.11 forged fittings](/asme-b16-11-forged-fittings/) page.',
+          'Forged fittings are machined from forged stock rather than formed from pipe, so they carry a thick wall in a compact body. That is why small bore lines (instrument takeoffs, drains, vents, sample points and chemical injection) use them where butt weld fittings would be awkward to fit and inspect. They join the pipe in one of two ways: a socket that takes the pipe end and a fillet weld, or a taper pipe thread.',
+          'Most of them are made to ASME B16.11, which sets the dimensions, the class designations and the marking. Unions, swage nipples, bull plugs and branch outlets sit in MSS standards instead, so each part on an order should name its own standard. A side-by-side of the two joining methods against butt welding is in [butt weld vs forged fittings](/blog/butt-weld-vs-forged-fittings-guide/).',
+        ],
+      },
+      {
+        h2: 'Pick the Class From the Pipe, Then the End',
+        paragraphs: [
+          'A B16.11 class is not a pressure in psi. It names the wall the fitting is built to match, and each class is only made with certain ends. Start from the pipe schedule in your line, read the class, then check that the end you want exists in that class.',
         ],
         table: {
-          caption: 'ASME B16.11 classes: the end types made in each, and the pipe wall each socket weld class matches',
-          head: ['Class', 'End types made', 'Socket weld fittings match'],
+          caption: 'B16.11 class, the ends it is made with, and the socket weld pipe wall it pairs with',
+          head: ['Class', 'Ends made', 'Socket weld size limit', 'Socket weld pairs with'],
           rows: [
-            ['Class 2000', 'Threaded (NPT) only', '–'],
-            ['Class 3000', 'Socket weld, NPS 1/8 to 4; threaded', 'Sch 80 / 80S pipe'],
-            ['Class 6000', 'Socket weld, up to NPS 2; threaded', 'Sch 160 pipe'],
-            ['Class 9000', 'Socket weld only, up to NPS 2', 'XXS pipe'],
+            ['2000', 'Threaded only', 'Not made in socket weld', '–'],
+            ['3000', 'Socket weld and threaded', 'NPS 1/8 to 4', 'Sch 80 / 80S pipe'],
+            ['6000', 'Socket weld and threaded', 'Up to NPS 2', 'Sch 160 pipe'],
+            ['9000', 'Socket weld only', 'Up to NPS 2', 'XXS pipe'],
           ],
         },
       },
       {
-        h2: 'Forged Fittings by Job',
-        paragraphs: [
-          'Choose the fitting by what it has to do in the line. Each one has its own page with the dimensions and checks that matter for it.',
-        ],
+        h2: 'Find the Fitting by the Job It Does',
         table: {
-          caption: 'Forged fittings grouped by job, with the standard that covers each',
-          head: ['Job', 'Fittings', 'Standard'],
+          caption: 'Forged fittings grouped by what they do in the line',
+          head: ['Job in the line', 'Fittings'],
           rows: [
-            ['Change direction', '[90° elbow](/forged-fittings/90-degree-elbow/), [45° elbow](/forged-fittings/45-degree-elbow/), [street elbow](/forged-fittings/street-elbow/)', 'ASME B16.11'],
-            ['Branch off', '[Equal tee](/forged-fittings/equal-tee/), [reducing tee](/forged-fittings/reducing-tee/), [cross](/forged-fittings/cross/)', 'ASME B16.11'],
-            ['Branch from a header', '[Weldolet](/forged-fittings/weldolet/), [sockolet](/forged-fittings/sockolet/), [threadolet](/forged-fittings/threadolet/), [half coupling](/forged-fittings/half-coupling/)', 'MSS SP-97 (olets); ASME B16.11 (half coupling)'],
-            ['Join two pipes', '[Full coupling](/forged-fittings/full-coupling/)', 'ASME B16.11'],
-            ['Reduce the size', '[Hex bushing](/forged-fittings/hex-bushing/), [concentric swage nipple](/forged-fittings/swage-nipple-concentric/)', 'ASME B16.11 (bushings); MSS SP-95 (swage nipples)'],
-            ['Close a line', '[Pipe cap](/forged-fittings/pipe-cap/), [hex plug](/forged-fittings/hex-plug/), [square head plug](/forged-fittings/square-head-plug/), [bull plug](/forged-fittings/bull-plug/)', 'ASME B16.11; MSS SP-95 (bull plugs)'],
-            ['Open the line without cutting', '[Union](/forged-fittings/union/)', 'MSS SP-83'],
+            ['Turn the flow', '[90° elbow](/forged-fittings/90-degree-elbow/), [45° elbow](/forged-fittings/45-degree-elbow/), [street elbow](/forged-fittings/street-elbow/)'],
+            ['Split or branch', '[Equal tee](/forged-fittings/equal-tee/), [reducing tee](/forged-fittings/reducing-tee/), [cross](/forged-fittings/cross/)'],
+            ['Join two pipes in line', '[Full coupling](/forged-fittings/full-coupling/), [reducing coupling](/forged-fittings/reducing-coupling/), [union](/forged-fittings/union/), [hex nipple](/forged-fittings/hex-nipple/)'],
+            ['Take a branch off a run', '[Half coupling](/forged-fittings/half-coupling/), [weldolet](/forged-fittings/weldolet/), [sockolet](/forged-fittings/sockolet/), [threadolet](/forged-fittings/threadolet/)'],
+            ['Change size', '[Hex bushing](/forged-fittings/hex-bushing/), [reducing bushing](/forged-fittings/reducing-bushing/), [concentric swage nipple](/forged-fittings/swage-nipple-concentric/)'],
+            ['Close an end', '[Pipe cap](/forged-fittings/pipe-cap/), [hex plug](/forged-fittings/hex-plug/), [square head plug](/forged-fittings/square-head-plug/), [bull plug](/forged-fittings/bull-plug/)'],
           ],
         },
       },
       {
         h2: 'Grades and Documents',
         paragraphs: [
-          'We supply forged fittings in ASTM A182 F304, F304L, F316 and F316L. Match the grade to the pipe the fittings join: an L grade suits welded joints, and 316 or 316L suits lines that carry chlorides. For carbon steel or any other material, name it in the enquiry and we confirm in writing before we quote.',
-          'Each lot ships with an EN 10204 3.1 certificate traced to heat number, and every piece gets a PMI check.',
+          'Stainless forged fittings are made to ASTM A182 in F304, F304L, F316 and F316L. Match the fitting grade to the pipe: welded 316L lines take F316L. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with chemistry from a NABL-accredited laboratory. Our quality system is certified to ISO 9001:2015. For any other grade, name it in the enquiry and we confirm in writing before quoting.',
         ],
       },
       {
-        h2: 'What to Send for a Forged Fittings Quotation',
+        h2: 'What to Send for a Forged Fittings Quote',
         bullets: [
-          'Fitting type and NPS; both sizes for reducing tees, bushings and swage nipples.',
-          'End type and class written together, such as SW 3000 or NPT 6000.',
-          'For socket weld fittings, the pipe schedule, so the bore matches the pipe.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L.',
-          'Quantity per item.',
+          'Fitting type and NPS; both sizes for reducing fittings and branch outlets (run × branch).',
+          'End and class together, such as socket weld 3000 or threaded 6000.',
+          'Pipe schedule for socket weld fittings, so the bore matches the pipe.',
+          'Grade, and the standard for parts outside B16.11 (MSS SP-83 for unions, MSS SP-95 for swage nipples and bull plugs).',
+          'Quantity per item and the delivery city.',
         ],
         paragraphs: [
-          'Above NPS 4, beyond the range of ASME B16.11, lines use buttweld fittings: see [buttweld fittings](/buttweld-fittings/) and [stainless steel elbows](/stainless-steel-elbow/). Matching flanges are on the [forged flanges](/flanges/) page, and socket weld and threaded joints are compared in [socket weld vs threaded fittings](/blog/socket-weld-vs-threaded-fittings/).',
+          'Full class and standard detail is on the [ASME B16.11 forged fittings](/asme-b16-11-forged-fittings/) page and in the [B16.11 guide](/blog/asme-b16-11-forged-fittings-guide/).',
         ],
-        cta: {
-          label: 'Request a forged fittings quotation',
-          href: '/contact-us/',
-        },
+        cta: { label: 'Request a forged fittings quotation', href: '/contact-us/' },
       },
     ],
     faqs: [
-      {
-        q: 'What are high pressure forged steel fittings?',
-        a: 'Small-bore forged fittings made to ASME B16.11 in socket weld Class 3000, 6000 and 9000 or threaded Class 2000, 3000 and 6000. The class matches each fitting to a pipe wall, so a Class 6000 socket weld fitting suits Sch 160 pipe and a Class 9000 one suits XXS.',
-      },
-      {
-        q: 'Is a Class 3000 forged fitting rated for 3000 psi?',
-        a: 'No. The class is a designation tied to the pipe wall the fitting matches. The allowable pressure comes from that pipe wall, the material and the design temperature under your piping code.',
-      },
-      {
-        q: 'Which class should I order for a high-pressure line?',
-        a: 'The class your piping specification names. For socket weld fittings it follows the pipe: Class 3000 for Sch 80, Class 6000 for Sch 160 and Class 9000 for XXS. Take the class for threaded fittings from the piping specification too.',
-      },
-      {
-        q: 'Which grades do you supply forged fittings in?',
-        a: 'ASTM A182 F304, F304L, F316 and F316L. For any other grade, name it in the enquiry and we confirm in writing before quoting.',
-      },
-      {
-        q: 'What documents come with forged fittings?',
-        a: 'An EN 10204 3.1 certificate traced to heat number, and a PMI check on every piece.',
-      },
+      { q: 'What are high pressure forged steel fittings?', a: 'Small-bore forged fittings made to ASME B16.11 in socket weld Class 3000, 6000 and 9000 or threaded Class 2000, 3000 and 6000. The class matches each fitting to a pipe wall, so a Class 6000 socket weld fitting suits Sch 160 pipe and a Class 9000 one suits XXS.' },
+      { q: 'Is a Class 3000 forged fitting rated for 3000 psi?', a: 'No. The class is a designation tied to the pipe wall the fitting matches. The allowable pressure comes from that pipe wall, the material and the design temperature under your piping code.' },
+      { q: 'What makes a forged fitting suitable for high pressure?', a: 'It is machined from forged stock with a wall built to match a heavy pipe schedule. A Class 3000 socket weld fitting pairs with Sch 80 pipe, Class 6000 with Sch 160 and Class 9000 with XXS, so the fitting is rated as part of that pipe.' },
+      { q: 'Which forged fittings classes exist for threaded ends?', a: 'Class 2000, 3000 and 6000. Class 9000 is made in socket weld only, and Class 2000 in threaded only.' },
+      { q: 'Are unions and bull plugs B16.11 fittings?', a: 'No. Unions are covered by MSS SP-83, and swage nipples and bull plugs by MSS SP-95. Name that standard on the order for those parts.' },
+      { q: 'Which grades do you supply forged fittings in?', a: 'ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. For another grade, name it in the enquiry.' },
     ],
   },
 };

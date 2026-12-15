@@ -194,7 +194,7 @@ export const FLANGE_GUIDES = {
     ],
   },
   'flanges/threaded-flanges': {
-    updated: '2026-11-28',
+    updated: '2026-12-14',
     sections: [
       {
         h2: 'When a Threaded Flange Is the Right Joint',
@@ -239,6 +239,9 @@ export const FLANGE_GUIDES = {
           'Thread form: NPT to ASME B1.20.1 unless otherwise stated.',
           'Grade: ASTM A182 F304 or F316 to suit the pipe.',
           'Quantity and certificate requirement.',
+        ],
+        paragraphs: [
+          'Related: [socket weld flanges](/flanges/socket-weld-flanges/), [slip-on flanges](/flanges/slip-on-flanges/) and [weld neck flanges](/flanges/weld-neck-flanges/). For flange sizes see the [flange dimension chart](/flange-dimension-chart/).',
         ],
         cta: CTA,
       },
@@ -726,143 +729,63 @@ export const FLANGE_GUIDES = {
       },
     ],
   },
-  // Nickel alloy flange pages written 9 Dec 2026 for "inconel 600 flanges" and "hastelloy b3 flanges".
-  // Chemistry and service limits are the producers' published data (Special Metals, Haynes International).
-  'flanges/inconel-600-flange': {
-    updated: '2026-12-09',
+  // Merged page: /321-stainless-steel-flange-2/ (all types) now 301s here (src/data/redirects.js).
+  '321-stainless-steel-flange-1': {
+    updated: '2026-12-13',
     sources: [
-      'https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-600.pdf',
-      'https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-601.pdf',
-      'https://www.specialmetals.com/documents/nickel-alloy-handbook.pdf',
-      'https://store.astm.org/b0564-25.html',
+      'https://www.rolledalloys.com/wp-content/uploads/321_Data-sheet-rolled-alloys.pdf',
+      'https://www.smithmetal.com/pdf/stainless/321-stainless.pdf',
     ],
     sections: [
       {
-        h2: 'Inconel 600 Chemistry: What the Certificate Should Show',
+        h2: 'Why 321: Titanium Holds the Carbon',
         paragraphs: [
-          'Inconel is a Special Metals trademark. On a certificate the alloy appears as UNS N06600 (W.Nr. 2.4816), with ASTM B564 as the forging specification. The table gives Special Metals\' limiting composition; the EN 10204 3.1 certificate reports the measured analysis of the heat against the limits of the specification on your order.',
+          'Type 321 is 304-type stainless with titanium added as a stabiliser. Titanium ties up carbon, so chromium carbides do not form in the weld heat-affected zone and the flange keeps its resistance to intergranular corrosion after welding.',
+          'Producer data put its main use in the 1000–1600 °F range (about 540–870 °C), where plain 304 would sensitise. For service up to about 1600 °F, a stabilising treatment at 1550–1650 °F followed by air cooling may be used for the best resistance to intergranular corrosion and to polythionic acid stress corrosion cracking.',
         ],
         table: {
-          caption: 'Alloy 600 (UNS N06600) limiting chemical composition, % (Special Metals)',
-          head: ['Element', 'Limit'],
+          caption: '321 (UNS S32100, EN 1.4541): composition limits, weight %',
+          head: ['Element', 'Min', 'Max'],
           rows: [
-            ['Nickel (plus cobalt)', '72.0 min'],
-            ['Chromium', '14.0–17.0'],
-            ['Iron', '6.00–10.00'],
-            ['Carbon', '0.15 max'],
-            ['Manganese', '1.00 max'],
-            ['Sulphur', '0.015 max'],
-            ['Silicon', '0.50 max'],
-            ['Copper', '0.50 max'],
+            ['Chromium', '17.0', '19.0'],
+            ['Nickel', '9.0', '12.0'],
+            ['Titanium', '5 × (C + N)', '0.70'],
+            ['Carbon', '–', '0.08'],
+            ['Manganese', '–', '2.0'],
+            ['Nitrogen', '–', '0.10'],
           ],
         },
       },
       {
-        h2: '600, 601 or 625: Choosing the Nickel Alloy',
+        h2: 'Flange Types in 321',
         paragraphs: [
-          'All three are nickel-chromium alloys, but each carries a different addition for a different job. The table compares Special Metals\' limits for the elements that separate them. For the other two alloys, see [Inconel 601 flanges](/flanges/inconel-601-flange/) and [Inconel 625 flanges](/inconel-625-flanges/).',
-        ],
-        table: {
-          caption: 'Alloys 600, 601 and 625: the composition differences that decide the choice (%)',
-          head: ['Alloy (UNS)', 'Nickel', 'Chromium', 'Key addition', 'Choose it for'],
-          rows: [
-            ['600 (N06600)', '72.0 min (with cobalt)', '14.0–17.0', 'None; iron 6.00–10.00', 'Heat and oxidation resistance, and resistance to chloride stress corrosion cracking'],
-            ['601 (N06601)', '58.0–63.0', '21.0–25.0', 'Aluminium 1.0–1.7', 'Oxidation at higher temperatures: Special Metals cites resistance up to 1,200 °C (2,200 °F)'],
-            ['625 (N06625)', '58.0 min', '20.0–23.0', 'Molybdenum 8.0–10.0; niobium plus tantalum 3.15–4.15', 'Pitting and crevice corrosion in chlorides and acids'],
-          ],
-        },
-      },
-      {
-        h2: 'Limits of Alloy 600',
-        paragraphs: [
-          'Special Metals reports alloy 600 in service from cryogenic temperatures to above 1,095 °C (2,000 °F), and its 72% minimum nickel makes it virtually immune to chloride stress corrosion cracking. It still has weak points. Check these against your process before you order:',
+          'Forged 321 flanges are ordered to ASTM A182 grade F321 with dimensions to ASME B16.5. The standard covers NPS 1/2 to 24 in Classes 150, 300, 400, 600, 900 and 1500, and NPS 1/2 to 12 in Class 2500; larger sizes fall under ASME B16.47. The common types are listed below; each links to the page that explains it in detail.',
         ],
         bullets: [
-          'Pressure at temperature: resistance to heat is not a pressure rating. The allowable pressure for the class at your design temperature comes from ASME B16.5, and it falls as the temperature rises.',
-          'Sulphur: the chromium resists sulphur compounds at moderate temperatures, but in hot, sulphur-bearing atmospheres the alloy is subject to sulphidation.',
-          'Chloride pitting: immunity to chloride cracking is not immunity to pitting. Special Metals notes that alloy 600 can pit in strong neutral and acid chlorides; for pitting and crevice duty choose [Inconel 625](/inconel-625-flanges/), whose molybdenum resists both.',
-          'Caustic: alloy 600 resists caustic corrosion, but Special Metals warns that it can suffer stress corrosion cracking in high-temperature, high-strength caustic alkalies.',
-          'Reactor primary water: in pressurised-water reactors alloy 600 proved susceptible to primary water stress corrosion cracking, and it has largely been replaced there by [Inconel 690](/flanges/inconel-690-flange/), a 30% chromium alloy.',
+          '[Weld neck](/flanges/weld-neck-flanges/): butt-welded, the usual choice for hot, cycling lines where 321 is chosen.',
+          '[Slip-on](/flanges/slip-on-flanges/): fillet-welded, easier to align, for lower-severity service.',
+          '[Socket weld](/flanges/socket-weld-flanges/): small-bore lines.',
+          '[Blind](/flanges/blind-flanges/): line ends, spare nozzles and test closures.',
         ],
       },
       {
-        h2: 'What to Send for an Inconel 600 Flange Quotation',
+        h2: 'Welding and Mistakes to Avoid',
         bullets: [
-          'Type and NPS: weld neck, slip-on, blind or socket weld.',
-          'Class (150 to 1500) and facing (RF or RTJ).',
+          'Filler: producer data name AWS ER347 bare wire and E347 covered electrodes for 321. Titanium does not transfer well across the arc, so niobium-stabilised 347 filler is used.',
+          'Do not substitute 304 or 304L for a hot line specified as 321; the stabilised grade was chosen for the temperature, not for corrosion at room temperature.',
+          'Name the UNS number, S32100, so the certificate shows the right grade; 321H (S32109) is a different, higher-carbon grade.',
+        ],
+      },
+      {
+        h2: 'What to Send for a 321 Flange Quotation',
+        bullets: [
+          'Type, NPS, class and facing (RF, FF or RTJ).',
           'Bore or pipe schedule for weld neck and socket weld flanges.',
-          'Material: ASTM B564, UNS N06600, and the design temperature if you want the quotation to note it.',
+          'Grade: ASTM A182 F321 (UNS S32100), and any stabilising heat treatment your specification calls for.',
           'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with a PMI check on every piece.',
         ],
         paragraphs: [
-          'Bolts and nuts in the same alloy are on the [Inconel 600 fasteners](/inconel-600-fasteners/) page. Other materials are listed on the [forged flanges](/flanges/) page, and Class 150 sizes in mm are on the [flange dimension chart](/flange-dimension-chart/).',
-        ],
-        cta: CTA,
-      },
-    ],
-  },
-  'flanges/hastelloy-b3-flange': {
-    updated: '2026-12-09',
-    sources: [
-      'https://haynesintl.com/en/?p=1965',
-      'https://www.rolledalloys.ca/wp-content/uploads/HASTELLOY-B-3_Datasheet-rolled-alloys.pdf',
-      'https://store.astm.org/b0564-25.html',
-      'https://store.astm.org/b0462-26.html',
-    ],
-    sections: [
-      {
-        h2: 'Hastelloy B-3 Composition',
-        paragraphs: [
-          'HASTELLOY is a Haynes International trademark. On a certificate the alloy appears as UNS N10675, with the ASTM specification it was forged to, and the measured analysis of the heat is reported against that specification\'s limits. The table gives Haynes International\'s nominal composition.',
-        ],
-        table: {
-          caption: 'HASTELLOY B-3 nominal composition, % (Haynes International)',
-          head: ['Element', 'Nominal'],
-          rows: [
-            ['Nickel', '65 min'],
-            ['Molybdenum', '28.5'],
-            ['Chromium', '1.5'],
-            ['Iron', '1.5'],
-            ['Tungsten', '3 max'],
-            ['Manganese', '3 max'],
-            ['Cobalt', '3 max'],
-            ['Aluminium', '0.5 max'],
-            ['Titanium', '0.2 max'],
-            ['Silicon', '0.1 max'],
-            ['Carbon', '0.01 max'],
-          ],
-        },
-      },
-      {
-        h2: 'B-3 or B-2: Why Thermal Stability Matters',
-        paragraphs: [
-          'Nickel-molybdenum alloys can form ordered phases when they are heated. The most harmful is Ni4Mo, which forms quickly at certain temperatures, reduces ductility and lowers resistance to stress corrosion cracking. The heat-affected zone of every weld passes through that temperature range.',
-          'Haynes International reports that B-2 forms Ni4Mo rapidly at around 750 °C, while B-3 takes several hours at around 650 °C before harmful second phases appear. Control of minor elements and a shift in molybdenum content favour the slower-forming Ni3Mo phase in B-3, so it keeps more ductility during and after welding and other heat cycles.',
-          'B-3 slows the reaction; it does not prevent it. Haynes advises avoiding excessive heat input when welding. The older alloy is on the [Hastelloy B2 flanges](/flanges/hastelloy-b2-flange/) page.',
-        ],
-      },
-      {
-        h2: 'Where B-3 Must Not Be Used',
-        paragraphs: [
-          'B-3 owes its acid resistance to molybdenum, not chromium. Haynes rates it highly resistant to pure hydrochloric, hydrobromic and sulphuric acids, and the word "pure" matters:',
-        ],
-        bullets: [
-          'Oxidising conditions: with very little chromium (about 1.5%), B-3 should not be used in oxidising media.',
-          'Ferric and cupric salts: B-3 should not be used where these oxidising salts are present. They can form when hydrochloric acid picks up iron or copper, so check the other wetted materials in the system, including carbon steel and copper alloy parts.',
-          'Mixed or uncertain service: where oxidising contaminants cannot be ruled out, consider a chromium-bearing nickel alloy such as [Hastelloy C-276](/flanges/hastelloy-c276-flange/) or [Hastelloy C-22](/flanges/hastelloy-c22-flange/).',
-        ],
-      },
-      {
-        h2: 'What to Send for a Hastelloy B-3 Flange Quotation',
-        bullets: [
-          'Type and NPS: weld neck, slip-on, blind or socket weld.',
-          'Class (150 to 900) and facing (RF or RTJ).',
-          'Bore or pipe schedule for weld neck and socket weld flanges.',
-          'Material: UNS N10675 to ASTM B564. If your piping specification names ASTM B462, say so and we confirm in writing before we quote.',
-          'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with a PMI check on every piece.',
-        ],
-        paragraphs: [
-          'Other Hastelloy grades are on the [Hastelloy flanges](/hastelloy-flanges/) page, and every material is listed on the [forged flanges](/flanges/) page.',
+          'Matching 321 material: [321 seamless pipe](/seamless-pipes/ss-321-seamless-pipe/), [321 pipe fittings](/321-stainless-steel-pipe-fittings/) and [321 coil](/ss-321-stainless-steel-coil/). The niobium-stabilised alternative is [347 flanges](/347-stainless-steel-flange/). Other grades: [stainless steel flanges](/stainless-steel-flanges/).',
         ],
         cta: CTA,
       },

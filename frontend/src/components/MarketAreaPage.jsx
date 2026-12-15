@@ -2,6 +2,7 @@ import React, { useMemo, useEffect } from 'react';
 import { handleLinkClick, withSlash } from '../utils/router';
 import { isRedirectedPath } from '../data/redirects';
 import Breadcrumbs from './Breadcrumbs';
+import { MARKET_FAQS } from '../data/trustPages';
 
 const getStateSlug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
@@ -80,11 +81,11 @@ export default function MarketAreaPage({ cities = [], stateHubs = {} }) {
       <Breadcrumbs items={[{ name: 'Market Area', url: '/market-area/' }]} />
 
       <div className="container" style={{ paddingTop: '2.5rem' }}>
-        <h1 style={{ fontSize: '2.4rem', fontWeight: 800, margin: '0 0 1rem', lineHeight: 1.2 }}>Market Area</h1>
+        <h1 style={{ fontSize: '2.4rem', fontWeight: 800, margin: '0 0 1rem', lineHeight: 1.2 }}>Where We Supply: Electropolished Pipes, Flanges and Fittings Across India</h1>
         <p style={{ color: 'var(--text-secondary)', maxWidth: '820px', fontSize: '1.05rem', lineHeight: 1.7, margin: '0 0 2.5rem' }}>
-          Sakshi Forge supplies electropolished stainless steel pipes and tubes from Mumbai to the {states.length} Indian
-          states and {indiaCount} cities listed below. Each city link opens a page on electropolished pipe and tube
-          supply for that city. To ask about a city that is not listed, call +91 82913 66340, email
+          Sakshi Forge supplies electropolished stainless steel pipes, tubes and fittings, ASME B16.5 flanges and
+          ASME B16.11 forged fittings from Mumbai to the {states.length} Indian states and {indiaCount} cities listed
+          below. Each city page covers that city's industries and what to put in an RFQ. To ask about a city that is not listed, call +91 82913 66340, email
           info@steelmanufacturer.in or use the{' '}
           <a href="/contact-us/" onClick={(e) => handleLinkClick(e, '/contact-us/')} style={{ color: 'var(--primary-yellow)' }}>
             contact page
@@ -136,6 +137,16 @@ export default function MarketAreaPage({ cities = [], stateHubs = {} }) {
             </div>
           </>
         )}
+
+        <h2 style={{ ...h2Style, marginTop: '3rem' }}>Supply Questions</h2>
+        <div style={boxStyle}>
+          {MARKET_FAQS.map((f, i) => (
+            <div key={i} style={{ padding: '0.75rem 0', borderBottom: i < MARKET_FAQS.length - 1 ? '1px solid var(--border-color)' : 'none' }}>
+              <h3 style={h3Style}>{f.q}</h3>
+              <p style={{ color: 'var(--text-secondary)', lineHeight: 1.6, margin: 0 }}>{f.a}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   );

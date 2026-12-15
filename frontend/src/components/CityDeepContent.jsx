@@ -61,6 +61,17 @@ export default function CityDeepContent({ slug }) {
                 ))}
               </ul>
             )}
+            {section.map && (
+              <div style={{ marginTop: '1.25rem', position: 'relative', paddingBottom: '45%', minHeight: '260px', height: 0, overflow: 'hidden', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
+                <iframe
+                  src={`https://www.google.com/maps?q=${encodeURIComponent(section.map)}&output=embed`}
+                  title={`Map: ${section.map}`}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', border: 0 }}
+                />
+              </div>
+            )}
           </section>
         ))}
         {data.sources && data.sources.length > 0 && (
@@ -87,7 +98,22 @@ const FLANGE_LINKS = [
   ['Stainless steel flanges', '/stainless-steel-flanges/'],
   ['Industrial flanges guide', '/blog/industrial-flanges-guide-types-faces-classes/'],
   ['ASME B16.11 fittings guide', '/blog/asme-b16-11-forged-fittings-guide/'],
+  ['Weld neck flanges', '/flanges/weld-neck-flanges/'],
+  ['Blind flanges', '/flanges/blind-flanges/'],
+  ['Forged couplings', '/forged-fittings/coupling/'],
+  ['Bull plugs', '/forged-fittings/bull-plug/'],
 ];
+
+// What each standard covers (from the standards' published scopes); not a statement of stock.
+const FLANGE_STANDARDS = [
+  ['ASME B16.5', 'Pipe flanges and flanged fittings', 'NPS 1/2 to 24 (Class 2500: NPS 1/2 to 12)', 'Class 150, 300, 400, 600, 900, 1500, 2500'],
+  ['ASME B16.47', 'Large-diameter flanges, Series A and B', 'Above NPS 24', 'Named with the series in the RFQ'],
+  ['ASME B16.11', 'Forged socket weld and threaded fittings', 'NPS 1/8 to 4', 'Class 2000, 3000, 6000 (threaded); 3000, 6000, 9000 (socket weld)'],
+  ['ASTM A182', 'Forged stainless and alloy flanges and fittings', 'Material standard', 'Grades such as F304L, F316L, F321'],
+];
+
+// The standards table goes only on the cities whose title leads with flanges (Search Console flange queries), so it is not repeated on every city page.
+const FLANGE_FIRST = new Set(['Delhi', 'Indore', 'Ludhiana', 'Visakhapatnam', 'Patna', 'Bhopal', 'Hyderabad']);
 
 export function CityFlangeLinks({ city }) {
   return (
@@ -95,10 +121,25 @@ export function CityFlangeLinks({ city }) {
       <div className="container" style={{ maxWidth: '980px' }}>
         <h2 style={{ ...h2Style, fontSize: '1.5rem' }}>Flanges and Forged Fittings for {city}</h2>
         <p style={pStyle}>
-          Besides electropolished tube, Sakshi Forge supplies ASME B16.5 flanges and ASME B16.11 forged fittings
-          from Mumbai in 304, 304L, 316 and 316L; other grades: ask in your RFQ. For a quote within 30 minutes, send
-          the size, pressure class, facing or end type, grade and quantity.
+          Besides electropolished tube, Sakshi Forge supplies forged flanges and forged fittings to {city} from
+          Mumbai: weld neck, slip-on, blind and socket weld flanges, and socket weld and threaded fittings such as
+          couplings, plugs and tees, in stainless steel and nickel-alloy grades. Each lot ships with an EN 10204 3.1
+          certificate traced to heat number. For a quote within 30 minutes, send the size, pressure class, facing or
+          end type, grade and quantity.
         </p>
+        {FLANGE_FIRST.has(city) && <div style={{ overflowX: 'auto', marginBottom: '1.25rem' }}>
+          <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.92rem' }}>
+            <caption style={{ textAlign: 'left', ...pStyle, fontSize: '0.9rem', marginBottom: '0.5rem' }}>What each standard covers (name the one on your drawing)</caption>
+            <thead>
+              <tr>{['Standard', 'Covers', 'Size range', 'Classes'].map((h) => <th key={h} style={{ textAlign: 'left', padding: '0.5rem', borderBottom: '1px solid var(--border-color)' }}>{h}</th>)}</tr>
+            </thead>
+            <tbody>
+              {FLANGE_STANDARDS.map((r) => (
+                <tr key={r[0]}>{r.map((c) => <td key={c} style={{ padding: '0.5rem', borderBottom: '1px solid var(--border-color)', color: 'var(--text-secondary)' }}>{c}</td>)}</tr>
+              ))}
+            </tbody>
+          </table>
+        </div>}
         <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexWrap: 'wrap', gap: '0.6rem' }}>
           {FLANGE_LINKS.map(([label, href]) => (
             <li key={href}>

@@ -191,7 +191,7 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
               As customers in pharma, food, dairy and process industries asked for cleaner, more corrosion-resistant piping, we moved into <a href="/electropolished-pipes/" onClick={handleLinkClick} style={{ color: 'var(--primary-yellow)', textDecoration: 'underline', fontWeight: '600' }}>electropolished pipes and tubes</a> and built the process in-house. Controlling forging, machining, electropolishing and testing ourselves meant we could stand behind every certificate we issued.
             </p>
             <p className="about-p" style={{ fontSize: '1.05rem', lineHeight: '1.8' }}>
-              Today we supply process plants across India and in export markets, and the aim is still the same as on day one: material you can trust and answers you can rely on.
+              Today we supply process plants across India, and the aim is still the same as on day one: material you can trust and answers you can rely on.
             </p>
 
             <div style={{ backgroundColor: 'var(--bg-dark-900)', borderLeft: '4px solid var(--primary-yellow)', padding: '1.25rem 1.5rem', borderRadius: '0 8px 8px 0', margin: '1.5rem 0 2.5rem' }}>
@@ -568,7 +568,7 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
                 <h3 style={{ fontSize: '1.25rem', color: '#fff', marginBottom: '0.25rem' }}>Production and Dispatch Team</h3>
                 <div style={{ color: 'var(--primary-yellow)', fontSize: '0.85rem', fontWeight: '700', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '1rem' }}>Shop-Floor & Logistics Unit</div>
                 <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: '1.6', margin: 0 }}>
-                  From forging and CNC machining to electropolishing, packing and export documentation, our shop-floor team handles each order in-house, so there are no handoffs to outside vendors.
+                  From forging and CNC machining to electropolishing, packing and documentation, our shop-floor team handles each order in-house, so there are no handoffs to outside vendors.
                 </p>
               </div>
             </div>

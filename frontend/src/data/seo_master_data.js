@@ -205,7 +205,7 @@ export const gradePages = {
 export const standardPages = {
   'asme-b16-11-forged-fittings': {
     slug: 'asme-b16-11-forged-fittings',
-    title: 'ASME B16.11 Forged Fittings | SW & NPT Class 2000–9000',
+    title: 'ASME B16.11 Forged Fittings Manufacturer | Class 2000–9000',
     h1: 'ASME B16.11 Forged Fittings (Socket Weld & Threaded)',
     standardCode: 'ASME B16.11',
     desc: 'Socket weld and NPT threaded forged fittings to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L: which class exists for which end, the pipe wall each class matches, and which standard covers unions, olets and bull plugs.',
@@ -300,24 +300,80 @@ export const standardPages = {
   },
   'asme-b16-5-flanges': {
     slug: 'asme-b16-5-flanges',
-    title: 'ASME B16.5 Flanges: Classes 150-2500 & Dimensions',
-    h1: 'ASME B16.5 Pipe Flanges Standard & Pressure Classes',
+    title: 'ASME B16.5 Flanges Manufacturer in Mumbai | Sakshi Forge',
+    h1: 'ASME B16.5 Flanges: What the Standard Covers and How to Order',
     standardCode: 'ASME B16.5 (NPS 1/2 to 24)',
-    desc: 'Technical specs, pressure-temperature ratings, facing types (RF, RTJ, FF), and bolt hole dimensions for ASME B16.5 pipe flanges in Class 150 to Class 2500.',
+    desc: 'Forged stainless flanges to ASME B16.5 in ASTM A182 F304, F304L, F316 and F316L: the classes and sizes the standard covers, why the same class carries a different rating in F316 and F316L, and what to put on the order.',
     pressureClasses: [
-      { class: 'Class 150 & 300', desc: 'Standard commercial & industrial process plant flanges.' },
-      { class: 'Class 600 & 900', desc: 'High-pressure oil & gas transmission lines.' },
-      { class: 'Class 1500 & 2500', desc: 'Subsea and ultra-high pressure steam power plants.' }
-    ],
-    dimensionSummary: [
-      { nps: '1/2"', od: '89 mm', c150: 'Class 150 (4 Holes)', c300: 'Class 300 (4 Holes)', c600: 'Class 600 (4 Holes)' },
-      { nps: '1"', od: '108 mm', c150: 'Class 150 (4 Holes)', c300: 'Class 300 (4 Holes)', c600: 'Class 600 (4 Holes)' },
-      { nps: '2"', od: '152 mm', c150: 'Class 150 (4 Holes)', c300: 'Class 300 (4 Holes)', c600: 'Class 600 (8 Holes)' },
-      { nps: '4"', od: '229 mm', c150: 'Class 150 (8 Holes)', c300: 'Class 300 (8 Holes)', c600: 'Class 600 (8 Holes)' }
+      { class: 'Class 150, 300, 400, 600, 900, 1500', desc: 'Flanges from NPS 1/2 to NPS 24.' },
+      { class: 'Class 2500', desc: 'Flanges from NPS 1/2 to NPS 12 only.' },
+      { class: 'Above NPS 24', desc: 'Not B16.5. Larger flanges are made to ASME B16.47, Series A or B.' }
     ],
     faqs: [
-      { q: 'What size range is covered by ASME B16.5?', a: 'ASME B16.5 covers flange sizes from NPS 1/2" up to NPS 24". Sizes 26" to 60" are governed by ASME B16.47.' }
-    ]
+      { q: 'What size range does ASME B16.5 cover?', a: 'Flanges in Classes 150, 300, 400, 600, 900 and 1500 from NPS 1/2 to NPS 24, and Class 2500 from NPS 1/2 to NPS 12. Flanges above NPS 24 are made to ASME B16.47.' },
+      { q: 'Is a Class 150 flange rated for 150 psi?', a: 'No. The class is a rating designation. The allowable pressure depends on the material group and the temperature. At ambient temperature a Class 150 flange in A182 F316 (Group 2.2) is rated 19.0 bar, and the same flange in F316L (Group 2.3) is rated 15.9 bar.' },
+      { q: 'Can a B16.5 blind flange be made from plate?', a: 'Yes. B16.5 limits flanges to cast or forged material, but blind flanges and certain reducing flanges may also be made from plate. If your specification accepts a plate blind, say so in the enquiry; otherwise the blind is forged.' },
+      { q: 'Which grades do you supply B16.5 flanges in?', a: 'Forged ASTM A182 F304, F304L, F316 and F316L, with nickel alloys to ASTM B564 on request. Every lot ships with an EN 10204 3.1 certificate traced to the heat number. For another grade, name it in the enquiry.' }
+    ],
+    guide: {
+      updated: '2026-12-13',
+      sources: [
+        'https://www.asme.org/codes-standards/find-codes-standards/b16-5-pipe-flanges-flanged-fittings-nps-1-2-nps-24-metric-inch-standard',
+        'https://my.fike.com/phoenix/api/files/download/?did=6411',
+        'https://www.wermac.org/flanges/flanges_pressure-temperature-ratings_astm_asme.html',
+      ],
+      sections: [
+        {
+          h2: 'What ASME B16.5 Covers',
+          paragraphs: [
+            'ASME B16.5 sets the pressure-temperature ratings, materials, dimensions, tolerances, marking and testing of pipe flanges and flanged fittings. Requirements are given in metric and US customary units, but bolt and bolt-hole diameters are always in inches. The table sets out the coverage a buyer most often needs to check.',
+          ],
+          table: {
+            caption: 'ASME B16.5 coverage by class and size',
+            head: ['Item', 'Classes', 'Sizes'],
+            rows: [
+              ['Flanges', '150, 300, 400, 600, 900, 1500', 'NPS 1/2 to 24'],
+              ['Flanges', '2500', 'NPS 1/2 to 12'],
+              ['Flanged fittings', '150 and 300', 'NPS 1/2 to 24'],
+              ['Flanges above NPS 24', 'Not in B16.5', 'ASME B16.47, Series A or B'],
+            ],
+          },
+        },
+        {
+          h2: 'Same Class, Different Rating: F316 and F316L',
+          paragraphs: [
+            'A B16.5 class is not a pressure. The allowable pressure is read from the table for the material group at the design temperature. A182 F316 sits in Group 2.2; F304L, F316L and F317L sit together in Group 2.3, which carries lower ratings. At ambient temperature a Class 150 flange is rated 19.0 bar in F316 and 15.9 bar in F316L; in Class 300 the figures are 49.6 and 41.4 bar.',
+            'So swapping F316 for F316L on a drawing can push a line up one class, which changes the bolt circle, bolts and gasket. The full tables by temperature are on the [316 flange](/316-stainless-steel-flange/) and [316L flange](/316l-stainless-steel-flange/) pages.',
+          ],
+        },
+        {
+          h2: 'Material Forms the Standard Allows',
+          paragraphs: [
+            'B16.5 flanges must be cast or forged. Blind flanges and certain reducing flanges are the exception and may also be cut from plate. For stainless steel that means forged ASTM A182 grades for every type, with ASTM A240 plate accepted for a [blind flange](/flanges/blind-flanges/) only where the project specification allows it.',
+          ],
+        },
+        {
+          h2: 'Flange Types Made to B16.5',
+          paragraphs: [
+            'The standard gives dimensions for the common flange types. Each page below explains how that type joins the pipe and what extra detail its order needs: [weld neck flanges](/flanges/weld-neck-flanges/), [slip-on flanges](/flanges/slip-on-flanges/), [blind flanges](/flanges/blind-flanges/), [socket weld flanges](/flanges/socket-weld-flanges/), [threaded flanges](/flanges/threaded-flanges/) and [lap joint flanges](/flanges/lap-joint-flanges/). Outside diameter, bolt circle and holes for Class 150 are on the [flange dimension chart](/flange-dimension-chart/), and bolt sizes on the [flange bolt chart](/flange-bolt-chart/).',
+          ],
+        },
+        {
+          h2: 'Send These Details for a B16.5 Flange Quote',
+          bullets: [
+            'Flange type and NPS, with the pipe schedule for weld neck and socket weld bores.',
+            'Class and facing, for example Class 300 raised face or ring-type joint.',
+            'Grade: ASTM A182 F304, F304L, F316 or F316L, or the nickel alloy to ASTM B564.',
+            'Material form if a plate blind is acceptable.',
+            'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, and every piece is PMI tested.',
+          ],
+          paragraphs: [
+            'For background on faces and types, read the [industrial flanges guide](/blog/industrial-flanges-guide-types-faces-classes/); for the grade range, see [stainless steel flanges](/stainless-steel-flanges/).',
+          ],
+          cta: { label: 'Request a B16.5 flange quotation', href: '/contact-us/' },
+        },
+      ],
+    },
   },
   'astm-a105-flanges': {
     slug: 'astm-a105-flanges',

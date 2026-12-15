@@ -66,9 +66,9 @@ export const maharashtraCityData = {
     state: 'Maharashtra',
     country: 'India',
     pageUrl: '/market-area/mumbai',
-    pageTitle: 'Electropolished Pipes, Flanges & Forged Fittings in Mumbai',
-    metaDescription: '316L & 304L electropolished pipes and tubes, plus ASME B16.5 flanges and B16.11 forged fittings, from Mumbai. EN 10204 3.1 traced to heat number.',
-    h1: 'Electropolished Pipes & Tubes Manufacturer and Supplier in Mumbai',
+    pageTitle: 'Forged & SS Flanges Manufacturer in Mumbai | Sakshi Forge',
+    metaDescription: 'Forged SS flanges to ASME B16.5 and B16.11 forged fittings, plus 316L EP pipes, from Kumbharwada, Mumbai. EN 10204 3.1, ISO 9001:2015. Quote in 30 min.',
+    h1: 'Forged Flanges, Forged Fittings & Electropolished Pipes Manufacturer in Mumbai',
     subHeadline: "We manufacture and electropolish SS 316L and 304L pipes and tubes in Mumbai and supply Mumbai's pharma, chemical, food and laboratory customers directly. Every order ships with MTC EN 10204 3.1, 100% PMI testing and a measured Ra report.",
     trustStrip: ['ISO 9001:2015', 'EN 10204 3.1 MTC', '100% PMI Tested', 'Ra Report per EP Lot', 'ASTM A269 / A270'],
     defaultFilter: { grade: '316L', ra: '0.4' },
@@ -102,6 +102,10 @@ export const maharashtraCityData = {
       {
         q: 'Where are you based, and can I have the tube inspected before dispatch?',
         a: 'We are at Shop No. 05, Ground Floor, 113/117, Dr. MG Mahimtura Marg, 3rd Kumbharwada, Mumbai 400004. You can appoint a third-party inspector to check the tube against the MTC before dispatch, and delivery time is confirmed in writing with each quotation.'
+      },
+      {
+        q: 'Do you supply forged and SS flanges in Mumbai?',
+        a: 'Yes. Sakshi Forge supplies forged flanges from Kumbharwada, Mumbai: weld neck, slip-on, blind, socket weld, threaded and lap joint types to ASME B16.5, forged to ASTM A182 in stainless grades such as F304L, F316L and F321, and in nickel alloys. Forged fittings and couplings to ASME B16.11 are supplied too. Each lot carries an EN 10204 3.1 certificate traced to heat number, and the quotation follows within 30 minutes, 24×7.'
       },
       {
         q: 'Which grade should I choose given Mumbai\'s coastal air?',

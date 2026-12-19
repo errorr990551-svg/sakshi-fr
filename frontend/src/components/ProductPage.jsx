@@ -452,12 +452,10 @@ export default function ProductPage({ product, relatedProducts = [], onEnquireCl
                     <span style={{ color: 'var(--primary-yellow)', fontSize: '0.75rem', fontWeight: '600', textTransform: 'uppercase' }}>
                       {p['Category']}
                     </span>
+                    {/* Name only: the related product's meta description repeated the same copy on every page that lists it */}
                     <h3 style={{ fontSize: '1.1rem', fontWeight: '700', color: 'var(--text-primary)', marginTop: '0.25rem', marginBottom: '0.5rem' }}>
                       {p['Product Name']}
                     </h3>
-                    <p style={{ color: 'var(--text-secondary)', fontSize: '0.85rem', lineHeight: '1.5' }}>
-                      {p['Meta Description (<=160 chars)']}
-                    </p>
                   </div>
 
                   <a 

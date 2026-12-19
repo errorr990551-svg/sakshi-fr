@@ -10,76 +10,120 @@
 // olets_general.html (Bonney Forge data, MSS SP-97), all under https://www.wermac.org/, opened 2026-12-05. Undefined letter columns are not used.
 // The square-head NPS 4 row is left out: its published width (65 mm) does not follow the rest of the series.
 
+// Batch 2026-12-19 (Phase 3 batch 1): Wermac dim_thd_couplings.html re-opened 2026-12-19; Engineering ToolBox
+// threaded-socket-welded-fittings-d_33 (class vs schedule), ASME's B16.11-2021 contents PDF (table and figure titles,
+// issue date, next edition) and projectmaterials 'What is a coupling?' (half coupling uses), all opened 2026-12-19.
 const CTA = { label: 'Request a plug quotation', href: '/contact-us/' };
 const CTA_F = { label: 'Request a fitting quotation', href: '/contact-us/' };
 const SRC = 'Dimensions as published by Wermac from ASME B16.11; confirm them against the edition named on your order.';
 
 export const FORGED_GUIDES = {
   'forged-fittings/bull-plug': {
-    updated: '2026-12-04',
-    sections: [
+    "updated": "2026-12-19",
+    "sections": [
       {
-        h2: 'Which Fitting Does "Bull Plug" Mean on Your Drawing?',
-        paragraphs: [
-          'The name is used for two different parts. In threaded small-bore piping it usually means the round head plug of ASME B16.11: a solid forged plug with a male NPT thread and a plain round head with no wrench flats. In larger lines it can mean a bull plug to MSS SP-95, a separate standard that covers swaged nipples and bull plugs.',
-          'The two are not interchangeable, so check which standard the drawing or data sheet names before you send the enquiry. The table below sets out the types buyers ask for; the dimensions further down are for the B16.11 round head plug.',
-        ],
+        "h2": "Which Fitting Does \"Bull Plug\" Mean on Your Drawing?",
+        "paragraphs": [
+          "The name is used for two different parts. In threaded small-bore piping it usually means the round head plug of ASME B16.11: a solid forged plug with a male NPT thread and a plain round head with no wrench flats. In larger lines it can mean a bull plug to MSS SP-95, a separate standard that covers swaged nipples and bull plugs.",
+          "The two are not interchangeable, so check which standard the drawing or data sheet names before you send the enquiry. The table below sets out the types buyers ask for; the dimensions further down are for the B16.11 round head plug."
+        ]
       },
       {
-        h2: 'Bull Plug Types: Round, Hex, Hollow and Threaded',
-        paragraphs: [
-          'Four closures are sold under this name or next to it. They differ in whether the body is solid or hollow, how the open end meets the line, and which standard governs them. MSS SP-95 covers swage nipples and bull plugs from NPS 1/8 to 12.',
+        "h2": "Bull Plug Types: Round, Hex, Hollow and Threaded",
+        "paragraphs": [
+          "Four closures are sold under this name or next to it. They differ in whether the body is solid or hollow, how the open end meets the line, and which standard governs them. MSS SP-95 covers swage nipples and bull plugs from NPS 1/8 to 12."
         ],
-        table: {
-          caption: 'Bull plug and threaded plug types compared',
-          head: ['Type', 'Body', 'End to the line', 'Standard', 'Use it for'],
-          rows: [
-            ['Round head (bull) plug', 'Solid', 'Male NPT thread', 'ASME B16.11', 'A threaded small-bore end meant to stay closed'],
-            ['Hex head plug', 'Solid', 'Male NPT, hex for a spanner', 'ASME B16.11', 'A port opened often; see the [hex plug](/forged-fittings/hex-plug/)'],
-            ['Hollow bull plug, bevel end', 'Hollow', 'Bevel, butt-welded to the pipe', 'MSS SP-95', 'Welded closure of a pipe end'],
-            ['Hollow bull plug, threaded and tapped', 'Hollow, head drilled and threaded', 'Male thread; tapped hole for a gauge, vent or drain', 'MSS SP-95', 'A closure that also carries an instrument or drain connection'],
-          ],
-        },
+        "table": {
+          "caption": "Bull plug and threaded plug types compared",
+          "head": ["Type", "Body", "End to the line", "Standard", "Use it for"],
+          "rows": [
+            ["Round head (bull) plug", "Solid", "Male NPT thread", "ASME B16.11", "A threaded small-bore end meant to stay closed"],
+            ["Hex head plug", "Solid", "Male NPT, hex for a spanner", "ASME B16.11", "A port opened often; see the [hex plug](/forged-fittings/hex-plug/)"],
+            ["Hollow bull plug, bevel end", "Hollow", "Bevel, butt-welded to the pipe", "MSS SP-95", "Welded closure of a pipe end"],
+            [
+              "Hollow bull plug, threaded and tapped",
+              "Hollow, head drilled and threaded",
+              "Male thread; tapped hole for a gauge, vent or drain",
+              "MSS SP-95",
+              "A closure that also carries an instrument or drain connection"
+            ]
+          ]
+        }
       },
       {
-        h2: 'Round Head (Bull) Plug Dimensions, ASME B16.11 (mm)',
-        paragraphs: [
-          'Two numbers define the part: the overall length A and the head diameter D. Compare D with the outside diameter of the pipe of the same size and the reason for the shape is clear: the head is almost exactly pipe OD, so a fitted plug looks like a short closed stub of pipe.',
+        "h2": "Round Head (Bull) Plug Dimensions, ASME B16.11 (mm)",
+        "paragraphs": [
+          "Two numbers define the part: the overall length A and the head diameter D. Compare D with the outside diameter of the pipe of the same size and the reason for the shape is clear: the head is almost exactly pipe OD, so a fitted plug looks like a short closed stub of pipe."
         ],
-        table: {
-          caption: 'Round head plug minimum length A and nominal head diameter D, with the pipe OD for the same NPS (mm)',
-          head: ['NPS', 'Min length A', 'Nominal head dia D', 'Pipe OD (B36.19M)'],
-          rows: [
-            ['1/2', '44', '21', '21.34'],
-            ['3/4', '44', '27', '26.67'],
-            ['1', '51', '33', '33.40'],
-            ['1-1/4', '51', '43', '42.16'],
-            ['1-1/2', '51', '48', '48.26'],
-            ['2', '64', '60', '60.33'],
-            ['2-1/2', '70', '73', '73.03'],
-            ['3', '70', '89', '88.90'],
-            ['4', '76', '114', '114.30'],
-          ],
-        },
+        "table": {
+          "caption": "Round head plug minimum length A and nominal head diameter D, with the pipe OD for the same NPS (mm)",
+          "head": ["NPS", "Min length A", "Nominal head dia D", "Pipe OD (B36.19M)"],
+          "rows": [
+            ["1/2", "44", "21", "21.34"],
+            ["3/4", "44", "27", "26.67"],
+            ["1", "51", "33", "33.40"],
+            ["1-1/4", "51", "43", "42.16"],
+            ["1-1/2", "51", "48", "48.26"],
+            ["2", "64", "60", "60.33"],
+            ["2-1/2", "70", "73", "73.03"],
+            ["3", "70", "89", "88.90"],
+            ["4", "76", "114", "114.30"]
+          ]
+        }
       },
       {
-        h2: 'What the Round Head Changes in Use',
-        paragraphs: [
-          SRC,
-          'With no hex or square on the head there is nothing for a spanner to grip. That suits a closure that is meant to stay put, such as the end of a header or a drain stub, rather than a port opened at every shutdown. For a port that is opened often, a [hex plug](/forged-fittings/hex-plug/) is easier to remove without damage. The [round head plug](/forged-fittings/round-head-plug/) page compares all three head types side by side.',
-        ],
+        "h2": "What the Round Head Changes in Use",
+        "paragraphs": [
+          "Wermac publishes the A and D figures for the ASME B16.11 round head plug, and the pipe OD column follows ASME B36.19M. Where the B16.11 edition on your purchase order differs, that edition governs.",
+          "With no hex or square on the head there is nothing for a spanner to grip. That suits a closure that is meant to stay put, such as the end of a header or a drain stub, rather than a port opened at every shutdown. For a port that is opened often, a [hex plug](/forged-fittings/hex-plug/) is easier to remove without damage. The [round head plug](/forged-fittings/round-head-plug/) page compares all three head types side by side."
+        ]
       },
       {
-        h2: 'Bull Plug RFQ Checklist',
-        bullets: [
-          'Standard: ASME B16.11 round head plug, or MSS SP-95 bull plug with the drawing.',
-          'NPS and thread: NPT to ASME B1.20.1 unless the drawing states another thread.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L. For other grades, name them in your RFQ.',
-          'Quantity per size, the line pressure and temperature, and the EN 10204 3.1 certificate traced to heat number.',
-        ],
-        cta: CTA,
+        "h2": "Bull Plug, Hex Plug or Cap: a Quick Decision",
+        "paragraphs": ["Start from two questions: is the opening you are closing male or female, and how often will someone open it?"],
+        "bullets": [
+          "Female outlet that stays closed for years: a round head (bull) plug.",
+          "Female outlet that is opened to drain, vent or inspect: a [hex plug](/forged-fittings/hex-plug/), which takes a spanner.",
+          "Male thread on the pipe itself: a [pipe cap](/forged-fittings/pipe-cap/) screws over it, which no plug can do.",
+          "A pipe end to be closed by welding, or a closure that must carry a gauge: a hollow MSS SP-95 bull plug, bevelled or tapped."
+        ]
       },
+      {
+        "h2": "Worked Example: One Line of a Bull Plug RFQ",
+        "paragraphs": [
+          "A complete line for a common case reads: \"Round head plug to ASME B16.11, NPS 1, thread NPT per ASME B1.20.1, material ASTM A182 F316L, 24 nos, EN 10204 3.1 certificate.\" Against the table, each plug should be at least 51 mm long, with a head close to 33 mm across.",
+          "For an SP-95 plug the line changes: give the pipe schedule, say whether the open end is bevelled or threaded, give the tapping size if the head is drilled, and attach the drawing."
+        ],
+        "cta": {
+          "label": "Request a plug quotation",
+          "href": "/contact-us/"
+        }
+      },
+      {
+        "h2": "Checks When Bull Plugs Arrive",
+        "bullets": [
+          "Length: measure a sample from each size; none should be shorter than the minimum A.",
+          "Head: round with no flats, and its diameter close to the pipe OD in the table.",
+          "Thread: check each size with an NPT ring gauge, and look for dents or burrs on the crests.",
+          "Certificate: it names the grade ordered, for example F316L and not plain F316.",
+          "SP-95 plugs: the end preparation and any tapped hole match the drawing."
+        ]
+      },
+      {
+        "h2": "Common Bull Plug Ordering Mistakes",
+        "bullets": [
+          "Writing only \"bull plug\" when the drawing means a hollow SP-95 part, or the other way round.",
+          "Choosing a round head for a drain that operators open often; they end up gripping the head with a pipe wrench.",
+          "Ordering by the measured head: a head of about 33 mm marks an NPS 1 plug, not a 33 mm size.",
+          "Putting an F304 plug into an F316L line whose grade was chosen for corrosion resistance."
+        ]
+      }
     ],
+    "sources": [
+      "https://www.wermac.org/fittings/dim_thd_plugs.html",
+      "https://webstore.ansi.org/standards/mss/msssp952024",
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"
+    ]
   },
   'forged-fittings/round-head-plug': {
     updated: '2026-12-04',
@@ -130,52 +174,81 @@ export const FORGED_GUIDES = {
     ],
   },
   'forged-fittings/square-head-plug': {
-    updated: '2026-12-04',
-    sections: [
+    "updated": "2026-12-19",
+    "sections": [
       {
-        h2: 'Where a Square Head Plug Fits Best',
-        paragraphs: [
-          'A square head plug has a raised square on top of a male NPT thread. The square is small across its flats, so the plug suits a port where there is little room beside the fitting, and it can be turned with a square socket or a pipe wrench. Many older utility and process systems were built with square-head plugs, and like-for-like replacement keeps the same tools in use.',
-        ],
+        "h2": "Where a Square Head Plug Is the Right Choice",
+        "paragraphs": [
+          "A square head plug has a raised square on top of a male NPT thread. The square is small across its flats, so the plug suits a port where there is little room beside the fitting, and it can be turned with a square socket or a pipe wrench. Many older utility and process systems were built with square-head plugs, and like-for-like replacement keeps the same tools in use."
+        ]
       },
       {
-        h2: 'Square Head Plug Dimensions, ASME B16.11 (mm)',
-        paragraphs: [
-          'E is the minimum thread length, C the minimum height of the square and B the minimum width across its flats.',
-        ],
-        table: {
-          caption: 'Square head plug minimum thread length E, square height C and width across flats B (mm)',
-          head: ['NPS', 'Min length E', 'Min square height C', 'Min width across flats B'],
-          rows: [
-            ['1/2', '14', '10', '14'],
-            ['3/4', '16', '11', '16'],
-            ['1', '19', '13', '21'],
-            ['1-1/4', '21', '14', '24'],
-            ['1-1/2', '21', '16', '28'],
-            ['2', '22', '18', '32'],
-            ['2-1/2', '27', '19', '36'],
-            ['3', '28', '21', '41'],
-          ],
-        },
+        "h2": "Square Head Plug Dimensions, ASME B16.11 (mm)",
+        "paragraphs": ["E is the minimum thread length, C the minimum height of the square and B the minimum width across its flats."],
+        "table": {
+          "caption": "Square head plug minimum thread length E, square height C and width across flats B (mm)",
+          "head": ["NPS", "Min length E", "Min square height C", "Min width across flats B"],
+          "rows": [
+            ["1/2", "14", "10", "14"],
+            ["3/4", "16", "11", "16"],
+            ["1", "19", "13", "21"],
+            ["1-1/4", "21", "14", "24"],
+            ["1-1/2", "21", "16", "28"],
+            ["2", "22", "18", "32"],
+            ["2-1/2", "27", "19", "36"],
+            ["3", "28", "21", "41"]
+          ]
+        }
       },
       {
-        h2: 'Same Thread Length as a Hex Plug',
-        paragraphs: [
-          SRC + ' NPS 4 is left out because the published width does not follow the series; check it in the standard.',
-          'The minimum thread length E is the same for square and [hex plugs](/forged-fittings/hex-plug/) at every size in the table, so a change of head type does not change how deep the plug engages the fitting. What changes is the tool and the space around the head. The [round head plug](/forged-fittings/round-head-plug/) page compares all three heads.',
-        ],
+        "h2": "Same Thread Length as a Hex Plug",
+        "paragraphs": [
+          "E, C and B are minimums from Wermac's table for ASME B16.11 square head plugs; treat the edition on your order as the final word. There is no NPS 4 row, because the width printed for that size breaks the pattern of the smaller ones; check it in the standard.",
+          "The minimum thread length E is the same for square and [hex plugs](/forged-fittings/hex-plug/) at every size in the table, so a change of head type does not change how deep the plug engages the fitting. What changes is the tool and the space around the head. The [round head plug](/forged-fittings/round-head-plug/) page compares all three heads."
+        ]
       },
       {
-        h2: 'Square Head Plug RFQ Checklist',
-        bullets: [
-          'NPS and thread: NPT to ASME B1.20.1 unless stated otherwise.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; name any other grade in your RFQ.',
-          'Quantity per size and the fitting or port each plug closes.',
-          'EN 10204 3.1 certificate traced to heat number.',
+        "h2": "Square Head or Hex Head: How to Decide",
+        "paragraphs": [
+          "At NPS 1 the square is at least 21 mm across its flats; a hex plug of the same size measures 35 mm across flats. That gap is the main reason to choose a square head."
         ],
-        cta: CTA,
+        "bullets": [
+          "Little room beside the port, for example next to a valve body: square head.",
+          "A plant that already runs square-head plugs and square sockets: square head, so tools and spares stay the same.",
+          "A port opened often by different crews: [hex plug](/forged-fittings/hex-plug/), which suits a standard open-end spanner.",
+          "A closure that should not be opened casually: [round head plug](/forged-fittings/round-head-plug/), which has no flats at all."
+        ]
       },
+      {
+        "h2": "Worked RFQ Line: Square Head Plug",
+        "paragraphs": [
+          "Example: \"Square head plug, NPS 3/4, ASME B16.11, NPT male (ASME B1.20.1), A182 F304L, qty 60, certificate EN 10204 3.1.\" For NPS 3/4 the table gives a thread of at least 16 mm and a square at least 11 mm high and 16 mm across.",
+          "If the plugs replace existing ones, say so and name the fitting or port each one closes, so the head and thread can be matched to what is already in the plant."
+        ],
+        "cta": {
+          "label": "Request a plug quotation",
+          "href": "/contact-us/"
+        }
+      },
+      {
+        "h2": "Receiving Checks for Square Head Plugs",
+        "bullets": [
+          "Across flats: callipers on the square should read at least B for the size.",
+          "Square height: at least C.",
+          "Thread: at least E of thread, checked with an NPT ring gauge.",
+          "Corners: crisp enough for the socket to grip; rounded corners point to a damaged or undersize square."
+        ]
+      },
+      {
+        "h2": "Square Head Plug Mistakes to Avoid",
+        "bullets": [
+          "Assuming a square head plug engages less thread than a hex plug; at the sizes tabled, it does not.",
+          "Ordering NPS 4 from this table instead of checking that size in the standard first.",
+          "Turning the small square with an adjustable spanner, which rounds its corners."
+        ]
+      }
     ],
+    "sources": ["https://www.wermac.org/fittings/dim_thd_plugs.html", "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"]
   },
   'forged-fittings/hex-plug': {
     updated: '2026-12-04',
@@ -227,53 +300,100 @@ export const FORGED_GUIDES = {
     ],
   },
   'forged-fittings/cross': {
-    updated: '2026-12-04',
-    sections: [
+    "updated": "2026-12-19",
+    "sections": [
       {
-        h2: 'A Cross Is a Tee With a Fourth Outlet',
-        paragraphs: [
-          'A threaded forged cross has four female NPT outlets at 90° to each other. In ASME B16.11 it is listed with the tee, and the published figures show why: at the same class and NPS, a cross, a tee and a [90° elbow](/forged-fittings/90-degree-elbow/) share the same centre-to-end dimension A and the same band outside diameter D. If a layout already works with a tee, a cross of the same class drops into the same centreline spacing.',
-        ],
+        "h2": "A Cross Is a Tee With a Fourth Outlet",
+        "paragraphs": [
+          "A threaded forged cross has four female NPT outlets at 90° to each other. In ASME B16.11 it is listed with the tee, and the published figures show why: at the same class and NPS, a cross, a tee and a [90° elbow](/forged-fittings/90-degree-elbow/) share the same centre-to-end dimension A and the same band outside diameter D. If a layout already works with a tee, a cross of the same class drops into the same centreline spacing."
+        ]
       },
       {
-        h2: 'Threaded Cross Centre-to-End A by Class, ASME B16.11 (mm)',
-        paragraphs: [
-          'A is measured from the centre of the fitting to the end of each outlet. The last column doubles the Class 3000 figure to give the face-to-face length across two opposite outlets, which is the number a piping designer needs for a spool drawing.',
+        "h2": "Threaded Cross Centre-to-End A by Class, ASME B16.11 (mm)",
+        "paragraphs": [
+          "A is measured from the centre of the fitting to the end of each outlet. The last column doubles the Class 3000 figure to give the face-to-face length across two opposite outlets, which is the number a piping designer needs for a spool drawing."
         ],
-        table: {
-          caption: 'Threaded tee and cross centre-to-end A for Class 2000, 3000 and 6000, with Class 3000 face-to-face (2 × A), in mm',
-          head: ['NPS', 'Class 2000 A', 'Class 3000 A', 'Class 6000 A', 'Class 3000 across two outlets'],
-          rows: [
-            ['1/2', '28', '33', '38', '66'],
-            ['3/4', '33', '38', '44', '76'],
-            ['1', '38', '44', '51', '88'],
-            ['1-1/4', '44', '51', '60', '102'],
-            ['1-1/2', '51', '60', '64', '120'],
-            ['2', '60', '64', '83', '128'],
-            ['2-1/2', '76', '83', '95', '166'],
-            ['3', '86', '95', '106', '190'],
-            ['4', '106', '114', '114', '228'],
-          ],
+        "table": {
+          "caption": "Threaded tee and cross centre-to-end A for Class 2000, 3000 and 6000, with Class 3000 face-to-face (2 × A), in mm",
+          "head": ["NPS", "Class 2000 A", "Class 3000 A", "Class 6000 A", "Class 3000 across two outlets"],
+          "rows": [
+            ["1/2", "28", "33", "38", "66"],
+            ["3/4", "33", "38", "44", "76"],
+            ["1", "38", "44", "51", "88"],
+            ["1-1/4", "44", "51", "60", "102"],
+            ["1-1/2", "51", "60", "64", "120"],
+            ["2", "60", "64", "83", "128"],
+            ["2-1/2", "76", "83", "95", "166"],
+            ["3", "86", "95", "106", "190"],
+            ["4", "106", "114", "114", "228"]
+          ]
+        }
+      },
+      {
+        "h2": "A Higher Class Uses the Next Size Body",
+        "paragraphs": [
+          "The A values are Wermac's, taken from the ASME B16.11 table for threaded tees and crosses; the right-hand column is simply twice the Class 3000 figure. The edition of the standard on your order overrides both.",
+          "Read the table across and down. From NPS 1/2 to 1-1/2, the Class 3000 A equals the Class 2000 A of the next larger size, and the Class 6000 A equals the Class 3000 A of the next larger size. The band diameter follows the same pattern. So moving a cross up a class makes it longer and fatter at the same thread size; check clearances before you change class on a site that is already built. For a two-way turn see the [street elbow](/forged-fittings/street-elbow/), and for a straight joint the [coupling](/forged-fittings/coupling/)."
+        ]
+      },
+      {
+        "h2": "Picking the Class for a Threaded Cross",
+        "paragraphs": [
+          "For rating purposes the standard pairs every class with a pipe wall, in Table 2.1.1-1 of the 2021 edition. Engineering ToolBox lists the threaded pairs like this."
+        ],
+        "table": {
+          "caption": "Threaded class and its rating pipe wall",
+          "head": ["Class", "Pipe schedule or wall"],
+          "rows": [
+            ["2000", "Sch 80 or XS"],
+            ["3000", "Sch 160"],
+            ["6000", "XXS"]
+          ]
         },
+        "subsections": [
+          {
+            "h3": "What the pairing does not tell you",
+            "paragraphs": [
+              "The class on your piping class sheet comes first; the table shows which pipe each class is rated against, not which pipe you must use. Socket-weld crosses use a different set of classes, 3000, 6000 and 9000."
+            ]
+          }
+        ]
       },
       {
-        h2: 'A Higher Class Uses the Next Size Body',
-        paragraphs: [
-          SRC,
-          'Read the table across and down. From NPS 1/2 to 1-1/2, the Class 3000 A equals the Class 2000 A of the next larger size, and the Class 6000 A equals the Class 3000 A of the next larger size. The band diameter follows the same pattern. So moving a cross up a class makes it longer and fatter at the same thread size; check clearances before you change class on a site that is already built. For a two-way turn see the [street elbow](/forged-fittings/street-elbow/), and for a straight joint the [coupling](/forged-fittings/coupling/).',
+        "h2": "Worked RFQ Line for a Cross",
+        "paragraphs": [
+          "Equal cross: \"Cross, threaded, Class 3000, NPS 1 x 1 x 1 x 1, female NPT to ASME B1.20.1, ASTM A182 F316, 12 nos, 3.1 certificate per EN 10204.\" From the table, A should be 44 mm on all four outlets and 88 mm across each opposite pair.",
+          "Reducing cross: list every outlet size, and attach a sketch if there is any doubt about which outlet takes which size."
         ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
       },
       {
-        h2: 'Cross RFQ Checklist',
-        bullets: [
-          'NPS of each outlet (state it if the cross is reducing) and the B16.11 class: 2000, 3000 or 6000 for threaded.',
-          'End type: female NPT to ASME B1.20.1, or the end your drawing names.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
-          'Quantity, service pressure and temperature, and the EN 10204 3.1 certificate traced to heat number.',
-        ],
-        cta: CTA_F,
+        "h2": "Checks When Crosses Arrive",
+        "bullets": [
+          "Centre-to-end on all four outlets, not just one; each outlet is threaded separately.",
+          "Each opposite pair close to 2 x A from end to end.",
+          "Every outlet tried with an NPT plug gauge, including the one that will be plugged.",
+          "Body size right for the ordered class: at NPS 1, A is 38 mm in Class 2000, 44 mm in Class 3000 and 51 mm in Class 6000."
+        ]
       },
+      {
+        "h2": "Common Cross Mistakes",
+        "bullets": [
+          "Changing class on an existing layout without re-checking clearances; the heavier class is longer at the same thread size.",
+          "Listing a reducing cross without saying which outlet takes which size.",
+          "Using a cross where a tee would do; every extra outlet is one more threaded joint to seal.",
+          "Closing the spare outlet with a plug of a lower grade than the cross."
+        ]
+      }
     ],
+    "sources": [
+      "https://www.wermac.org/fittings/dim_thd_tees.html",
+      "https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html",
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"
+    ]
   },
   'forged-fittings/90-degree-elbow': {
     updated: '2026-12-09',
@@ -320,100 +440,147 @@ export const FORGED_GUIDES = {
     ],
   },
   'forged-fittings/45-degree-elbow': {
-    updated: '2026-12-09',
-    sections: [
+    "updated": "2026-12-19",
+    "sections": [
       {
-        h2: 'Where a 45° Elbow Earns Its Place',
-        paragraphs: [
-          'A 45° elbow turns the line through half a right angle. Two of them in series make an offset that gets a run past an obstacle with a gentler change of flow direction than a pair of 90° turns. In threaded ASME B16.11 form both ends are female NPT. Lines above NPS 4, beyond the range of ASME B16.11, use [buttweld stainless steel elbows](/stainless-steel-elbow/) to ASME B16.9.',
-        ],
+        "h2": "Where a 45° Elbow Earns Its Place",
+        "paragraphs": [
+          "A 45° elbow turns the line through half a right angle. Two of them in series make an offset that gets a run past an obstacle with a gentler change of flow direction than a pair of 90° turns. In threaded ASME B16.11 form both ends are female NPT. Lines above NPS 4, beyond the range of ASME B16.11, use [buttweld stainless steel elbows](/stainless-steel-elbow/) to ASME B16.9."
+        ]
       },
       {
-        h2: 'Threaded 45° Elbow Centre-to-End C, ASME B16.11 (mm)',
-        paragraphs: [
-          'C is measured from the point where the two centrelines meet to the end of each outlet.',
-        ],
-        table: {
-          caption: 'Threaded 45° elbow centre-to-end C for Class 2000, 3000 and 6000 (mm)',
-          head: ['NPS', 'Class 2000 C', 'Class 3000 C', 'Class 6000 C'],
-          rows: [
-            ['1/2', '22', '25', '28'],
-            ['3/4', '25', '28', '33'],
-            ['1', '28', '33', '35'],
-            ['1-1/4', '33', '35', '43'],
-            ['1-1/2', '35', '43', '44'],
-            ['2', '43', '44', '52'],
-            ['2-1/2', '52', '52', '64'],
-            ['3', '64', '64', '79'],
-            ['4', '79', '79', '79'],
-          ],
-        },
+        "h2": "Threaded 45° Elbow Centre-to-End C, ASME B16.11 (mm)",
+        "paragraphs": ["C is measured from the point where the two centrelines meet to the end of each outlet."],
+        "table": {
+          "caption": "Threaded 45° elbow centre-to-end C for Class 2000, 3000 and 6000 (mm)",
+          "head": ["NPS", "Class 2000 C", "Class 3000 C", "Class 6000 C"],
+          "rows": [
+            ["1/2", "22", "25", "28"],
+            ["3/4", "25", "28", "33"],
+            ["1", "28", "33", "35"],
+            ["1-1/4", "33", "35", "43"],
+            ["1-1/2", "35", "43", "44"],
+            ["2", "43", "44", "52"],
+            ["2-1/2", "52", "52", "64"],
+            ["3", "64", "64", "79"],
+            ["4", "79", "79", "79"]
+          ]
+        }
       },
       {
-        h2: 'Laying Out an Offset',
-        paragraphs: [
-          SRC,
-          'When you draw an offset with two 45° elbows, take C at each elbow plus the thread engagement into the nipple between them. At NPS 2-1/2 and above, Class 2000 and Class 3000 share the same C, and at NPS 4 all three classes do, so a change of class there does not move the offset. The [90° elbow](/forged-fittings/90-degree-elbow/) page compares Class 3000 and 6000 wall thickness.',
-        ],
+        "h2": "Laying Out an Offset",
+        "paragraphs": [
+          "Every C value is Wermac's, from its ASME B16.11 tables for threaded elbows; confirm against the edition your order names.",
+          "When you draw an offset with two 45° elbows, the centre-to-centre distance along the sloping leg is C at each elbow plus the length of nipple left showing between them. At NPS 2-1/2 and above, Class 2000 and Class 3000 share the same C, and at NPS 4 all three classes do, so a change of class there does not move the offset. The [90° elbow](/forged-fittings/90-degree-elbow/) page compares Class 3000 and 6000 wall thickness."
+        ]
       },
       {
-        h2: '45° Elbow RFQ Checklist',
-        bullets: [
-          'NPS and class (2000, 3000 or 6000).',
-          'Ends: female NPT to ASME B1.20.1 unless the drawing names another end.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
-          'Quantity and the EN 10204 3.1 certificate traced to heat number.',
-        ],
-        cta: CTA_F,
+        "h2": "Offset Arithmetic for Two 45° Elbows",
+        "paragraphs": [
+          "Pipefitters call the sideways shift the offset and the sloping centre-to-centre length the travel. With two 45° elbows, travel = offset x 1.414, because the sloping leg is the diagonal of a square.",
+          "Example: Class 3000, NPS 1, where C = 33 mm. For an offset of 300 mm, the travel is about 424 mm. Take 2 x 33 = 66 mm for the elbows, which leaves about 358 mm of nipple showing between them; add the thread engaged at each end to get the nipple length to cut or order."
+        ]
       },
+      {
+        "h2": "Worked RFQ Line for a 45° Elbow",
+        "paragraphs": ["\"45° elbow, threaded, Class 3000, NPS 1, female NPT to ASME B1.20.1, ASTM A182 F304L, 50 nos, EN 10204 3.1 certificate.\" Expect C = 33 mm at each end."],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      },
+      {
+        "h2": "What to Check When 45° Elbows Arrive",
+        "bullets": [
+          "C at both ends against the table for the class ordered.",
+          "Angle: an angle gauge laid across pipe stubs screwed into the two ends should read 45°.",
+          "Both threads tried with an NPT plug gauge."
+        ]
+      },
+      {
+        "h2": "Common Mistakes With 45° Elbows",
+        "bullets": [
+          "Working out the nipple from the offset instead of the travel; the nipple sits on the sloping leg.",
+          "Forgetting the thread engagement, which makes every nipple too short.",
+          "Assuming a heavier class changes nothing below NPS 2-1/2, where it lengthens C.",
+          "Specifying B16.11 threaded 45° elbows for a line above NPS 4."
+        ]
+      }
     ],
+    "sources": ["https://www.wermac.org/fittings/dim_thd_elbows.html", "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"]
   },
   'forged-fittings/street-elbow': {
-    updated: '2026-12-04',
-    sections: [
+    "updated": "2026-12-19",
+    "sections": [
       {
-        h2: 'One Male End Saves a Nipple',
-        paragraphs: [
-          'A street elbow is a 90° elbow with a female NPT thread at one end and a male NPT thread at the other. The male end screws straight into a fitting or valve, so the short nipple a standard elbow would need is left out, which saves one joint and some length in a tight corner. The Wermac B16.11 tables list threaded street elbows from NPS 1/2 to 2 in Class 3000 and Class 6000.',
-        ],
+        "h2": "One Male End Saves a Nipple",
+        "paragraphs": [
+          "A street elbow is a 90° elbow with a female NPT thread at one end and a male NPT thread at the other. The male end screws straight into a fitting or valve, so the short nipple a standard elbow would need is left out, which saves one joint and some length in a tight corner. The Wermac B16.11 tables list threaded street elbows from NPS 1/2 to 2 in Class 3000 and Class 6000."
+        ]
       },
       {
-        h2: 'Street Elbow Dimensions, ASME B16.11 (mm)',
-        paragraphs: [
-          'A is the centre to the female end and C the centre to the male end.',
-        ],
-        table: {
-          caption: 'Threaded street elbow centre to female end A and centre to male end C, Class 3000 and Class 6000 (mm)',
-          head: ['NPS', 'Class 3000 A', 'Class 3000 C', 'Class 6000 A', 'Class 6000 C'],
-          rows: [
-            ['1/2', '28', '41', '35', '48'],
-            ['3/4', '35', '48', '44', '57'],
-            ['1', '44', '57', '51', '66'],
-            ['1-1/4', '51', '66', '54', '71'],
-            ['1-1/2', '54', '71', '64', '84'],
-            ['2', '64', '84', '83', '105'],
-          ],
-        },
+        "h2": "Street Elbow Dimensions, ASME B16.11 (mm)",
+        "paragraphs": ["A is the centre to the female end and C the centre to the male end."],
+        "table": {
+          "caption": "Threaded street elbow centre to female end A and centre to male end C, Class 3000 and Class 6000 (mm)",
+          "head": ["NPS", "Class 3000 A", "Class 3000 C", "Class 6000 A", "Class 6000 C"],
+          "rows": [
+            ["1/2", "28", "41", "35", "48"],
+            ["3/4", "35", "48", "44", "57"],
+            ["1", "44", "57", "51", "66"],
+            ["1-1/4", "51", "66", "54", "71"],
+            ["1-1/2", "54", "71", "64", "84"],
+            ["2", "64", "84", "83", "105"]
+          ]
+        }
       },
       {
-        h2: 'Reading the Table',
-        paragraphs: [
-          SRC,
-          'In Class 3000 the male side is 13 mm longer than the female side up to NPS 1, rising to 20 mm at NPS 2. Each Class 6000 street elbow from NPS 1/2 to 1-1/2 has the same A and C as the Class 3000 one size larger, so the heavier class takes up a size more space. The published minimum male thread length (14 mm at NPS 1/2, 22 mm at NPS 2) is the same figure given for the thread of a [hex plug](/forged-fittings/hex-plug/) of the same size.',
-          'Wermac also gives a second minimum wall, G2, which it defines as the wall thickness before threading.',
-        ],
+        "h2": "Reading the Table",
+        "paragraphs": [
+          "A and C are Wermac's figures for threaded street elbows to ASME B16.11; the edition of the standard named on your order is the one to check against.",
+          "In Class 3000 the male side is 13 mm longer than the female side up to NPS 1, rising to 20 mm at NPS 2. Each Class 6000 street elbow from NPS 1/2 to 1-1/2 has the same A and C as the Class 3000 one size larger, so the heavier class takes up a size more space. The published minimum male thread length (14 mm at NPS 1/2, 22 mm at NPS 2) is the same figure given for the thread of a [hex plug](/forged-fittings/hex-plug/) of the same size.",
+          "Wermac also gives a second minimum wall, G2, which it defines as the wall thickness before threading."
+        ]
       },
       {
-        h2: 'Street Elbow RFQ Checklist',
-        bullets: [
-          'NPS (1/2 to 2 in B16.11) and class: 3000 or 6000.',
-          'Threads: NPT to ASME B1.20.1 on both ends unless stated otherwise.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
-          'Quantity and the EN 10204 3.1 certificate traced to heat number.',
+        "h2": "Street Elbow or Elbow Plus Nipple?",
+        "paragraphs": [
+          "The street elbow wins when the corner is short and one side is a female port, because the male end goes straight in. The elbow-and-nipple pair is still the right choice in two cases."
         ],
-        cta: CTA_F,
+        "bullets": [
+          "The line is larger than NPS 2, beyond the street elbow tables.",
+          "The outlet must point in an exact direction after make-up: a tapered thread stops where it tightens, while an elbow and a nipple give two joints to bring the outlet round."
+        ]
       },
+      {
+        "h2": "Worked RFQ Line for a Street Elbow",
+        "paragraphs": [
+          "\"Street elbow 90°, male x female, Class 6000, NPS 3/4, NPT to ASME B1.20.1, ASTM A182 F316L, 40 pieces, EN 10204 3.1 certificate.\" In Class 6000 at NPS 3/4 the table gives 44 mm to the female end and 57 mm to the male end, the same as a Class 3000 street elbow at NPS 1."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      },
+      {
+        "h2": "Street Elbow Checks on Arrival",
+        "bullets": [
+          "Male end: NPT ring gauge, and a look along the thread for dents from handling.",
+          "Female end: NPT plug gauge.",
+          "A and C against the table; the male side should be the longer one.",
+          "The two ends at a right angle: screw a short pipe stub into each end and check with a square."
+        ]
+      },
+      {
+        "h2": "Common Street Elbow Mistakes",
+        "bullets": [
+          "Swapping A and C on a drawing, which puts the male side on the wrong leg.",
+          "Calling for a B16.11 street elbow above NPS 2, a size its tables do not list.",
+          "Forcing the male end extra turns to line up the outlet; over-tightening can gall stainless threads."
+        ]
+      }
     ],
+    "sources": ["https://www.wermac.org/fittings/dim_thd_street_elbows.html", "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"]
   },
   'forged-fittings/coupling': {
     updated: '2026-12-04',
@@ -462,102 +629,163 @@ export const FORGED_GUIDES = {
     ],
   },
   'forged-fittings/full-coupling': {
-    updated: '2026-12-04',
-    sections: [
+    "updated": "2026-12-19",
+    "sections": [
       {
-        h2: 'A Straight Joint Between Two Threaded Pipes',
-        paragraphs: [
-          'A full coupling is threaded female NPT from both ends, so two pipes of the same size screw in from opposite sides and meet in the middle. It is the simplest way to extend a threaded line or to join two lengths without a union. Because the pipes are fixed in place by the threads, a full coupling cannot be taken apart without turning one of the pipes; where a joint has to be opened later, a union is the usual choice.',
-        ],
+        "h2": "A Straight Joint Between Two Threaded Pipes",
+        "paragraphs": [
+          "A full coupling is threaded female NPT from both ends, so two pipes of the same size screw in from opposite sides and meet in the middle. It is the simplest way to extend a threaded line or to join two lengths without a union. Because the pipes are fixed in place by the threads, a full coupling cannot be taken apart without turning one of the pipes; where a joint has to be opened later, a union is the usual choice."
+        ]
       },
       {
-        h2: 'Class 6000 Full Coupling Dimensions, ASME B16.11 (mm)',
-        paragraphs: [
-          'A is the overall length and D the outside diameter. B is the minimum length of perfect thread at each end; the useful thread (B plus the threads with fully formed roots and flat crests) must not be less than J.',
+        "h2": "Class 6000 Full Coupling Dimensions, ASME B16.11 (mm)",
+        "paragraphs": [
+          "A is the overall length and D the outside diameter. B is the minimum length of perfect thread at each end; the useful thread (B plus the threads with fully formed roots and flat crests) must not be less than J."
         ],
-        table: {
-          caption: 'Threaded Class 6000 coupling length A, outside diameter D, minimum perfect thread B and useful thread J (mm)',
-          head: ['NPS', 'Length A', 'OD D', 'Min perfect thread B', 'Useful thread J'],
-          rows: [
-            ['1/2', '48', '38', '10.9', '13.6'],
-            ['3/4', '51', '44', '12.7', '13.9'],
-            ['1', '60', '57', '14.7', '17.3'],
-            ['1-1/4', '67', '64', '17', '18'],
-            ['1-1/2', '79', '76', '17.8', '18.4'],
-            ['2', '86', '92', '19', '19.2'],
-            ['2-1/2', '92', '108', '23.6', '28.9'],
-            ['3', '108', '127', '25.9', '30.5'],
-            ['4', '121', '159', '27.7', '33'],
-          ],
-        },
+        "table": {
+          "caption": "Threaded Class 6000 coupling length A, outside diameter D, minimum perfect thread B and useful thread J (mm)",
+          "head": ["NPS", "Length A", "OD D", "Min perfect thread B", "Useful thread J"],
+          "rows": [
+            ["1/2", "48", "38", "10.9", "13.6"],
+            ["3/4", "51", "44", "12.7", "13.9"],
+            ["1", "60", "57", "14.7", "17.3"],
+            ["1-1/4", "67", "64", "17", "18"],
+            ["1-1/2", "79", "76", "17.8", "18.4"],
+            ["2", "86", "92", "19", "19.2"],
+            ["2-1/2", "92", "108", "23.6", "28.9"],
+            ["3", "108", "127", "25.9", "30.5"],
+            ["4", "121", "159", "27.7", "33"]
+          ]
+        }
       },
       {
-        h2: 'Using the Thread Figures',
-        paragraphs: [
-          SRC + ' The Class 3000 coupling has the same length and threads with a smaller OD; see the [coupling](/forged-fittings/coupling/) page for both classes.',
-          'Twice J is the minimum useful thread across both ends: at NPS 1/2 that is 27.2 mm of a 48 mm coupling. When you check a coupling on arrival, gauge both ends: a thread that is short at one end is not made good by the other.',
-        ],
+        "h2": "Using the Thread Figures",
+        "paragraphs": [
+          "All four columns come from Wermac's table for threaded full and half couplings to ASME B16.11; if the edition on your order differs, it governs. The Class 3000 coupling has the same length and threads with a smaller OD; see the [coupling](/forged-fittings/coupling/) page for both classes.",
+          "Twice J is the minimum useful thread across both ends: at NPS 1/2 that is 27.2 mm of a 48 mm coupling. When you check a coupling on arrival, gauge both ends: a thread that is short at one end is not made good by the other."
+        ]
       },
       {
-        h2: 'Full Coupling RFQ Checklist',
-        bullets: [
-          'NPS and class (3000 or 6000).',
-          'Thread: NPT to ASME B1.20.1 on both ends unless stated otherwise.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
-          'Quantity and the EN 10204 3.1 certificate traced to heat number.',
+        "h2": "Full Coupling, Union or Reducing Coupling?",
+        "bullets": [
+          "Same NPS on both sides and a joint that stays made: full coupling.",
+          "A joint that has to be opened for maintenance: a [union](/forged-fittings/union/), which comes apart without turning the pipe.",
+          "A different NPS on each side: a [reducing coupling](/forged-fittings/reducing-coupling/).",
+          "A threaded outlet on a run or vessel: a [half coupling](/forged-fittings/half-coupling/), welded at its plain end."
         ],
-        cta: CTA_F,
+        "paragraphs": [
+          "On class: for threaded fittings, ASME B16.11 rates Class 3000 on Schedule 160 pipe and Class 6000 on XXS pipe (Table 2.1.1-1, as listed by Engineering ToolBox)."
+        ]
       },
+      {
+        "h2": "Worked RFQ Line for a Full Coupling",
+        "paragraphs": [
+          "\"Full coupling, Class 6000, NPS 1, NPT both ends to ASME B1.20.1, A182 F304L, 30 pcs, EN 10204 3.1 certificate.\" Expect a coupling 60 mm long and 57 mm across, with at least 17.3 mm of useful thread at each end."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      },
+      {
+        "h2": "Arrival Checks for Full Couplings",
+        "bullets": [
+          "Both ends gauged with an NPT plug gauge; one good end proves nothing about the other.",
+          "Length and OD against the table for the class ordered: an OD of 44 mm at NPS 1 means Class 3000, 57 mm means Class 6000.",
+          "Bore clear of chips and thread burrs, which would otherwise end up in the line."
+        ]
+      },
+      {
+        "h2": "Mistakes With Full Couplings",
+        "bullets": [
+          "Fitting a full coupling in a joint that will need opening; getting it apart later means turning a whole pipe run.",
+          "Checking the OD only and missing a short thread at one end.",
+          "Mixing Class 3000 and 6000 couplings in one line because they are the same length."
+        ]
+      }
     ],
+    "sources": [
+      "https://www.wermac.org/fittings/dim_thd_couplings.html",
+      "https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html",
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"
+    ]
   },
   'forged-fittings/half-coupling': {
-    updated: '2026-12-04',
-    sections: [
+    "updated": "2026-12-19",
+    "sections": [
       {
-        h2: 'A Threaded Outlet Welded Onto the Run',
-        paragraphs: [
-          'A half coupling is threaded female NPT at one end only. The plain end is usually welded onto a pipe, a header or a vessel wall, over a hole cut in it, so that a gauge, thermowell, vent, drain or small branch can be screwed in. It is a simple threaded outlet where a full branch tee is not wanted.',
-        ],
+        "h2": "A Threaded Outlet Welded Onto the Run",
+        "paragraphs": [
+          "A half coupling is threaded female NPT at one end only. The plain end is usually welded onto a pipe, a header or a vessel wall, over a hole cut in it, so that a gauge, thermowell, vent, drain or small branch can be screwed in. It is a simple threaded outlet where a full branch tee is not wanted."
+        ]
       },
       {
-        h2: 'Half Coupling Thread and Outside Diameter, ASME B16.11 (mm)',
-        paragraphs: [
-          'Wermac publishes one table for threaded full and half couplings. It gives no separate length for a half coupling, so the length should be taken from your drawing or confirmed on the quotation. The outside diameter and thread figures are shown here.',
+        "h2": "Half Coupling Thread and Outside Diameter, ASME B16.11 (mm)",
+        "paragraphs": [
+          "Wermac publishes one table for threaded full and half couplings. It gives no separate length for a half coupling, so the length should be taken from your drawing or confirmed on the quotation. The outside diameter and thread figures are shown here."
         ],
-        table: {
-          caption: 'Threaded coupling outside diameter D for Class 3000 and 6000, minimum perfect thread B and useful thread J (mm)',
-          head: ['NPS', 'Class 3000 OD D', 'Class 6000 OD D', 'Min perfect thread B', 'Useful thread J'],
-          rows: [
-            ['1/2', '28', '38', '10.9', '13.6'],
-            ['3/4', '35', '44', '12.7', '13.9'],
-            ['1', '44', '57', '14.7', '17.3'],
-            ['1-1/4', '57', '64', '17', '18'],
-            ['1-1/2', '64', '76', '17.8', '18.4'],
-            ['2', '76', '92', '19', '19.2'],
-            ['2-1/2', '92', '108', '23.6', '28.9'],
-            ['3', '108', '127', '25.9', '30.5'],
-            ['4', '140', '159', '27.7', '33'],
-          ],
-        },
+        "table": {
+          "caption": "Threaded coupling outside diameter D for Class 3000 and 6000, minimum perfect thread B and useful thread J (mm)",
+          "head": ["NPS", "Class 3000 OD D", "Class 6000 OD D", "Min perfect thread B", "Useful thread J"],
+          "rows": [
+            ["1/2", "28", "38", "10.9", "13.6"],
+            ["3/4", "35", "44", "12.7", "13.9"],
+            ["1", "44", "57", "14.7", "17.3"],
+            ["1-1/4", "57", "64", "17", "18"],
+            ["1-1/2", "64", "76", "17.8", "18.4"],
+            ["2", "76", "92", "19", "19.2"],
+            ["2-1/2", "92", "108", "23.6", "28.9"],
+            ["3", "108", "127", "25.9", "30.5"],
+            ["4", "140", "159", "27.7", "33"]
+          ]
+        }
       },
       {
-        h2: 'What the OD Means for the Weld',
-        paragraphs: [
-          SRC,
-          'D is the footprint that sits on the run pipe. On a small run pipe a large half coupling sits on a tight curve, so check the run size against D before ordering. When the thread is opened often, a [hex plug](/forged-fittings/hex-plug/) closes the outlet when it is not in use.',
-        ],
+        "h2": "What the OD Means for the Weld",
+        "paragraphs": [
+          "OD and thread values are Wermac's, from its ASME B16.11 table for threaded full and half couplings; where your order names an edition, measure against that one.",
+          "D is the footprint that sits on the run pipe. On a small run pipe a large half coupling sits on a tight curve, so check the run size against D before ordering. When the thread is opened often, a [hex plug](/forged-fittings/hex-plug/) closes the outlet when it is not in use."
+        ]
       },
       {
-        h2: 'Half Coupling RFQ Checklist',
-        bullets: [
-          'NPS, class (3000 or 6000) and the length from your drawing.',
-          'Thread: NPT to ASME B1.20.1; state the weld end preparation if one is needed.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
-          'Run pipe or vessel material, and the EN 10204 3.1 certificate traced to heat number.',
-        ],
-        cta: CTA_F,
+        "h2": "Half Coupling, Boss or Olet?",
+        "paragraphs": ["Three parts give a threaded outlet on a run. Pick by run size and by how much reinforcement the branch needs."],
+        "bullets": [
+          "Half coupling: a plain forged sleeve, set on the run and welded round its base. Simple, and suited to smaller headers.",
+          "[Threaded boss](/forged-fittings/threaded-boss/): dimensioned in the same ASME B16.11 table as couplings; order it when the drawing names a boss.",
+          "[Threadolet](/forged-fittings/threadolet/): a contoured branch outlet built like a weldolet, with the thread just inside its top; projectmaterials notes that on larger headers such shaped bases spread stress better."
+        ]
       },
+      {
+        "h2": "Worked RFQ Line for a Half Coupling",
+        "paragraphs": [
+          "\"Half coupling, threaded, Class 3000, NPS 3/4, female NPT to ASME B1.20.1, length per drawing, A182 F304L, 25 nos, for welding to an NPS 4 header in 304L, EN 10204 3.1 certificate.\" The table puts the OD at 35 mm for Class 3000."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      },
+      {
+        "h2": "Half Coupling Checks on Arrival",
+        "bullets": [
+          "Threaded end: NPT plug gauge, with useful thread of at least J for the size.",
+          "OD against the class ordered: 35 mm at NPS 3/4 is Class 3000, 44 mm is Class 6000.",
+          "Length against the drawing, and the plain end square and clean for welding.",
+          "Thread kept covered during welding; spatter on the first turns stops the plug or gauge from starting cleanly."
+        ]
+      },
+      {
+        "h2": "Mistakes With Half Couplings",
+        "bullets": [
+          "Leaving the length off the RFQ; the coupling table does not supply one.",
+          "Setting a large half coupling on a small run, where its base no longer sits well on the curve.",
+          "Welding with the thread unprotected.",
+          "Choosing a half coupling where the drawing asks for a reinforced branch outlet."
+        ]
+      }
     ],
+    "sources": ["https://www.wermac.org/fittings/dim_thd_couplings.html", "https://www.blog.projectmaterials.com/quick-answers/pipe-fittings/what-is-coupling/"]
   },
   'forged-fittings/reducing-coupling': {
     updated: '2026-12-04',
@@ -607,50 +835,80 @@ export const FORGED_GUIDES = {
     ],
   },
   'forged-fittings/bushing': {
-    updated: '2026-12-04',
-    sections: [
+    "updated": "2026-12-19",
+    "sections": [
       {
-        h2: 'A Bushing Is a Hex Plug With a Hole Through It',
-        paragraphs: [
-          'A threaded bushing has a male NPT thread outside and a smaller female NPT thread inside. It screws into a fitting to reduce the outlet to a smaller pipe. The hex head type in ASME B16.11 shares much with the [hex plug](/forged-fittings/hex-plug/): at each NPS in the Wermac tables, the minimum male thread length and the nominal size across flats are the same for both parts. Only the height of the hexagon differs.',
+        "h2": "A Bushing Is a Hex Plug With a Hole Through It",
+        "paragraphs": [
+          "A threaded bushing has a male NPT thread outside and a smaller female NPT thread inside. It screws into a fitting to reduce the outlet to a smaller pipe. The hex head type in ASME B16.11 shares much with the [hex plug](/forged-fittings/hex-plug/): at each NPS in the Wermac tables, the minimum male thread length and the nominal size across flats are the same for both parts. Only the height of the hexagon differs."
+        ]
+      },
+      {
+        "h2": "Hex Bushing vs Hex Plug, ASME B16.11 (mm)",
+        "table": {
+          "caption": "Minimum male thread length, nominal across flats and minimum hex height for hex head bushings and hex plugs (mm)",
+          "head": ["NPS (male end)", "Min thread length (both)", "Across flats (both)", "Bushing hex height C", "Plug hex height J"],
+          "rows": [
+            ["1/2", "14", "22", "5", "8"],
+            ["3/4", "16", "27", "6", "10"],
+            ["1", "19", "35", "6", "10"],
+            ["1-1/4", "21", "44.5", "7", "14"],
+            ["1-1/2", "21", "51", "8", "16"],
+            ["2", "22", "63.5", "9", "18"],
+            ["2-1/2", "27", "76", "10", "19"],
+            ["3", "28", "89", "10", "21"],
+            ["4", "32", "117.5", "13", "25"]
+          ]
+        }
+      },
+      {
+        "h2": "Why the Lower Hexagon Matters",
+        "paragraphs": [
+          "Both parts' figures are from Wermac's ASME B16.11 tables for hex head bushings and plugs; on an order, the edition named there decides.",
+          "The same spanner fits a bushing and a plug of the same size, but the bushing hexagon is roughly half as tall, so there is less flat for the spanner to bite on. Use a spanner that fits the flats closely. Wermac's bushing page also warns against one-size hex bushings in joints that may take damaging loads beyond internal pressure; the [reducing bushing](/forged-fittings/reducing-bushing/) page lists those size pairs."
+        ]
+      },
+      {
+        "h2": "Choosing a Bushing for the Outlet",
+        "bullets": [
+          "Name the male end from the fitting it screws into, and the female end from what screws into it.",
+          "Load mostly pressure and room tight: a hex bushing.",
+          "Bending from a hanging valve or vibration on a one-size step: a [reducing coupling](/forged-fittings/reducing-coupling/) instead.",
+          "Two threads that are far apart in size leave a thicker wall between them than a single-size step does."
+        ]
+      },
+      {
+        "h2": "Worked RFQ Line for a Hex Bushing",
+        "paragraphs": [
+          "\"Hex head bushing, ASME B16.11, 1 x 1/2, male and female NPT to ASME B1.20.1, A182 F316, 36 pcs, EN 10204 3.1 certificate.\" At the 1 inch male end, expect 35 mm across flats, a hex at least 6 mm high and at least 19 mm of male thread."
         ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
       },
       {
-        h2: 'Hex Bushing vs Hex Plug, ASME B16.11 (mm)',
-        table: {
-          caption: 'Minimum male thread length, nominal across flats and minimum hex height for hex head bushings and hex plugs (mm)',
-          head: ['NPS (male end)', 'Min thread length (both)', 'Across flats (both)', 'Bushing hex height C', 'Plug hex height J'],
-          rows: [
-            ['1/2', '14', '22', '5', '8'],
-            ['3/4', '16', '27', '6', '10'],
-            ['1', '19', '35', '6', '10'],
-            ['1-1/4', '21', '44.5', '7', '14'],
-            ['1-1/2', '21', '51', '8', '16'],
-            ['2', '22', '63.5', '9', '18'],
-            ['2-1/2', '27', '76', '10', '19'],
-            ['3', '28', '89', '10', '21'],
-            ['4', '32', '117.5', '13', '25'],
-          ],
-        },
+        "h2": "Bushing Checks on Arrival",
+        "bullets": [
+          "Both threads: an NPT ring gauge on the outside and a plug gauge on the inside.",
+          "Hex: the tabled size across flats, and at least the tabled height C.",
+          "Bore clean, with no burrs where the inner thread runs out."
+        ]
       },
       {
-        h2: 'Why the Lower Hexagon Matters',
-        paragraphs: [
-          SRC,
-          'The same spanner fits a bushing and a plug of the same size, but the bushing hexagon is roughly half as tall, so there is less flat for the spanner to bite on. Use a spanner that fits the flats closely. A cautionary note on the Wermac bushing page says that hex head bushings of one-size reduction should not be used where they might be subject to harmful loads and forces other than internal pressure; the [reducing bushing](/forged-fittings/reducing-bushing/) page lists those size pairs.',
-        ],
-      },
-      {
-        h2: 'Bushing RFQ Checklist',
-        bullets: [
-          'Male end NPS and female end NPS, and the head type your drawing names.',
-          'Thread: NPT to ASME B1.20.1 both inside and outside unless stated otherwise.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
-          'Quantity and the EN 10204 3.1 certificate traced to heat number.',
-        ],
-        cta: CTA_F,
-      },
+        "h2": "Bushing Mistakes",
+        "bullets": [
+          "Gripping the low hex with an adjustable spanner, which slips and rounds the corners.",
+          "Using a one-size bushing to carry a heavy valve.",
+          "Stacking two bushings instead of ordering one with the full reduction."
+        ]
+      }
     ],
+    "sources": [
+      "https://www.wermac.org/fittings/dim_thd_bushings.html",
+      "https://www.wermac.org/fittings/dim_thd_plugs.html",
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"
+    ]
   },
   'forged-fittings/hex-bushing': {
     updated: '2026-12-04',
@@ -708,52 +966,78 @@ export const FORGED_GUIDES = {
     ],
   },
   'forged-fittings/reducing-bushing': {
-    updated: '2026-12-04',
-    sections: [
+    "updated": "2026-12-19",
+    "sections": [
       {
-        h2: 'Choosing the Reduction',
-        paragraphs: [
-          'A reducing bushing steps a female outlet down to a smaller thread. The question that matters most is how big the step is. A cautionary note on the Wermac B16.11 bushing page warns that hex head bushings of one-size reduction should not be used in services where they might be subject to harmful loads and forces other than internal pressures.',
-        ],
+        "h2": "Choosing the Reduction",
+        "paragraphs": [
+          "A reducing bushing steps a female outlet down to a smaller thread, and the size of that step matters most. Wermac's B16.11 bushing table adds a warning note: hex head bushings that reduce by a single size should not go where damaging forces other than internal pressure could load them."
+        ]
       },
       {
-        h2: 'One-Size Reductions and Their Male Thread (mm)',
-        paragraphs: [
-          'The page does not define one-size reduction. Read as one step down the size list, the pairs are these, with the minimum male thread length E of a hex head bushing at the male size.',
+        "h2": "One-Size Reductions and Their Male Thread (mm)",
+        "paragraphs": [
+          "The page does not define one-size reduction. Read as one step down the size list, the pairs are these, with the minimum male thread length E of a hex head bushing at the male size."
         ],
-        table: {
-          caption: 'One-step reducing bushing size pairs with the minimum male thread length E at the male end (mm)',
-          head: ['Male end NPS', 'Female end NPS (one size down)', 'Min male thread E'],
-          rows: [
-            ['3/4', '1/2', '16'],
-            ['1', '3/4', '19'],
-            ['1-1/4', '1', '21'],
-            ['1-1/2', '1-1/4', '21'],
-            ['2', '1-1/2', '22'],
-            ['2-1/2', '2', '27'],
-            ['3', '2-1/2', '28'],
-            ['4', '3', '32'],
-          ],
-        },
+        "table": {
+          "caption": "One-step reducing bushing size pairs with the minimum male thread length E at the male end (mm)",
+          "head": ["Male end NPS", "Female end NPS (one size down)", "Min male thread E"],
+          "rows": [
+            ["3/4", "1/2", "16"],
+            ["1", "3/4", "19"],
+            ["1-1/4", "1", "21"],
+            ["1-1/2", "1-1/4", "21"],
+            ["2", "1-1/2", "22"],
+            ["2-1/2", "2", "27"],
+            ["3", "2-1/2", "28"],
+            ["4", "3", "32"]
+          ]
+        }
       },
       {
-        h2: 'What to Use Instead Under Load',
-        paragraphs: [
-          SRC,
-          'Where a one-step change must carry bending from a valve, a hose or vibration, a [reducing coupling](/forged-fittings/reducing-coupling/) puts both threads in a full sleeve rather than one inside the other. Larger reductions, such as 1 × 1/2, leave more metal between the threads. Full dimensions of the hex head are on the [hex bushing](/forged-fittings/hex-bushing/) page.',
-        ],
+        "h2": "What to Use Instead Under Load",
+        "paragraphs": [
+          "E values are Wermac's minimum male thread lengths for hex head bushings to ASME B16.11; your order's edition of the standard takes precedence.",
+          "Where a one-step change must carry bending from a valve, a hose or vibration, a [reducing coupling](/forged-fittings/reducing-coupling/) puts both threads in a full sleeve rather than one inside the other. Larger reductions, such as 1 × 1/2, leave more metal between the threads. Full dimensions of the hex head are on the [hex bushing](/forged-fittings/hex-bushing/) page."
+        ]
       },
       {
-        h2: 'Reducing Bushing RFQ Checklist',
-        bullets: [
-          'Male and female NPS, and what screws into the bushing.',
-          'Whether the joint carries loads other than pressure (vibration, a hanging valve).',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
-          'Quantity and the EN 10204 3.1 certificate traced to heat number.',
-        ],
-        cta: CTA_F,
+        "h2": "A Simple Rule for the Step Size",
+        "bullets": [
+          "Pressure only, with the pipe or gauge supported elsewhere: a one-step bushing stays within the caution.",
+          "A valve, hose or instrument hanging off the bushing, or a vibrating line: use a two-step or larger reduction, or a [reducing coupling](/forged-fittings/reducing-coupling/).",
+          "Not sure what loads the joint will see: treat it as loaded.",
+          "Male threads needed on both sides: a [reducing nipple](/forged-fittings/reducing-nipple/) rather than a bushing."
+        ]
       },
+      {
+        "h2": "Worked RFQ Line for a Reducing Bushing",
+        "paragraphs": [
+          "\"Reducing bushing, hex head, ASME B16.11, 1-1/2 x 1/2, NPT male and female (ASME B1.20.1), A182 F316L, 18 pcs, EN 10204 3.1 certificate; joint carries a hanging needle valve.\" The step is more than one size, so it falls outside the one-size caution, and the male thread should be at least 21 mm."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      },
+      {
+        "h2": "Reducing Bushing Checks on Arrival",
+        "bullets": [
+          "Male end gauged with a ring gauge, and the female end with a plug gauge of the smaller size.",
+          "Male thread at least E for the male size.",
+          "Wall between the threads looked over for cracks or thin spots, above all on one-step pairs."
+        ]
+      },
+      {
+        "h2": "Reducing Bushing Mistakes",
+        "bullets": [
+          "Ordering by the female size alone; the male size decides which outlet it fits.",
+          "Hanging a valve on a one-step bushing.",
+          "Mixing up a reducing bushing and a reducing coupling on the RFQ; one fits inside an outlet, the other joins two pipes."
+        ]
+      }
     ],
+    "sources": ["https://www.wermac.org/fittings/dim_thd_bushings.html", "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"]
   },
   'forged-fittings/equal-tee': {
     updated: '2026-12-05',
@@ -1088,5 +1372,102 @@ export const FORGED_GUIDES = {
         cta: CTA_F,
       },
     ],
+  },
+  'forged-fittings/threaded-boss': {
+    "updated": "2026-12-19",
+    "sections": [
+      {
+        "h2": "What a Threaded Boss Does",
+        "paragraphs": [
+          "A threaded boss is welded onto a run pipe or a vessel wall over a hole, and its female thread takes an instrument, a vent or drain valve, a plug or a small branch nipple. It is one of the outlet fittings in ASME B16.11, the standard for forged socket-welding and threaded fittings.",
+          "The name causes mix-ups because three different parts give the same kind of outlet: a boss, a [half coupling](/forged-fittings/half-coupling/) or a [threadolet](/forged-fittings/threadolet/). The sections below set out where each one is defined and what the RFQ has to say."
+        ]
+      },
+      {
+        "h2": "Where Bosses Sit in ASME B16.11-2021",
+        "paragraphs": [
+          "The 2021 edition, issued on 19 September 2022, groups fittings into tables by end type. ASME's published contents list these tables for bosses and their neighbours."
+        ],
+        "table": {
+          "caption": "ASME B16.11-2021 tables that cover bosses, from ASME's published contents",
+          "head": ["Table", "Title in the standard", "What it means for a boss order"],
+          "rows": [
+            ["1.1.1-1", "Types of Fittings by Class Designation and NPS Size Range", "Check that the class and NPS you want exist for a boss"],
+            [
+              "2.1.1-1",
+              "Correlation of Fittings Class With Schedule Number or Wall Designation of Pipe for Calculation of Ratings",
+              "Shows which pipe wall each class is rated against"
+            ],
+            ["6.1-2", "Socket-Welding Couplings, Bosses, Caps, and Couplets", "Socket-weld boss dimensions"],
+            ["6.1-5", "Threaded Couplings, Bosses, Caps, and Couplets", "Threaded boss dimensions"]
+          ]
+        },
+        "subsections": [
+          {
+            "h3": "Classes and editions",
+            "paragraphs": [
+              "ASME gives the threaded classes as 2000, 3000 and 6000 and the socket-weld classes as 3000, 6000 and 9000; Table 1.1.1-1 says which of them apply to a boss. ASME has scheduled the next edition for 2026, so name the edition on the order."
+            ]
+          }
+        ]
+      },
+      {
+        "h2": "Boss, Half Coupling or Threadolet?",
+        "table": {
+          "caption": "Three threaded outlet fittings compared",
+          "head": ["Fitting", "Standard", "How it meets the run", "Order it when"],
+          "rows": [
+            ["Threaded boss", "ASME B16.11, Table 6.1-5", "Welded to the run or vessel over a hole", "The drawing names a boss"],
+            [
+              "Half coupling",
+              "ASME B16.11, Table 6.1-5",
+              "Plain end welded on, usually with a fillet weld round the base",
+              "A simple threaded outlet on a smaller header is wanted"
+            ],
+            ["Threadolet", "MSS SP-97", "Contoured base welded to the run; thread just inside the top", "A reinforced branch outlet is specified, often on a larger header"]
+          ]
+        },
+        "paragraphs": [
+          "The [boss](/forged-fittings/boss/) page covers the part in general, and the [socket weld boss](/forged-fittings/socket-weld-boss/) page the socket-weld version."
+        ]
+      },
+      {
+        "h2": "What a Threaded Boss RFQ Must Say",
+        "bullets": [
+          "The word boss, so that it is not read as a half coupling.",
+          "NPS of the outlet, and the class from your piping class sheet.",
+          "Thread: female NPT to ASME B1.20.1, unless the drawing names another.",
+          "Grade: ASTM A182 F304, F304L, F316 or F316L, chosen to suit the run pipe or vessel material.",
+          "The drawing, if the base is shaped to the run or the height is set by insulation or a valve."
+        ],
+        "paragraphs": ["Example: \"Threaded boss, ASME B16.11, NPS 1/2, Class 3000, female NPT (ASME B1.20.1), A182 F316L, 20 nos, drawing attached, EN 10204 3.1 certificate.\""],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      },
+      {
+        "h2": "Checks When Threaded Bosses Arrive",
+        "bullets": [
+          "Outlet thread tried with an NPT plug gauge.",
+          "Dimensions against the drawing, or against Table 6.1-5 of the edition on the order.",
+          "If the drawing shows a shaped base, offer it up to a short length of the run pipe; it should sit without rocking.",
+          "Grade on the 3.1 certificate the same as the order."
+        ]
+      },
+      {
+        "h2": "Common Threaded Boss Mistakes",
+        "bullets": [
+          "Ordering a boss from a drawing that shows a threadolet, or the reverse; the two follow different standards.",
+          "Leaving out the class, which B16.11 needs to fix the dimensions.",
+          "Assuming a BSPT thread: B16.11 threaded fittings are cut to ASME B1.20.1 (NPT), so any other thread must be named and agreed in writing."
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.wermac.org/fittings/dim_thd_couplings.html",
+      "https://www.blog.projectmaterials.com/quick-answers/pipe-fittings/what-is-coupling/",
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"
+    ]
   },
 };

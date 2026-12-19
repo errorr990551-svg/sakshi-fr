@@ -6513,68 +6513,84 @@
     "Category": "Forged Fittings",
     "Product Name": "45° Elbow",
     "URL Slug": "forged-fittings/45-degree-elbow",
-    "Meta Title (<=60 chars)": "45° Forged Elbow Manufacturer in Mumbai | ASME B16.11 Threaded",
-    "Meta Description (<=160 chars)": "Threaded 45° forged elbows to ASME B16.11 in F304L and F316L. Centre-to-end C for Class 2000, 3000 and 6000, offset tips. Quote in 30 minutes.",
-    "H1 Tag": "45° Forged Threaded Elbow Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Title (<=60 chars)": "Stainless Forged 45 Degree Elbow | ASME B16.11 Threaded",
+    "Meta Description (<=160 chars)": "Threaded 45° forged elbows in F304L and F316L to ASME B16.11: centre-to-end C for Class 2000, 3000 and 6000, and offset arithmetic. Quote in 30 minutes.",
+    "H1 Tag": "Stainless Steel Forged 45 Degree Elbows, Threaded",
     "Primary Keyword": "45° elbow manufacturer India",
     "Secondary Keywords (3-5)": "45° elbow supplier, forged 45° elbow, ASME B16.11 45° elbow",
-    "Key Specs": "Specification | Value\nProduct | 45° Elbow\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Female NPT to ASME B1.20.1, or as stated on your drawing\nClass | 2000, 3000 or 6000: name it in your RFQ\nAngle | 45°\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Offsets and gentle changes of direction in threaded lines",
+    "Key Specs": "Specification | Value\nProduct | Elbow, 45°, threaded\nEnds | Female NPT both ends, ASME B1.20.1\nClass | 2000, 3000 or 6000\nKey dimension | C, from where the centrelines meet to each outlet end (table below)\nGrade | ASTM A182 F304, F304L, F316 or F316L\nSame C across classes | NPS 2-1/2 and up for Class 2000 and 3000; NPS 4 for all three\nIn ASME B16.11-2021 | Threaded elbows, tees and crosses: Table 6.1-3",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'90° Elbow' -> https://steelmanufacturer.in/forged-fittings/90-degree-elbow/\n'Street Elbow' -> https://steelmanufacturer.in/forged-fittings/street-elbow/\n'Hex Nipple' -> https://steelmanufacturer.in/forged-fittings/hex-nipple/\n'Equal Tee' -> https://steelmanufacturer.in/forged-fittings/equal-tee/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A threaded forged 45° elbow turns a line through half a right angle; two in series make an offset round an obstacle. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives centre-to-end C for Class 2000, 3000 and 6000 in millimetres. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "From NPS 2-1/2 up, the 45° elbows of Class 2000 and 3000 share the same C, and at NPS 4 all three classes measure 79 mm, so changing class there does not move an offset. Below NPS 2-1/2, each step up in class adds length. For lines larger than NPS 4, B16.11 no longer applies and buttweld elbows to ASME B16.9 take over. Sakshi Forge supplies threaded 45° elbows in ASTM A182 F304, F304L, F316 and F316L.",
     "Image": "/45elbow.webp",
     "FAQs": [
       {
         "q": "What is the centre-to-end of a 2 inch Class 3000 45° elbow?",
-        "a": "44 mm, as published by Wermac from ASME B16.11. Confirm against the edition named on your order."
+        "a": "44 mm, from Wermac's ASME B16.11 table. Check against the edition named on your order."
       },
       {
         "q": "Does class change the size of a 45° elbow?",
-        "a": "Below NPS 2-1/2 it does. From NPS 2-1/2 up, Class 2000 and 3000 have the same centre-to-end C, and at NPS 4 all three classes share 79 mm."
+        "a": "Below NPS 2-1/2 it does: each class up adds length. From NPS 2-1/2, Class 2000 and 3000 share the same C, and at NPS 4 all three classes measure 79 mm."
       },
       {
-        "q": "Which grades of 45° elbow do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Ask for other grades in your RFQ."
+        "q": "How do I work out an offset with two 45° elbows?",
+        "a": "Multiply the offset by 1.414 to get the travel, the centre-to-centre length along the sloping leg. Take C off for each elbow, and what is left is the length of nipple showing between them; add the thread engaged at each end to get the nipple to order."
+      },
+      {
+        "q": "When should I use a 45° elbow instead of a 90° elbow?",
+        "a": "Where the line has to step sideways past an obstacle and carry on in the same direction: two 45° elbows do it with a gentler turn than two 90° elbows. For a right-angle change of direction, use a 90° elbow."
+      },
+      {
+        "q": "Are there threaded 45° elbows larger than 4 inch in B16.11?",
+        "a": "No; the threaded B16.11 tables stop at NPS 4. Larger lines use buttweld 45° elbows to ASME B16.9."
       }
     ],
-    "TL;DR": "Threaded 45° forged elbows to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with centre-to-end C by class. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A forged 45° elbow turns a threaded line through half a right angle. Two of them make an offset that takes a run past an obstacle with a gentler change of direction than two 90° turns. In ASME B16.11 the size is set by the centre-to-end C, published for Class 2000, 3000 and 6000; both ends are female NPT.",
+    "Key Features": "Female NPT at both ends; Centre-to-end C tabled for Class 2000, 3000 and 6000; Pairs into offsets around obstacles; NPS 1/2 to 4 in the B16.11 tables",
+    "Applications": "Sloping drain and vent runs, Gentle changes of direction in threaded lines, Offsets around beams and other pipes"
   },
   {
     "S.No": "209",
     "Category": "Forged Fittings",
     "Product Name": "Street Elbow",
     "URL Slug": "forged-fittings/street-elbow",
-    "Meta Title (<=60 chars)": "Street Elbow Manufacturer in Mumbai | ASME B16.11 Male x Female",
-    "Meta Description (<=160 chars)": "Forged street elbows (male x female NPT) to ASME B16.11 in F304L and F316L. Class 3000 and 6000 centre-to-end table, NPS 1/2 to 2. Quote in 30 minutes.",
-    "H1 Tag": "Forged Street Elbow Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Title (<=60 chars)": "Forged Steel Street Elbow | ASME B16.11 Male x Female",
+    "Meta Description (<=160 chars)": "Threaded 90° street elbows to ASME B16.11 in F304L and F316L, Class 3000 and 6000, NPS 1/2 to 2: centre-to-end table and when to use one. Quote in 30 min.",
+    "H1 Tag": "Forged Steel Street Elbows, 90° Male x Female NPT",
     "Primary Keyword": "street elbow manufacturer India",
     "Secondary Keywords (3-5)": "street elbow supplier, forged street elbow, ASME B16.11 street elbow",
-    "Key Specs": "Specification | Value\nProduct | Street Elbow (90°, male x female)\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | NPT to ASME B1.20.1: one female end, one male end\nClass | 3000 or 6000: name it in your RFQ\nSize range in the standard tables | NPS 1/2 to 2\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Tight corners where a nipple and standard elbow would not fit",
+    "Key Specs": "Specification | Value\nProduct | Street elbow, 90°, male x female\nEnds | One female and one male NPT, ASME B1.20.1\nClass | 3000 or 6000\nSize range in the tables | NPS 1/2 to 2\nDimensions | A, centre to female end; C, centre to male end (table below)\nGrade | ASTM A182 F304, F304L, F316 or F316L\nListed in ASME B16.11-2021 | Table 6.1-4, Threaded Street Elbows",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'90° Elbow' -> https://steelmanufacturer.in/forged-fittings/90-degree-elbow/\n'45° Elbow' -> https://steelmanufacturer.in/forged-fittings/45-degree-elbow/\n'Hex Nipple' -> https://steelmanufacturer.in/forged-fittings/hex-nipple/\n'Close Nipple' -> https://steelmanufacturer.in/forged-fittings/close-nipple/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A street elbow is a 90° elbow with one female and one male NPT end, so it screws straight into a fitting without a nipple. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives centre to female end and centre to male end for Class 3000 and 6000, NPS 1/2 to 2. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "The male end is threaded like a plug and the female end like an ordinary elbow outlet, so one fitting replaces an elbow and a nipple. Name the class, 3000 or 6000, and the NPS. Above NPS 2 the B16.11 tables have no street elbow, and an elbow with a nipple is the usual answer. Sakshi Forge supplies street elbows in ASTM A182 F304, F304L, F316 and F316L, and every lot comes with an EN 10204 type 3.1 certificate.",
     "Image": "/streetelbow.webp",
     "FAQs": [
       {
         "q": "What is a street elbow?",
-        "a": "A 90° elbow with a female thread at one end and a male thread at the other, so it screws directly into a fitting or valve without a nipple."
+        "a": "A 90° elbow with a female thread at one end and a male thread at the other, so it screws straight into a fitting or valve without a nipple."
       },
       {
         "q": "What are the dimensions of a 1 inch Class 3000 street elbow?",
-        "a": "Centre to female end 44 mm and centre to male end 57 mm, as published by Wermac from ASME B16.11."
+        "a": "44 mm from the centre to the female end and 57 mm from the centre to the male end, from Wermac's ASME B16.11 table."
       },
       {
         "q": "Is a Class 6000 street elbow bigger?",
-        "a": "Yes. From NPS 1/2 to 1-1/2, each Class 6000 street elbow has the same centre-to-end figures as the Class 3000 street elbow one size larger."
+        "a": "Yes. From NPS 1/2 to 1-1/2, each Class 6000 street elbow has the A and C of the Class 3000 street elbow one size larger."
       },
       {
-        "q": "Which grades do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
+        "q": "Is there a 3 inch street elbow in ASME B16.11?",
+        "a": "The Wermac tables taken from ASME B16.11 stop at NPS 2. For a larger threaded corner, a standard elbow and a nipple are the usual answer."
+      },
+      {
+        "q": "How long is the male thread on a street elbow?",
+        "a": "The Wermac minimum is 14 mm on an NPS 1/2 elbow and 22 mm on an NPS 2 one, the same figures as the thread of a hex plug of that size."
       }
     ],
-    "TL;DR": "Forged street elbows to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, Class 3000 and 6000, NPS 1/2 to 2. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A street elbow is a 90° threaded elbow with one female and one male NPT end. Its male end goes straight into a fitting or valve, which removes one nipple and one joint from a tight corner. Wermac's ASME B16.11 tables list street elbows from NPS 1/2 to 2, in Class 3000 and Class 6000.",
+    "Key Features": "One female and one male NPT end; Removes the nipple a standard elbow would need; Class 3000 and 6000, NPS 1/2 to 2; Male side longer than the female side",
+    "Applications": "Tight corners at valves and pumps, Gauge and instrument take-offs, Short drain and vent assemblies"
   },
   {
     "S.No": "210",
@@ -6689,36 +6705,42 @@
     "Category": "Forged Fittings",
     "Product Name": "Cross",
     "URL Slug": "forged-fittings/cross",
-    "Meta Title (<=60 chars)": "Forged Cross Manufacturer in Mumbai | ASME B16.11 Threaded",
-    "Meta Description (<=160 chars)": "Threaded forged crosses to ASME B16.11 in F304L and F316L. Centre-to-end by class 2000/3000/6000 and face-to-face table. Quote in 30 minutes.",
-    "H1 Tag": "Forged Threaded Cross Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Title (<=60 chars)": "SS Forged Cross Fitting | Threaded ASME B16.11 Sizes",
+    "Meta Description (<=160 chars)": "Threaded stainless forged crosses to ASME B16.11 in F304L and F316L: centre-to-end by class, length across outlets, class vs pipe schedule. Quote in 30 min.",
+    "H1 Tag": "Threaded Forged Steel Cross Fittings (Four-Way), ASME B16.11",
     "Primary Keyword": "cross manufacturer India",
     "Secondary Keywords (3-5)": "cross supplier, forged cross, ASME B16.11 cross",
-    "Key Specs": "Specification | Value\nProduct | Cross (four-way)\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Female NPT to ASME B1.20.1, or as stated on your drawing\nClass | 2000, 3000 or 6000: name it in your RFQ\nOutlets | Four, at 90°; equal or reducing as stated on the RFQ\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Headers and points where flow splits or joins in several directions",
+    "Key Specs": "Specification | Value\nProduct | Cross (four-way), threaded\nOutlets | Four female NPT, ASME B1.20.1; equal, or reducing as named on the RFQ\nClass | 2000, 3000 or 6000\nKey dimension | Centre-to-end A by class (table below); 2 x A across opposite outlets\nGrade | ASTM A182 F304, F304L, F316 or F316L\nClass vs pipe wall | Rated against Sch 80/XS (2000), Sch 160 (3000) and XXS (6000) pipe\nReducing outlets | Named by the method in Figure 3.2-1 of ASME B16.11-2021",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Equal Tee' -> https://steelmanufacturer.in/forged-fittings/equal-tee/\n'Reducing Tee' -> https://steelmanufacturer.in/forged-fittings/reducing-tee/\n'90° Elbow' -> https://steelmanufacturer.in/forged-fittings/90-degree-elbow/\n'Hex Plug' -> https://steelmanufacturer.in/forged-fittings/hex-plug/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A forged threaded cross has four female NPT outlets at 90° and, at the same class and size, the same centre-to-end dimension as a tee or 90° elbow. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives centre-to-end A for Class 2000, 3000 and 6000, with the face-to-face length across two outlets. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "The figure a piping designer needs is A, from the centre of the cross to the end of each outlet; twice A gives the length across two opposite outlets for a spool drawing. A higher class makes the body longer and thicker for the same thread, so a change of class on a built site needs a clearance check. Sakshi Forge supplies threaded crosses in ASTM A182 F304, F304L, F316 and F316L, with equal outlets or reducing outlets as named on the RFQ.",
     "Image": "/cross.webp",
     "FAQs": [
       {
         "q": "What is the centre-to-end of a 1 inch Class 3000 threaded cross?",
-        "a": "44 mm, as published by Wermac from ASME B16.11, so the length across two opposite outlets is 88 mm. Confirm against the edition named on your order."
+        "a": "44 mm, from Wermac's ASME B16.11 table, so two opposite outlets measure 88 mm end to end. Check against the edition named on your order."
       },
       {
         "q": "Is a cross the same size as a tee?",
-        "a": "In the Wermac B16.11 tables, a threaded tee and cross of the same class and NPS share the same centre-to-end A and band outside diameter D, and so does a 90° elbow."
+        "a": "For the main figures, yes: at the same class and NPS, Wermac lists the same centre-to-end A and band diameter D for a threaded tee, a cross and a 90° elbow."
+      },
+      {
+        "q": "Which class of threaded cross goes with Schedule 160 pipe?",
+        "a": "ASME B16.11 rates a threaded Class 3000 fitting against Schedule 160 pipe, Class 2000 against Schedule 80 or XS and Class 6000 against XXS (Table 2.1.1-1, as listed by Engineering ToolBox). Your piping class sheet makes the final call."
+      },
+      {
+        "q": "How are the outlets of a reducing cross named?",
+        "a": "The standard has its own figure for this: Figure 3.2-1 in the 2021 edition. If you are unsure of the order, attach a sketch with the size written against each outlet."
       },
       {
         "q": "Does a higher class cross take more space?",
-        "a": "Yes. From NPS 1/2 to 1-1/2, a Class 3000 cross has the centre-to-end of a Class 2000 cross one size larger, and Class 6000 that of Class 3000 one size larger."
-      },
-      {
-        "q": "Which grades of forged cross do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
+        "a": "Yes. From NPS 1/2 to 1-1/2 a Class 3000 cross has the centre-to-end of a Class 2000 cross one size up, and a Class 6000 cross that of a Class 3000 cross one size up."
       }
     ],
-    "TL;DR": "Threaded forged crosses to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with a centre-to-end table by class. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A forged cross joins four threaded lines at one point through four female NPT outlets at 90°. In ASME B16.11 a cross shares its centre-to-end dimension A with a tee and a 90° elbow of the same class, so it drops into a layout already drawn for a tee. Threaded crosses come in Class 2000, 3000 and 6000.",
+    "Key Features": "Four female NPT outlets at 90°; Same centre-to-end as a tee of equal class and size; Class 2000, 3000 and 6000; Equal or reducing outlets",
+    "Applications": "Points where one line feeds three branches, Small threaded manifolds, A spare outlet plugged for later use"
   },
   {
     "S.No": "214",
@@ -6765,32 +6787,42 @@
     "Category": "Forged Fittings",
     "Product Name": "Half Coupling",
     "URL Slug": "forged-fittings/half-coupling",
-    "Meta Title (<=60 chars)": "Half Coupling Manufacturer in Mumbai | ASME B16.11 Threaded",
-    "Meta Description (<=160 chars)": "Forged half couplings to ASME B16.11 in F304L and F316L for threaded outlets. OD and thread table for Class 3000 and 6000, RFQ list. Quote in 30 minutes.",
-    "H1 Tag": "Forged Half Coupling Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Title (<=60 chars)": "Forged Half Coupling, Threaded | ASME B16.11 Outlets",
+    "Meta Description (<=160 chars)": "Forged stainless half couplings to ASME B16.11 for threaded outlets: Class 3000 and 6000 OD, thread lengths, and the length and weld notes an RFQ needs.",
+    "H1 Tag": "Forged Half Couplings for Threaded Outlets, ASME B16.11",
     "Primary Keyword": "half coupling manufacturer India",
     "Secondary Keywords (3-5)": "half coupling supplier, forged half coupling, ASME B16.11 half coupling",
-    "Key Specs": "Specification | Value\nProduct | Half Coupling\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Female NPT to ASME B1.20.1 at one end, or as stated on your drawing\nClass | 3000 or 6000: name it in your RFQ\nLength | As per your drawing, confirmed on the quotation\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Threaded outlets for gauges, thermowells, vents, drains and small branches",
+    "Key Specs": "Specification | Value\nProduct | Half coupling, threaded\nEnds | Female NPT (ASME B1.20.1) at one end; plain end welded to the run or vessel\nClass | 3000 or 6000\nOutside diameter D, NPS 1/2 to 4 | Class 3000: 28 to 140 mm; Class 6000: 38 to 159 mm\nLength | From your drawing; confirmed on the quotation\nGrade | ASTM A182 F304, F304L, F316 or F316L\nWeld | Usually a fillet weld round the base; state any other end preparation",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Full Coupling' -> https://steelmanufacturer.in/forged-fittings/full-coupling/\n'Threadolet' -> https://steelmanufacturer.in/forged-fittings/threadolet/\n'Threaded Boss' -> https://steelmanufacturer.in/forged-fittings/threaded-boss/\n'Hex Plug' -> https://steelmanufacturer.in/forged-fittings/hex-plug/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A half coupling is threaded female NPT at one end; the plain end is usually welded to a pipe, header or vessel to make a threaded outlet. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives outside diameter for Class 3000 and 6000 and the minimum thread lengths in millimetres. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "The outside diameter D is the footprint the weld runs around, so it decides how well the part sits on a small run pipe: at NPS 1 it is 44 mm in Class 3000 and 57 mm in Class 6000. The length is not in the table, so it comes from your drawing and is confirmed on the quotation. Sakshi Forge supplies half couplings in ASTM A182 F304, F304L, F316 and F316L; give the run pipe or vessel material as well, so the coupling grade can be matched to it.",
     "Image": "/halfcoupling.webp",
     "FAQs": [
       {
         "q": "What is a half coupling used for?",
-        "a": "It is usually welded onto a pipe, header or vessel to give a threaded outlet for a gauge, thermowell, vent, drain or small branch."
+        "a": "It is welded onto a pipe, header or vessel to give a threaded outlet for a gauge, thermowell, vent, drain, sample point or small branch."
       },
       {
         "q": "What is the outside diameter of a 1 inch half coupling?",
-        "a": "44 mm in Class 3000 and 57 mm in Class 6000, from the Wermac table for threaded full and half couplings to ASME B16.11."
+        "a": "44 mm in Class 3000 and 57 mm in Class 6000, from Wermac's table for threaded full and half couplings to ASME B16.11."
       },
       {
         "q": "How long is a half coupling?",
-        "a": "The Wermac table gives no separate half-coupling length, so the length is taken from your drawing and confirmed on the quotation."
+        "a": "Wermac's table gives no separate half-coupling length, so take it from your drawing; we confirm it on the quotation."
+      },
+      {
+        "q": "Half coupling or threadolet?",
+        "a": "The half coupling is just a plain sleeve sitting on the run. On larger headers, a contoured branch outlet such as a threadolet spreads the stress better, as projectmaterials notes; on smaller headers the half coupling is the simpler choice."
+      },
+      {
+        "q": "Which end of a half coupling is welded?",
+        "a": "The plain end, set over a hole cut in the run pipe or vessel. The threaded end faces out and takes the plug, gauge or nipple."
       }
     ],
-    "TL;DR": "Forged half couplings to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with OD and thread figures. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "Half couplings are short forged sleeves, threaded female NPT at one end only. The plain end is welded onto a pipe, header or vessel over a hole, giving a threaded outlet for a gauge, thermowell, vent, drain or small branch. Wermac's B16.11 coupling table gives its outside diameter and thread lengths for Class 3000 and 6000, but no separate length.",
+    "Key Features": "Female NPT at one end, plain end for welding; Class 3000 and 6000 outside diameters tabled; Length taken from your drawing; Outlets for gauges, thermowells, vents and drains",
+    "Applications": "Gauge and thermowell connections, High-point vents and low-point drains, Sample points, Small threaded branches on headers"
   },
   {
     "S.No": "216",
@@ -6829,32 +6861,42 @@
     "Category": "Forged Fittings",
     "Product Name": "Full Coupling",
     "URL Slug": "forged-fittings/full-coupling",
-    "Meta Title (<=60 chars)": "Full Coupling Manufacturer in Mumbai | ASME B16.11 Class 6000",
-    "Meta Description (<=160 chars)": "Forged full couplings to ASME B16.11 in F304L and F316L. Class 6000 length, OD and thread length table, how to check both ends. Quote in 30 minutes.",
-    "H1 Tag": "Forged Full Coupling Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Title (<=60 chars)": "SS Forged Full Coupling | ASME B16.11 Class 3000 & 6000",
+    "Meta Description (<=160 chars)": "Stainless forged full couplings to ASME B16.11 in F304L and F316L: Class 6000 length, OD and thread table, and when a union fits better. Quote in 30 minutes.",
+    "H1 Tag": "Forged Full Couplings (Threaded) to ASME B16.11",
     "Primary Keyword": "full coupling manufacturer India",
     "Secondary Keywords (3-5)": "full coupling supplier, forged full coupling, ASME B16.11 full coupling",
-    "Key Specs": "Specification | Value\nProduct | Full Coupling\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Female NPT to ASME B1.20.1 at both ends, or as stated on your drawing\nClass | 3000 or 6000: name it in your RFQ\nEnds | Same NPS both ends\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Extending threaded lines and joining two pipe lengths",
+    "Key Specs": "Specification | Value\nProduct | Full coupling (equal), threaded\nEnds | Female NPT, ASME B1.20.1, both ends the same NPS\nClass | 3000 or 6000\nLength A | Same for both classes: 48 mm at NPS 1/2 up to 121 mm at NPS 4\nOutside diameter D, Class 6000 | 38 mm at NPS 1/2 up to 159 mm at NPS 4\nGrade | ASTM A182 F304, F304L, F316 or F316L\nPipe wall used for rating | Sch 160 for Class 3000; XXS for Class 6000\nTable in ASME B16.11-2021 | 6.1-5, shared with threaded bosses, caps and couplets",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Coupling' -> https://steelmanufacturer.in/forged-fittings/coupling/\n'Half Coupling' -> https://steelmanufacturer.in/forged-fittings/half-coupling/\n'Reducing Coupling' -> https://steelmanufacturer.in/forged-fittings/reducing-coupling/\n'Hex Nipple' -> https://steelmanufacturer.in/forged-fittings/hex-nipple/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A full coupling is threaded female NPT from both ends and joins two pipes of the same size in a straight line. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives Class 6000 length, outside diameter and minimum thread lengths in millimetres. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "The table below gives the Class 6000 figures: A for overall length, D for outside diameter, and two thread lengths at each end, B (minimum perfect thread) and J (minimum useful thread). A short thread at one end is not made good by a long thread at the other, so both ends need gauging. Because the pipes are held by their threads, the coupling cannot be removed without turning a pipe. Sakshi Forge supplies full couplings in ASTM A182 F304, F304L, F316 and F316L.",
     "Image": "/fullcoupling.webp",
     "FAQs": [
       {
         "q": "What are the dimensions of a 1/2 inch Class 6000 full coupling?",
-        "a": "Length 48 mm and outside diameter 38 mm, with a minimum perfect thread of 10.9 mm and useful thread of 13.6 mm at each end, as published by Wermac from ASME B16.11."
+        "a": "Length A 48 mm and outside diameter D 38 mm, with at least 10.9 mm of perfect thread (B) and 13.6 mm of useful thread (J) at each end, from Wermac's ASME B16.11 table."
+      },
+      {
+        "q": "Is a Class 3000 full coupling shorter than a Class 6000?",
+        "a": "No. Wermac gives the same length for both classes at every size; only the outside diameter changes. At NPS 1, Class 6000 measures 57 mm across against 44 mm for Class 3000."
       },
       {
         "q": "Can a full coupling be taken apart?",
-        "a": "Not without turning one of the pipes, because both are held by the threads. Where a joint must be opened later, a union is the usual choice."
+        "a": "Not without turning one of the pipes, since both are held by the threads. Where the joint must be opened later, fit a union."
       },
       {
-        "q": "Which grades do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
+        "q": "Full coupling or half coupling: which do I need?",
+        "a": "Choose by what the part connects. Pipe to pipe in a straight run: the full coupling on this page, threaded on both sides. A new outlet on a header or vessel: a half coupling, with one threaded end and one plain end that is welded on."
+      },
+      {
+        "q": "Full coupling or reducing coupling?",
+        "a": "Use a full coupling when both pipes have the same NPS, and a reducing coupling when the sizes differ, for example 1 x 3/4."
       }
     ],
-    "TL;DR": "Forged full couplings to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with a Class 6000 dimension table. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A full coupling is a forged sleeve with female NPT at both ends: two pipes of equal NPS screw in from opposite sides and meet inside it. Wermac's B16.11 coupling table gives Class 3000 and 6000 the same length, with a larger outside diameter for Class 6000. It makes a permanent joint; where the line must open later, fit a union.",
+    "Key Features": "Female NPT at both ends, same NPS; Class 3000 and 6000 share the same length; Class 6000 has the larger outside diameter; Thread lengths B and J tabled for each end",
+    "Applications": "Extending threaded lines, Joining two lengths of the same NPS, Permanent joints in small-bore utility piping"
   },
   {
     "S.No": "218",
@@ -7253,32 +7295,42 @@
     "Category": "Forged Fittings",
     "Product Name": "Square Head Plug",
     "URL Slug": "forged-fittings/square-head-plug",
-    "Meta Title (<=60 chars)": "Square Head Plug Manufacturer in Mumbai | ASME B16.11 Sizes",
-    "Meta Description (<=160 chars)": "Stainless square head plugs to ASME B16.11 in F304L and F316L. Thread length, square height and width table in mm, RFQ checklist. Quote in 30 minutes.",
-    "H1 Tag": "Square Head Plug Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Title (<=60 chars)": "Forged Square Head Plug, Threaded | ASME B16.11 Sizes",
+    "Meta Description (<=160 chars)": "Stainless square head plugs to ASME B16.11 in F304L and F316L: thread length, square height and width in mm, and when to pick a square head. Quote in 30 min.",
+    "H1 Tag": "Threaded Square Head Plugs in Forged Stainless Steel",
     "Primary Keyword": "square head plug manufacturer India",
     "Secondary Keywords (3-5)": "square head plug supplier, forged square head plug, ASME B16.11 square head plug",
-    "Key Specs": "Specification | Value\nProduct | Square Head Plug\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11\nThread | Male NPT to ASME B1.20.1, or as stated on your drawing\nHead | Raised square, turned with a square socket or pipe wrench\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Ports with little room beside them; like-for-like replacement in older systems",
+    "Key Specs": "Specification | Value\nProduct | Square head plug\nHead | Raised square; minimum height C and width across flats B in the table below\nThread | Male NPT, ASME B1.20.1; minimum length E as for a hex plug of the same NPS\nTools | Square socket or pipe wrench\nGrade | ASTM A182 F304, F304L, F316 or F316L\nStandard | ASME B16.11; the 2021 edition gives plug and bushing dimensions in Table 6.1-6",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Hex Plug' -> https://steelmanufacturer.in/forged-fittings/hex-plug/\n'Round Head Plug' -> https://steelmanufacturer.in/forged-fittings/round-head-plug/\n'Bull Plug' -> https://steelmanufacturer.in/forged-fittings/bull-plug/\n'Bushing' -> https://steelmanufacturer.in/forged-fittings/bushing/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A square head plug has a raised square on top of a male NPT thread. The square is compact, so it fits ports with little room beside them and is turned with a square socket or pipe wrench. Sakshi Forge, Mumbai, supplies square head plugs to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L; name any other grade in your RFQ. The table below gives the minimum thread length, square height and width in millimetres. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "Three minimum figures describe the part: thread length E, square height C and width across the flats B. The square is narrow: at NPS 1 it is at least 21 mm across its flats, while a hex plug of the same size measures 35 mm across flats. That difference lets the plug fit where a hex head or a spanner would foul a valve body or a wall. Sakshi Forge supplies them in ASTM A182 F304, F304L, F316 and F316L.",
     "Image": "/squareheadplig.webp",
     "FAQs": [
       {
         "q": "What size is the square on a 1 inch square head plug?",
-        "a": "For ASME B16.11, the published minimum width across flats at NPS 1 is 21 mm and the minimum square height is 13 mm, as published by Wermac. Confirm against the edition named on your order."
+        "a": "Wermac's ASME B16.11 table gives a minimum width across flats of 21 mm and a minimum square height of 13 mm at NPS 1. Check against the edition named on your order."
       },
       {
-        "q": "When should I use a square head plug instead of a hex plug?",
-        "a": "Where space beside the port is tight, or where an existing system already uses square-head plugs and tools. The minimum thread length is the same as a hex plug of the same size."
+        "q": "Does a square head plug have a shorter thread than a hex plug?",
+        "a": "No. In the Wermac tables the minimum thread length E is the same for both at every size listed up to NPS 3; at NPS 1 it is 19 mm for each."
       },
       {
-        "q": "Which grades of square head plug do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Ask for other grades in your RFQ."
+        "q": "Why choose a square head instead of a hex head?",
+        "a": "Mainly for space: the square is much narrower than a hex of the same size, at least 21 mm across at NPS 1 against 35 mm for a hex plug. A plant already fitted with square-head plugs can also keep using the same tools."
+      },
+      {
+        "q": "Why is NPS 4 missing from the table?",
+        "a": "The width printed for NPS 4 breaks the pattern of the smaller sizes and could not be confirmed, so that row is omitted. Take the NPS 4 head size from the standard itself."
+      },
+      {
+        "q": "What tool should be used on a square head plug?",
+        "a": "A square socket that fits the flats closely, or a pipe wrench. A loose socket or an adjustable spanner can round the corners of a small square."
       }
     ],
-    "TL;DR": "Square head plugs to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with a dimension table in mm and an EN 10204 3.1 certificate. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A square head plug is a solid male NPT plug topped by a small raised square, turned with a square socket or a pipe wrench. It suits ports with little room around them. In ASME B16.11 its thread length matches a hex plug of the same size, so swapping head types does not change how far the plug engages.",
+    "Key Features": "Solid body with a small raised square head; Turned with a square socket or a pipe wrench; Same minimum thread length as a hex plug; Tapered male thread, NPT per ASME B1.20.1",
+    "Applications": "Ports beside valve bodies or walls, Like-for-like replacement in older plants, Drain and instrument ports with little clearance"
   },
   {
     "S.No": "230",
@@ -7321,76 +7373,88 @@
     "Category": "Forged Fittings",
     "Product Name": "Bull Plug",
     "URL Slug": "forged-fittings/bull-plug",
-    "Meta Title (<=60 chars)": "Bull Plug Manufacturer in Mumbai | Solid & Hollow Types",
-    "Meta Description (<=160 chars)": "Stainless bull plugs in A182 F304L/F316L: B16.11 round head, MSS SP-95 hollow bevel-end and threaded-tapped types, size table, RFQ list. Quote in 30 min.",
-    "H1 Tag": "Bull Plug Manufacturer in Mumbai: Round Head and Hollow Bull Plugs",
+    "Meta Title (<=60 chars)": "Bull Plug Supplier in India | Round, Hex & Hollow Types",
+    "Meta Description (<=160 chars)": "Stainless bull plugs in F304L and F316L: B16.11 round head length and head sizes, hollow SP-95 types, an RFQ line and arrival checks. Quote in 30 min.",
+    "H1 Tag": "Stainless Steel Bull Plugs: Round Head, Hex and Hollow Types",
     "Primary Keyword": "bull plug manufacturer India",
     "Secondary Keywords (3-5)": "bull plug supplier, forged bull plug, ASME B16.11 bull plug",
-    "Key Specs": "Specification | Value\nProduct | Bull Plug (round head plug)\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (if your drawing names MSS SP-95, send it with the RFQ)\nThread | Male NPT to ASME B1.20.1, or as stated on your drawing\nHead | Plain round head, no wrench flats\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Permanent closures of pipe ends, headers and drain stubs",
+    "Key Specs": "Specification | Value\nProduct | Bull plug (ASME B16.11 round head plug)\nBody | Solid forging with no wrench flats\nSize figures | Minimum length A and head diameter D, NPS 1/2 to 4 (table below)\nThread | Male NPT, ASME B1.20.1\nGrade | ASTM A182 F304, F304L, F316 or F316L\nHollow types | MSS SP-95: bevel end for butt welding, or male thread with a tapped head\nDimension table in ASME B16.11-2021 | Table 6.1-6, Plugs and Bushings",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Round Head Plug' -> https://steelmanufacturer.in/forged-fittings/round-head-plug/\n'Hex Plug' -> https://steelmanufacturer.in/forged-fittings/hex-plug/\n'Square Head Plug' -> https://steelmanufacturer.in/forged-fittings/square-head-plug/\n'Pipe Cap' -> https://steelmanufacturer.in/forged-fittings/pipe-cap/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A bull plug in threaded small-bore piping is the round head plug of ASME B16.11: a solid forged plug with a male NPT thread and a plain round head that is close to the pipe OD. Sakshi Forge, Mumbai, supplies stainless bull plugs in ASTM A182 F304, F304L, F316 and F316L; other grades can be asked for in your RFQ. Check whether your drawing names ASME B16.11 or MSS SP-95 before you order, because the two parts differ. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 or send your list for a quotation within 30 minutes. Bull plugs to MSS SP-95 are a different part: hollow or solid male closures sized by NPS, with threaded, bevelled (for butt welding) or plain ends; a drilled-and-tapped SP-95 bull plug has a thicker head to carry the tapped thread.",
+    "Product Description": "Two figures size a round head plug: the minimum overall length A and the head diameter D. At every size in the table below, D is within 1 mm of the outside diameter of pipe of the same NPS, which is why a fitted plug looks like a short, closed stub of pipe. The plain head gives a spanner nothing to grip, so this plug suits closures that stay shut, such as header ends, drain stubs and outlets kept for a later tie-in. Sakshi Forge supplies it in ASTM A182 F304, F304L, F316 and F316L; for an MSS SP-95 hollow plug, attach the drawing to your enquiry.",
     "Image": "/bull plug.webp",
     "FAQs": [
       {
         "q": "Is a bull plug the same as a round head plug?",
-        "a": "In threaded small-bore piping, usually yes: the name refers to the ASME B16.11 round head plug. The name is also used for bull plugs to MSS SP-95, a separate standard, so check which one your drawing names."
-      },
-      {
-        "q": "What is a hollow bull plug with a welding bevel?",
-        "a": "It is an MSS SP-95 bull plug: a hollow forged closure sized by NPS, with its open end bevelled so it can be butt-welded to the pipe. Send the NPS, pipe schedule, grade and drawing, and we confirm in writing whether we can supply it to SP-95."
-      },
-      {
-        "q": "What is a hollow bull plug that is threaded and tapped?",
-        "a": "It is an MSS SP-95 bull plug with a male thread on its open end and a threaded hole drilled through the head, usually for a gauge, vent or drain. SP-95 asks for a thicker head on tapped plugs so it can carry the thread length of ASME B1.20.1. Name the tapping size in the RFQ."
+        "a": "In threaded small-bore piping, usually yes: drawings there use bull plug for the ASME B16.11 round head plug. In larger lines the same name can mean an MSS SP-95 bull plug, which is a different part, so check which standard the drawing names."
       },
       {
         "q": "How long is a 1 inch bull plug?",
-        "a": "For the ASME B16.11 round head plug, the minimum overall length at NPS 1 is 51 mm and the nominal head diameter is 33 mm, as published by Wermac. Confirm against the edition named on your order."
+        "a": "For the ASME B16.11 round head plug at NPS 1, Wermac gives a minimum length A of 51 mm and a nominal head diameter D of 33 mm. Check both against the edition named on your order."
       },
       {
-        "q": "Why is the head of a bull plug round?",
-        "a": "The head diameter is close to the outside diameter of the pipe of the same size, so the fitted plug looks like a short closed stub of pipe. It has no flats, which suits closures that are meant to stay in place."
+        "q": "What is a hollow bull plug with a welding bevel?",
+        "a": "An MSS SP-95 bull plug: a hollow forged closure sized by NPS, whose open end is bevelled for a butt weld to the pipe. Send the NPS, pipe schedule, grade and drawing, and we confirm in writing whether we can supply it."
       },
       {
-        "q": "Which grades of bull plug does Sakshi Forge supply?",
-        "a": "Stainless ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name any other grade in your RFQ."
+        "q": "What is a threaded and tapped bull plug?",
+        "a": "An MSS SP-95 bull plug with a male thread on its open end and a threaded hole through the head, usually for a gauge, vent or drain. SP-95 calls for a thicker head on tapped plugs so that it can hold a thread of ASME B1.20.1 length. State the tapping size in the RFQ."
+      },
+      {
+        "q": "Can a round head plug be removed with a spanner?",
+        "a": "Not easily. With no flats on the head, a pipe wrench is the usual tool, and its teeth can mark the head. For a port that is opened often, a hex head plug is the better choice."
+      },
+      {
+        "q": "Which standard should a bull plug RFQ name?",
+        "a": "ASME B16.11 for a solid threaded round head plug; MSS SP-95, with the drawing, for a hollow, bevel-end or tapped plug. If the drawing just says bull plug, ask the designer which one is meant before you order."
       }
     ],
-    "TL;DR": "Hollow bull plugs, whether bevelled for welding or threaded and tapped, are MSS SP-95 bull plugs sized by NPS. Sakshi Forge, Mumbai, supplies ASME B16.11 round head (bull) plugs in ASTM A182 F304/F304L/F316/F316L; for SP-95 hollow, bevel-end or tapped plugs, send the drawing and we confirm in writing. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A bull plug is a male closure for a female-threaded outlet. In small-bore threaded piping the name usually means the ASME B16.11 round head plug: solid, male NPT, with no wrench flats. Hollow plugs with a weld bevel or a tapped head are MSS SP-95 bull plugs, a separate part with its own standard.",
+    "Key Features": "Solid forged body with a plain round head; Head diameter within 1 mm of the matching pipe OD; Male NPT thread cut to ASME B1.20.1; Hollow MSS SP-95 versions with a weld bevel or a tapped head",
+    "Applications": "Header end closures, Drain stubs, Outlets kept for a later tie-in, Closures that are rarely opened"
   },
   {
     "S.No": "232",
     "Category": "Forged Fittings",
     "Product Name": "Bushing",
     "URL Slug": "forged-fittings/bushing",
-    "Meta Title (<=60 chars)": "Bushing Manufacturer in Mumbai | ASME B16.11 Hex Bushing vs Plug",
-    "Meta Description (<=160 chars)": "Forged threaded bushings to ASME B16.11 in F304L and F316L. Hex bushing vs hex plug: thread, across flats and hex height table. Quote in 30 minutes.",
-    "H1 Tag": "Forged Threaded Bushing Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Title (<=60 chars)": "Forged Threaded Bushing | ASME B16.11 Hex Head Sizes",
+    "Meta Description (<=160 chars)": "Forged stainless threaded bushings to ASME B16.11: hex bushing vs hex plug thread, flats and hex height, and choosing the reduction. Quote in 30 minutes, 24×7.",
+    "H1 Tag": "Forged Threaded Bushings (Hex Head) in Stainless Steel",
     "Primary Keyword": "bushing manufacturer India",
     "Secondary Keywords (3-5)": "bushing supplier, forged bushing, ASME B16.11 bushing",
-    "Key Specs": "Specification | Value\nProduct | Bushing\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Male NPT outside, female NPT inside, to ASME B1.20.1\nClass | As stated on your drawing\nHead | Hex head unless your drawing names another\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Reducing fitting outlets for gauges, small valves and smaller pipe",
+    "Key Specs": "Specification | Value\nProduct | Bushing, hex head, threaded\nThreads | Male NPT outside and female NPT inside, both to ASME B1.20.1\nMale end sizes in the table | NPS 1/2 to 4\nAcross flats | Same as a hex plug of the same NPS (35 mm at NPS 1)\nHex height | Bushing C, 5 to 13 mm across the table; plug J, 8 to 25 mm\nGrade | ASTM A182 F304, F304L, F316 or F316L\nCovered by ASME B16.11-2021 | The plugs and bushings table, 6.1-6",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Hex Bushing' -> https://steelmanufacturer.in/forged-fittings/hex-bushing/\n'Reducing Bushing' -> https://steelmanufacturer.in/forged-fittings/reducing-bushing/\n'Hex Plug' -> https://steelmanufacturer.in/forged-fittings/hex-plug/\n'Reducing Coupling' -> https://steelmanufacturer.in/forged-fittings/reducing-coupling/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A threaded bushing has a male NPT thread outside and a smaller female thread inside, and reduces a fitting outlet to a smaller pipe. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below sets the hex head bushing beside the hex plug: same thread length and spanner size, lower hexagon. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "That low hexagon is the detail to plan for: at NPS 1 it is 6 mm high against 10 mm on a hex plug, so a spanner has less flat to grip and a close-fitting one is needed. For gauges, small valves and instrument lines, a bushing is the shortest way to step down an outlet. Where the joint also carries bending or vibration, a one-size reduction is the weak case, covered on the reducing bushing page. Sakshi Forge supplies hex bushings in ASTM A182 F304, F304L, F316 and F316L.",
     "Image": "/bushing.webp",
     "FAQs": [
       {
         "q": "Does a hex bushing take the same spanner as a hex plug?",
-        "a": "Yes. At each NPS in the Wermac B16.11 tables, the nominal size across flats is the same for both, for example 35 mm at NPS 1. The bushing hexagon is lower: 6 mm against 10 mm."
+        "a": "Yes. At each NPS in Wermac's B16.11 tables the nominal size across flats is the same for both, for example 35 mm at NPS 1. The bushing's hexagon is lower: 6 mm against 10 mm."
       },
       {
         "q": "What does a bushing do?",
-        "a": "It screws into a female outlet and reduces it to a smaller female thread, so a smaller pipe, gauge or valve can be fitted."
+        "a": "It screws into a female outlet and turns it into a smaller female thread, so a smaller pipe, gauge or valve can be fitted."
       },
       {
-        "q": "Which grades do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
+        "q": "Bushing or reducing coupling?",
+        "a": "A bushing sits inside the outlet and adds no length; a reducing coupling is a sleeve with a different thread at each end. Where a one-size step carries loads other than pressure, the coupling is the safer choice."
+      },
+      {
+        "q": "Can two bushings be stacked for a bigger reduction?",
+        "a": "It can be done, but it adds a second threaded joint that can leak. Ask for one bushing with the full reduction instead."
+      },
+      {
+        "q": "How tall is the hex on a 2 inch bushing?",
+        "a": "At least 9 mm, from Wermac's B16.11 table, against 18 mm on a hex plug of the same size. Both take the same 63.5 mm spanner."
       }
     ],
-    "TL;DR": "Forged threaded bushings to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, compared with hex plugs. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A threaded bushing screws into a female outlet and reduces it to a smaller female thread: male NPT outside, female NPT inside. The ASME B16.11 hex head bushing takes the same spanner and has the same male thread length as a hex plug of its size, but its hexagon is only about half as tall.",
+    "Key Features": "Male NPT outside, smaller female NPT inside; Same spanner size as a hex plug of the same NPS; Hex about half the height of a plug hex; Shortest way to step down an outlet",
+    "Applications": "Reducing a tee outlet for a gauge, Small valves on larger outlets, Instrument connections, Stepping a coupling down to a smaller pipe"
   },
   {
     "S.No": "233",
@@ -7429,32 +7493,42 @@
     "Category": "Forged Fittings",
     "Product Name": "Reducing Bushing",
     "URL Slug": "forged-fittings/reducing-bushing",
-    "Meta Title (<=60 chars)": "Reducing Bushing Manufacturer in Mumbai | One-Size Caution",
-    "Meta Description (<=160 chars)": "Forged reducing bushings in F304L and F316L. Which one-size reductions the B16.11 caution covers, male thread length, safer options. Quote in 30 minutes.",
-    "H1 Tag": "Reducing Bushing Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Title (<=60 chars)": "Forged Reducing Bushing | ASME B16.11 Size Pairs",
+    "Meta Description (<=160 chars)": "Forged stainless reducing bushings: one-size pairs and male thread length, the B16.11 caution on one-step reductions, what to use under load. Quote in 30 min.",
+    "H1 Tag": "Forged Reducing Bushings: Size Pairs and the One-Size Caution",
     "Primary Keyword": "reducing bushing manufacturer India",
     "Secondary Keywords (3-5)": "reducing bushing supplier, forged reducing bushing, ASME B16.11 reducing bushing",
-    "Key Specs": "Specification | Value\nProduct | Reducing Bushing\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Male NPT outside, female NPT inside, to ASME B1.20.1\nClass | As stated on your drawing\nReduction | State male and female NPS, for example 1 x 1/2\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Stepping down outlets where loads are mainly internal pressure",
+    "Key Specs": "Specification | Value\nProduct | Reducing bushing, threaded\nThreads | Male and female NPT, ASME B1.20.1\nSize written as | Male x female NPS, for example 1 x 1/2\nOne-step pairs | 3/4 x 1/2 up to 4 x 3 (table below)\nLoad caution | One-size hex bushings: internal pressure only, no damaging external loads\nGrade | ASTM A182 F304, F304L, F316 or F316L\nAlternative under load | Reducing coupling",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Bushing' -> https://steelmanufacturer.in/forged-fittings/bushing/\n'Hex Bushing' -> https://steelmanufacturer.in/forged-fittings/hex-bushing/\n'Reducing Coupling' -> https://steelmanufacturer.in/forged-fittings/reducing-coupling/\n'Reducing Nipple' -> https://steelmanufacturer.in/forged-fittings/reducing-nipple/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A reducing bushing steps a female outlet down to a smaller thread; the size of the step decides where it can be used. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below lists one-step size pairs with the male thread length, and the page explains the caution on one-size reductions. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "Take one size to mean one step down the size list, such as 1 x 3/4 or 2 x 1-1/2. On such a pair the inner thread is cut close to the outer one and the wall between them is thin; bigger steps, such as 1 x 1/2, leave more metal. Where a one-step change must hold a hanging valve, a hose or a vibrating line, a reducing coupling carries the two threads in a full sleeve instead. Sakshi Forge supplies reducing bushings in ASTM A182 F304, F304L, F316 and F316L.",
     "Image": "/reducingbushing.webp",
     "FAQs": [
       {
         "q": "Is a one-size reducing bushing safe?",
-        "a": "A cautionary note on the Wermac B16.11 bushing page says hex head bushings of one-size reduction should not be used where they might be subject to harmful loads and forces other than internal pressures."
+        "a": "The caution is about loads, not pressure. Wermac's B16.11 bushing table says one-size hex bushings should be kept out of service where damaging loads other than internal pressure may act on them, such as bending from a valve or vibration."
+      },
+      {
+        "q": "What counts as a one-size reduction?",
+        "a": "The note does not define it. Read as one step down the size list, examples are 3/4 x 1/2, 1 x 3/4 and 2 x 1-1/2."
       },
       {
         "q": "What can I use instead of a one-size bushing under load?",
-        "a": "A reducing coupling, which holds both threads in a full sleeve, or a larger reduction such as 1 x 1/2."
+        "a": "A reducing coupling, which holds both threads in a full sleeve, or a bushing with a bigger step, such as 1 x 1/2."
       },
       {
-        "q": "Which grades do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
+        "q": "How do I write a reducing bushing size?",
+        "a": "Male end first, then female end. A 1 x 3/4 bushing screws into a 1 inch outlet and takes a 3/4 inch pipe."
+      },
+      {
+        "q": "What male thread length does a 1 x 3/4 bushing have?",
+        "a": "At least 19 mm at the 1 inch male end, from Wermac's B16.11 table for hex head bushings."
       }
     ],
-    "TL;DR": "Forged reducing bushings in ASTM A182 F304/F304L/F316/F316L, with one-step size pairs and the load caution. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A reducing bushing steps a female outlet down to a smaller thread: male NPT outside, female NPT inside. How big the step is decides where it may go. Wermac's ASME B16.11 bushing table warns that a hex head bushing reducing by a single size should not take damaging loads other than internal pressure.",
+    "Key Features": "Male NPT outside, smaller female NPT inside; One-step pairs listed with male thread length; Caution on one-size steps under load; Larger steps leave a thicker wall",
+    "Applications": "Gauge and instrument take-offs, Pressure-only step-downs at fitting outlets, Reducing a tee or coupling outlet"
   },
   {
     "S.No": "235",
@@ -7641,36 +7715,42 @@
     "Category": "Forged Fittings",
     "Product Name": "Threaded Boss",
     "URL Slug": "forged-fittings/threaded-boss",
-    "Meta Title (<=60 chars)": "Threaded Boss Manufacturer in Mumbai | Forged Instrument Port",
-    "Meta Description (<=160 chars)": "Threaded boss: a weld-on port with a female thread for an instrument, in 304/304L/316/316L. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Threaded Boss – Weld-On Threaded Branch Fitting",
+    "Meta Title (<=60 chars)": "Threaded Boss Fitting | Forged Stainless, ASME B16.11",
+    "Meta Description (<=160 chars)": "Threaded boss fittings in F304L and F316L: where bosses sit in ASME B16.11-2021, boss vs half coupling vs threadolet, RFQ and arrival checks. Quote in 30 min.",
+    "H1 Tag": "Threaded Boss Fittings in Forged Stainless Steel",
     "Primary Keyword": "threaded boss manufacturer India",
     "Secondary Keywords (3-5)": "threaded boss supplier, forged threaded boss, ASME B16.11 threaded boss",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Instrumentation",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 2\" NB | Pressure Class: 3000 / 6000 LBS | End Connection: Weld-On Base, Female NPT/BSPT Outlet | Finish: Black / Bright / Galvanized | Standards: MSS SP-97, ASME B16.11",
+    "Key Specs": "Specification | Value\nProduct | Threaded boss\nOutlet | Female NPT, ASME B1.20.1\nStandard | ASME B16.11-2021: threaded bosses in Table 6.1-5, socket-weld bosses in Table 6.1-2\nClass | As on your drawing; Table 1.1.1-1 lists the classes and sizes for each fitting type\nBase | Welded to the run pipe or vessel; send the drawing if it is shaped to the run\nGrade | ASTM A182 F304, F304L, F316 or F316L",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Boss' -> https://steelmanufacturer.in/forged-fittings/boss/\n'Socket Weld Boss' -> https://steelmanufacturer.in/forged-fittings/socket-weld-boss/\n'Half Coupling' -> https://steelmanufacturer.in/forged-fittings/half-coupling/\n'Threadolet' -> https://steelmanufacturer.in/forged-fittings/threadolet/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Threaded Bosses are welded onto a pipe or vessel wall to provide a threaded (NPT/BSPT) outlet for small bore branch or instrument line connections.",
-    "Key Features": "Weld-on base with threaded outlet ; Compact, low-profile design ; Curved base for pipe/vessel fit-up ; High strength forged construction ; Custom material grades and sizes",
-    "Applications": "Small Bore Branch Connections | Instrumentation Take-offs",
-    "Standards": "MSS SP-97, ASME B16.11",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "Because a boss shares its table with couplings, the two are easy to mix up on a drawing. The RFQ should use the word boss, state outlet size, class and thread, and attach the drawing if the base is shaped to the run pipe. Boss dimensions are not given on this page; take them from the drawing or from Table 6.1-5 of the edition on your order. Sakshi Forge supplies threaded bosses in ASTM A182 F304, F304L, F316 and F316L.",
+    "Key Features": "Female NPT outlet on a welded base; Dimensioned in ASME B16.11-2021, Table 6.1-5; Socket-weld version in Table 6.1-2; Takes instruments, vent valves and drain valves",
+    "Applications": "Instrument connections on pipes and vessels, Vents and drains, Small threaded branches",
     "Image": "/threadedboss.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Threaded Boss?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–2\" NB, pressure class 3000–6000 LBS, per MSS SP-97 and ASME B16.11."
+        "q": "What is a threaded boss?",
+        "a": "A short forged fitting welded to a pipe or vessel to give a female threaded outlet, typically for an instrument, vent, drain or small branch."
       },
       {
-        "q": "Where is a Threaded Boss typically installed?",
-        "a": "It is welded directly onto a run pipe or vessel to provide a threaded connection for small bore branch lines and instruments."
+        "q": "Where are threaded bosses in ASME B16.11?",
+        "a": "In the 2021 edition, Table 6.1-5 covers threaded couplings, bosses, caps and couplets, and Table 6.1-2 the socket-weld versions. That edition was issued on 19 September 2022, and ASME has scheduled the next one for 2026."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Threaded Boss?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "Threaded boss or half coupling?",
+        "a": "Both give a threaded outlet on a run and share a table in B16.11, but they are different items. Order the one your drawing names; if it only says outlet, ask the designer."
+      },
+      {
+        "q": "Threaded boss or threadolet?",
+        "a": "A threadolet is a contoured branch outlet, built like a weldolet with its thread just inside the top, and it falls under MSS SP-97 rather than ASME B16.11."
+      },
+      {
+        "q": "Which class should a threaded boss be?",
+        "a": "Take it from your piping class sheet or drawing. Table 1.1.1-1 of ASME B16.11 lists the classes and sizes each fitting type comes in."
       }
-    ]
+    ],
+    "TL;DR": "A threaded boss is a short forged fitting welded onto a pipe or vessel to give a female threaded outlet for an instrument, vent, drain or small branch. ASME B16.11-2021 dimensions threaded bosses in Table 6.1-5, alongside couplings, caps and couplets; socket-weld bosses are in Table 6.1-2."
   },
   {
     "S.No": "241",

@@ -124,6 +124,15 @@ const SOURCE_TITLES = {
   'https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/superaustenitic/ati_904l_tds_en_v1.pdf': 'ATI 904L technical data sheet (ATI)',
   'https://www.rolledalloys.ca/wp-content/uploads/904L_Datasheet_rolled-alloyso.pdf': '904L data sheet (Rolled Alloys)',
   'https://pods.okstate.edu/fact-sheets/FAPC-127pod.pdf': 'FAPC-127: Sanitary piping, standards and finishes (Oklahoma State University)',
+  'https://www.wermac.org/fittings/dim_thd_plugs.html': 'Dimensions of hex head, square head and round head plugs to ASME B16.11 (Wermac)',
+  'https://www.wermac.org/fittings/dim_thd_couplings.html': 'Dimensions of threaded full and half couplings to ASME B16.11 (Wermac)',
+  'https://www.wermac.org/fittings/dim_thd_street_elbows.html': 'Dimensions of threaded street elbows to ASME B16.11 (Wermac)',
+  'https://www.wermac.org/fittings/dim_thd_elbows.html': 'Dimensions of threaded elbows to ASME B16.11 (Wermac)',
+  'https://www.wermac.org/fittings/dim_thd_tees.html': 'Dimensions of threaded tees and crosses to ASME B16.11 (Wermac)',
+  'https://www.wermac.org/fittings/dim_thd_bushings.html': 'Dimensions of hex head bushings to ASME B16.11 (Wermac)',
+  'https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf': 'ASME B16.11-2021: title page and contents (ASME)',
+  'https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html': 'Threaded and socket welded steel fittings: pressure classes vs schedules (Engineering ToolBox)',
+  'https://www.blog.projectmaterials.com/quick-answers/pipe-fittings/what-is-coupling/': 'What is a coupling? Full vs half coupling (projectmaterials)',
 };
 
 function references(guide) {

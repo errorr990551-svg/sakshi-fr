@@ -124,7 +124,7 @@ export function CityFlangeLinks({ city }) {
           Besides electropolished tube, Sakshi Forge supplies forged flanges and forged fittings to {city} from
           Mumbai: weld neck, slip-on, blind and socket weld flanges, and socket weld and threaded fittings such as
           couplings, plugs and tees, in stainless steel and nickel-alloy grades. Each lot ships with an EN 10204 3.1
-          certificate traced to heat number. For a quote within 24 hours, send the size, pressure class, facing or
+          certificate traced to heat number. For a quote within 30 minutes, send the size, pressure class, facing or
           end type, grade and quantity.
         </p>
         {FLANGE_FIRST.has(city) && <div style={{ overflowX: 'auto', marginBottom: '1.25rem' }}>

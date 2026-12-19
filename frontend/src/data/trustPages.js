@@ -12,5 +12,5 @@ export const MARKET_FAQS = [
   { q: 'Where does Sakshi Forge supply from?', a: 'Everything is dispatched from Mumbai (Shop No. 05, 3rd Kumbharwada, Mumbai 400004). Delivery time depends on size, quantity and stock, and is confirmed in writing with each quotation.' },
   { q: 'My city is not listed. Can you still supply?', a: 'Send your RFQ anyway with the delivery city. Dispatch and transit to your site are confirmed in writing on the quotation.' },
   { q: 'Which products can I order for my city?', a: 'Electropolished stainless pipes, tubes and fittings in 304L and 316L with SF1 or SF4 finish, ASME B16.5 flanges and ASME B16.11 forged fittings. Every lot carries an EN 10204 3.1 certificate traced to the heat number.' },
-  { q: 'How fast do I get a quotation?', a: 'Within 24 hours, once grade, size, finish or class, and quantity are given. Call +91 82913 66340 or email info@steelmanufacturer.in.' },
+  { q: 'How fast do I get a quotation?', a: 'Within 30 minutes, 24×7, once grade, size, finish or class, and quantity are given. Call +91 82913 66340 or email info@steelmanufacturer.in.' },
 ];

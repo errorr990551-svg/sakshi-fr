@@ -23,7 +23,7 @@ export default function EnquiryModal({ isOpen, onClose, preselectedProduct = '',
 
         <div className="modal-header-wrap" style={{ borderBottom: 'none', paddingBottom: '0.25rem' }}>
           <h2 style={{ fontSize: '1.5rem', fontWeight: '800', lineHeight: '1.25', color: '#ffffff', textTransform: 'none', marginBottom: '0.35rem' }}>
-            {customTitle || <>Get your quote in <span>24 hours</span></>}
+            {customTitle || <>Get your quote in <span>30 minutes</span></>}
           </h2>
           {isContactDetailsForm && (
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', margin: 0 }}>

@@ -9,8 +9,8 @@ export const customCityData = {
     city: 'Canberra',
     state: 'ACT',
     country: 'Australia',
-    pageTitle: 'Electropolished Pipes for Canberra – Quote in 24 Hours',
-    metaDescription: 'SF4 electropolished 316L and 304L tube for Canberra labs, hospitals and breweries. Quote in 24 hours. 3.1 traced to heat number. Shipped from Mumbai.',
+    pageTitle: 'Electropolished Pipes for Canberra – Quote in 30 Min',
+    metaDescription: 'SF4 electropolished 316L and 304L tube for Canberra labs, hospitals and breweries. Quote in 30 minutes, 24×7. 3.1 traced to heat number. Shipped from Mumbai.',
     h1: 'Electropolished Pipes & Tubes for Canberra',
     eyebrow: 'Export Supply · Canberra, ACT, Australia',
     breadcrumb: [
@@ -128,8 +128,8 @@ export const customCityData = {
         },
         {
           num: '3',
-          title: 'Quote in 24 Hours',
-          desc: 'Send OD × wall, grade, finish and quantity; a written quote comes back within 24 hours.'
+          title: 'Quote in 30 Minutes, 24×7',
+          desc: 'Send OD × wall, grade, finish and quantity; a written quote comes back within 30 minutes, any hour.'
         },
         {
           num: '4',
@@ -162,18 +162,18 @@ export const customCityData = {
       },
       {
         q: 'How do I order electropolished pipes from Australia?',
-        a: 'Send the grade, OD × wall, finish, length and quantity through the RFQ form, by phone on +91 82913 66340, or to info@steelmanufacturer.in. A written quote comes back within 24 hours.'
+        a: 'Send the grade, OD × wall, finish, length and quantity through the RFQ form, by phone on +91 82913 66340, or to info@steelmanufacturer.in. A written quote comes back within 30 minutes, 24×7.'
       }
     ],
     rfq: {
       title: 'Request a Manufacturer Quotation for Canberra',
-      body: 'Send OD × wall, grade, finish and quantity for ASTM A270 electropolished 316L or 304L tube and EP fittings. Quote within 24 hours, with dispatch and transit confirmed in writing.',
+      body: 'Send OD × wall, grade, finish and quantity for ASTM A270 electropolished 316L or 304L tube and EP fittings. Quote within 30 minutes, 24×7, with dispatch and transit confirmed in writing.',
       email: 'info@steelmanufacturer.in',
       footnote: 'EN 10204 3.1 certificate traced to heat number with every dispatch, and an Ra report for each electropolished lot.'
     },
     closing: {
       title: 'Specify Electropolished Tube for Your Next ACT Project',
-      body: 'Send your grade, OD × wall, finish and quantity. A written quote comes back within 24 hours, with dispatch and transit confirmed in writing.',
+      body: 'Send your grade, OD × wall, finish and quantity. A written quote comes back within 30 minutes, 24×7, with dispatch and transit confirmed in writing.',
       buttonText: 'Contact Us'
     }
   },
@@ -183,8 +183,8 @@ export const customCityData = {
     city: 'Abu Dhabi',
     state: 'Abu Dhabi',
     country: 'UAE',
-    pageTitle: 'EP Stainless Tube for Abu Dhabi – Quote in 24 Hours',
-    metaDescription: 'SF4 electropolished 316L and 304L tube for Abu Dhabi pharma, hospital and food plants. Quote in 24 hours. 3.1 traced to heat number. Shipped from Mumbai.',
+    pageTitle: 'EP Stainless Tube for Abu Dhabi – Quote in 30 Min',
+    metaDescription: 'SF4 electropolished 316L and 304L tube for Abu Dhabi pharma, hospital and food plants. Quote in 30 minutes, 24×7. 3.1 traced to heat number. Shipped from Mumbai.',
     h1: 'Electropolished Pipes & Tubes for Abu Dhabi',
     eyebrow: 'Export Supply · Abu Dhabi, United Arab Emirates',
     breadcrumb: [
@@ -317,8 +317,8 @@ export const customCityData = {
         },
         {
           num: '6',
-          title: 'Quote in 24 Hours',
-          desc: 'Send OD × wall, grade, finish and quantity; a written quote comes back within 24 hours.'
+          title: 'Quote in 30 Minutes, 24×7',
+          desc: 'Send OD × wall, grade, finish and quantity; a written quote comes back within 30 minutes, any hour.'
         }
       ]
     },
@@ -337,18 +337,18 @@ export const customCityData = {
       },
       {
         q: 'How do I order electropolished pipes for Abu Dhabi?',
-        a: 'Send the grade, OD × wall, finish, length and quantity through the RFQ form, by phone on +91 82913 66340, or to info@steelmanufacturer.in. A written quote comes back within 24 hours.'
+        a: 'Send the grade, OD × wall, finish, length and quantity through the RFQ form, by phone on +91 82913 66340, or to info@steelmanufacturer.in. A written quote comes back within 30 minutes, 24×7.'
       }
     ],
     rfq: {
       title: 'Request a Manufacturer Quotation for Abu Dhabi',
-      body: 'Send OD × wall, grade, finish and quantity for ASTM A270 electropolished 316L or 304L tube and EP fittings. Quote within 24 hours, with dispatch and transit confirmed in writing.',
+      body: 'Send OD × wall, grade, finish and quantity for ASTM A270 electropolished 316L or 304L tube and EP fittings. Quote within 30 minutes, 24×7, with dispatch and transit confirmed in writing.',
       email: 'info@steelmanufacturer.in',
       footnote: 'EN 10204 3.1 certificate traced to heat number with every dispatch, and an Ra report for each electropolished lot.'
     },
     closing: {
       title: 'Specify Electropolished Tube for Your Next UAE Project',
-      body: 'Send your grade, OD × wall, finish and quantity. A written quote comes back within 24 hours, with dispatch and transit confirmed in writing.',
+      body: 'Send your grade, OD × wall, finish and quantity. A written quote comes back within 30 minutes, 24×7, with dispatch and transit confirmed in writing.',
       buttonText: 'Contact Us'
     }
   },
@@ -359,7 +359,7 @@ export const customCityData = {
     state: 'Abu Dhabi',
     country: 'UAE',
     pageTitle: 'Electropolished Tube for Al Ain | 3.1 Cert per Heat',
-    metaDescription: 'EP or polished 316L/304L tube for Al Ain dairy, water, food and pharma lines, and honest advice on which you need. Quote in 24 hours. Shipped from Mumbai.',
+    metaDescription: 'EP or polished 316L/304L tube for Al Ain dairy, water, food and pharma lines, and honest advice on which you need. Quote in 30 minutes, 24×7. Shipped from Mumbai.',
     h1: 'Electropolished Pipes & Tubes for Al Ain',
     eyebrow: 'Export Supply · Al Ain, Abu Dhabi Emirate, UAE',
     reviewerByline: 'Technically reviewed by Quality Assurance Team · Metallurgy & High-Purity Piping · Last reviewed: 29 Sep 2026',
@@ -557,7 +557,7 @@ export const customCityData = {
         { field: 'Head Office', value: `${ADDRESS_LINE}, India` },
         { field: 'Quality System', value: 'ISO 9001:2015 Certified Manufacturing & Quality Assurance' },
         { field: 'Testing Laboratory', value: 'NABL Accredited Partner Laboratory (ILAC-MRA Signatory)' },
-        { field: 'Sales & Inquiries', value: 'Quote within 24 hours via the official RFQ desk' },
+        { field: 'Sales & Inquiries', value: 'Quote within 30 minutes via the official RFQ desk' },
       ],
       notSupply: [
         'We do not operate a warehouse in Al Ain; material is dispatched from Mumbai.',
@@ -592,18 +592,18 @@ export const customCityData = {
       },
       {
         q: 'How do I order electropolished tube for Al Ain?',
-        a: 'Send the grade, OD × wall, finish, length and quantity through the RFQ form, by phone on +91 82913 66340, or to info@steelmanufacturer.in. A written quote comes back within 24 hours.'
+        a: 'Send the grade, OD × wall, finish, length and quantity through the RFQ form, by phone on +91 82913 66340, or to info@steelmanufacturer.in. A written quote comes back within 30 minutes, 24×7.'
       }
     ],
     rfq: {
       title: 'Request a Manufacturer Quotation for Al Ain',
-      body: 'Send OD × wall, grade, finish and quantity for ASTM A270 316L or 304L tube, electropolished or mechanically polished, whichever your specification needs. Quote within 24 hours.',
+      body: 'Send OD × wall, grade, finish and quantity for ASTM A270 316L or 304L tube, electropolished or mechanically polished, whichever your specification needs. Quote within 30 minutes, 24×7.',
       email: 'info@steelmanufacturer.in',
       footnote: 'EN 10204 3.1 certificate traced to heat number with every dispatch, and an Ra report for each electropolished lot.'
     },
     closing: {
       title: "Tell Us What the Line Carries — We'll Tell You Which Tube It Needs",
-      body: 'Send your grade, sizes and specification. A written quote comes back within 24 hours, with dispatch and transit confirmed in writing.',
+      body: 'Send your grade, sizes and specification. A written quote comes back within 30 minutes, 24×7, with dispatch and transit confirmed in writing.',
       buttonText: 'Contact Us'
     }
   },

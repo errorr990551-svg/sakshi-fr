@@ -30,10 +30,11 @@ Do this in order, and show me the gap list before you write:
    - 4–6 FAQs, each answered in 1–3 sentences;
    - a Sources list with every URL opened.
 7. **Facts about us — only these:** ISO 9001:2015; NABL lab; EN 10204 3.1 certificate traced to
-   heat number, with every lot; Ra report per EP lot; written quote within 24 hours of a complete
-   enquiry; delivery time confirmed in writing with each quote (plan doc, 2026-12-14: PMI on every
-   length and "30 minutes, 24×7" are held until the owner confirms them, so do not claim them);
-   SF1 and SF4; address, phone, email from the contact page.
+   heat number; PMI on every length; Ra report per EP lot; quotation within 30 minutes, 24×7;
+   SF1 and SF4; address, phone, email from the contact page; electropolished in-house in the
+   Mumbai area (owner, 19 Dec 2026; never a street address or plant name); every product family
+   on the site is supplied (owner, 19 Dec 2026). Case studies only as published industry examples
+   with cited sources, labelled "not a Sakshi Forge customer project".
    **Never write:** prices, MOQ, stock, lead or transit times, customer names, ratings, reviews,
    certificates we do not hold, "best price", SF5/SF6, UHP claims, borescope, our own hydro test.
    If you need a fact about us that is not on this list, ask me first.

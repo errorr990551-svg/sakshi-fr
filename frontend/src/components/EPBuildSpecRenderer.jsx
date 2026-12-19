@@ -323,7 +323,7 @@ export default function EPBuildSpecRenderer({ pageData, onEnquireClick, hasUnloc
                   </div>
                   <div className="flex items-center space-x-3 bg-slate-950 p-3.5 rounded-xl border border-slate-800">
                     <Truck className="w-5 h-5 text-emerald-400 shrink-0" />
-                    <span>Quotation Within 24 Hours</span>
+                    <span>Quotation Within 30 Minutes</span>
                   </div>
                   <div className="flex items-center space-x-3 bg-slate-950 p-3.5 rounded-xl border border-slate-800">
                     <ShieldCheck className="w-5 h-5 text-cyan-400 shrink-0" />
@@ -407,7 +407,7 @@ export default function EPBuildSpecRenderer({ pageData, onEnquireClick, hasUnloc
             <div className="space-y-2 text-center md:text-left">
               <h3 className="text-2xl sm:text-3xl font-extrabold text-white">Ready to Order <span className="text-yellow-400">Electropolished Pipe?</span></h3>
               <p className="text-slate-300 text-sm sm:text-base max-w-xl leading-relaxed">
-                Get a quote within 24 hours, with an EN 10204 3.1 MTC and an Ra roughness report for every electropolished lot.
+                Get a quote within 30 minutes, with an EN 10204 3.1 MTC and an Ra roughness report for every electropolished lot.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 w-full md:w-auto">

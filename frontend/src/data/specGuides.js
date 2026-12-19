@@ -321,7 +321,7 @@ export const SPEC_GUIDES = {
           "Instrument: ASTM A269 TP316L seamless, 1/4 in OD x 0.035 in wall, annealed, C 0.030% max, ID electropolished Ra 0.38 µm max.",
           "Exchanger tube: ASTM A249 TP316L welded, 3/4 in OD x 0.065 in wall, ID SF4, ID weld bead to drawing.",
           "Add length per piece and total metres per size. Every lot comes with an EN 10204 3.1 certificate traced to heat number, NABL-lab chemistry, PMI on every length and an Ra report per EP lot.",
-          "Send it through the contact page; we reply with a quotation within 24 hours."
+          "Send it through the contact page; we reply with a quotation within 30 minutes, 24x7."
         ],
         cta: { label: "Request a 316L EP tube quotation", href: "/contact-us/" }
       }
@@ -434,7 +434,7 @@ export const SPEC_GUIDES = {
           "Intergranular corrosion test (A262 Practice E or A708) if your specification requires one.",
           "Length per piece and total metres per size.",
           "Documents: EN 10204 3.1 certificate traced to heat number, NABL-lab chemistry, PMI on every length (it tells 904L from 316L by its nickel and copper) and an Ra report per EP lot.",
-          "Send it through the contact page; we reply with a quotation within 24 hours."
+          "Send it through the contact page; we reply with a quotation within 30 minutes, 24x7."
         ],
         cta: { label: "Request a 904L EP pipe or tube quotation", href: "/contact-us/" }
       }
@@ -1217,7 +1217,7 @@ export const SPEC_GUIDES = {
           'Dimension series and sizes, with the fittings they connect to ([dairy fittings](/dairy-fittings/), clamp or SMS).',
           'Internal finish per line and the Ra limit, if your customer or auditor sets one.',
           'Documents: EN 10204 3.1 certificate traced to heat number, PMI per length and a measured Ra report for each electropolished lot.',
-          'We quote within 24 hours; delivery time depends on the order and is confirmed with the quotation.'
+          'We quote within 30 minutes; delivery time depends on the order and is confirmed with the quotation.'
         ],
         cta: { label: 'Request a dairy EP pipe quotation', href: '/contact-us/' }
       }

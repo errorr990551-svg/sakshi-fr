@@ -259,6 +259,10 @@ function App({ path, route, Page }) {
         <Page post={resolvedRoute.data} onEnquireClick={handleOpenEnquiry} />
       )}
 
+      {resolvedRoute.type === 'case-study' && (
+        <Page post={resolvedRoute.data} onEnquireClick={handleOpenEnquiry} />
+      )}
+
       {resolvedRoute.type === 'privacy-policy' && (
         <Page />
       )}

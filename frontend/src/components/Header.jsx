@@ -163,6 +163,7 @@ export default function Header({ currentPage, onNavigate, onEnquireClick }) {
                 <li><a href="/gallery/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/gallery/'); }}>Gallery</a></li>
                 <li><a href="/team/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/team/'); }}>Leadership & QA Team</a></li>
                 <li><a href="/clients/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/clients/'); }}>Clients & Industries</a></li>
+                <li><a href="/case-studies/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/case-studies/'); }}>Case Studies</a></li>
                 <li><a href="/quality-assurance/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/quality-assurance/'); }}>Quality Assurance</a></li>
                 <li><a href="/certifications/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/certifications/'); }}>ISO & Standards Certs</a></li>
               </ul>

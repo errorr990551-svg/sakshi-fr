@@ -103,6 +103,7 @@ export default function Footer({ onNavigate, onEnquireClick, hasUnlockedContact 
               <li><a href="/catalogue/" onClick={(e) => handleLinkClick(e, '/catalogue/')}>Download Catalogue PDF</a></li>
               <li><a href="/team/" onClick={(e) => handleLinkClick(e, '/team/')}>Leadership & QA Team</a></li>
               <li><a href="/clients/" onClick={(e) => handleLinkClick(e, '/clients/')}>Our Clients & Industries</a></li>
+              <li><a href="/case-studies/" onClick={(e) => handleLinkClick(e, '/case-studies/')}>EP Case Studies by Industry</a></li>
             </ul>
           </div>
 

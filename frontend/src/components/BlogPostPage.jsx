@@ -5,7 +5,10 @@ import { getRelatedPosts } from '../data/blogData';
 import { handleLinkClick } from '../utils/router';
 import { imgSize } from '../utils/imgSize';
 
-export default function BlogPostPage({ post, onEnquireClick }) {
+// `section` lets another hub (e.g. /case-studies/) reuse this layout; the blog is the default.
+const BLOG_SECTION = { base: '/blog/', hubName: 'Steel Knowledge Hub', backLabel: 'Back to Steel Knowledge Hub', relatedTitle: 'Related Technical Briefings', related: null };
+
+export default function BlogPostPage({ post, onEnquireClick, section = BLOG_SECTION }) {
   const [openFaq, setOpenFaq] = useState(null);
   const [copied, setCopied] = useState(false);
 
@@ -25,7 +28,7 @@ export default function BlogPostPage({ post, onEnquireClick }) {
     );
   }
 
-  const relatedPosts = getRelatedPosts(post.slug, 3);
+  const relatedPosts = section.related || getRelatedPosts(post.slug, 3);
 
   const toggleFaq = (idx) => {
     setOpenFaq(openFaq === idx ? null : idx);
@@ -39,10 +42,10 @@ export default function BlogPostPage({ post, onEnquireClick }) {
     }
   };
 
-  const breadcrumbItems = [
-    { name: 'Steel Knowledge Hub', url: '/blog/' },
-    { name: post.title, url: `/blog/${post.slug}/` }
-  ];
+  // A hub page (no slug) is its own last breadcrumb and has no back link
+  const breadcrumbItems = post.slug
+    ? [{ name: section.hubName, url: section.base }, { name: post.title, url: `${section.base}${post.slug}/` }]
+    : [{ name: section.hubName, url: section.base }];
 
   return (
     <div className="blog-post-wrapper" style={{ backgroundColor: 'var(--bg-dark-900)', color: 'var(--text-primary)', paddingBottom: '6rem', paddingTop: '5.5rem' }}>
@@ -120,15 +123,17 @@ export default function BlogPostPage({ post, onEnquireClick }) {
         <div className="container" style={{ maxWidth: '900px' }}>
           
           {/* Back to hub link */}
+          {post.slug && (
           <div style={{ marginBottom: '2rem' }}>
             <a 
-              href="/blog/" 
-              onClick={(e) => handleLinkClick(e, '/blog')}
+              href={section.base} 
+              onClick={(e) => handleLinkClick(e, section.base)}
               style={{ color: 'var(--primary-yellow)', display: 'inline-flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.9rem', textDecoration: 'none', fontWeight: '600' }}
             >
-              <ArrowLeft size={16} /> Back to Steel Knowledge Hub
+              <ArrowLeft size={16} /> {section.backLabel}
             </a>
           </div>
+          )}
 
           {/* Featured Image if available */}
           {post.image && (
@@ -147,6 +152,9 @@ export default function BlogPostPage({ post, onEnquireClick }) {
               />
             </div>
           )}
+
+          {/* Case-study label: first thing in the article */}
+          {post.note && <div className="blog-content-body" dangerouslySetInnerHTML={{ __html: post.note }} />}
 
           {/* Key Takeaways Card */}
           {post.keyTakeaways && post.keyTakeaways.length > 0 && (
@@ -269,10 +277,10 @@ export default function BlogPostPage({ post, onEnquireClick }) {
             textAlign: 'center'
           }}>
             <h3 style={{ fontSize: '1.6rem', fontWeight: '800', color: 'var(--text-primary)', marginBottom: '0.75rem' }}>
-              Need Custom Forgings or Electropolished Piping Supplies?
+              Need Pipe, Tube, Fittings or Flanges to This Spec?
             </h3>
             <p style={{ color: 'var(--text-secondary)', maxWidth: '650px', margin: '0 auto 1.5rem auto', fontSize: '1rem', lineHeight: '1.6' }}>
-              Consult with Sakshi Forge QA metallurgists for ASME pressure calculations, MTC EN 10204 3.1 verification, or custom dimensional machining.
+              Every lot ships with an EN 10204 3.1 certificate traced to the heat number and PMI on every length; electropolished lots also carry an Ra report. Quote in 30 minutes, 24×7.
             </p>
             <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', flexWrap: 'wrap' }}>
               <button 
@@ -320,15 +328,17 @@ export default function BlogPostPage({ post, onEnquireClick }) {
           {relatedPosts && relatedPosts.length > 0 && (
             <div style={{ marginTop: '5rem', paddingTop: '3rem', borderTop: '1px solid var(--border-color)' }}>
               <h3 style={{ fontSize: '1.5rem', fontWeight: '800', color: 'var(--text-primary)', marginBottom: '2rem' }}>
-                Related Technical Briefings
+                {section.relatedTitle}
               </h3>
 
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))', gap: '1.5rem' }}>
                 {relatedPosts.map((rel) => (
-                  <div 
+                  <a 
                     key={rel.slug}
-                    onClick={(e) => handleLinkClick(e, `/blog/${rel.slug}/`)}
+                    href={`${section.base}${rel.slug}/`}
+                    onClick={(e) => handleLinkClick(e, `${section.base}${rel.slug}/`)}
                     style={{
+                      textDecoration: 'none',
                       backgroundColor: 'var(--bg-dark-800)',
                       border: '1px solid var(--border-color)',
                       borderRadius: '8px',
@@ -354,7 +364,7 @@ export default function BlogPostPage({ post, onEnquireClick }) {
                     <div style={{ marginTop: '1.25rem', display: 'flex', alignItems: 'center', gap: '0.4rem', color: 'var(--primary-yellow)', fontSize: '0.85rem', fontWeight: '600' }}>
                       Read Briefing <ArrowRight size={14} />
                     </div>
-                  </div>
+                  </a>
                 ))}
               </div>
             </div>
@@ -383,6 +393,15 @@ export default function BlogPostPage({ post, onEnquireClick }) {
         }
         .blog-content-body p {
           margin-bottom: 1.25rem;
+        }
+        .blog-content-body .case-note {
+          border-left: 4px solid var(--primary-yellow);
+          background-color: var(--bg-dark-800);
+          color: var(--text-primary);
+          padding: 1rem 1.25rem;
+          border-radius: 6px;
+          margin-bottom: 2rem;
+          font-size: 0.95rem;
         }
         .blog-content-body ul, .blog-content-body ol {
           margin-bottom: 1.5rem;

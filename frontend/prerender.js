@@ -42,6 +42,7 @@ async function runPrerender() {
   const { madhyaPradeshCityData } = await import('./src/data/madhyaPradeshCityData.js');
   const { andhraPradeshCityData } = await import('./src/data/andhraPradeshCityData.js');
   const { blogPosts } = await import('./src/data/blogData.js');
+  const { caseStudies, caseHub } = await import('./src/data/caseStudies.js');
 
   // 2. Load template and data models
   const templatePath = path.join(__dirname, 'dist/index.html');
@@ -234,6 +235,21 @@ async function runPrerender() {
     });
   });
 
+  // Industry case studies: hub and pages (same layout and schema as blog posts)
+  [caseHub, ...caseStudies].forEach(cs => {
+    const slug = cs.slug ? `case-studies/${cs.slug}` : 'case-studies';
+    routes.push({
+      url: `${BASE_URL}/${slug}/`,
+      type: 'case-study',
+      slug,
+      title: `${cs.seoTitle} | Sakshi Forge`,
+      description: cs.desc,
+      robots: 'index, follow',
+      keywords: cs.tags.join(', '),
+      data: cs
+    });
+  });
+
   console.log(`Prepared ${routes.length} routes to render.`);
 
   // Write the merged-page 301 rules into the deployed .htaccess
@@ -409,6 +425,34 @@ async function runPrerender() {
         "@type": "FAQPage",
         "mainEntity": ELBOW_GUIDE.faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
       });
+    }
+
+    if (route.type === 'case-study' && route.data) {
+      const post = route.data;
+      const isoDate = (d) => { const t = new Date(d); return isNaN(t) ? undefined : t.toISOString().slice(0, 10); };
+      const crumbs = [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": `${BASE_URL}/` },
+        { "@type": "ListItem", "position": 2, "name": "Case Studies", "item": `${BASE_URL}/case-studies/` }
+      ];
+      if (post.slug) crumbs.push({ "@type": "ListItem", "position": 3, "name": post.title, "item": route.url });
+      schemasGraph.push({ "@type": "BreadcrumbList", "itemListElement": crumbs });
+      schemasGraph.push({
+        "@type": "BlogPosting",
+        "@id": `${route.url}#article`,
+        "headline": post.title,
+        "description": post.desc,
+        "datePublished": isoDate(post.date),
+        "dateModified": isoDate(post.date),
+        "author": { "@type": "Organization", "name": "Sakshi Forge" },
+        "publisher": { "@id": `${BASE_URL}/#org` },
+        "mainEntityOfPage": { "@type": "WebPage", "@id": route.url }
+      });
+      if (post.faqs && post.faqs.length) {
+        schemasGraph.push({
+          "@type": "FAQPage",
+          "mainEntity": post.faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
+        });
+      }
     }
 
     if (route.type === 'blog-post' && route.data) {

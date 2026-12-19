@@ -24,6 +24,7 @@ const epBuildSpecData = fs.existsSync(epBuildSpecPath)
   : [];
 
 import { blogPosts } from './src/data/blogData.js';
+import { caseStudies } from './src/data/caseStudies.js';
 import { isRedirectedPath } from './src/data/redirects.js';
 
 const newPages = [
@@ -157,6 +158,12 @@ epBuildSpecData.forEach(item => {
 addMainUrl(`${BASE_URL}/blog/`, 'weekly', '0.8', 'Steel Knowledge Hub');
 blogPosts.forEach(post => {
   addMainUrl(`${BASE_URL}/blog/${post.slug}/`, 'monthly', '0.8', `Blog: ${post.title}`);
+});
+
+// Industry case studies hub and pages
+addMainUrl(`${BASE_URL}/case-studies/`, 'monthly', '0.8', 'Case Studies');
+caseStudies.forEach(cs => {
+  addMainUrl(`${BASE_URL}/case-studies/${cs.slug}/`, 'monthly', '0.8', `Case study: ${cs.title}`);
 });
 
 mainSitemap += `</urlset>\n`;

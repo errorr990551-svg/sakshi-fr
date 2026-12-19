@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from 'react';
-import { ChevronRight, ShieldCheck, Truck, Sparkles, MessageSquare, ArrowRight, HelpCircle, ChevronDown, ChevronUp, Package } from 'lucide-react';
+import { ChevronRight, ShieldCheck, FlaskConical, Clock, MessageSquare, ArrowRight, HelpCircle, ChevronDown, ChevronUp, Package } from 'lucide-react';
 import categoriesData from '../data/categories.json';
 import { handleLinkClick, withSlash } from '../utils/router';
 import { parseKeySpecs } from '../utils/schemaHelpers';
@@ -27,13 +27,6 @@ export default function ProductPage({ product, relatedProducts = [], onEnquireCl
       list.push({ key: 'Available Grades', value: product['Available Grades'] });
     }
     return list;
-  }, [product]);
-
-  // Parse Target Industries
-  const industries = useMemo(() => {
-    const raw = product['Target Industries'];
-    if (!raw) return [];
-    return raw.split('|').map((item) => item.trim()).filter(Boolean);
   }, [product]);
 
   // Find category object to get category slug
@@ -232,32 +225,6 @@ export default function ProductPage({ product, relatedProducts = [], onEnquireCl
                 </div>
               </div>
 
-              {/* Target Industries Section */}
-              {industries.length > 0 && (
-                <div style={{ marginBottom: '2rem' }}>
-                  <h3 style={{ fontSize: '1.1rem', fontWeight: '600', marginBottom: '1rem', color: 'var(--text-primary)' }}>
-                    Target Application Industries
-                  </h3>
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-                    {industries.map((ind, index) => (
-                      <span 
-                        key={index}
-                        style={{
-                          backgroundColor: 'var(--bg-dark-800)',
-                          border: '1px solid var(--border-color)',
-                          color: 'var(--text-secondary)',
-                          fontSize: '0.85rem',
-                          padding: '0.4rem 0.8rem',
-                          borderRadius: '4px'
-                        }}
-                      >
-                        {ind}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              )}
-
               {product['Applications'] && (
                 <div style={{ marginBottom: '3rem' }}>
                   <h3 style={{ fontSize: '1.1rem', fontWeight: '600', marginBottom: '1rem', color: 'var(--text-primary)' }}>
@@ -362,15 +329,15 @@ export default function ProductPage({ product, relatedProducts = [], onEnquireCl
                 <div style={{ borderBottom: '1px solid var(--border-color)', paddingBottom: '1.5rem', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
                   <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
                     <ShieldCheck size={20} style={{ color: 'var(--primary-yellow)', flexShrink: 0 }} />
-                    <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>MTC EN 10204 3.1 & Inspection provided</span>
+                    <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>EN 10204 3.1 certificate traced to heat number</span>
                   </div>
                   <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
-                    <Truck size={20} style={{ color: 'var(--primary-yellow)', flexShrink: 0 }} />
-                    <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>Pan-India & global sea-freight dispatch</span>
+                    <FlaskConical size={20} style={{ color: 'var(--primary-yellow)', flexShrink: 0 }} />
+                    <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>PMI on every length</span>
                   </div>
                   <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
-                    <Sparkles size={20} style={{ color: 'var(--primary-yellow)', flexShrink: 0 }} />
-                    <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>Custom dimensions/drawings supported</span>
+                    <Clock size={20} style={{ color: 'var(--primary-yellow)', flexShrink: 0 }} />
+                    <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>Quote in 30 minutes, 24×7</span>
                   </div>
                 </div>
 
@@ -382,11 +349,6 @@ export default function ProductPage({ product, relatedProducts = [], onEnquireCl
                   {product['CTA'] || 'Get a Quote'} <ArrowRight size={18} />
                 </button>
 
-                <div style={{ textAlign: 'center' }}>
-                  <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-                    Quotation within 30 minutes
-                  </span>
-                </div>
               </div>
 
             </div>
@@ -398,7 +360,7 @@ export default function ProductPage({ product, relatedProducts = [], onEnquireCl
       {/* Page-specific guide (src/data/fittingGuides.js); its FAQs live in the product's FAQs field */}
       {FITTING_GUIDES[product['URL Slug']] && <CategoryGuide guide={FITTING_GUIDES[product['URL Slug']]} />}
 
-      <BuyerSpecCard product={product} onEnquireClick={onEnquireClick} />
+      {!FITTING_GUIDES[product['URL Slug']] && <BuyerSpecCard product={product} onEnquireClick={onEnquireClick} />}
 
       {/* 3. Product FAQs Accordion */}
       <section style={{ backgroundColor: 'var(--bg-dark-800)', borderTop: '1px solid var(--border-color)', borderBottom: '1px solid var(--border-color)', padding: '5rem 0' }}>

@@ -412,7 +412,7 @@ export const CATEGORY_GUIDES = {
           'Quantity per size, and any extra tests your specification names.',
         ],
         paragraphs: [
-          'We send a written quotation within 24 hours of a complete enquiry and confirm the delivery time in writing with it.',
+          'We send a written quotation within 30 minutes of a complete enquiry and confirm the delivery time in writing with it.',
         ],
         cta: {
           label: 'Request a flange quotation',
@@ -423,7 +423,7 @@ export const CATEGORY_GUIDES = {
     faqs: [
       {
         q: 'Where can I buy forged flanges in Mumbai?',
-        a: `Sakshi Forge supplies forged flanges from ${ADDRESS_LINE}, to buyers in Mumbai and across India. Call ${PHONE} or send your list through the contact page; we send a written quotation within 24 hours of a complete enquiry and confirm the delivery time in writing with it.`,
+        a: `Sakshi Forge supplies forged flanges from ${ADDRESS_LINE}, to buyers in Mumbai and across India. Call ${PHONE} or send your list through the contact page; we send a written quotation within 30 minutes of a complete enquiry and confirm the delivery time in writing with it.`,
       },
       {
         q: 'Are your flanges forged?',

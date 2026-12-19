@@ -53,30 +53,46 @@ async function run() {
     process.exit(1);
   }
 
-  const client = new ftp.Client(30000); // 30s timeout
-  client.ftp.verbose = false;
-
   // FTPS only: never fall back to plain FTP, which would send the password unencrypted.
-  try {
-    console.log("🔒 Connecting with secure FTPS (Port 21, TLS)...");
-    await client.access({
-      host: host,
-      user: user,
-      password: password,
-      port: 21,
-      secure: true,
-      // shortcut: certificate not checked because FTP_SERVER is an IP address the certificate cannot match; set FTP_SERVER to the certificate's hostname, then remove this line
-      secureOptions: { rejectUnauthorized: false }
-    });
-    console.log("✅ FTPS connection established successfully!");
-  } catch (ftpErr) {
-    console.error("----------------------------------------------------------------");
-    console.error(`❌ FTPS connection failed: ${ftpErr.message}`);
-    if (ftpErr.message.includes("530") || ftpErr.message.toLowerCase().includes("login") || ftpErr.message.toLowerCase().includes("authentication")) {
-      console.error("👉 530 Login Authentication Failed: Please check your FTP_USERNAME and FTP_PASSWORD in GitHub Secrets.");
+  // Hostinger sometimes times out the first FTPS connection from GitHub's servers,
+  // so try a few times with a pause before giving up.
+  const MAX_ATTEMPTS = 4;
+  let client;
+  for (let attempt = 1; attempt <= MAX_ATTEMPTS; attempt++) {
+    client = new ftp.Client(30000); // 30s timeout
+    client.ftp.verbose = false;
+    try {
+      console.log(`🔒 Connecting with secure FTPS (Port 21, TLS)... attempt ${attempt}/${MAX_ATTEMPTS}`);
+      await client.access({
+        host: host,
+        user: user,
+        password: password,
+        port: 21,
+        secure: true,
+        // shortcut: certificate not checked because FTP_SERVER is an IP address the certificate cannot match; set FTP_SERVER to the certificate's hostname, then remove this line
+        secureOptions: { rejectUnauthorized: false }
+      });
+      console.log("✅ FTPS connection established successfully!");
+      break;
+    } catch (ftpErr) {
+      client.close();
+      const msg = (ftpErr && ftpErr.message) || String(ftpErr);
+      console.error("----------------------------------------------------------------");
+      console.error(`❌ FTPS connection failed: ${msg}`);
+      if (msg.includes("530") || /login|authentication/i.test(msg)) {
+        console.error("👉 530 Login Authentication Failed: Please check your FTP_USERNAME and FTP_PASSWORD in GitHub Secrets.");
+        console.error("----------------------------------------------------------------");
+        process.exit(1);
+      }
+      if (attempt === MAX_ATTEMPTS) {
+        console.error(`👉 Gave up after ${MAX_ATTEMPTS} attempts.`);
+        console.error("----------------------------------------------------------------");
+        process.exit(1);
+      }
+      const waitSec = attempt * 15;
+      console.log(`⏳ Retrying in ${waitSec}s...`);
+      await new Promise((resolve) => setTimeout(resolve, waitSec * 1000));
     }
-    console.error("----------------------------------------------------------------");
-    process.exit(1);
   }
 
   // 2. Change remote directory if needed

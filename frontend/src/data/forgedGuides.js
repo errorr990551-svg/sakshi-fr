@@ -13,6 +13,10 @@
 // Batch 2026-12-19 (Phase 3 batch 1): Wermac dim_thd_couplings.html re-opened 2026-12-19; Engineering ToolBox
 // threaded-socket-welded-fittings-d_33 (class vs schedule), ASME's B16.11-2021 contents PDF (table and figure titles,
 // issue date, next edition) and projectmaterials 'What is a coupling?' (half coupling uses), all opened 2026-12-19.
+// Batch 2026-12-20 (Phase 3 batch 2): MSS press releases for SP-83-2025 (10 Mar 2025) and SP-97-2025 (19 Mar 2025),
+// USA Industries bleed ring data sheet DS-BR-001, Engineering ToolBox d_33 and ASME's B16.11-2021 contents PDF, all
+// opened 2026-12-19/20; Wermac bleed ring page saved 2026-12-11. Bleed ring Class 150 ODs checked against the
+// B16.5 bolt circles and holes in chartGuides.js. psi x 0.0689 = bar; inches = mm / 25.4.
 const CTA = { label: 'Request a plug quotation', href: '/contact-us/' };
 const CTA_F = { label: 'Request a fitting quotation', href: '/contact-us/' };
 const SRC = 'Dimensions as published by Wermac from ASME B16.11; confirm them against the edition named on your order.';
@@ -251,53 +255,97 @@ export const FORGED_GUIDES = {
     "sources": ["https://www.wermac.org/fittings/dim_thd_plugs.html", "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"]
   },
   'forged-fittings/hex-plug': {
-    updated: '2026-12-04',
-    sections: [
+    "updated": "2026-12-20",
+    "sections": [
       {
-        h2: 'Why Hex Plugs Are the Default Choice',
-        paragraphs: [
-          'A hex plug is a solid forged plug with a hexagon head and a male NPT thread. The hexagon takes an ordinary spanner or socket, so it can be tightened and removed without marking the plug, which is why it is the usual choice for vents, drains, test points and unused branch outlets that are opened during maintenance.',
-        ],
+        "h2": "Why Hex Plugs Are the Default Choice",
+        "paragraphs": [
+          "A hex plug is a solid forged plug with a hexagon head and a male NPT thread. The hexagon takes an ordinary spanner or socket, so it can be tightened and removed without marking the plug, which is why it is the usual choice for vents, drains, test points and unused branch outlets that are opened during maintenance."
+        ]
       },
       {
-        h2: 'Hex Plug Dimensions, ASME B16.11 (mm)',
-        paragraphs: [
-          'E is the minimum thread length, J the minimum height of the hexagon and F its nominal size across flats.',
-        ],
-        table: {
-          caption: 'Hex plug minimum thread length E, minimum hex height J and nominal across flats F (mm)',
-          head: ['NPS', 'Min length E', 'Min hex height J', 'Nominal across flats F'],
-          rows: [
-            ['1/2', '14', '8', '22'],
-            ['3/4', '16', '10', '27'],
-            ['1', '19', '10', '35'],
-            ['1-1/4', '21', '14', '44.5'],
-            ['1-1/2', '21', '16', '51'],
-            ['2', '22', '18', '63.5'],
-            ['2-1/2', '27', '19', '76'],
-            ['3', '28', '21', '89'],
-            ['4', '32', '25', '117.5'],
-          ],
-        },
+        "h2": "Hex Plug Dimensions, ASME B16.11 (mm)",
+        "paragraphs": ["E is the minimum thread length, J the minimum height of the hexagon and F its nominal size across flats."],
+        "table": {
+          "caption": "Hex plug minimum thread length E, minimum hex height J and nominal across flats F (mm)",
+          "head": ["NPS", "Min length E", "Min hex height J", "Nominal across flats F"],
+          "rows": [
+            ["1/2", "14", "8", "22"],
+            ["3/4", "16", "10", "27"],
+            ["1", "19", "10", "35"],
+            ["1-1/4", "21", "14", "44.5"],
+            ["1-1/2", "21", "16", "51"],
+            ["2", "22", "18", "63.5"],
+            ["2-1/2", "27", "19", "76"],
+            ["3", "28", "21", "89"],
+            ["4", "32", "25", "117.5"]
+          ]
+        }
       },
       {
-        h2: 'Reading the Across-Flats Size',
-        paragraphs: [
-          SRC,
-          'F is a nominal size, so check the spanner you plan to use before ordering larger sizes: from NPS 2 up the hexagon is well over 60 mm across. Where space beside the port is tight, a [square head plug](/forged-fittings/square-head-plug/) is much more compact at the same NPS. For a closure that should not be opened, see the [bull plug](/forged-fittings/bull-plug/).',
-        ],
+        "h2": "Reading the Across-Flats Size",
+        "paragraphs": [
+          "E, J and F above are the figures Wermac publishes from ASME B16.11; if your purchase order names a different edition, that edition decides.",
+          "F is a nominal size, so check the spanner you plan to use before ordering larger sizes: from NPS 2 up the hexagon is well over 60 mm across. Where space beside the port is tight, a [square head plug](/forged-fittings/square-head-plug/) is much more compact at the same NPS. For a closure that should not be opened, see the [bull plug](/forged-fittings/bull-plug/)."
+        ]
       },
       {
-        h2: 'Hex Plug RFQ Checklist',
-        bullets: [
-          'NPS and thread: NPT to ASME B1.20.1 unless your drawing names another.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
-          'Quantity per size, and whether plugs go into couplings, tees or equipment ports.',
-          'EN 10204 3.1 certificate traced to heat number.',
+        "h2": "Across Flats in Inches",
+        "paragraphs": [
+          "For crews with inch spanners: the inch column is F divided by 25.4 and rounded to two places. It is a conversion of the published millimetre value, not a separate figure from the standard."
         ],
-        cta: CTA,
+        "table": {
+          "caption": "Hex head plug across flats F: published millimetres and converted inches",
+          "head": ["NPS", "F (mm)", "F (in), mm ÷ 25.4"],
+          "rows": [
+            ["1/2", "22", "0.87"],
+            ["3/4", "27", "1.06"],
+            ["1", "35", "1.38"],
+            ["1-1/4", "44.5", "1.75"],
+            ["1-1/2", "51", "2.01"],
+            ["2", "63.5", "2.50"],
+            ["2-1/2", "76", "2.99"],
+            ["3", "89", "3.50"],
+            ["4", "117.5", "4.63"]
+          ]
+        }
       },
+      {
+        "h2": "Where a Hex Plug Goes",
+        "paragraphs": [
+          "It closes any female NPT outlet of its own NPS. On this site those are the threaded [coupling](/forged-fittings/coupling/), [half coupling](/forged-fittings/half-coupling/), [equal tee](/forged-fittings/equal-tee/), [cross](/forged-fittings/cross/) and [threaded boss](/forged-fittings/threaded-boss/), along with tapped ports on pumps, vessels and valve bodies."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: NPS 3/4 Drain Plugs",
+        "paragraphs": [
+          "\"Hex head plug to ASME B16.11, NPS 3/4, F316L (ASTM A182), male NPT thread per ASME B1.20.1, 40 pcs, for the drain outlets of Class 3000 threaded tees; EN 10204 3.1 certificate.\" From the table, these plugs have a 27 mm hexagon, at least 10 mm of hex height and at least 16 mm of thread."
+        ],
+        "bullets": ["Spanner: 27 mm, or 1-1/16 in (26.99 mm); try one on the first plug.", "Thread: at least 16 mm long, checked with an NPT ring gauge."]
+      },
+      {
+        "h2": "Checks When the Plugs Arrive",
+        "bullets": [
+          "Across flats measured with a caliper on a few plugs per lot, close to F.",
+          "Hex height at least J and thread at least E for the NPS.",
+          "Thread tried in an NPT ring gauge.",
+          "Heat number on the certificate traceable to the lot."
+        ]
+      },
+      {
+        "h2": "Hex Plug Mistakes",
+        "bullets": [
+          "Ordering by spanner size; the outlet NPS decides the plug, and F follows from it.",
+          "Leaving no spanner room beside a port for the larger sizes.",
+          "An NPT plug in a BSP-tapped port on equipment; the threads look alike but do not seal together."
+        ],
+        "cta": {
+          "label": "Request a plug quotation",
+          "href": "/contact-us/"
+        }
+      }
     ],
+    "sources": ["https://www.wermac.org/fittings/dim_thd_plugs.html", "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"]
   },
   'forged-fittings/cross': {
     "updated": "2026-12-19",
@@ -396,48 +444,92 @@ export const FORGED_GUIDES = {
     ]
   },
   'forged-fittings/90-degree-elbow': {
-    updated: '2026-12-09',
-    sections: [
+    "updated": "2026-12-20",
+    "sections": [
       {
-        h2: 'What Changes Between Class 3000 and Class 6000',
-        paragraphs: [
-          'A threaded forged 90° elbow to ASME B16.11 turns the line through a right angle with a female NPT thread at each end. The class decides how heavy the body is. The table puts the two most specified classes side by side: centre-to-end A and the minimum wall G.',
+        "h2": "What Changes Between Class 3000 and Class 6000",
+        "paragraphs": [
+          "A threaded forged 90° elbow to ASME B16.11 turns the line through a right angle with a female NPT thread at each end. The class decides how heavy the body is. The table puts the two most specified classes side by side: centre-to-end A and the minimum wall G."
         ],
-        table: {
-          caption: 'Threaded 90° elbow centre-to-end A and minimum wall thickness G, Class 3000 and Class 6000 (mm)',
-          head: ['NPS', 'Class 3000 A', 'Class 3000 min wall G', 'Class 6000 A', 'Class 6000 min wall G'],
-          rows: [
-            ['1/2', '33', '4.09', '38', '8.15'],
-            ['3/4', '38', '4.32', '44', '8.53'],
-            ['1', '44', '4.98', '51', '9.93'],
-            ['1-1/4', '51', '5.28', '60', '10.59'],
-            ['1-1/2', '60', '5.56', '64', '11.07'],
-            ['2', '64', '7.14', '83', '12.09'],
-            ['2-1/2', '83', '7.65', '95', '15.29'],
-            ['3', '95', '8.84', '106', '16.64'],
-            ['4', '114', '11.18', '114', '18.67'],
-          ],
-        },
+        "table": {
+          "caption": "Threaded 90° elbow centre-to-end A and minimum wall thickness G, Class 3000 and Class 6000 (mm)",
+          "head": ["NPS", "Class 3000 A", "Class 3000 min wall G", "Class 6000 A", "Class 6000 min wall G"],
+          "rows": [
+            ["1/2", "33", "4.09", "38", "8.15"],
+            ["3/4", "38", "4.32", "44", "8.53"],
+            ["1", "44", "4.98", "51", "9.93"],
+            ["1-1/4", "51", "5.28", "60", "10.59"],
+            ["1-1/2", "60", "5.56", "64", "11.07"],
+            ["2", "64", "7.14", "83", "12.09"],
+            ["2-1/2", "83", "7.65", "95", "15.29"],
+            ["3", "95", "8.84", "106", "16.64"],
+            ["4", "114", "11.18", "114", "18.67"]
+          ]
+        }
       },
       {
-        h2: 'Twice the Wall, a Little More Length',
-        paragraphs: [
-          SRC,
-          'Up to NPS 1-1/2 the Class 6000 minimum wall is about twice the Class 3000 figure, while A grows by only 4 to 9 mm. At NPS 4 the two classes have the same A, so only the wall differs. The minimum perfect thread length B is the same in both classes at each size (for example 14.7 mm at NPS 1), so the change of class does not change how far the pipe screws in.',
-          'For a 45° change of direction see the [45° elbow](/forged-fittings/45-degree-elbow/); where one end should be male, the [street elbow](/forged-fittings/street-elbow/) saves a nipple. Lines above NPS 4, beyond the range of ASME B16.11, use [buttweld stainless steel elbows](/stainless-steel-elbow/) to ASME B16.9.',
-        ],
+        "h2": "Twice the Wall, a Little More Length",
+        "paragraphs": [
+          "A and G are Wermac's figures from ASME B16.11. Where your order names another edition, use that edition's values.",
+          "Up to NPS 1-1/2 the Class 6000 minimum wall is about twice the Class 3000 figure, while A grows by only 4 to 9 mm. At NPS 4 the two classes have the same A, so only the wall differs. The minimum perfect thread length B is the same in both classes at each size (for example 14.7 mm at NPS 1), so the change of class does not change how far the pipe screws in.",
+          "For a 45° change of direction see the [45° elbow](/forged-fittings/45-degree-elbow/); where one end should be male, the [street elbow](/forged-fittings/street-elbow/) saves a nipple. Lines above NPS 4, beyond the range of ASME B16.11, use [buttweld stainless steel elbows](/stainless-steel-elbow/) to ASME B16.9."
+        ]
       },
       {
-        h2: '90° Elbow RFQ Checklist',
-        bullets: [
-          'NPS and class (2000, 3000 or 6000 for threaded B16.11 elbows).',
-          'Ends: female NPT to ASME B1.20.1, or the end your drawing names.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
-          'Quantity per size and the EN 10204 3.1 certificate traced to heat number.',
-        ],
-        cta: CTA_F,
+        "h2": "Laying Out a Run: Take-Out",
+        "paragraphs": [
+          "On a threaded run the pipe never reaches the centre of the elbow; it stops inside the thread. The elbow therefore takes up A minus the length of pipe screwed into it. For a pipe between two elbows: cut length = centre-to-centre distance − (A − e) − (A − e), where e is how far the pipe screws into each elbow.",
+          "B in the B16.11 tables sets how much perfect thread the elbow must have at least; it is not the screwed-in length, so measure e on a trial joint made with your own sealant and spanner. The two classes have the same B but a different A, so switching class alters the cut length."
+        ]
       },
+      {
+        "h2": "Threaded or Socket Weld 90° Elbow",
+        "table": {
+          "caption": "Threaded and socket weld 90° elbows (table numbers from ASME's B16.11-2021 contents; classes from Engineering ToolBox)",
+          "head": ["Point", "Threaded", "Socket weld"],
+          "rows": [
+            ["Dimension table", "6.1-3", "6.1-1"],
+            ["Classes", "Class 2000, 3000 or 6000", "Class 3000, 6000 or 9000"],
+            ["Joint made by", "Spanner and thread sealant", "Fillet weld round the pipe"],
+            ["Layout figure", "Centre to end A", "Centre to socket bottom"]
+          ]
+        }
+      },
+      {
+        "h2": "Worked RFQ: NPS 1-1/2, Class 3000",
+        "paragraphs": [
+          "\"90° elbow, threaded, ASME B16.11 Class 3000, NPS 1-1/2, ASTM A182 F304L, NPT threads per ASME B1.20.1, 24 pcs, EN 10204 3.1 certificate.\" From the table, A is 60 mm and the wall must be at least 5.56 mm; Class 6000 at the same size would be 64 mm and 11.07 mm."
+        ],
+        "bullets": ["For rating, Engineering ToolBox pairs threaded Class 3000 with Schedule 160 pipe; check that against your piping class."]
+      },
+      {
+        "h2": "90° Elbow Checks on Arrival",
+        "bullets": [
+          "Centre-to-end on a sample close to A for the class ordered: at NPS 2, 64 mm means Class 3000 and 83 mm Class 6000.",
+          "An NPT plug gauge tried in both threads.",
+          "A straight edge along each end shows the turn is square.",
+          "Class marked on the body agrees with the measured A."
+        ]
+      },
+      {
+        "h2": "90° Elbow Mistakes",
+        "bullets": [
+          "Cutting pipe to the centre-to-centre distance without taking off A minus the engagement at each elbow.",
+          "Swapping Class 3000 for 6000 without redoing the cut lengths.",
+          "Ordering a socket weld elbow from the threaded table, or the reverse; the dimensions differ.",
+          "Treating a street elbow and a 90° elbow as the same part; a street elbow has one male end."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
     ],
+    "sources": [
+      "https://www.wermac.org/fittings/dim_thd_elbows.html",
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf",
+      "https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html"
+    ]
   },
   'forged-fittings/45-degree-elbow': {
     "updated": "2026-12-19",
@@ -583,50 +675,99 @@ export const FORGED_GUIDES = {
     "sources": ["https://www.wermac.org/fittings/dim_thd_street_elbows.html", "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"]
   },
   'forged-fittings/coupling': {
-    updated: '2026-12-04',
-    sections: [
+    "updated": "2026-12-20",
+    "sections": [
       {
-        h2: 'Full, Half and Reducing: Which Coupling You Need',
-        paragraphs: [
-          'A threaded forged coupling is a short sleeve with a female NPT thread. A [full coupling](/forged-fittings/full-coupling/) joins two pipes of the same size end to end. A [half coupling](/forged-fittings/half-coupling/) is threaded at one end and is usually welded to a pipe or vessel to make a threaded outlet. A [reducing coupling](/forged-fittings/reducing-coupling/) joins two different sizes. This page compares the two classes ASME B16.11 lists for couplings.',
+        "h2": "Full, Half and Reducing: Which Coupling You Need",
+        "paragraphs": [
+          "A threaded forged coupling is a short sleeve with a female NPT thread. A [full coupling](/forged-fittings/full-coupling/) joins two pipes of the same size end to end. A [half coupling](/forged-fittings/half-coupling/) is threaded at one end and is usually welded to a pipe or vessel to make a threaded outlet. A [reducing coupling](/forged-fittings/reducing-coupling/) joins two different sizes. This page compares the two classes ASME B16.11 lists for couplings."
+        ]
+      },
+      {
+        "h2": "Coupling Length and Outside Diameter by Class, ASME B16.11 (mm)",
+        "table": {
+          "caption": "Threaded coupling length A (same in both classes) and outside diameter D for Class 3000 and Class 6000 (mm)",
+          "head": ["NPS", "Length A", "Class 3000 OD D", "Class 6000 OD D"],
+          "rows": [
+            ["1/2", "48", "28", "38"],
+            ["3/4", "51", "35", "44"],
+            ["1", "60", "44", "57"],
+            ["1-1/4", "67", "57", "64"],
+            ["1-1/2", "79", "64", "76"],
+            ["2", "86", "76", "92"],
+            ["2-1/2", "92", "92", "108"],
+            ["3", "108", "108", "127"],
+            ["4", "121", "140", "159"]
+          ]
+        }
+      },
+      {
+        "h2": "Same Length, Thicker Sleeve",
+        "paragraphs": [
+          "Length and OD are Wermac's values from the ASME B16.11 threaded coupling table; if your order names another edition, that edition takes over.",
+          "The length A does not change with class, so a Class 6000 coupling fits the same gap as a Class 3000 one. Only the outside diameter grows: from NPS 3/4 to 2-1/2, a Class 6000 coupling has the OD of the Class 3000 coupling one size larger. Check the outside diameter where couplings sit close to a wall, a support or another fitting."
+        ]
+      },
+      {
+        "h2": "Threaded or Socket Weld Coupling",
+        "table": {
+          "caption": "Threaded and socket weld couplings (table numbers from ASME's B16.11-2021 contents; classes from Engineering ToolBox)",
+          "head": ["Point", "Threaded coupling", "Socket weld coupling"],
+          "rows": [
+            ["Table in the 2021 edition", "6.1-5", "6.1-2"],
+            ["Class family", "Class 2000, 3000 or 6000", "Class 3000, 6000 or 9000"],
+            ["Pipe end", "Male NPT, screwed in", "Plain end, set in the socket and fillet-welded"],
+            ["Opened later by", "Unscrewing a pipe from it", "Cutting the weld"]
+          ]
+        }
+      },
+      {
+        "h2": "Reading the Class From the Outside Diameter",
+        "paragraphs": [
+          "Because A does not change with class, the outside diameter is the quick way to tell a Class 3000 coupling from a Class 6000 one on the shelf. At NPS 2 a Class 3000 coupling measures 76 mm across and a Class 6000 coupling 92 mm, while both are 86 mm long."
         ],
+        "bullets": ["At NPS 1/2 the two are 28 mm and 38 mm across; at NPS 4, 140 mm and 159 mm."]
       },
       {
-        h2: 'Coupling Length and Outside Diameter by Class, ASME B16.11 (mm)',
-        table: {
-          caption: 'Threaded coupling length A (same in both classes) and outside diameter D for Class 3000 and Class 6000 (mm)',
-          head: ['NPS', 'Length A', 'Class 3000 OD D', 'Class 6000 OD D'],
-          rows: [
-            ['1/2', '48', '28', '38'],
-            ['3/4', '51', '35', '44'],
-            ['1', '60', '44', '57'],
-            ['1-1/4', '67', '57', '64'],
-            ['1-1/2', '79', '64', '76'],
-            ['2', '86', '76', '92'],
-            ['2-1/2', '92', '92', '108'],
-            ['3', '108', '108', '127'],
-            ['4', '121', '140', '159'],
-          ],
-        },
+        "h2": "NPT Couplings and IS 1239 Sockets",
+        "paragraphs": [
+          "In IS 1239 (Part 2) the fitting that joins two tubes is called a socket. It is a mild steel part for IS 1239 tubes, threaded to IS 554, which is a BSP thread. A B16.11 coupling is threaded NPT to ASME B1.20.1. The two thread forms do not mate, so check which one the drawing means before ordering."
+        ]
       },
       {
-        h2: 'Same Length, Thicker Sleeve',
-        paragraphs: [
-          SRC,
-          'The length A does not change with class, so a Class 6000 coupling fits the same gap as a Class 3000 one. Only the outside diameter grows: from NPS 3/4 to 2-1/2, a Class 6000 coupling has the OD of the Class 3000 coupling one size larger. Check the outside diameter where couplings sit close to a wall, a support or another fitting.',
+        "h2": "Worked RFQ: NPS 2 Threaded Couplings",
+        "paragraphs": [
+          "\"Full coupling, threaded, NPS 2, Class 3000 to ASME B16.11, F304L to ASTM A182, NPT threads per ASME B1.20.1, 50 pcs, EN 10204 3.1 certificate.\" Expect an 86 mm long sleeve, 76 mm across; parts that measure 92 mm across are Class 6000."
+        ]
+      },
+      {
+        "h2": "Coupling Receiving Checks",
+        "bullets": [
+          "Outside diameter and length against the table for the class ordered.",
+          "Both threads gauged; on socket weld couplings, a pipe offcut tried in each socket.",
+          "Right type: a half coupling has one threaded end only.",
+          "Grade and heat number on the certificate as ordered."
+        ]
+      },
+      {
+        "h2": "Coupling Mistakes",
+        "bullets": [
+          "Ordering a \"socket\" from an IS 1239 drawing as a B16.11 coupling, or the reverse.",
+          "Changing class without checking the larger OD near walls or supports.",
+          "A coupling where the joint must come apart; that needs a [union](/forged-fittings/union/).",
+          "Leaving out the type: full, half or reducing."
         ],
-      },
-      {
-        h2: 'Coupling RFQ Checklist',
-        bullets: [
-          'Type: full, half or reducing, with the NPS of each end.',
-          'Class: 3000 or 6000.',
-          'Thread: NPT to ASME B1.20.1 unless your drawing names another.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ. EN 10204 3.1 certificate traced to heat number.',
-        ],
-        cta: CTA_F,
-      },
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
     ],
+    "sources": [
+      "https://www.wermac.org/fittings/dim_thd_couplings.html",
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf",
+      "https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html"
+    ]
   },
   'forged-fittings/full-coupling': {
     "updated": "2026-12-19",
@@ -788,51 +929,83 @@ export const FORGED_GUIDES = {
     "sources": ["https://www.wermac.org/fittings/dim_thd_couplings.html", "https://www.blog.projectmaterials.com/quick-answers/pipe-fittings/what-is-coupling/"]
   },
   'forged-fittings/reducing-coupling': {
-    updated: '2026-12-04',
-    sections: [
+    "updated": "2026-12-20",
+    "sections": [
       {
-        h2: 'Two Thread Sizes in One Sleeve',
-        paragraphs: [
-          'A reducing coupling joins a larger threaded pipe to a smaller one in a straight line. One end is threaded female NPT for the large size, the other for the small size. Compared with a [hex bushing](/forged-fittings/hex-bushing/) screwed into a full coupling, it makes the change with one part and one fewer threaded joint.',
-        ],
+        "h2": "Two Thread Sizes in One Sleeve",
+        "paragraphs": [
+          "A reducing coupling joins a larger threaded pipe to a smaller one in a straight line. One end is threaded female NPT for the large size, the other for the small size. Compared with a [hex bushing](/forged-fittings/hex-bushing/) screwed into a full coupling, it makes the change with one part and one fewer threaded joint."
+        ]
       },
       {
-        h2: 'Thread Length at Each End (mm)',
-        paragraphs: [
-          'The Wermac B16.11 tables used on this site give no dimensions for reducing couplings, so the length and outside diameter are confirmed on the quotation against your drawing. What can be stated is the thread: the minimum perfect thread length B for a given NPS is the same on every B16.11 threaded fitting Wermac lists (elbows, tees, crosses and couplings). The table pairs each size with the size one step smaller.',
+        "h2": "Thread Length at Each End (mm)",
+        "paragraphs": [
+          "The Wermac B16.11 tables used on this site give no dimensions for reducing couplings, so the length and outside diameter are confirmed on the quotation against your drawing. What can be stated is the thread: the minimum perfect thread length B for a given NPS is the same on every B16.11 threaded fitting Wermac lists (elbows, tees, crosses and couplings). The table pairs each size with the size one step smaller."
         ],
-        table: {
-          caption: 'Minimum perfect thread length B at the large and small end of a one-step reducing coupling, from the B16.11 threaded fitting tables (mm)',
-          head: ['Large end NPS', 'Small end NPS', 'B at large end', 'B at small end'],
-          rows: [
-            ['3/4', '1/2', '12.7', '10.9'],
-            ['1', '3/4', '14.7', '12.7'],
-            ['1-1/4', '1', '17', '14.7'],
-            ['1-1/2', '1-1/4', '17.8', '17'],
-            ['2', '1-1/2', '19', '17.8'],
-            ['2-1/2', '2', '23.6', '19'],
-            ['3', '2-1/2', '25.9', '23.6'],
-            ['4', '3', '27.7', '25.9'],
-          ],
+        "table": {
+          "caption": "Minimum perfect thread length B at the large and small end of a one-step reducing coupling, from the B16.11 threaded fitting tables (mm)",
+          "head": ["Large end NPS", "Small end NPS", "B at large end", "B at small end"],
+          "rows": [
+            ["3/4", "1/2", "12.7", "10.9"],
+            ["1", "3/4", "14.7", "12.7"],
+            ["1-1/4", "1", "17", "14.7"],
+            ["1-1/2", "1-1/4", "17.8", "17"],
+            ["2", "1-1/2", "19", "17.8"],
+            ["2-1/2", "2", "23.6", "19"],
+            ["3", "2-1/2", "25.9", "23.6"],
+            ["4", "3", "27.7", "25.9"]
+          ]
+        }
+      },
+      {
+        "h2": "Before You Order",
+        "paragraphs": [
+          "The B values are Wermac's, read from the ASME B16.11 threaded fitting tables; check them against the edition on your order. A reducing coupling need not step down by one size only: write both sizes, such as 2 × 1. If a drawing sets the length or outside diameter, attach it. Joints between equal sizes take a [full coupling](/forged-fittings/full-coupling/)."
+        ]
+      },
+      {
+        "h2": "Reducing Coupling, Bushing or Reducing Nipple",
+        "table": {
+          "caption": "Three ways to change size in a threaded line",
+          "head": ["Part", "Ends", "Fits", "Choose it when"],
+          "rows": [
+            ["Reducing coupling", "Female × female", "Between two pipes", "Pipes of two sizes meet in line and the joint may carry bending"],
+            ["Reducing bushing", "Male thread outside, female thread inside", "Inside a female outlet", "An existing outlet has to take a smaller pipe or plug"],
+            ["Reducing nipple", "Male × male", "Between two female fittings", "Two fittings of different sizes join directly"]
+          ]
         },
+        "bullets": ["Bushing details: [reducing bushing](/forged-fittings/reducing-bushing/). Nipple details: [reducing nipple](/forged-fittings/reducing-nipple/)."]
       },
       {
-        h2: 'Before You Order',
-        paragraphs: [
-          'Thread values as published by Wermac from ASME B16.11; confirm them against the edition named on your order. Reducing couplings are not limited to one step: state both sizes, for example 2 × 1, on the RFQ. Send the drawing if it fixes the length or the outside diameter. For same-size joints see the [full coupling](/forged-fittings/full-coupling/).',
-        ],
+        "h2": "Worked RFQ: 2 × 1 Reducing Coupling",
+        "paragraphs": [
+          "\"Reducing coupling, forged, 2 × 1, Class 3000, F316L to ASTM A182, NPT female threads per ASME B1.20.1, 30 pcs, length to drawing, EN 10204 3.1 certificate.\" From the B16.11 threaded tables, the NPS 2 end needs 19 mm or more of perfect thread and the NPS 1 end 14.7 mm or more."
+        ]
       },
       {
-        h2: 'Reducing Coupling RFQ Checklist',
-        bullets: [
-          'Large and small end NPS, class, and the length if your drawing fixes it.',
-          'Thread: NPT to ASME B1.20.1 on both ends unless stated otherwise.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
-          'Quantity and the EN 10204 3.1 certificate traced to heat number.',
-        ],
-        cta: CTA_F,
+        "h2": "Reducing Coupling Receiving Checks",
+        "bullets": [
+          "An NPT plug gauge of the right size tried in each end.",
+          "Perfect thread at least B for each size.",
+          "Length and outside diameter against the drawing.",
+          "Grade and heat number on the certificate as ordered."
+        ]
       },
+      {
+        "h2": "Reducing Coupling Mistakes",
+        "bullets": [
+          "Writing one size only, or the small size first.",
+          "A bushing inside a full coupling where the joint carries a valve or hose load.",
+          "Expecting a table length; reducing couplings are dimensioned on the drawing, not in the Wermac tables used here.",
+          "Mixing NPT and BSP at the two ends without saying so."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
     ],
+    "sources": ["https://www.wermac.org/fittings/dim_thd_couplings.html", "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"]
   },
   'forged-fittings/bushing': {
     "updated": "2026-12-19",
@@ -1091,216 +1264,368 @@ export const FORGED_GUIDES = {
     ],
   },
   'forged-fittings/reducing-tee': {
-    updated: '2026-12-05',
-    sections: [
+    "updated": "2026-12-20",
+    "sections": [
       {
-        h2: 'How a Reducing Tee Size Is Written',
-        paragraphs: [
-          'A reducing tee has a branch smaller than the run. Write the size in the order run × run × branch: 2 × 2 × 1 means a 2 inch run with a 1 inch branch. If the two run ends also differ, give all three in the order of your drawing, for example 2 × 1-1/2 × 1, and mark which end is which.',
-          'Most small-bore reducing tees are socket weld. The socket for each end follows its own NPS, so the run sockets and the branch socket are sized from different rows of the table below. The class follows the pipe wall: Class 3000 socket weld suits Schedule 80 pipe and Class 6000 suits Schedule 160, as the [ASME B16.11 guide](/blog/asme-b16-11-forged-fittings-guide/) explains.',
-        ],
+        "h2": "How a Reducing Tee Size Is Written",
+        "paragraphs": [
+          "A reducing tee has a branch smaller than the run. Write the size in the order run × run × branch: 2 × 2 × 1 means a 2 inch run with a 1 inch branch. If the two run ends also differ, give all three in the order of your drawing, for example 2 × 1-1/2 × 1, and mark which end is which.",
+          "Most small-bore reducing tees are socket weld. The socket for each end follows its own NPS, so the run sockets and the branch socket are sized from different rows of the table below. The class follows the pipe wall: Class 3000 socket weld suits Schedule 80 pipe and Class 6000 suits Schedule 160, as the [ASME B16.11 guide](/blog/asme-b16-11-forged-fittings-guide/) explains."
+        ]
       },
       {
-        h2: 'Socket Weld Tee Socket and Body Dimensions, ASME B16.11 (mm)',
-        paragraphs: [
-          'B is the socket bore that the pipe slides into, J the minimum socket depth, A the distance from the centre of the tee to the bottom of the socket, and G the minimum body wall. Class 6000 is published here up to NPS 2.',
+        "h2": "Socket Weld Tee Socket and Body Dimensions, ASME B16.11 (mm)",
+        "paragraphs": [
+          "B is the socket bore that the pipe slides into, J the minimum socket depth, A the distance from the centre of the tee to the bottom of the socket, and G the minimum body wall. Class 6000 is published here up to NPS 2."
         ],
-        table: {
-          caption: 'Socket weld tee per outlet size: socket bore B (max–min), minimum socket depth J, centre to socket bottom A and minimum body wall G for Class 3000 and 6000 (mm)',
-          head: ['NPS', 'Socket bore B', 'Socket depth J', 'Cl 3000 A / G', 'Cl 6000 A / G'],
-          rows: [
-            ['1/2', '21.95–21.70', '10', '15.5 / 3.75', '19.5 / 4.80'],
-            ['3/4', '27.30–27.05', '13', '19.5 / 3.90', '22.5 / 5.55'],
-            ['1', '34.05–33.80', '13', '22 / 4.55', '27 / 6.35'],
-            ['1-1/4', '42.80–42.55', '13', '27 / 4.85', '32 / 6.35'],
-            ['1-1/2', '48.90–48.65', '13', '32 / 5.10', '38 / 7.15'],
-            ['2', '61.35–61.10', '16', '38 / 5.55', '41 / 8.75'],
-            ['2-1/2', '74.20–73.80', '16', '41.5 / 7.00', '–'],
-            ['3', '90.15–89.80', '16', '57.5 / 7.60', '–'],
-            ['4', '115.80–115.45', '19', '66.5 / 8.55', '–'],
-          ],
+        "table": {
+          "caption": "Socket weld tee per outlet size: socket bore B (max–min), minimum socket depth J, centre to socket bottom A and minimum body wall G for Class 3000 and 6000 (mm)",
+          "head": ["NPS", "Socket bore B", "Socket depth J", "Cl 3000 A / G", "Cl 6000 A / G"],
+          "rows": [
+            ["1/2", "21.95–21.70", "10", "15.5 / 3.75", "19.5 / 4.80"],
+            ["3/4", "27.30–27.05", "13", "19.5 / 3.90", "22.5 / 5.55"],
+            ["1", "34.05–33.80", "13", "22 / 4.55", "27 / 6.35"],
+            ["1-1/4", "42.80–42.55", "13", "27 / 4.85", "32 / 6.35"],
+            ["1-1/2", "48.90–48.65", "13", "32 / 5.10", "38 / 7.15"],
+            ["2", "61.35–61.10", "16", "38 / 5.55", "41 / 8.75"],
+            ["2-1/2", "74.20–73.80", "16", "41.5 / 7.00", "–"],
+            ["3", "90.15–89.80", "16", "57.5 / 7.60", "–"],
+            ["4", "115.80–115.45", "19", "66.5 / 8.55", "–"]
+          ]
+        }
+      },
+      {
+        "h2": "Reading a Reducing Size From the Table",
+        "paragraphs": [
+          "Socket bores, depths and the A and G values are the figures Wermac gives from ASME B16.11; the edition your order names takes precedence.",
+          "Take a 2 × 2 × 1 Class 3000 tee. Each run socket has the NPS 2 bore of 61.10 to 61.35 mm and at least 16 mm depth; the branch socket has the NPS 1 bore of 33.80 to 34.05 mm and at least 13 mm depth. The socket bore is only slightly larger than the pipe OD (60.33 mm and 33.40 mm in ASME B36.19M), which is what lets the fillet weld close the joint. Before welding, pull the pipe back about 1.6 mm from the socket bottom so the weld does not crack as it cools.",
+          "The overall centre-to-end of a reducing tee is set by the maker for each size combination, so ask for it on the quotation if your spool drawing depends on it. For a branch from a large header, a [socket weld outlet](/forged-fittings/sockolet/) on the run pipe is often the better choice than a reducing tee. For a threaded joint compare the [equal tee](/forged-fittings/equal-tee/) table."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: 1-1/2 × 1-1/2 × 1/2, Class 6000",
+        "paragraphs": [
+          "\"Reducing tee, socket weld, ASME B16.11 Class 6000, 1-1/2 × 1-1/2 × 1/2, for Schedule 160 pipe, ASTM A182 F316L, 8 pcs, EN 10204 3.1 certificate.\" The two run sockets come from the NPS 1-1/2 row of the table, the branch socket from the NPS 1/2 row."
+        ],
+        "table": {
+          "caption": "Sockets of a 1-1/2 × 1-1/2 × 1/2 socket weld tee, read from the table above (mm)",
+          "head": ["End", "NPS", "Socket bore B (max–min)", "Min socket depth J"],
+          "rows": [
+            ["Run, each end", "1-1/2", "48.90–48.65", "13"],
+            ["Branch", "1/2", "21.95–21.70", "10"]
+          ]
         },
+        "bullets": [
+          "Class 6000 because the pipe is Schedule 160; Schedule 80 pipe would call for Class 3000.",
+          "Run sockets and branch socket are read from different rows; do not take the branch bore from the run row."
+        ]
       },
       {
-        h2: 'Reading a Reducing Size From the Table',
-        paragraphs: [
-          SRC,
-          'Take a 2 × 2 × 1 Class 3000 tee. Each run socket has the NPS 2 bore of 61.10 to 61.35 mm and at least 16 mm depth; the branch socket has the NPS 1 bore of 33.80 to 34.05 mm and at least 13 mm depth. The socket bore is only slightly larger than the pipe OD (60.33 mm and 33.40 mm in ASME B36.19M), which is what lets the fillet weld close the joint. Before welding, pull the pipe back about 1.6 mm from the socket bottom so the weld does not crack as it cools.',
-          'The overall centre-to-end of a reducing tee is set by the maker for each size combination, so ask for it on the quotation if your spool drawing depends on it. For a branch from a large header, a [socket weld outlet](/forged-fittings/sockolet/) on the run pipe is often the better choice than a reducing tee. For a threaded joint compare the [equal tee](/forged-fittings/equal-tee/) table.',
-        ],
+        "h2": "Reducing Tee or Another Branch?",
+        "bullets": [
+          "Branch one or two sizes below the run, in a small-bore line: a reducing tee.",
+          "Branch the same size as the run: an [equal tee](/forged-fittings/equal-tee/).",
+          "Small branch off a much larger header: a [sockolet](/forged-fittings/sockolet/) or [weldolet](/forged-fittings/weldolet/) welded onto the run.",
+          "Branches on both sides of the run: a [cross](/forged-fittings/cross/)."
+        ]
       },
       {
-        h2: 'Reducing Tee RFQ Checklist',
-        bullets: [
-          'Size as run × run × branch (for example 2 × 2 × 1), the end type and the B16.11 class.',
-          'Pipe schedule for each end: socket weld Class 3000 for Schedule 80, Class 6000 for Schedule 160.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
-          'Quantity per size combination, design pressure and temperature, and the EN 10204 3.1 certificate traced to heat number.',
-        ],
-        cta: CTA_F,
+        "h2": "Checks on a Delivered Reducing Tee",
+        "bullets": [
+          "Each socket takes an offcut of its own pipe size, and the branch stands at 90° to the run.",
+          "Socket depth at least J for that end.",
+          "Class and size marked on the body as ordered.",
+          "Grade and heat number on the certificate match the parts."
+        ]
       },
+      {
+        "h2": "Reducing Tee Mistakes",
+        "bullets": [
+          "Writing the branch first, such as 1 × 2 × 2, which reads as a different fitting.",
+          "Choosing the class from line pressure alone instead of from the pipe schedule.",
+          "Leaving out the end type: socket weld and threaded tees are dimensioned in different B16.11 tables."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
     ],
+    "sources": [
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf",
+      "https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html"
+    ]
   },
   'forged-fittings/union': {
-    updated: '2026-12-05',
-    sections: [
+    "updated": "2026-12-20",
+    "sections": [
       {
-        h2: 'Why a Union Instead of a Coupling',
-        paragraphs: [
-          'A union is a three-piece joint: two end pieces that go on the two pipes and a nut that draws them together. Undo the nut and the line comes apart without turning either pipe. A [coupling](/forged-fittings/coupling/) cannot do that, because unscrewing one end screws the other end in. So a union goes where a pump, a filter, a meter or a valve has to come out for service.',
-          'Forged unions in small bores are made to MSS SP-83. That standard covers Class 3000 unions with threaded or socket weld ends, and it also publishes how much pressure the union may carry as the temperature rises.',
-        ],
+        "h2": "Why a Union Instead of a Coupling",
+        "paragraphs": [
+          "A union is a three-piece joint: two end pieces that go on the two pipes and a nut that draws them together. Undo the nut and the line comes apart without turning either pipe. A [coupling](/forged-fittings/coupling/) cannot do that, because unscrewing one end screws the other end in. So a union goes where a pump, a filter, a meter or a valve has to come out for service.",
+          "Forged unions are made to MSS SP-83. The 2025 edition, SP-83-2025, published in March 2025, covers Class 3000 and Class 6000 unions, threaded or socket welding, in carbon, alloy and stainless steels and nickel alloys. It sets envelope dimensions, finish, tolerances, testing, marking, material and minimum performance requirements."
+        ]
       },
       {
-        h2: 'Class 3000 Union Working Pressure vs Temperature, MSS SP-83 (psi)',
-        paragraphs: [
-          'Non-shock working pressure for threaded-end Class 3000 unions, by grade. The °C column is the °F value converted. To get bar, multiply psi by 0.0689.',
-        ],
-        table: {
-          caption: 'Non-shock working pressure of Class 3000 stainless unions with threaded ends, MSS SP-83, as published by Wermac (psi)',
-          head: ['°F', '°C', 'F304', 'F316', 'F304L / F316L'],
-          rows: [
-            ['100', '38', '2915', '2915', '2430'],
-            ['200', '93', '2430', '2510', '2050'],
-            ['300', '149', '2140', '2265', '1835'],
-            ['400', '204', '1905', '2080', '1670'],
-            ['500', '260', '1770', '1935', '1545'],
-            ['600', '316', '1680', '1830', '1460'],
-            ['650', '343', '1650', '1800', '1420'],
-            ['700', '371', '1630', '1750', '1390'],
-            ['750', '399', '1610', '1710', '1360'],
-            ['800', '427', '1595', '1680', '1330'],
-            ['850', '454', '1575', '1645', '1300'],
-            ['900', '482', '1555', '1595', '–'],
-            ['950', '510', '1515', '1565', '–'],
-            ['1000', '538', '1300', '1470', '–'],
-          ],
+        "h2": "Class 3000 Union Working Pressure vs Temperature, MSS SP-83 (psi)",
+        "paragraphs": ["Non-shock working pressure for threaded-end Class 3000 unions, by grade. The °C column is the °F value converted. To get bar, multiply psi by 0.0689."],
+        "table": {
+          "caption": "Non-shock working pressure of Class 3000 stainless unions with threaded ends, MSS SP-83, as published by Wermac (psi)",
+          "head": ["°F", "°C", "F304", "F316", "F304L / F316L"],
+          "rows": [
+            ["100", "38", "2915", "2915", "2430"],
+            ["200", "93", "2430", "2510", "2050"],
+            ["300", "149", "2140", "2265", "1835"],
+            ["400", "204", "1905", "2080", "1670"],
+            ["500", "260", "1770", "1935", "1545"],
+            ["600", "316", "1680", "1830", "1460"],
+            ["650", "343", "1650", "1800", "1420"],
+            ["700", "371", "1630", "1750", "1390"],
+            ["750", "399", "1610", "1710", "1360"],
+            ["800", "427", "1595", "1680", "1330"],
+            ["850", "454", "1575", "1645", "1300"],
+            ["900", "482", "1555", "1595", "–"],
+            ["950", "510", "1515", "1565", "–"],
+            ["1000", "538", "1300", "1470", "–"]
+          ]
+        }
+      },
+      {
+        "h2": "What the Pressure Table Tells a Buyer",
+        "paragraphs": [
+          "The ratings are Wermac's, taken from MSS SP-83. If your order names SP-83-2025, check the figures against that edition before you fix the grade.",
+          "The low-carbon grades carry less. At 100 °F an F304L or F316L union is rated 2430 psi against 2915 psi for F304 or F316, because the L grades have a lower specified strength. They are chosen where the union will be welded, since low carbon resists corrosion next to the weld.",
+          "Above 850 °F the table gives no figure for the L grades, so do not use them there. Every grade loses rating as it heats: F316 falls from 2915 psi at 100 °F to 1830 psi at 600 °F. Check your design point against the right column before you fix the grade. For a union with different end sizes see the [reducing union](/forged-fittings/reducing-union/)."
+        ]
+      },
+      {
+        "h2": "Worked Check: 120 bar at 200 °C",
+        "paragraphs": ["The table has no 200 °C row. The next row up is 400 °F (204 °C), and ratings only fall as the temperature rises, so reading that row is the cautious choice."],
+        "table": {
+          "caption": "Class 3000 threaded union at 400 °F (204 °C) against a 120 bar design pressure (psi × 0.0689 = bar)",
+          "head": ["Grade", "Rating at 400 °F (psi)", "In bar", "Against 120 bar"],
+          "rows": [
+            ["F304", "1905", "131.3", "Passes"],
+            ["F316", "2080", "143.3", "Passes"],
+            ["F304L / F316L", "1670", "115.1", "Fails"]
+          ]
         },
+        "bullets": [
+          "F304 or F316 clears 120 bar at this temperature; F304L and F316L do not.",
+          "If the line needs a low-carbon grade, the class or the design point has to change; ask about Class 6000 in your RFQ."
+        ]
       },
       {
-        h2: 'What the Pressure Table Tells a Buyer',
-        paragraphs: [
-          'Ratings as published by Wermac from MSS SP-83; confirm them against the edition named on your order.',
-          'The low-carbon grades carry less. At 100 °F an F304L or F316L union is rated 2430 psi against 2915 psi for F304 or F316, because the L grades have a lower specified strength. They are chosen where the union will be welded, since low carbon resists corrosion next to the weld.',
-          'Above 850 °F the table gives no figure for the L grades, so do not use them there. Every grade loses rating as it heats: F316 falls from 2915 psi at 100 °F to 1830 psi at 600 °F. Check your design point against the right column before you fix the grade. For a union with different end sizes see the [reducing union](/forged-fittings/reducing-union/).',
+        "h2": "Threaded or Socket Weld Ends",
+        "paragraphs": [
+          "SP-83 unions come with either end. Threaded ends need no welding at the union itself. Socket weld ends are welded to the pipes, and only the joint at the nut opens afterwards."
         ],
+        "bullets": [
+          "Threaded: female NPT to ASME B1.20.1; say so, so that a BSP thread is not assumed.",
+          "Socket weld: give the pipe schedule, so that socket and bore suit the pipe."
+        ]
       },
       {
-        h2: 'Union RFQ Checklist',
-        bullets: [
-          'NPS, Class 3000 to MSS SP-83, and the ends: female NPT to ASME B1.20.1, or socket weld with the pipe schedule.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
-          'Design pressure and temperature, so the rating can be checked against the table above.',
-          'Quantity per size and the EN 10204 3.1 certificate traced to heat number.',
-        ],
-        cta: CTA_F,
+        "h2": "Union Checks on Delivery",
+        "bullets": [
+          "The nut runs onto its thread by hand before any spanner touches it.",
+          "Seating faces of both ends clean, without dents or scratches.",
+          "Marks on each piece agree with the order; SP-83 includes marking rules.",
+          "Grade on the certificate as ordered: an F316L union marked F316 is a different part."
+        ]
       },
+      {
+        "h2": "Union Selection Mistakes",
+        "bullets": [
+          "Reading the 100 °F row for a hot line.",
+          "An L-grade union above 850 °F (454 °C), where the table gives it no rating.",
+          "Asking only for \"Class 3000\": SP-83-2025 has Class 6000 too, and the end type must be stated as well.",
+          "A coupling beside a pump or meter that will need taking out."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
     ],
+    "sources": ["https://cdn.ymaws.com/msshq.org/resource/resmgr/documents/pressreleases/mss-pr-25_sp-83-2025_mar2025.pdf"]
   },
   'forged-fittings/weldolet': {
-    updated: '2026-12-05',
-    sections: [
+    "updated": "2026-12-20",
+    "sections": [
       {
-        h2: 'Weldolet or Welding Outlet: a Butt-Weld Branch on the Run Pipe',
-        paragraphs: [
-          'Weldolet® is a registered name of Bonney Forge; the generic name is welding outlet. It is a forged branch fitting that sits on a hole cut in the run pipe. Its base is shaped to the curve of the run and welded to it, and the top is bevelled to take a butt weld to the branch pipe. The design is covered by MSS SP-97, and the fitting carries its own reinforcement, so no separate pad is needed around the branch.',
-          'Use it where the branch is too small for a full tee on a large header, or where a butt-welded branch is required. For a socket weld branch see the [socket weld outlet](/forged-fittings/sockolet/), and for a threaded one the [threaded outlet](/forged-fittings/threadolet/).',
-        ],
+        "h2": "Weldolet or Welding Outlet: a Butt-Weld Branch on the Run Pipe",
+        "paragraphs": [
+          "Weldolet® is a registered name of Bonney Forge; the generic name is welding outlet. It is a forged branch fitting that sits on a hole cut in the run pipe. Its base is shaped to the curve of the run and welded to it, and the top is bevelled to take a butt weld to the branch pipe. The design is covered by MSS SP-97, and the fitting carries its own reinforcement, so no separate pad is needed around the branch.",
+          "Use it where the branch is too small for a full tee on a large header, or where a butt-welded branch is required. For a socket weld branch see the [socket weld outlet](/forged-fittings/sockolet/), and for a threaded one the [threaded outlet](/forged-fittings/threadolet/)."
+        ]
       },
       {
-        h2: 'Welding Outlet Height A, Size on Size, Standard Weight (mm)',
-        paragraphs: [
-          'A is the height of the fitting from its base to the branch weld end. The values below are for standard weight, size-on-size fittings, as published by Wermac from Bonney Forge data.',
+        "h2": "Welding Outlet Height A, Size on Size, Standard Weight (mm)",
+        "paragraphs": [
+          "A is the height of the fitting from its base to the branch weld end. The values below are for standard weight, size-on-size fittings, as published by Wermac from Bonney Forge data."
         ],
-        table: {
-          caption: 'Weldolet (welding outlet) height A, standard weight, size on size, by branch NPS (mm)',
-          head: ['Branch NPS', 'Height A', 'Branch NPS', 'Height A'],
-          rows: [
-            ['1/2', '19.05', '5', '57.15'],
-            ['3/4', '22.23', '6', '60.30'],
-            ['1', '26.99', '8', '69.85'],
-            ['1-1/4', '31.75', '10', '77.79'],
-            ['1-1/2', '33.34', '12', '85.73'],
-            ['2', '38.10', '14', '88.90'],
-            ['2-1/2', '41.28', '16', '93.66'],
-            ['3', '44.45', '18', '103.19'],
-            ['3-1/2', '50.80', '20', '117.48'],
-            ['4', '50.80', '24', '136.53'],
-          ],
-        },
+        "table": {
+          "caption": "Weldolet (welding outlet) height A, standard weight, size on size, by branch NPS (mm)",
+          "head": ["Branch NPS", "Height A", "Branch NPS", "Height A"],
+          "rows": [
+            ["1/2", "19.05", "5", "57.15"],
+            ["3/4", "22.23", "6", "60.30"],
+            ["1", "26.99", "8", "69.85"],
+            ["1-1/4", "31.75", "10", "77.79"],
+            ["1-1/2", "33.34", "12", "85.73"],
+            ["2", "38.10", "14", "88.90"],
+            ["2-1/2", "41.28", "16", "93.66"],
+            ["3", "44.45", "18", "103.19"],
+            ["3-1/2", "50.80", "20", "117.48"],
+            ["4", "50.80", "24", "136.53"]
+          ]
+        }
       },
       {
-        h2: 'Branch Height on the Drawing, and the Root Gap',
-        paragraphs: [
-          'The fitting is raised off the run pipe before welding, using spacers such as welding rods, so the gap between the run and the base is even all round. That gap is the root gap X. The height of the branch weld end above the run centreline is then L = run pipe centreline to outside + X + A. Put that L on the isometric, not A alone.',
-          'Example: a 2 inch size-on-size standard weight outlet has A = 38.10 mm. On a run pipe whose outside surface sits 30.2 mm above its centreline (NPS 2, 60.33 mm OD), with a 1.6 mm gap, the branch end sits at about 30.2 + 1.6 + 38.1 = 69.9 mm. Heights for reducing combinations differ, so ask for them on the quotation.',
-        ],
+        "h2": "Branch Height on the Drawing, and the Root Gap",
+        "paragraphs": [
+          "The fitting is raised off the run pipe before welding, using spacers such as welding rods, so the gap between the run and the base is even all round. That gap is the root gap X. The height of the branch weld end above the run centreline is then L = run pipe centreline to outside + X + A. Put that L on the isometric, not A alone.",
+          "Example: a 2 inch size-on-size standard weight outlet has A = 38.10 mm. On a run pipe whose outside surface sits 30.2 mm above its centreline (NPS 2, 60.33 mm OD), with a 1.6 mm gap, the branch end sits at about 30.2 + 1.6 + 38.1 = 69.9 mm. Heights for reducing combinations differ, so ask for them on the quotation."
+        ]
       },
       {
-        h2: 'Name Both Schedules When They Differ',
-        paragraphs: [
-          'When the run and branch have the same schedule, the outlet is named by branch size and schedule: a 16 inch standard weight header with a 6 inch standard weight branch takes a 6 inch standard weight fitting. When they differ, give both, for example 16 inch extra strong × 6 inch standard weight, because the run wall sets the reinforcement and the branch end must match the branch pipe wall.',
-          'Do not treat Schedule 40 as the same as standard weight above NPS 10, or Schedule 80 as extra strong above NPS 8: in those sizes the scheduled pipe is heavier. Check walls on the [pipe schedule chart](/pipe-schedule-chart/).',
-        ],
+        "h2": "Name Both Schedules When They Differ",
+        "paragraphs": [
+          "When the run and branch have the same schedule, the outlet is named by branch size and schedule: a 16 inch standard weight header with a 6 inch standard weight branch takes a 6 inch standard weight fitting. When they differ, give both, for example 16 inch extra strong × 6 inch standard weight, because the run wall sets the reinforcement and the branch end must match the branch pipe wall.",
+          "Do not treat Schedule 40 as the same as standard weight above NPS 10, or Schedule 80 as extra strong above NPS 8: in those sizes the scheduled pipe is heavier. Check walls on the [pipe schedule chart](/pipe-schedule-chart/)."
+        ]
       },
       {
-        h2: 'Welding Outlet RFQ Checklist',
-        bullets: [
-          'Run NPS and schedule × branch NPS and schedule (for example 16 XS × 6 STD).',
-          'Standard: MSS SP-97, and the branch bevel your welding procedure needs.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
-          'Quantity per combination, design pressure and temperature, and the EN 10204 3.1 certificate traced to heat number.',
-        ],
-        cta: CTA_F,
+        "h2": "Weldolet Within MSS SP-97",
+        "paragraphs": [
+          "MSS revised SP-97 in 2025. Of the three end types it covers, the weldolet is the butt-weld one: the [sockolet](/forged-fittings/sockolet/) has a socket and the [threadolet](/forged-fittings/threadolet/) a female thread. The same standard takes in outlets set at 45°, the [latrolet](/forged-fittings/latrolet/) type."
+        ]
       },
+      {
+        "h2": "Worked RFQ: 12 in STD Header, 3 in XS Branch",
+        "paragraphs": [
+          "\"Welding outlet, MSS SP-97, run 12 in STD × branch 3 in XS, ASTM A182 F316L, 6 nos, EN 10204 3.1 certificate, branch bevel to our welding procedure.\" The walls differ, so both are named. The 44.45 mm figure in the table is for a standard weight 3 in outlet on a 3 in run; for an extra strong branch on a 12 in run, the height comes from the maker."
+        ],
+        "bullets": [
+          "Branch height on the isometric: 12 in run centreline to outside, plus the root gap, plus the A the maker gives.",
+          "Bevel: the branch end must suit the 3 in XS wall; state the bevel your welding procedure uses."
+        ]
+      },
+      {
+        "h2": "Weldolet Checks Before Fit-Up",
+        "bullets": [
+          "Base contour offered to the run pipe shows an even gap all round.",
+          "Branch bevel and bore suit the branch pipe schedule.",
+          "Size, schedules and material marked; SP-97 includes marking.",
+          "Certificate grade as ordered."
+        ]
+      },
+      {
+        "h2": "Weldolet Mistakes",
+        "bullets": [
+          "Using the standard weight heights for an extra strong or heavier outlet; the table covers standard weight only.",
+          "Putting A alone on the isometric instead of the branch height L.",
+          "Naming one schedule when the run and branch walls differ."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
     ],
+    "sources": [
+      "https://cdn.ymaws.com/msshq.org/resource/resmgr/documents/pressreleases/mss-pr-25_sp-97-2025_mar2025.pdf",
+      "https://www.wermac.org/fittings/olets_general.html"
+    ]
   },
   'forged-fittings/sockolet': {
-    updated: '2026-12-05',
-    sections: [
+    "updated": "2026-12-20",
+    "sections": [
       {
-        h2: 'Sockolet or Socket Weld Outlet: a Small Branch With a Socket',
-        paragraphs: [
-          'Sockolet® is a registered name of Bonney Forge; the generic name is socket weld outlet. Like a [welding outlet](/forged-fittings/weldolet/), it is welded on a hole in the run pipe, with a base shaped to the run. The difference is the top: a socket that takes the branch pipe and a fillet weld, sized to ASME B16.11, with the fitting design to MSS SP-97.',
-          'It is the usual way to take a small vent, drain or instrument branch off a larger header, where a [reducing tee](/forged-fittings/reducing-tee/) would mean cutting the header and adding two butt welds. For a screwed branch use the [threaded outlet](/forged-fittings/threadolet/).',
-        ],
+        "h2": "Sockolet or Socket Weld Outlet: a Small Branch With a Socket",
+        "paragraphs": [
+          "Sockolet® is a registered name of Bonney Forge; the generic name is socket weld outlet. Like a [welding outlet](/forged-fittings/weldolet/), it is welded on a hole in the run pipe, with a base shaped to the run. The difference is the top: a socket that takes the branch pipe and a fillet weld, sized to ASME B16.11, with the fitting design to MSS SP-97.",
+          "It is the usual way to take a small vent, drain or instrument branch off a larger header, where a [reducing tee](/forged-fittings/reducing-tee/) would mean cutting the header and adding two butt welds. For a screwed branch use the [threaded outlet](/forged-fittings/threadolet/)."
+        ]
       },
       {
-        h2: 'Socket Weld Outlet Height A, Class 3000, Size on Size (mm)',
-        paragraphs: [
-          'A is the height of the fitting from its base to the top of the socket, as published by Wermac from Bonney Forge data. The socket itself, bore and depth, follows ASME B16.11 for the branch NPS.',
+        "h2": "Socket Weld Outlet Height A, Class 3000, Size on Size (mm)",
+        "paragraphs": [
+          "A is the height of the fitting from its base to the top of the socket, as published by Wermac from Bonney Forge data. The socket itself, bore and depth, follows ASME B16.11 for the branch NPS."
         ],
-        table: {
-          caption: 'Sockolet (socket weld outlet) Class 3000 height A by branch NPS, size on size (mm)',
-          head: ['Branch NPS', 'Height A', 'Branch NPS', 'Height A'],
-          rows: [
-            ['1/2', '25.40', '2-1/2', '39.68'],
-            ['3/4', '26.98', '3', '44.45'],
-            ['1', '33.33', '3-1/2', '42.86'],
-            ['1-1/4', '33.33', '4', '47.62'],
-            ['1-1/2', '34.92', '5', '61.91'],
-            ['2', '38.10', '6', '68.26'],
-          ],
-        },
+        "table": {
+          "caption": "Sockolet (socket weld outlet) Class 3000 height A by branch NPS, size on size (mm)",
+          "head": ["Branch NPS", "Height A", "Branch NPS", "Height A"],
+          "rows": [
+            ["1/2", "25.40", "2-1/2", "39.68"],
+            ["3/4", "26.98", "3", "44.45"],
+            ["1", "33.33", "3-1/2", "42.86"],
+            ["1-1/4", "33.33", "4", "47.62"],
+            ["1-1/2", "34.92", "5", "61.91"],
+            ["2", "38.10", "6", "68.26"]
+          ]
+        }
       },
       {
-        h2: 'Pull the Pipe Back Before You Weld',
-        paragraphs: [
-          'When the branch pipe goes into the socket, it should not touch the bottom. The published bottoming clearance is at least 1/16 inch (1.6 mm). It lowers the stress at the root of the fillet weld as the weld metal cools and leaves room for the pipe and fitting to expand differently. Mark the pipe at full insertion, then withdraw it by the clearance before tacking.',
-          'Socket weld outlets are made in Class 3000 and 6000 (and 9000). Match the class to the branch pipe wall in the same way as other B16.11 socket weld fittings: Class 3000 with Schedule 80, Class 6000 with Schedule 160. The [ASME B16.11 guide](/blog/asme-b16-11-forged-fittings-guide/) has the full class table.',
-        ],
+        "h2": "Pull the Pipe Back Before You Weld",
+        "paragraphs": [
+          "When the branch pipe goes into the socket, it should not touch the bottom. The published bottoming clearance is at least 1/16 inch (1.6 mm). It lowers the stress at the root of the fillet weld as the weld metal cools and leaves room for the pipe and fitting to expand differently. Mark the pipe at full insertion, then withdraw it by the clearance before tacking.",
+          "Socket weld outlets are made in Class 3000 and 6000 (and 9000). Match the class to the branch pipe wall in the same way as other B16.11 socket weld fittings: Class 3000 with Schedule 80, Class 6000 with Schedule 160. The [ASME B16.11 guide](/blog/asme-b16-11-forged-fittings-guide/) has the full class table."
+        ]
       },
       {
-        h2: 'Socket Weld Outlet RFQ Checklist',
-        bullets: [
-          'Run NPS and schedule × branch NPS, and the class: 3000 or 6000.',
-          'Standard: MSS SP-97, with sockets to ASME B16.11.',
-          'Grade: ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ.',
-          'Quantity per combination and the EN 10204 3.1 certificate traced to heat number.',
-        ],
-        cta: CTA_F,
+        "h2": "What MSS SP-97-2025 Covers",
+        "paragraphs": [
+          "MSS published the 2025 edition of SP-97 in March 2025. It sets dimensions, finish, tolerances, testing, marking, material and minimum strength for 90° and 45° integrally reinforced forged branch outlets, whether butt-welding, socket-welding or threaded. The sockolet is the socket weld member of that family; the [weldolet](/forged-fittings/weldolet/) and [threadolet](/forged-fittings/threadolet/) are the other two."
+        ]
       },
+      {
+        "h2": "Worked RFQ: 3/4 in Branch on a 6 in Header",
+        "paragraphs": [
+          "\"Socket weld outlet, MSS SP-97, Class 3000, run 6 in Sch 40 × branch 3/4 in for Sch 80 pipe, ASTM A182 F316L, 10 nos, EN 10204 3.1 certificate.\" The run size fixes the curve of the base; the branch size fixes the socket."
+        ],
+        "bullets": [
+          "Socket: the B16.11 bore for NPS 3/4 is 27.05–27.30 mm, at least 13 mm deep (Wermac).",
+          "Run size: the base contour is made for the run, so name it with its schedule.",
+          "The height of a reducing pair such as 6 × 3/4 is the maker's figure, not the size-on-size value in the table."
+        ]
+      },
+      {
+        "h2": "Sockolet or Another Outlet",
+        "bullets": [
+          "Butt-welded branch: [weldolet](/forged-fittings/weldolet/).",
+          "Branch taken off the outside of an elbow: [elbolet](/forged-fittings/elbolet/).",
+          "Branch leaving the run at 45°: [latrolet](/forged-fittings/latrolet/); the 2025 edition covers 45° outlets as well as 90°."
+        ]
+      },
+      {
+        "h2": "Sockolet Checks Before Welding",
+        "bullets": [
+          "Base sits on an offcut of the run pipe without rocking.",
+          "An offcut of branch pipe enters the socket; depth at least the B16.11 figure.",
+          "Class, size and material marked; SP-97 includes marking.",
+          "Certificate grade the same as the run and branch material on the order."
+        ]
+      },
+      {
+        "h2": "Sockolet Mistakes",
+        "bullets": [
+          "Giving the branch size only; the base cannot be shaped without the run size.",
+          "Putting the size-on-size height for a reducing outlet on the isometric.",
+          "Picking the class from the line pressure instead of from the branch pipe wall."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
     ],
+    "sources": [
+      "https://cdn.ymaws.com/msshq.org/resource/resmgr/documents/pressreleases/mss-pr-25_sp-97-2025_mar2025.pdf",
+      "https://www.wermac.org/fittings/olets_general.html",
+      "https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html"
+    ]
   },
   'forged-fittings/pipe-cap': {
     updated: '2026-12-05',
@@ -1469,5 +1794,197 @@ export const FORGED_GUIDES = {
       "https://www.blog.projectmaterials.com/quick-answers/pipe-fittings/what-is-coupling/",
       "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"
     ]
+  },
+  'forged-fittings/boss': {
+    "updated": "2026-12-20",
+    "sections": [
+      {
+        "h2": "Threaded Boss or Socket Weld Boss",
+        "paragraphs": [
+          "Both are short forged outlets welded onto the run, and both are dimensioned in ASME B16.11; each type is covered on a separate page: [threaded boss](/forged-fittings/threaded-boss/) and [socket weld boss](/forged-fittings/socket-weld-boss/). What differs is how the branch joins them: a threaded boss takes a male NPT part screwed into it, and a socket weld boss takes the branch pipe in a socket that is closed with a fillet weld."
+        ],
+        "table": {
+          "caption": "Threaded and socket weld bosses side by side (rating walls from Engineering ToolBox; table numbers from the ASME B16.11-2021 contents)",
+          "head": ["Point", "Threaded boss", "Socket weld boss"],
+          "rows": [
+            ["Branch joint", "Male NPT part screwed into the outlet", "Branch pipe set in a socket and fillet-welded"],
+            ["A Class 3000 rating assumes", "Schedule 160 pipe", "Schedule 80 pipe"],
+            ["Dimension table, B16.11-2021", "6.1-5", "6.1-2"],
+            ["Taking the branch off later", "Unscrew it", "Cut the weld out"]
+          ]
+        }
+      },
+      {
+        "h2": "One Class Number, Two Pipe Walls",
+        "paragraphs": [
+          "ASME B16.11 rates each class against a pipe wall, in Table 2.1.1-1 of the 2021 edition, and the pairing moves one step between the two end types. Engineering ToolBox sets it out for B16.11 fittings in general as below; which classes a boss itself is made in is a matter for Table 1.1.1-1."
+        ],
+        "table": {
+          "caption": "Pipe wall each B16.11 class is rated against, by end type (Engineering ToolBox)",
+          "head": ["Rating pipe wall", "Threaded fitting class", "Socket weld fitting class"],
+          "rows": [
+            ["Schedule 80 / XS", "2000", "3000"],
+            ["Schedule 160", "3000", "6000"],
+            ["XXS", "6000", "9000"]
+          ]
+        },
+        "bullets": [
+          "Read the table from the branch pipe wall, not from the class number.",
+          "A Schedule 160 branch calls for Class 3000 on a threaded boss, but Class 6000 on a socket weld boss.",
+          "So \"Class 3000 boss\" on its own has two readings; settle the end type before the enquiry goes out."
+        ]
+      },
+      {
+        "h2": "When a Boss Is the Wrong Part",
+        "bullets": [
+          "The branch calculation asks for a reinforced connection: order the MSS SP-97 outlet the drawing shows, a [weldolet](/forged-fittings/weldolet/), [sockolet](/forged-fittings/sockolet/) or [threadolet](/forged-fittings/threadolet/).",
+          "The drawing shows a half coupling: B16.11 lists half couplings as their own item, so do not swap in a boss without the designer agreeing.",
+          "The branch must come apart for maintenance: put a union or a flanged joint in the branch line; the boss itself stays welded to the run."
+        ]
+      },
+      {
+        "h2": "Making Up a Socket Weld Boss",
+        "paragraphs": [
+          "Before the fillet weld, the branch pipe is pushed to the socket bottom, marked, and drawn back about 1.6 mm so that it does not bottom out. The 2021 edition of B16.11 has a figure on this, Figure 6.2.7-1, Welding Gap and Minimum Flat Dimensions for Socket-Welding Fittings.",
+          "On a threaded boss the outlet thread is NPT to ASME B1.20.1. Weld the boss to the run first and gauge the thread after it has cooled, before anything is screwed in."
+        ]
+      },
+      {
+        "h2": "Writing the Boss Enquiry",
+        "paragraphs": [
+          "Example: \"Boss, socket weld, ASME B16.11, NPS 3/4 outlet, Class 3000 for a Schedule 80 branch, ASTM A182 F316L, 12 pieces, drawing attached, 3.1 certificate to EN 10204.\" Each item answers a question the quotation would otherwise come back with."
+        ],
+        "bullets": [
+          "End type, threaded or socket weld; without it the class is ambiguous.",
+          "Outlet NPS and class, with the branch pipe schedule as a cross-check.",
+          "Run pipe or vessel size and wall, plus a drawing if the base must follow the curve.",
+          "Grade to suit the run material."
+        ]
+      },
+      {
+        "h2": "Receiving Checks for Bosses",
+        "bullets": [
+          "Marks on the part: B16.11 has its own marking section (Section 4), so compare the size and class stamped on it with the order.",
+          "Socket weld boss: an offcut of the branch pipe slides into the socket; depth against the drawing or Table 6.1-2.",
+          "Threaded boss: an NPT plug gauge enters the outlet within its tolerance.",
+          "Certificate: grade, heat number and quantity agree with the order and the parts."
+        ]
+      },
+      {
+        "h2": "Boss Ordering Mistakes",
+        "bullets": [
+          "\"Class 3000 boss\" with no end type, when the two end types pair Class 3000 with different walls.",
+          "A boss where the branch calculation asked for an SP-97 outlet.",
+          "Choosing the end type without the piping class sheet, which may rule out threaded or socket weld joints for that service."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html",
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf",
+      "https://cdn.ymaws.com/msshq.org/resource/resmgr/documents/pressreleases/mss-pr-25_sp-97-2025_mar2025.pdf"
+    ]
+  },
+  'forged-fittings/bleed-ring': {
+    "updated": "2026-12-20",
+    "sections": [
+      {
+        "h2": "How a Bleed Ring Works",
+        "paragraphs": [
+          "A bleed ring is a short, thick ring placed between two pipe flanges, with a gasket on each side. One or more ports are drilled radially through its edge, so the joint gains a permanent tapping for a drain, a vent, a sample point or an instrument, with no cutting or welding on the pipe. Drip ring and vent ring are other names for it.",
+          "Paired with a valve or a blind flange, it lets the crew release and drain the pressure held in a section before the flange is opened, which is how it helps when a leaking valve has to be changed."
+        ]
+      },
+      {
+        "h2": "Bleed Ring Bore and Outside Diameter by Class (mm)",
+        "paragraphs": [
+          "Wermac publishes these sizes for NPS 1 to 12. The bore is one figure per size, while the outside diameter changes with the flange class, because the ring has to fit inside the bolts."
+        ],
+        "table": {
+          "caption": "Bleed ring bore (ID) and outside diameter (OD) by ASME pressure class, as published by Wermac (mm)",
+          "head": ["NPS", "ID", "OD Class 150", "OD Class 300", "OD Class 600", "OD Class 900", "OD Class 1500"],
+          "rows": [
+            ["1", "28.6", "63.5", "69.9", "69.9", "76.2", "76.2"],
+            ["1-1/2", "41.3", "82.6", "92.1", "92.1", "95.3", "95.3"],
+            ["2", "54", "101.6", "108", "108", "139.7", "139.7"],
+            ["2-1/2", "63.5", "120.7", "127", "127", "161.9", "161.9"],
+            ["3", "79.4", "133.4", "146.1", "146.1", "165.1", "171.5"],
+            ["4", "104.8", "171.5", "177.8", "190.5", "203.2", "206.4"],
+            ["6", "155.6", "219.1", "247.7", "263.5", "285.8", "279.4"],
+            ["8", "203.2", "276.2", "304.8", "317.5", "355.6", "349.3"],
+            ["10", "257.2", "336.6", "358.8", "396.9", "431.8", "431.8"],
+            ["12", "304.8", "406.4", "419.1", "450.9", "492.1", "514.4"]
+          ]
+        },
+        "bullets": [
+          "Wermac notes that the bore depends on the inside diameter of the pipe or fitting, so state your bore on the order.",
+          "Its standard gasket face finish is machined serrated, 125–250; any other finish has to be specified."
+        ]
+      },
+      {
+        "h2": "Why the OD Changes With Class",
+        "paragraphs": [
+          "For Class 150, every OD in the table equals the flange bolt circle minus one bolt-hole diameter, to within 0.1 mm, using the ASME B16.5 Class 150 values on our [flange dimension chart](/flange-dimension-chart/). At NPS 2 that is 120.6 − 19.0 = 101.6 mm; at NPS 6, 241.3 − 22.2 = 219.1 mm. In other words, the ring reaches out to the inner edge of the bolt holes; on a Class 300 flange of the same NPS the bolt pattern is bigger, so the ring grows too, to 108 mm against 101.6 mm at NPS 2."
+        ]
+      },
+      {
+        "h2": "Ports, Faces and Thickness",
+        "bullets": [
+          "Ports: 1/2 in or 3/4 in, threaded NPT or socket weld, are the usual sizes. One port is standard and more can be added; Wermac notes that the buyer must give the position of each port.",
+          "Larger ports: possible, but the ring may need to be thicker to take them.",
+          "Thickness: USA Industries gives 1-1/2 in (38.1 mm) as typical. Add it, and the second gasket, to the stud length; the [flange bolt chart](/flange-bolt-chart/) covers the bolting of the flange pair itself.",
+          "Faces: flat or raised to match the flanges, or a ring-joint groove. USA Industries lists flat and raised faces from Class 150 to 1500, and ring joint up to Class 2500."
+        ]
+      },
+      {
+        "h2": "Bleed Ring or Something Else?",
+        "bullets": [
+          "Access to drain, vent, sample or measure at a joint: a bleed ring.",
+          "Shutting the line off: a [spectacle blind](/flanges/spectacle-blind-flanges/) or a [blind flange](/flanges/blind-flanges/). A bleed ring alone does not isolate, because its bore is open.",
+          "Filling a gap between flanges, with no port: a [spacer ring](/forged-fittings/spacer-ring/).",
+          "A permanent small branch rather than a tapping at a joint: an outlet welded on the pipe, such as a [sockolet](/forged-fittings/sockolet/)."
+        ]
+      },
+      {
+        "h2": "Writing the Bleed Ring Enquiry",
+        "paragraphs": [
+          "Example: \"Bleed ring for NPS 2 Class 300 raised-face flanges, bore 54 mm, one 3/4 in NPT port at 12 o'clock, 316L, serrated 125–250 finish on both faces, 6 nos.\" Ask for the ring thickness in the quotation, so that the stud length can be worked out before the shutdown."
+        ],
+        "bullets": [
+          "Flange NPS, class and face type, for both mating flanges.",
+          "Bore, from the inside diameter of the pipe or fitting.",
+          "Ports: number, size, NPT or socket weld, and where each one points.",
+          "Material, matching the line."
+        ]
+      },
+      {
+        "h2": "Checks Before Fitting",
+        "bullets": [
+          "Outside diameter clears the bolts: offered up to a flange, the ring sits inside the holes.",
+          "Bore checked against the pipe inside diameter given on the order.",
+          "Port threads gauged; socket weld ports clean and to size.",
+          "Both faces free of scratches across the serrations.",
+          "Studs long enough for the ring, two gaskets and both flanges."
+        ]
+      },
+      {
+        "h2": "Bleed Ring Mistakes",
+        "bullets": [
+          "Ordering by pipe size alone; without the class, the OD cannot be fixed.",
+          "Re-using the old studs; the extra ring and gasket need longer ones.",
+          "Treating the ring as an isolation device.",
+          "Leaving the port position to the maker when a valve or gauge has to clear a support."
+        ],
+        "cta": {
+          "label": "Request a bleed ring quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": ["https://www.wermac.org/flanges/flanges_bleed-ring_drip-ring.html", "https://usaindustries.com/bleed-rings-drip-rings-vent-rings/"]
   },
 };

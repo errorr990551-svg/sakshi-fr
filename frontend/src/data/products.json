@@ -6481,21 +6481,21 @@
     "Category": "Forged Fittings",
     "Product Name": "90° Elbow",
     "URL Slug": "forged-fittings/90-degree-elbow",
-    "Meta Title (<=60 chars)": "90° Forged Elbow Manufacturer | ASME B16.11 Class 3000 & 6000",
-    "Meta Description (<=160 chars)": "Threaded 90° forged elbows to ASME B16.11 in F304L and F316L. Class 3000 vs 6000 centre-to-end and wall thickness table. Quote in 30 minutes.",
-    "H1 Tag": "90° Forged Threaded Elbow Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Title (<=60 chars)": "90 Degree Forged Elbow Manufacturer in Mumbai | B16.11",
+    "Meta Description (<=160 chars)": "Threaded 90° forged elbows to ASME B16.11 in F304L and F316L: Class 3000 vs 6000 centre-to-end and wall, threaded vs socket weld, take-out. Quote in 30 min.",
+    "H1 Tag": "90° Forged Elbow, Threaded: Class 3000 vs 6000 and Take-Out",
     "Primary Keyword": "90° elbow manufacturer India",
     "Secondary Keywords (3-5)": "90° elbow supplier, forged 90° elbow, ASME B16.11 90° elbow",
-    "Key Specs": "Specification | Value\nProduct | 90° Elbow\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Female NPT to ASME B1.20.1, or as stated on your drawing\nClass | 2000, 3000 or 6000: name it in your RFQ\nAngle | 90°\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Changes of direction in threaded small-bore lines",
+    "Key Specs": "Specification | Value\nProduct | 90° elbow, threaded, forged\nStandard | ASME B16.11, Table 6.1-3 in the 2021 edition\nClasses in B16.11, threaded | 2000, 3000, 6000\nThread | Female NPT, ASME B1.20.1\nCentre-to-end A, NPS 1 | 44 mm Class 3000; 51 mm Class 6000\nMin wall G, NPS 1 | 4.98 mm Class 3000; 9.93 mm Class 6000\nGrades | ASTM A182 F304, F304L, F316, F316L",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'180° Return Bend' -> https://steelmanufacturer.in/forged-fittings/180-degree-return-bend/\n'Lateral Tee' -> https://steelmanufacturer.in/forged-fittings/lateral-tee/\n'Cross' -> https://steelmanufacturer.in/forged-fittings/cross/\n'Socket Weld Fittings' -> https://steelmanufacturer.in/forged-fittings/socket-weld-fittings/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A threaded forged 90° elbow turns a line through a right angle with a female NPT thread at each end; its class sets the wall thickness. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below compares Class 3000 and Class 6000 centre-to-end and minimum wall in millimetres. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "Choose the class from the pipe wall, then use A to lay out the run: the elbow takes up A minus the length of pipe screwed into it at each end. The guide compares Class 3000 and 6000, sets threaded against socket weld elbows, and works an enquiry for NPS 1-1/2 Class 3000. Sakshi Forge supplies 90° elbows in ASTM A182 F304, F304L, F316 and F316L.",
     "Image": "/90elbow.webp",
     "FAQs": [
       {
         "q": "What is the centre-to-end of a 1 inch Class 3000 90° elbow?",
-        "a": "44 mm, with a minimum wall of 4.98 mm, as published by Wermac from ASME B16.11. In Class 6000 the figures are 51 mm and 9.93 mm."
+        "a": "44 mm, with a minimum wall of 4.98 mm, as published by Wermac from ASME B16.11. Class 6000 raises them to 51 mm and 9.93 mm."
       },
       {
         "q": "How much thicker is a Class 6000 elbow than Class 3000?",
@@ -6504,9 +6504,19 @@
       {
         "q": "Does the thread length change with class?",
         "a": "No. The minimum perfect thread length B is the same in Class 3000 and 6000 at each size, for example 14.7 mm at NPS 1."
+      },
+      {
+        "q": "How do I tell a Class 6000 elbow from a Class 3000 one?",
+        "a": "Measure the centre-to-end. At NPS 2, Class 3000 is 64 mm and Class 6000 is 83 mm, and up to NPS 3 the two differ at every size. At NPS 4 both are 114 mm, so check the wall or the marking there."
+      },
+      {
+        "q": "Threaded or socket weld 90° elbow?",
+        "a": "Threaded where the joint is made with a spanner and sealant and no welding; socket weld where the pipe is fillet-welded into a socket. Their dimensions differ: B16.11-2021 puts threaded elbows in Table 6.1-3 and socket weld elbows in Table 6.1-1."
       }
     ],
-    "TL;DR": "Threaded 90° forged elbows to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, Class 3000 vs 6000 compared. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A threaded 90° forged elbow turns a small-bore line through a right angle and is tapped female NPT at each end. ASME B16.11 sizes it by the centre-to-end A and the minimum wall G: at NPS 1, Class 3000 is 44 mm and 4.98 mm, and Class 6000 is 51 mm and 9.93 mm.",
+    "Key Features": "Two female NPT ends, ASME B1.20.1 thread form; Body in Class 3000 or 6000; Centre-to-end A from 33 mm at NPS 1/2 in Class 3000; Same thread length in both classes",
+    "Applications": "Right-angle turns in threaded utility lines, Instrument and impulse lines, Skid pipework, Turns beside pumps and vessels"
   },
   {
     "S.No": "208",
@@ -6669,21 +6679,25 @@
     "Category": "Forged Fittings",
     "Product Name": "Reducing Tee",
     "URL Slug": "forged-fittings/reducing-tee",
-    "Meta Title (<=60 chars)": "Reducing Tee Manufacturer in Mumbai | ASME B16.11 Socket Weld",
-    "Meta Description (<=160 chars)": "Forged socket weld reducing tees to ASME B16.11 in F304L and F316L. How to write run × run × branch, socket bore and depth table. Quote in 30 minutes.",
-    "H1 Tag": "Forged Reducing Tee Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Title (<=60 chars)": "Reducing Tee Manufacturer in Mumbai | B16.11 Socket Weld",
+    "Meta Description (<=160 chars)": "Forged socket weld reducing tees to ASME B16.11 in F304L and F316L: size order run × run × branch, the socket for each end, a worked RFQ. Quote in 30 min.",
+    "H1 Tag": "Forged Reducing Tee: Size Order, Sockets and Class",
     "Primary Keyword": "reducing tee manufacturer India",
     "Secondary Keywords (3-5)": "reducing tee supplier, forged reducing tee, ASME B16.11 reducing tee",
-    "Key Specs": "Specification | Value\nProduct | Reducing Tee\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11\nEnds | Socket weld or female NPT, as stated on your RFQ\nClass | 3000 or 6000 socket weld: name it in your RFQ\nSize | Run × run × branch, for example 2 × 2 × 1\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Branch lines smaller than the run",
+    "Key Specs": "Specification | Value\nProduct | Reducing tee, forged\nStandard | ASME B16.11\nSize format | Run × run × branch, for example 2 × 2 × 1\nDesignation rule | B16.11-2021, Figure 3.2-1\nEnds | Socket weld or female NPT\nSocket weld class | 3000 for Schedule 80 pipe, 6000 for Schedule 160\nGrades | ASTM A182 F304, F304L, F316, F316L",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Equal Tee' -> https://steelmanufacturer.in/forged-fittings/equal-tee/\n'Sockolet' -> https://steelmanufacturer.in/forged-fittings/sockolet/\n'Reducing Coupling' -> https://steelmanufacturer.in/forged-fittings/reducing-coupling/\n'Cross' -> https://steelmanufacturer.in/forged-fittings/cross/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A forged reducing tee has a branch smaller than the run, so one fitting replaces an equal tee with a bushing. Sakshi Forge, Mumbai, supplies reducing tees to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. This page shows how to write the size as run × run × branch and gives socket bore, socket depth and body dimensions for Class 3000 and 6000 socket weld tees. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "One reducing tee does the job of an equal tee with a bushing in the branch, and saves a threaded or welded joint. The guide shows how the size is written, how to read each socket from the B16.11 table, and a worked enquiry for a 1-1/2 × 1-1/2 × 1/2 Class 6000 tee. Sakshi Forge supplies socket weld and threaded reducing tees in ASTM A182 F304, F304L, F316 and F316L, with the heat number on a 3.1 certificate to EN 10204.",
     "Image": "/reducingtee.webp",
     "FAQs": [
       {
         "q": "How do I write the size of a reducing tee?",
         "a": "Give the two run ends first and the branch last, for example 2 × 2 × 1 for an NPS 2 run with an NPS 1 branch."
+      },
+      {
+        "q": "Which part of ASME B16.11 sets the size order?",
+        "a": "In the 2021 edition it is Figure 3.2-1, Method of Designating Outlets of Reducing Tees and Crosses. If your drawing uses another order, mark which end is the branch."
       },
       {
         "q": "What is the socket depth of a 2 inch socket weld tee?",
@@ -6694,11 +6708,13 @@
         "a": "Class 3000 is normally matched with Schedule 80 pipe and Class 6000 with Schedule 160. Name both the class and the pipe schedule in your RFQ."
       },
       {
-        "q": "Which grades of reducing tee do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
+        "q": "Reducing tee or sockolet for a small branch?",
+        "a": "A reducing tee sits in the line, so the run is cut and joined at both ends. A sockolet is welded onto the run over a hole, which suits a small branch off a larger header."
       }
     ],
-    "TL;DR": "Socket weld and threaded reducing tees to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, sized run × run × branch. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A reducing tee has a branch smaller than its run. Write it run × run × branch, so 2 × 2 × 1 is an NPS 2 run with an NPS 1 branch. In a socket weld tee each end takes the ASME B16.11 socket for its own NPS, and the class follows the pipe wall.",
+    "Key Features": "Branch one or more sizes below the run; Ends: socket weld or female NPT; Each socket sized for its own NPS; Class 3000 or 6000, matched to the pipe wall",
+    "Applications": "Sample lines, Instrument branches off small headers, Drain and vent branches, Branches one or two sizes below the run"
   },
   {
     "S.No": "213",
@@ -6747,16 +6763,16 @@
     "Category": "Forged Fittings",
     "Product Name": "Coupling",
     "URL Slug": "forged-fittings/coupling",
-    "Meta Title (<=60 chars)": "Forged Coupling Manufacturer in Mumbai | ASME B16.11 Threaded",
-    "Meta Description (<=160 chars)": "Threaded forged couplings to ASME B16.11 in F304L and F316L. Full, half and reducing types, Class 3000 vs 6000 length and OD table. Quote in 30 minutes.",
-    "H1 Tag": "Forged Threaded Coupling Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Title (<=60 chars)": "Forged Coupling Manufacturer in Mumbai | ASME B16.11",
+    "Meta Description (<=160 chars)": "Forged couplings to ASME B16.11 in F304L and F316L: threaded vs socket weld, Class 3000 vs 6000 length and OD, NPT vs IS 1239 BSP, an RFQ line. Quote in 30 min.",
+    "H1 Tag": "Forged Couplings: Threaded and Socket Weld, Class 3000 vs 6000",
     "Primary Keyword": "coupling manufacturer India",
     "Secondary Keywords (3-5)": "coupling supplier, forged coupling, ASME B16.11 coupling",
-    "Key Specs": "Specification | Value\nProduct | Coupling (full, half or reducing)\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Female NPT to ASME B1.20.1, or as stated on your drawing\nClass | 3000 or 6000: name it in your RFQ\nTypes | Full, half and reducing; state which on the RFQ\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Joining threaded pipes; threaded outlets on pipes and vessels",
+    "Key Specs": "Specification | Value\nProduct | Coupling, forged: full, half or reducing\nStandard | ASME B16.11: Table 6.1-5 threaded, 6.1-2 socket weld (2021 edition)\nClass | 3000 or 6000\nThread | Female NPT, ASME B1.20.1\nNPS 2, threaded | Length 86 mm; OD 76 mm Class 3000, 92 mm Class 6000\nGrades | ASTM A182 F304, F304L, F316, F316L",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Barrel Nipple' -> https://steelmanufacturer.in/forged-fittings/barrel-nipple/\n'Hex Union' -> https://steelmanufacturer.in/forged-fittings/hex-union/\n'Male Adapter' -> https://steelmanufacturer.in/forged-fittings/male-adapter/\n'Female Adapter' -> https://steelmanufacturer.in/forged-fittings/female-adapter/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A threaded forged coupling is a short female-threaded sleeve: full couplings join two pipes, half couplings make a welded-on outlet and reducing couplings join two sizes. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below compares Class 3000 and 6000 length and outside diameter. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "This page is the starting point for the coupling family: full couplings join two pipes of one size, half couplings make a welded-on outlet and reducing couplings join two sizes. Below, threaded and socket weld versions are compared, the class is read from the outside diameter, and an NPS 2 enquiry is worked through. Sakshi Forge, Kumbharwada, Mumbai, supplies couplings in ASTM A182 F304, F304L, F316 and F316L, with the quotation within 30 minutes, 24×7.",
     "Image": "/coupling.webp",
     "FAQs": [
       {
@@ -6768,8 +6784,8 @@
         "a": "A full coupling is threaded at both ends and joins two pipes. A half coupling is threaded at one end and is usually welded to a pipe or vessel as an outlet."
       },
       {
-        "q": "Which grades of coupling do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Ask for other grades in your RFQ."
+        "q": "Should I order a threaded or a socket weld coupling?",
+        "a": "Match the joints in the line. Threaded couplings join pipe with female NPT and no welding; socket weld couplings take each pipe end in a socket closed by a fillet weld. In ASME B16.11-2021 they are in Tables 6.1-5 and 6.1-2."
       },
       {
         "q": "Do you make IS 1239 Part 2 sockets?",
@@ -6780,7 +6796,9 @@
         "a": "Yes. Sakshi Forge, Kumbharwada, Mumbai, supplies threaded forged couplings to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. The quotation follows within 30 minutes, 24×7."
       }
     ],
-    "TL;DR": "Threaded forged couplings to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L: full, half and reducing. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A forged coupling is a short sleeve that joins two pipes end to end. ASME B16.11 makes it threaded, with female NPT, or socket weld. In the threaded table the length stays the same from Class 3000 to 6000 and only the outside diameter grows: at NPS 2, 76 mm against 92 mm.",
+    "Key Features": "Full, half and reducing types; Threaded (female NPT) or socket weld; Same length A in Class 3000 and 6000, threaded; Outside diameter tells the classes apart",
+    "Applications": "Joining threaded pipe lengths, Threaded outlets welded to pipes and vessels, Size changes in small-bore lines, Socket weld joints in welded lines"
   },
   {
     "S.No": "215",
@@ -6830,15 +6848,15 @@
     "Product Name": "Reducing Coupling",
     "URL Slug": "forged-fittings/reducing-coupling",
     "Meta Title (<=60 chars)": "Reducing Coupling Manufacturer in Mumbai | Threaded, Forged",
-    "Meta Description (<=160 chars)": "Forged threaded reducing couplings in F304L and F316L. Thread length at each end for one-step reductions, ordering notes, RFQ list. Quote in 30 minutes.",
-    "H1 Tag": "Forged Reducing Coupling Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Description (<=160 chars)": "Forged threaded reducing couplings in F304L and F316L: thread length at each end, coupling vs bushing vs reducing nipple, a 2 × 1 RFQ, checks. Quote in 30 min.",
+    "H1 Tag": "Forged Reducing Coupling: Thread Lengths and When to Use One",
     "Primary Keyword": "reducing coupling manufacturer India",
     "Secondary Keywords (3-5)": "reducing coupling supplier, forged reducing coupling, ASME B16.11 reducing coupling",
-    "Key Specs": "Specification | Value\nProduct | Reducing Coupling\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Female NPT to ASME B1.20.1 at both ends (two sizes), or as stated on your drawing\nClass | 3000 or 6000: name it in your RFQ\nLength and OD | As per your drawing, confirmed on the quotation\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Straight reductions in threaded lines",
+    "Key Specs": "Specification | Value\nProduct | Reducing coupling, threaded, forged\nThreads | Female NPT to ASME B1.20.1 at both ends\nSize format | Large × small NPS, for example 2 × 1\nMin thread length, 2 × 1 | 19 mm at the large end; 14.7 mm at the small end\nClass | 3000 or 6000, as on your piping class\nLength and OD | Agreed against your drawing\nGrades | ASTM A182 F304, F304L, F316, F316L",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Concentric Swage Nipple' -> https://steelmanufacturer.in/forged-fittings/swage-nipple-concentric/\n'Eccentric Swage Nipple' -> https://steelmanufacturer.in/forged-fittings/swage-nipple-eccentric/\n'Reducing Union' -> https://steelmanufacturer.in/forged-fittings/reducing-union/\n'Adapter' -> https://steelmanufacturer.in/forged-fittings/adapter/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A reducing coupling joins a larger threaded pipe to a smaller one in a straight line, with a different female NPT size at each end. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives the minimum perfect thread length at each end for one-step reductions; length and OD are confirmed against your drawing. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "Use one where two pipes of different sizes join in line and the joint may carry bending, since both threads sit in one full sleeve. Length and outside diameter of reducing couplings are not in the Wermac tables used here, so they are settled against your drawing when we quote. Sakshi Forge supplies reducing couplings in ASTM A182 F304, F304L, F316 and F316L, with a 3.1 certificate to EN 10204 for each heat.",
     "Image": "/reducingcoupling.webp",
     "FAQs": [
       {
@@ -6850,11 +6868,21 @@
         "a": "The minimum perfect thread length B in the B16.11 threaded fitting tables published by Wermac is 14.7 mm at NPS 1 and 12.7 mm at NPS 3/4."
       },
       {
-        "q": "Which grades do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Ask for other grades in your RFQ."
+        "q": "Can a reducing coupling skip several sizes?",
+        "a": "Yes. State both sizes, for example 2 × 1. Each end then has the thread length of its own NPS, 19 mm and 14.7 mm in that case."
+      },
+      {
+        "q": "Is a reducing coupling the same as a reducing nipple?",
+        "a": "No. A reducing coupling has female threads at both ends and joins two pipes. A reducing nipple has male ends and screws into two fittings."
+      },
+      {
+        "q": "Which class should a reducing coupling be?",
+        "a": "Use the class your piping specification gives for threaded fittings in that line, 3000 or 6000."
       }
     ],
-    "TL;DR": "Forged threaded reducing couplings in ASTM A182 F304/F304L/F316/F316L, with thread lengths at each end. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "Two pipe sizes meet in a straight line through a reducing coupling: one forged sleeve, threaded female NPT, the larger size at one end and the smaller at the other. Each end keeps the B16.11 minimum thread length of its own NPS: at 2 × 1 that is 19 mm and 14.7 mm.",
+    "Key Features": "Two female NPT sizes in one sleeve; Thread length at each end set by its own NPS; Straight-line reduction; Length and OD agreed against your drawing",
+    "Applications": "In-line size changes in threaded lines, Pump and instrument connections to smaller pipe, Reductions that carry valve or hose loads, Utility and air lines"
   },
   {
     "S.No": "217",
@@ -7120,20 +7148,28 @@
     "Product Name": "Union",
     "URL Slug": "forged-fittings/union",
     "Meta Title (<=60 chars)": "Forged Union Manufacturer in Mumbai | MSS SP-83 Class 3000",
-    "Meta Description (<=160 chars)": "Forged stainless unions to MSS SP-83, Class 3000, F304L and F316L. Working pressure vs temperature in psi, union vs coupling. Quote in 30 minutes.",
-    "H1 Tag": "Forged Union Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Description (<=160 chars)": "Forged stainless unions to MSS SP-83 in F304L and F316L: working pressure vs temperature, a worked bar check, threaded or socket weld ends. Quote in 30 min.",
+    "H1 Tag": "Forged Stainless Unions to MSS SP-83: Ratings and Selection",
     "Primary Keyword": "union manufacturer India",
-    "Secondary Keywords (3-5)": "union supplier, forged union, ASME B16.11 union",
-    "Key Specs": "Specification | Value\nProduct | Union\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | MSS SP-83\nEnds | Socket weld or female NPT, as stated on your RFQ\nClass | 3000\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Joints that must open for maintenance without turning the pipe",
+    "Secondary Keywords (3-5)": "union supplier, forged union, MSS SP-83 union",
+    "Key Specs": "Specification | Value\nProduct | Union, forged\nStandard | MSS SP-83-2025, Class 3000 and 6000 pipe unions\nClass supplied | 3000; Class 6000: ask in your RFQ\nEnds | Female NPT to ASME B1.20.1, or socket weld\nGrades | ASTM A182 F304, F304L, F316, F316L\nF316, Class 3000 rating | 2915 psi at 100 °F; 1830 psi at 600 °F\nF316L, Class 3000 rating | 2430 psi at 100 °F; none published above 850 °F\nPaperwork | EN 10204 3.1 certificate naming the heat",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Hex Union' -> https://steelmanufacturer.in/forged-fittings/hex-union/\n'Reducing Union' -> https://steelmanufacturer.in/forged-fittings/reducing-union/\n'Barrel Nipple' -> https://steelmanufacturer.in/forged-fittings/barrel-nipple/\n'Socket Weld Fittings' -> https://steelmanufacturer.in/forged-fittings/socket-weld-fittings/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A forged union joins two pipes with a nut and two ends, so the joint can be opened without turning either pipe. Sakshi Forge, Mumbai, supplies Class 3000 unions to MSS SP-83 in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives the working pressure of each grade from 100 °F to 1000 °F, as published from MSS SP-83, so you can check the rating at your design temperature. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "Pick a union on three points: the end type your line uses, the class, and a grade whose rating at the design temperature stays above the design pressure. The table on this page gives Class 3000 threaded unions in F304, F316 and the L grades from 100 °F to 1000 °F, and the worked example reads it in bar for a real duty. Sakshi Forge supplies Class 3000 unions in ASTM A182 F304, F304L, F316 and F316L; ask for Class 6000 or other grades in your RFQ.",
     "Image": "/union.webp",
     "FAQs": [
       {
         "q": "What is the working pressure of a Class 3000 F316 union?",
-        "a": "2915 psi at 100 °F, falling to 1830 psi at 600 °F, as published from MSS SP-83. Check the rating at your design temperature."
+        "a": "2915 psi at 100 °F, falling to 1830 psi at 600 °F, as published by Wermac from MSS SP-83. Check the rating at your design temperature."
+      },
+      {
+        "q": "Does MSS SP-83 cover Class 6000 unions?",
+        "a": "Yes. The 2025 edition, which MSS published in March 2025, is titled Class 3000 and 6000 Pipe Unions, Socket Welding and Threaded. The ratings on this page are for Class 3000; for Class 6000, ask in your RFQ."
+      },
+      {
+        "q": "How do I convert the psi ratings to bar?",
+        "a": "Multiply by 0.0689. For example, 2080 psi, the F316 figure at 400 °F, is about 143 bar."
       },
       {
         "q": "Why is an F316L union rated lower than F316?",
@@ -7142,13 +7178,11 @@
       {
         "q": "When should I use a union instead of a coupling?",
         "a": "Use a union where the joint must be opened later, for example beside a valve or instrument. A coupling makes a fixed joint."
-      },
-      {
-        "q": "Which grades of union do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
       }
     ],
-    "TL;DR": "Class 3000 forged unions to MSS SP-83 in ASTM A182 F304/F304L/F316/F316L, with a pressure-temperature table. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A forged union is a three-part joint, two ends and a nut, that opens without turning either pipe. MSS SP-83-2025 covers Class 3000 and 6000 unions with threaded or socket weld ends. Check the grade against the pressure table at your design temperature, because the L grades carry less.",
+    "Key Features": "Three parts: two union ends and a nut; Opens without turning either pipe; Female NPT or socket weld ends; Class 3000 ratings from 100 °F to 1000 °F on this page",
+    "Applications": "Pump and meter connections, Filter and strainer housings, Valves that come out for service, Instrument skids in threaded lines"
   },
   {
     "S.No": "225",
@@ -7263,32 +7297,42 @@
     "Category": "Forged Fittings",
     "Product Name": "Hex Plug",
     "URL Slug": "forged-fittings/hex-plug",
-    "Meta Title (<=60 chars)": "Hex Plug Manufacturer in Mumbai | ASME B16.11 Hex Head Plug",
-    "Meta Description (<=160 chars)": "Stainless hex head plugs to ASME B16.11 in F304L and F316L. Across-flats, hex height and thread length table, RFQ checklist. Quote in 30 minutes.",
-    "H1 Tag": "Hex Plug Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Title (<=60 chars)": "Hex Head Plug Manufacturer in India | Forged ASME B16.11",
+    "Meta Description (<=160 chars)": "Forged hex head plugs to ASME B16.11 in F304L and F316L: across flats in mm and inches, hex height, thread length, an RFQ line and checks. Quote in 30 min.",
+    "H1 Tag": "Forged Hex Head Plugs to ASME B16.11: Sizes and Spanner Fit",
     "Primary Keyword": "hex plug manufacturer India",
     "Secondary Keywords (3-5)": "hex plug supplier, forged hex plug, ASME B16.11 hex plug",
-    "Key Specs": "Specification | Value\nProduct | Hex Plug\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11\nThread | Male NPT to ASME B1.20.1, or as stated on your drawing\nHead | Hexagon, takes a standard spanner or socket\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Vents, drains, test points and unused branch outlets",
+    "Key Specs": "Specification | Value\nProduct | Hex head plug\nStandard | ASME B16.11; Table 6.1-6 of the 2021 edition\nThread | Male NPT, ASME B1.20.1\nNPS range of the table | 1/2 to 4\nHexagon width F (nominal) | NPS 1/2: 22 mm; NPS 4: 117.5 mm\nHex height J, minimum | NPS 1/2: 8 mm; NPS 4: 25 mm\nGrades | ASTM A182 F304, F304L, F316, F316L",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Round Head Plug' -> https://steelmanufacturer.in/forged-fittings/round-head-plug/\n'Hex Bushing' -> https://steelmanufacturer.in/forged-fittings/hex-bushing/\n'Half Coupling' -> https://steelmanufacturer.in/forged-fittings/half-coupling/\n'Cross' -> https://steelmanufacturer.in/forged-fittings/cross/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A hex plug is a solid forged plug with a hexagon head and a male NPT thread. It takes an ordinary spanner or socket, so it can be removed and refitted at every shutdown, which makes it the usual choice for vents, drains, test points and unused branch outlets. Sakshi Forge, Mumbai, supplies hex plugs to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives the across-flats size, hex height and thread length in millimetres. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "Fit a hex head plug wherever a closure will be opened again: vents, drains, test points and spare outlets on couplings, tees and threaded bosses. Size it by the NPS of the outlet, then check the hexagon against the spanner your crew carries, since F is only nominal. The guide gives F in millimetres and, by plain conversion, in inches. Sakshi Forge supplies hex head plugs in ASTM A182 F304, F304L, F316 and F316L, every lot with a 3.1 certificate to EN 10204 carrying the heat number.",
     "Image": "/hexclub.webp",
     "FAQs": [
       {
         "q": "What spanner fits a 1 inch hex plug?",
-        "a": "For ASME B16.11, the published nominal size across flats at NPS 1 is 35 mm, as published by Wermac. Check your spanner against the edition named on your order."
+        "a": "At NPS 1 the nominal across-flats size F in ASME B16.11 is 35 mm, as published by Wermac, which is about 1.38 in. Try the spanner on a sample, because F is nominal."
       },
       {
-        "q": "Why choose a hex plug over a round head plug?",
-        "a": "The hexagon takes a standard spanner or socket, so the plug can be removed and refitted without damage. A round head plug has no flats and suits closures meant to stay in place."
+        "q": "How long is the thread on a hex head plug?",
+        "a": "B16.11 sets a minimum thread length E: 14 mm on an NPS 1/2 plug, 19 mm on NPS 1 and 32 mm on NPS 4, as published by Wermac."
       },
       {
-        "q": "Which grades of hex plug do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
+        "q": "Hex head plug or round head plug?",
+        "a": "Hex where the plug will be taken out again, because a spanner grips the flats without marking it. A round head plug suits a closure that stays in for years."
+      },
+      {
+        "q": "Which outlets take a hex head plug?",
+        "a": "Any female NPT outlet of the same NPS: threaded couplings and half couplings, tees, crosses, elbows, threaded bosses and threadolets, and tapped ports on pumps or vessels."
+      },
+      {
+        "q": "Is a hex plug the same as a hex bushing?",
+        "a": "No. A plug is solid and closes the outlet. A hex head bushing is hollow, with a female thread inside, so it steps the outlet down to a smaller thread. Both are in the B16.11 plugs and bushings table."
       }
     ],
-    "TL;DR": "Hex head plugs to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with an across-flats table in mm and an EN 10204 3.1 certificate. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A hex head plug closes a female NPT outlet and comes out again with an ordinary spanner. ASME B16.11 fixes three figures for it: the minimum thread length E, the minimum hex height J and F, the nominal width across the flats. At NPS 1 these are 19 mm, 10 mm and a 35 mm hexagon.",
+    "Key Features": "Hexagon head that takes a spanner or a socket wrench; Male NPT thread, ASME B1.20.1; Across flats from 22 mm at NPS 1/2 to 117.5 mm at NPS 4; Solid forged body",
+    "Applications": "Vent and drain outlets, Pressure test points, Spare branch outlets on tees and couplings, Equipment ports opened at shutdowns"
   },
   {
     "S.No": "229",
@@ -7377,7 +7421,7 @@
     "Meta Description (<=160 chars)": "Stainless bull plugs in F304L and F316L: B16.11 round head length and head sizes, hollow SP-95 types, an RFQ line and arrival checks. Quote in 30 min.",
     "H1 Tag": "Stainless Steel Bull Plugs: Round Head, Hex and Hollow Types",
     "Primary Keyword": "bull plug manufacturer India",
-    "Secondary Keywords (3-5)": "bull plug supplier, forged bull plug, ASME B16.11 bull plug",
+    "Secondary Keywords (3-5)": "bull plug supplier, forged bull plug, MSS SP-95 bull plug",
     "Key Specs": "Specification | Value\nProduct | Bull plug (ASME B16.11 round head plug)\nBody | Solid forging with no wrench flats\nSize figures | Minimum length A and head diameter D, NPS 1/2 to 4 (table below)\nThread | Male NPT, ASME B1.20.1\nGrade | ASTM A182 F304, F304L, F316 or F316L\nHollow types | MSS SP-95: bevel end for butt welding, or male thread with a tapped head\nDimension table in ASME B16.11-2021 | Table 6.1-6, Plugs and Bushings",
     "Schema Type": "Product",
     "Internal Links": "'Round Head Plug' -> https://steelmanufacturer.in/forged-fittings/round-head-plug/\n'Hex Plug' -> https://steelmanufacturer.in/forged-fittings/hex-plug/\n'Square Head Plug' -> https://steelmanufacturer.in/forged-fittings/square-head-plug/\n'Pipe Cap' -> https://steelmanufacturer.in/forged-fittings/pipe-cap/",
@@ -7643,36 +7687,42 @@
     "Category": "Forged Fittings",
     "Product Name": "Boss",
     "URL Slug": "forged-fittings/boss",
-    "Meta Title (<=60 chars)": "Forged Boss Manufacturer in Mumbai | Weld-On Branch Port",
-    "Meta Description (<=160 chars)": "Forged boss welded to a pipe or vessel to make a branch or port, in 304/304L/316/316L. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Boss – Weld-On Branch Connection Fitting",
+    "Meta Title (<=60 chars)": "Forged Steel Boss Fittings | Threaded and Socket Weld",
+    "Meta Description (<=160 chars)": "Forged steel bosses in F304L and F316L: threaded vs socket weld, which pipe wall a class assumes, an RFQ line and checks. Quote in 30 min, 24×7.",
+    "H1 Tag": "Forged Steel Boss Fittings: Threaded and Socket Weld Types",
     "Primary Keyword": "boss manufacturer India",
-    "Secondary Keywords (3-5)": "boss supplier, forged boss, ASME B16.11 boss",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Instrumentation",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 2\" NB | Pressure Class: 3000 / 6000 LBS | End Connection: Weld-On Base, Threaded/Socket Weld Outlet | Finish: Black / Bright / Galvanized | Standards: MSS SP-97, ASME B16.11",
+    "Secondary Keywords (3-5)": "forged boss fitting, threaded boss, socket weld boss",
+    "Key Specs": "Specification | Value\nProduct | Boss, forged outlet fitting\nEnd types | Threaded (female NPT) or socket weld\nDimension tables | ASME B16.11-2021: 6.1-5 threaded, 6.1-2 socket weld\nRating wall at Class 3000 | Schedule 160 if threaded; Schedule 80 if socket weld\nClasses and NPS range | Table 1.1.1-1 of B16.11, by fitting type\nGrade | ASTM A182 F304, F304L, F316 or F316L; other grades: ask in your RFQ\nPaperwork | 3.1 certificate to EN 10204 for each lot, with the heat number",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Sockolet' -> https://steelmanufacturer.in/forged-fittings/sockolet/\n'Weldolet' -> https://steelmanufacturer.in/forged-fittings/weldolet/\n'Branch Outlet' -> https://steelmanufacturer.in/forged-fittings/branch-outlet/\n'Coupolet' -> https://steelmanufacturer.in/forged-fittings/coupolet/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Bosses are small forged fittings welded onto pipes, vessels, or tanks to create a threaded or socket weld branch connection point for instruments and small bore lines.",
-    "Key Features": "Weld-on branch connection point ; Threaded or socket weld outlet ; Compact, low-profile design ; High strength forged construction ; Custom material grades and sizes",
-    "Applications": "Vessel & Tank Branch Connections | Instrumentation Nozzles",
-    "Standards": "MSS SP-97, ASME B16.11",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "The class number does not point to the same pipe wall for both end types. In B16.11 a threaded Class 3000 fitting is rated against Schedule 160 pipe, while a socket weld Class 3000 fitting is rated against Schedule 80, as the class and schedule table from Engineering ToolBox shows. An order that reads \"boss, Class 3000\" and nothing more can therefore be filled two ways, and only one of them suits the branch. Sakshi Forge supplies both types in ASTM A182 F304, F304L, F316 and F316L; send the end type, outlet NPS, class and drawing.",
+    "Key Features": "Threaded boss: female NPT outlet to ASME B1.20.1; Socket weld boss: socket for a fillet-welded branch pipe; Class always named together with the end type; Welded onto a run pipe or vessel wall over a drilled hole",
+    "Applications": "Outlets for socket weld branches, Small-bore branch take-offs, Vent and drain points on vessels and tanks, Gauge and transmitter tappings on headers",
     "Image": "/boss.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Boss?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–2\" NB, pressure class 3000–6000 LBS, per MSS SP-97 and ASME B16.11."
+        "q": "What is a boss in forged steel fittings?",
+        "a": "A short forged outlet welded over a hole in a pipe or tank wall. It provides a connection for a gauge, a drain, a vent or a small branch. Its dimensions are in ASME B16.11-2021: Table 6.1-5 for the threaded type, Table 6.1-2 for the socket weld type."
       },
       {
-        "q": "How is a Boss different from a Half Coupling?",
-        "a": "A Boss typically has a curved or contoured base to match the vessel/pipe surface for a better weld fit, while a half coupling has a flat weld-on end."
+        "q": "Is Class 3000 on a threaded boss the same as on a socket weld boss?",
+        "a": "No. For rating, a threaded Class 3000 fitting is paired with Schedule 160 pipe and a socket weld Class 3000 fitting with Schedule 80, as Engineering ToolBox lists. State the end type next to the class, or the order can be filled for the wrong wall."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Boss?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "Threaded boss or socket weld boss: which should I choose?",
+        "a": "Threaded where a plug, gauge or valve will be screwed in and may come out again. Socket weld where the branch pipe is welded in for good. Your piping class sheet normally settles which joints are allowed."
+      },
+      {
+        "q": "Is a boss the same as a weldolet or sockolet?",
+        "a": "No. Weldolets, sockolets and threadolets are integrally reinforced branch outlets under MSS SP-97, while a boss is dimensioned in ASME B16.11. If the design calls for a reinforced branch connection, order the outlet the drawing names."
+      },
+      {
+        "q": "Which grade should a boss be?",
+        "a": "A boss is always welded to the run, so for a low-carbon stainless line F304L or F316L is the usual pick. Match 304 or 316 to the run material, and name any other grade in your RFQ."
       }
-    ]
+    ],
+    "TL;DR": "A boss is a small forged outlet, welded to a header or a tank shell, that adds a connection where there was none. ASME B16.11 lists it with both end types: threaded, with a female NPT outlet, and socket weld, where the branch pipe is fillet-welded into a socket. Pick the end type first, then the class that matches the branch pipe wall."
   },
   {
     "S.No": "239",
@@ -7757,36 +7807,46 @@
     "Category": "Forged Fittings",
     "Product Name": "Bleed Ring",
     "URL Slug": "forged-fittings/bleed-ring",
-    "Meta Title (<=60 chars)": "Bleed Ring Manufacturer in Mumbai | Vent & Drain Between Flanges",
-    "Meta Description (<=160 chars)": "Bleed ring that fits between two flanges with a vent or drain port, in 304/304L/316/316L. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Bleed Ring – Flange Isolation Spacer with Bleed Port",
+    "Meta Title (<=60 chars)": "Bleed Ring Manufacturer in Mumbai | Drip & Vent Rings",
+    "Meta Description (<=160 chars)": "Stainless bleed rings (drip rings) for flange joints: bore and OD by class for NPS 1–12, ports, faces, stud length and an RFQ line. Quote in 30 min, 24×7.",
+    "H1 Tag": "Bleed Rings for Flange Joints: Sizes, Ports and Ordering",
     "Primary Keyword": "bleed ring manufacturer India",
-    "Secondary Keywords (3-5)": "bleed ring supplier, forged bleed ring, ASME B16.11 bleed ring",
-    "Target Industries": "Oil & Gas | Petrochemical | Power Generation | Refining",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/2\" – 24\" NB | Pressure Class: 150 / 300 / 600 / 900 LBS | End Connection: Flanged (matches mating flange bolt circle) | Finish: Black / Bright / Galvanized | Standards: ASME B16.5, ASME B16.48",
+    "Secondary Keywords (3-5)": "drip ring, vent ring, bleed ring for flanges",
+    "Key Specs": "Specification | Value\nProduct | Bleed ring (drip ring, vent ring)\nFits | Between two flanges, inside the bolts\nSized by | Flange NPS and pressure class\nPorts | 1/2 in or 3/4 in, NPT or socket weld; one as standard, more on request\nThickness | About 1-1/2 in (38.1 mm) is typical; larger ports need more\nFaces | Flat, raised or ring joint, to suit the flanges\nGrades | 304, 304L, 316, 316L stainless",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Spacer Ring' -> https://steelmanufacturer.in/forged-fittings/spacer-ring/\n'Spectacle Blind' -> https://steelmanufacturer.in/flanges/spectacle-blind-flanges/\n'Blind Flange' -> https://steelmanufacturer.in/flanges/blind-flanges/\n'Weld Neck Flange' -> https://steelmanufacturer.in/flanges/weld-neck-flanges/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Bleed Rings are installed between two flanges to allow controlled venting or draining of trapped fluid/pressure between the flange faces, often used alongside spacers and blinds for isolation.",
-    "Key Features": "Installed between flange pairs ; Integral bleed/vent port ; Precision machined flat faces ; High strength forged construction ; Custom material grades and sizes",
-    "Applications": "Flange Isolation Systems | Line-Break Maintenance | Pressure Venting",
-    "Standards": "ASME B16.5, ASME B16.48",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "The ring is sized to the flange, not to the pipe alone: its outside diameter changes with the pressure class, because it has to sit inside the bolt circle. Ports are normally 1/2 in or 3/4 in, threaded NPT or socket weld, and one port is standard. The ring adds its own thickness and a second gasket, so the studs must be longer than for the bare flange pair. Sakshi Forge supplies bleed rings in 304, 304L, 316 and 316L stainless; send the flange size, class and face, the port details and the bore.",
+    "Key Features": "Sits inside the bolt circle of a flange pair; Tapped NPT or socket weld ports through the edge; Faces to match flat, raised or ring-joint flanges; One gasket on each side",
+    "Applications": "Draining a line before maintenance, Venting gas or bleeding trapped pressure, Taking process samples, Mounting gauges and instruments at a flange",
     "Image": "/bleedring.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Bleed Ring?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/2\"–24\" NB, pressure class 150–900 LBS, per ASME B16.5 and ASME B16.48."
+        "q": "Is a bleed ring the same as a drip ring?",
+        "a": "Yes. Bleed ring, drip ring and vent ring name the same part; Wermac notes that there seems to be no difference between a bleed ring and a drip ring."
       },
       {
-        "q": "Why are Bleed Rings used with Spacers and Blinds?",
-        "a": "They allow safe venting or draining of any trapped fluid between an isolation spacer/blind and the process flange before line break."
+        "q": "How thick is a bleed ring?",
+        "a": "There is no single figure. USA Industries gives 1-1/2 in (38.1 mm) as typical, and thicker for larger ports. Whatever the thickness, the studs must be long enough for the ring, both gaskets and both flanges."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Bleed Ring?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "What size ports does a bleed ring have?",
+        "a": "Usually 1/2 in or 3/4 in, threaded NPT or socket weld. One port is standard; more can be added, and the buyer gives the position of each."
+      },
+      {
+        "q": "Can a bleed ring isolate a line?",
+        "a": "No. Its bore is open, so it only gives access to the joint. For positive isolation use a blind or a spectacle blind; a bleed ring next to one lets the space be drained or vented before the flange is opened."
+      },
+      {
+        "q": "What OD does a Class 150, NPS 2 bleed ring have?",
+        "a": "101.6 mm, with a 54 mm bore, in Wermac's table. In Class 300 the OD is 108 mm. The OD changes with class because the ring sits inside the flange bolts."
+      },
+      {
+        "q": "Which material should a bleed ring be?",
+        "a": "The same as the flanges and pipe it sits between. We supply 304, 304L, 316 and 316L stainless; put the material specification from your piping class in the RFQ."
       }
-    ]
+    ],
+    "TL;DR": "A bleed ring, also called a drip ring or vent ring, is a thick ring that fits between two flanges, inside the bolts, with a gasket on each side. Tapped ports through its edge let you drain, vent, sample or fit an instrument at that joint without cutting the pipe."
   },
   {
     "S.No": "242",
@@ -7902,15 +7962,15 @@
     "Product Name": "Weldolet",
     "URL Slug": "forged-fittings/weldolet",
     "Meta Title (<=60 chars)": "Weldolet Manufacturer in Mumbai | MSS SP-97 Welding Outlet",
-    "Meta Description (<=160 chars)": "Stainless welding outlets (Weldolet® type) to MSS SP-97 in F304L and F316L. Height A table NPS 1/2–24, root gap, schedules. Quote in 30 minutes.",
-    "H1 Tag": "Weldolet (Welding Outlet) Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Description (<=160 chars)": "Welding outlets (Weldolet type) to MSS SP-97 in F304L and F316L: height A for NPS 1/2–24, branch height on the drawing, schedules, RFQ line. Quote in 30 min.",
+    "H1 Tag": "Weldolet (Welding Outlet): Heights, Branch Height and Ordering",
     "Primary Keyword": "weldolet manufacturer India",
-    "Secondary Keywords (3-5)": "weldolet supplier, forged weldolet, ASME B16.11 weldolet",
-    "Key Specs": "Specification | Value\nProduct | Welding Outlet (Weldolet® type)\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | MSS SP-97\nEnds | Butt-weld branch end, bevelled to the branch pipe schedule\nSize | Run × branch NPS, with both schedules\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Branch connections on larger run pipes",
+    "Secondary Keywords (3-5)": "welding outlet, forged weldolet, MSS SP-97 weldolet",
+    "Key Specs": "Specification | Value\nProduct | Welding outlet (Weldolet type)\nStandard | MSS SP-97-2025\nBranch end | Butt weld, bevelled to the branch pipe wall\nSize format | Run NPS and schedule × branch NPS and schedule\nHeight A, STD size on size | 19.05 mm at NPS 1/2 to 136.53 mm at NPS 24\nGrades | ASTM A182 F304, F304L, F316, F316L",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Sockolet' -> https://steelmanufacturer.in/forged-fittings/sockolet/\n'Sweepolet' -> https://steelmanufacturer.in/forged-fittings/sweepolet/\n'Flangeolet' -> https://steelmanufacturer.in/forged-fittings/flangeolet/\n'Branch Outlet' -> https://steelmanufacturer.in/forged-fittings/branch-outlet/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A welding outlet is a forged branch fitting welded onto the run pipe, with a butt-weld end for the branch pipe and its own reinforcement. Weldolet® is a registered name of Bonney Forge; the generic name is welding outlet. Sakshi Forge, Mumbai, supplies welding outlets to MSS SP-97 in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives height A for standard weight, size on size, so you can work out the branch height on your drawing. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "Two figures put a weldolet on the isometric: the height A of the fitting and the root gap under it. The table gives A for standard weight, size-on-size outlets from NPS 1/2 to 24, and the guide shows how to turn it into a branch height and how to write an enquiry when the run and branch walls differ. Weldolet is a registered name of Bonney Forge; the generic name is welding outlet. Sakshi Forge supplies them in ASTM A182 F304, F304L, F316 and F316L.",
     "Image": "/weldolet.webp",
     "FAQs": [
       {
@@ -7926,27 +7986,33 @@
         "a": "Add the distance from the run centreline to the outside of the run pipe, the root gap and height A. For NPS 2 on NPS 2: 30.2 + 1.6 + 38.1 = 69.9 mm."
       },
       {
-        "q": "Which grades of welding outlet do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
+        "q": "What does integrally reinforced mean?",
+        "a": "The fitting itself carries the extra metal that reinforces the hole cut in the run, so no pad has to be welded on as well. Outlets of this kind are covered by MSS SP-97."
+      },
+      {
+        "q": "Do I give both schedules when ordering?",
+        "a": "Yes, whenever they differ, for example 16 in XS × 6 in STD. The run wall sets the reinforcement and the branch end must match the branch pipe wall."
       }
     ],
-    "TL;DR": "Welding outlets to MSS SP-97 in ASTM A182 F304/F304L/F316/F316L, with a height table for standard weight. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A weldolet is a butt-weld branch outlet: a forged fitting welded over a hole in the run pipe, with its top bevelled for the branch pipe. Being integrally reinforced, it needs no added pad; MSS SP-97 is the standard that covers it. The order names the run NPS and wall, then the branch NPS and wall.",
+    "Key Features": "Base contoured to the run pipe; Bevelled butt-weld branch end; Integrally reinforced, under MSS SP-97; Heights for NPS 1/2 to 24, standard weight",
+    "Applications": "Branches on large headers, Butt-welded branch connections, Reinforced take-offs without a pad, Branches too small for a full tee"
   },
   {
     "S.No": "246",
     "Category": "Forged Fittings",
     "Product Name": "Sockolet",
     "URL Slug": "forged-fittings/sockolet",
-    "Meta Title (<=60 chars)": "Sockolet Manufacturer in Mumbai | MSS SP-97 Socket Weld Outlet",
-    "Meta Description (<=160 chars)": "Stainless socket weld outlets (Sockolet® type) to MSS SP-97 in F304L and F316L. Height A table, Class 3000, bottoming gap. Quote in 30 minutes.",
-    "H1 Tag": "Sockolet (Socket Weld Outlet) Manufacturer & Supplier in Mumbai - Sakshi Forge",
+    "Meta Title (<=60 chars)": "Sockolet Manufacturer in Mumbai | SP-97 Socket Weld Outlet",
+    "Meta Description (<=160 chars)": "Socket weld outlets (Sockolet type) to MSS SP-97 in F304L and F316L: Class 3000 heights, the branch socket, the 1.6 mm gap, an RFQ line. Quote in 30 min.",
+    "H1 Tag": "Sockolet (Socket Weld Outlet): Heights, Sockets and Ordering",
     "Primary Keyword": "sockolet manufacturer India",
-    "Secondary Keywords (3-5)": "sockolet supplier, forged sockolet, ASME B16.11 sockolet",
-    "Key Specs": "Specification | Value\nProduct | Socket Weld Outlet (Sockolet® type)\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | MSS SP-97; socket to ASME B16.11\nEnds | Socket weld branch end\nClass | 3000 or 6000: name it in your RFQ\nSize | Run × branch NPS\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Small branch, vent, drain and instrument connections on run pipes",
+    "Secondary Keywords (3-5)": "socket weld outlet, forged sockolet, MSS SP-97 sockolet",
+    "Key Specs": "Specification | Value\nProduct | Socket weld outlet (Sockolet type)\nStandard | MSS SP-97-2025; socket to ASME B16.11\nBranch end | Socket for a fillet weld\nClass | 3000 or 6000, matched to the branch pipe wall\nSize format | Run NPS and schedule × branch NPS\nHeight A, Class 3000, size on size | 25.40 mm at NPS 1/2 to 68.26 mm at NPS 6\nGrades | ASTM A182 F304, F304L, F316, F316L",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Weldolet' -> https://steelmanufacturer.in/forged-fittings/weldolet/\n'Elbolet' -> https://steelmanufacturer.in/forged-fittings/elbolet/\n'Nipolet' -> https://steelmanufacturer.in/forged-fittings/nipolet/\n'Latrolet' -> https://steelmanufacturer.in/forged-fittings/latrolet/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A socket weld outlet is a forged branch fitting welded onto the run pipe, with a socket for a small branch pipe. Sockolet® is a registered name of Bonney Forge; the generic name is socket weld outlet. Sakshi Forge, Mumbai, supplies socket weld outlets to MSS SP-97 in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives height A for Class 3000, size on size, and the page explains why the branch pipe must stop short of the socket bottom. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "Give the run NPS with its schedule, then the branch NPS and the class: the first sets the base, the second the socket. Class 3000 heights for size-on-size outlets are in the table, and the worked enquiry shows how a 6 in header with a 3/4 in branch is written. Sockolet is a registered name of Bonney Forge; the generic name is socket weld outlet. Sakshi Forge supplies them in ASTM A182 F304, F304L, F316 and F316L.",
     "Image": "/Stainless Steel Pipe Fittings.webp",
     "FAQs": [
       {
@@ -7958,15 +8024,21 @@
         "a": "For size on size, height A is 33.33 mm, as published by Wermac from Bonney Forge data. Confirm with the maker for your run and branch size."
       },
       {
+        "q": "What standard covers sockolets?",
+        "a": "MSS SP-97, the MSS practice for forged branch outlets that carry their own reinforcement. Its 2025 edition came out in March 2025 and covers 90° and 45° outlets with butt-welding, socket-welding and threaded ends."
+      },
+      {
         "q": "Why must the pipe not touch the bottom of the socket?",
         "a": "A bottoming clearance of at least 1/16 in (1.6 mm) lowers residual stress at the root of the weld. Push the pipe in, mark it, and pull it back before tacking."
       },
       {
-        "q": "Which grades of socket weld outlet do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
+        "q": "What socket does a 3/4 inch sockolet have?",
+        "a": "The ASME B16.11 socket for NPS 3/4: a bore of 27.05 to 27.30 mm, at least 13 mm deep, as Wermac publishes for socket weld fittings."
       }
     ],
-    "TL;DR": "Socket weld outlets to MSS SP-97 in ASTM A182 F304/F304L/F316/F316L, with a Class 3000 height table. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "A sockolet is a socket weld branch outlet: a forged fitting welded over a hole in the run pipe, with a socket on top for the branch pipe. MSS SP-97 covers it, and the socket follows ASME B16.11 for the branch size. It suits small vents, drains and instrument branches off larger headers.",
+    "Key Features": "Base curved to seat on the header; Socket for a fillet-welded branch; Class 3000 or 6000; Socket bore and depth per ASME B16.11 for the branch NPS",
+    "Applications": "Small branches off large runs, Instrument and gauge branches, Vents and drains on headers, Sample points on process piping"
   },
   {
     "S.No": "247",

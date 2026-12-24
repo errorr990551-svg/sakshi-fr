@@ -5,11 +5,13 @@
 
 import { deepPosts } from './blogDeepPosts.js';
 import { deepPosts2 } from './blogDeepPosts2.js';
+import { deepPosts3 } from './blogDeepPosts3.js';
 import { isRedirectedPath } from './redirects.js';
 
 export const blogPosts = [
   ...deepPosts,
   ...deepPosts2,
+  ...deepPosts3,
     {
     id: "ep-pipes-pharma-biotech-india",
     slug: "ep-pipes-pharma-biotech-india",

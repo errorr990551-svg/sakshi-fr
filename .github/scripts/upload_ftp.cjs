@@ -105,7 +105,15 @@ async function run() {
     }
   }
 
-  // 3. Upload files from staging
+  // 3. Remove our own packages left behind by a failed or cancelled run (never another site's files)
+  for (const item of await client.list()) {
+    if (/^sakshi-\d+-\d+\.(zip|php)$/.test(item.name)) {
+      console.log(`🧹 Removing old package ${item.name}`);
+      await client.remove(item.name);
+    }
+  }
+
+  // 4. Upload files from staging
   const stagingDir = path.resolve(process.cwd(), "staging");
   if (!fs.existsSync(stagingDir)) {
     console.error(`❌ Staging directory not found at ${stagingDir}`);

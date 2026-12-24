@@ -47,18 +47,23 @@ jobs:
           echo "::add-mask::$DEPLOY_SECRET"
           echo "DEPLOY_SECRET=$DEPLOY_SECRET" >> $GITHUB_ENV
 
+          # The upload folder also receives another site's deploy.zip. Use a name of our own for this run,
+          # so neither site can overwrite or unpack the other's package.
+          DEPLOY_NAME="sakshi-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          echo "DEPLOY_NAME=$DEPLOY_NAME" >> $GITHUB_ENV
+
           # 2. Create staging directory
           mkdir -p staging
 
           # 3. Zip all files and folders from frontend/dist (including dotfiles like .htaccess)
           cd frontend/dist
           shopt -s dotglob
-          zip -r ../../staging/deploy.zip *
+          zip -r "../../staging/$DEPLOY_NAME.zip" *
           cd ../..
 
           # 4. Copy extraction script and inject secret token
-          cp .github/scripts/deploy_extract.php staging/deploy_extract.php
-          sed -i "s/DEPLOY_SECRET_KEY/$DEPLOY_SECRET/g" staging/deploy_extract.php
+          cp .github/scripts/deploy_extract.php "staging/$DEPLOY_NAME.php"
+          sed -i "s/DEPLOY_SECRET_KEY/$DEPLOY_SECRET/g" "staging/$DEPLOY_NAME.php"
 
           echo "✅ Deployment package prepared in staging/:"
           ls -lh staging/
@@ -81,8 +86,8 @@ jobs:
           # Try both addresses. The script always unpacks into the site's own folder.
           DEPLOYED=""
           for FOLDER in "" "public_html/"; do
-            echo "Triggering /${FOLDER}deploy_extract.php on Hostinger..."
-            RESPONSE=$(curl -s -S -L --max-time 120 "https://steelmanufacturer.in/${FOLDER}deploy_extract.php?secret=${DEPLOY_SECRET}") || true
+            echo "Triggering /${FOLDER}${DEPLOY_NAME}.php on Hostinger..."
+            RESPONSE=$(curl -s -S -L --max-time 120 "https://steelmanufacturer.in/${FOLDER}${DEPLOY_NAME}.php?secret=${DEPLOY_SECRET}") || true
             echo "Server Response: ${RESPONSE:0:300}"
             if [[ "$RESPONSE" == *'"status":"success"'* ]]; then
               DEPLOYED="yes"

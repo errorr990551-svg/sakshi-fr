@@ -3,11 +3,12 @@
  * Sakshi Forge — High-Speed Automated ZIP Deployment Extractor
  * 
  * Flow:
- * 1. GitHub Actions builds project & creates deploy.zip containing pre-rendered site.
- * 2. Uploads deploy.zip + this script via FTP (takes only 3-5 seconds!).
+ * 1. GitHub Actions builds project & creates sakshi-<run>.zip containing pre-rendered site.
+ * 2. Uploads that zip + this script (as sakshi-<run>.php) via FTP (takes only 3-5 seconds!).
+ *    The upload folder also receives another site's deploy.zip, so both files carry the run's own name.
  * 3. GitHub Actions triggers this script with a secret token.
- * 4. This script unzips deploy.zip directly into public_html in ~1 second.
- * 5. Cleans up deploy.zip and self-destructs (unlinks this script) for 100% security.
+ * 4. This script unzips its own zip directly into public_html in ~1 second.
+ * 5. Cleans up that zip and self-destructs (unlinks this script) for 100% security.
  */
 
 header('Content-Type: application/json; charset=utf-8');
@@ -43,14 +44,15 @@ $target_dir = $package_dir;
 if (basename($package_dir) === 'public_html' && basename(dirname($package_dir)) === 'public_html') {
     $target_dir = dirname($package_dir);
 }
-$zip_file = $package_dir . '/deploy.zip';
+$zip_name = basename(__FILE__, '.php') . '.zip';
+$zip_file = $package_dir . '/' . $zip_name;
 
-// 3. Check for deploy.zip
+// 3. Check for the zip
 if (!file_exists($zip_file)) {
     http_response_code(404);
     echo json_encode([
         'status' => 'error',
-        'message' => "Archive deploy.zip not found in directory: {$package_dir}"
+        'message' => "Archive {$zip_name} not found in directory: {$package_dir}"
     ]);
     exit;
 }

@@ -171,6 +171,22 @@ const SOURCE_TITLES = {
   'https://www.wermac.org/fittings/dim_thd_bushings.html': 'Dimensions of hex head bushings to ASME B16.11 (Wermac)',
   'https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf': 'ASME B16.11-2021: title page and contents (ASME)',
   'https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html': 'Threaded and socket welded steel fittings: pressure classes vs schedules (Engineering ToolBox)',
+  // Batch B forged fitting sources, opened 2026-12-24
+  'https://bonneyforge.com/assets/files/BC_min.pdf': 'Branch connections catalogue W-4-2020: outlet sizes, run size groups and installation (Bonney Forge)',
+  'https://bonneyforge.com/products/olets-pipets/coupolet.php': 'Coupolet product page: 300 lb NPT outlet for sprinkler and low-pressure systems (Bonney Forge)',
+  'https://bonneyforge.com/products/olets-pipets/nipolet.php': 'Nipolet product page: valve take-offs, drains and vents, lengths and ends (Bonney Forge)',
+  'https://bonneyforge.com/products/olets-pipets/sweepolet.php': 'Sweepolet product page: contoured butt weld insert outlet (Bonney Forge)',
+  'https://bonneyforge.com/assets/files/20140331WFIProduct.pdf': 'WFI product brochure: Vesselet insert outlets, heights and ordering data by design code (Bonney Forge)',
+  'https://law.resource.org/pub/in/bis/S03/is.15105.2002.pdf': 'IS 15105:2002: Design and installation of fixed automatic sprinkler fire extinguishing systems, code of practice (Bureau of Indian Standards)',
+  'https://law.resource.org/pub/in/bis/S10/is.1239.2.2011.pdf': 'IS 1239 (Part 2):2011: Steel tubes, tubulars and other steel fittings, Table 2, nipples (Bureau of Indian Standards)',
+  'https://law.resource.org/pub/in/bis/S01/is.554.1999.pdf': 'IS 554:1999 (ISO 7-1:1994): Pipe threads where pressure-tight joints are made on the threads (Bureau of Indian Standards)',
+  'https://store.astm.org/a0733-25.html': 'ASTM A733-25: Welded and seamless carbon steel and austenitic stainless steel pipe nipples (ASTM)',
+  'https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Bluefin_Stainless_Steel_Pipe_Nipple_SpecSheet_Rev26.pdf': 'Stainless steel pipe nipples: specification sheet with lengths by size, 2026 (Bluefin)',
+  'https://www.wermac.org/flanges/dimensions_spades_ring-spacer_paddle-blind_paddle-spacer.html': 'Spades and ring spacers to ASME B16.48: dimensions, Class 150 to 2500 (Wermac)',
+  'https://www.wermac.org/flanges/flanges_special_spectacle-blinds_spades_ring-spacers_paddle-spacers.html': 'Spectacle blinds, spades and ring spacers: use, marking and gaskets (Wermac)',
+  'https://www.asme.org/getmedia/29d40f25-33c4-4107-b9f3-e60843c219b6/35834.pdf': 'ASME B16.48-2015, Line Blanks: title page and contents (ASME)',
+  'https://www.asme.org/getmedia/6514398f-744e-445f-9ed6-2d6ef046707e/toc_b31j_2023.pdf': 'ASME B31J-2023, stress intensification and flexibility factors for metallic piping: contents (ASME)',
+  'https://www.asme.org/getmedia/2d6bec7b-1177-4ee1-82ea-e5d5a86abab7/B31-3_2022_ToC.pdf': 'ASME B31.3-2022, Process Piping: contents (ASME)',
   'https://www.blog.projectmaterials.com/quick-answers/pipe-fittings/what-is-coupling/': 'What is a coupling? Full vs half coupling (projectmaterials)',
 };
 

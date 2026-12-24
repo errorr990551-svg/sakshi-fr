@@ -7341,72 +7341,92 @@
     "Category": "Forged Fittings",
     "Product Name": "Close Nipple",
     "URL Slug": "forged-fittings/close-nipple",
-    "Meta Title (<=60 chars)": "Close Nipple Manufacturer in Mumbai | Full-Length Thread",
-    "Meta Description (<=160 chars)": "Close nipple threaded along its whole length, the shortest nipple, in 304/304L/316/316L. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Close Nipple – Shortest Threaded Nipple",
+    "Meta Title (<=60 chars)": "Close Nipple Manufacturer in Mumbai | Length & Gap Chart",
+    "Meta Description (<=160 chars)": "Close nipple length chart, NPS 1/8 to 6, with the gap left between the fittings, IS 1239 lengths and the wall under the thread. Quote in 30 min, 24×7.",
+    "H1 Tag": "Close Nipple: Length Chart, Gap and Ordering",
     "Primary Keyword": "close nipple manufacturer India",
-    "Secondary Keywords (3-5)": "close nipple supplier, forged close nipple, ASME B16.11 close nipple",
-    "Target Industries": "Oil & Gas | Instrumentation | Plumbing | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" NB | Pressure Class: 2000 / 3000 LBS | End Connection: Male NPT/BSPT Both Ends | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79, ASME B1.20.1",
+    "Secondary Keywords (3-5)": "close nipple supplier, close nipple dimensions, close nipple length chart, close taper nipple, running nipple",
+    "Key Specs": "Specification | Value\nProduct | Close nipple, threaded over its full length\nLength with NPT threads | NPS 1/2: 28.6 mm; NPS 1: 38.1 mm; NPS 2: 50.8 mm\nClose taper nipple, IS 1239 (Part 2) | 15 NB: 37 mm; 25 NB: 46 mm; 50 NB: 60 mm, all minimum\nThreads | NPT to ASME B1.20.1, or BSPT taper to IS 554\nBody | Round; no hexagon and no plain centre\nPipe and grades | ASTM A312 TP304, TP304L, TP316, TP316L; other grades: ask in your RFQ\nWall to order | Schedule 80S is the better choice, as no part keeps the full pipe wall\nMaterial certificate | EN 10204 3.1 for each lot, with the heat number",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Barrel Nipple' -> https://steelmanufacturer.in/forged-fittings/barrel-nipple/\n'Hex Nipple' -> https://steelmanufacturer.in/forged-fittings/hex-nipple/\n'Threaded Fittings' -> https://steelmanufacturer.in/forged-fittings/threaded-fittings/\n'Union' -> https://steelmanufacturer.in/forged-fittings/union/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Close Nipples are the shortest available nipple, threaded almost along their entire length with no unthreaded shoulder, used where minimal space is available between two fittings.",
-    "Key Features": "Fully threaded, minimal length ; No unthreaded shoulder ; Both ends male threaded ; Compact space-saving design ; Custom material grades and sizes",
-    "Applications": "Tight Clearance Fitting Joints | Instrumentation Hook-ups",
-    "Standards": "ASME B16.11, MSS SP-79, ASME B1.20.1",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
-    "Image": "/closenipple.webp",
+    "Product Description": "Use a close nipple when two threaded fittings have to sit as near to each other as their threads allow. What you give up is grip: there is no plain pipe for a wrench, so it goes in with a nipple chuck or a spare coupling. The wall needs thought too, because the thread runs over the whole part. Sakshi Forge supplies close nipples in 304, 304L, 316 and 316L stainless, each lot with an EN 10204 3.1 certificate; other grades: ask in your RFQ.",
+    "Key Features": "Thread runs the full length; Shortest pipe nipple in each size; NPT or BSPT taper thread; Round body without a hexagon",
+    "Applications": "Fittings that must sit close together, Valve and gauge assemblies with little room, Compact threaded manifolds, Joining a valve directly to a tee or elbow",
+    "Image": "/close-nipple-full-length-thread.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Close Nipple?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–4\" NB, pressure class 2000–3000 LBS, fully threaded per ASME B16.11 and ASME B1.20.1."
+        "q": "What is a close nipple?",
+        "a": "The shortest pipe nipple in each size, threaded along its whole length. When it is made up, only a short band of thread shows between the two fittings."
       },
       {
-        "q": "When should a Close Nipple be used?",
-        "a": "It is used where space between two fittings is very limited, since it has no unthreaded body length."
+        "q": "How long is a 1/2 in close nipple?",
+        "a": "28.6 mm (1-1/8 in) with NPT threads. The BSPT close taper nipple of the same size is at least 37 mm in IS 1239 (Part 2), so one cannot stand in for the other."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Close Nipple?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "How far apart are two fittings joined by a close nipple?",
+        "a": "About 6 mm at NPS 1/2, 10 mm at NPS 1 and 19 mm at NPS 2, after a normal make-up by hand and wrench."
+      },
+      {
+        "q": "What is the difference between a close nipple and a running nipple?",
+        "a": "The thread. A close nipple has a taper thread that can seal in the fitting. A running nipple has a parallel thread, which IS 554 calls unsuitable as a jointing thread, so the joint must be sealed another way."
+      },
+      {
+        "q": "Should a close nipple be Schedule 40S or 80S?",
+        "a": "Schedule 80S, because no part of a close nipple keeps the full pipe wall. At NPS 1 about 1.8 mm is left under a BSPT thread in Schedule 40S and 3.0 mm in Schedule 80S."
+      },
+      {
+        "q": "Can a close nipple be taken out and used again?",
+        "a": "It is hard to take out without damage, because there is nothing to hold except the thread. Where a joint will be opened often, fit a hex nipple."
       }
-    ]
+    ],
+    "TL;DR": "A close nipple is the shortest pipe nipple in each size: threaded from end to end, with no plain centre and no hexagon. With NPT threads it is 28.6 mm long at NPS 1/2 and 50.8 mm at NPS 2, which leaves about 6 mm and 19 mm between the fittings. Schedule 80S is the better choice."
   },
   {
     "S.No": "220",
     "Category": "Forged Fittings",
     "Product Name": "Barrel Nipple",
     "URL Slug": "forged-fittings/barrel-nipple",
-    "Meta Title (<=60 chars)": "Barrel Nipple Manufacturer in Mumbai | Plain Centre, Forged",
-    "Meta Description (<=160 chars)": "Barrel nipple with threaded ends and a short plain centre, in 304/304L/316/316L, Mumbai. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Barrel Nipple – Plain Round-Body Nipple",
+    "Meta Title (<=60 chars)": "Barrel Nipple Manufacturer in Mumbai | Size & Length Chart",
+    "Meta Description (<=160 chars)": "Barrel nipple size chart: shortest lengths to IS 1239 (Part 2), threads per inch, plain centre, NPT lengths, and how to order stainless. Quote in 30 min, 24×7.",
+    "H1 Tag": "Barrel Nipple: Size and Length Chart, Threads and Ordering",
     "Primary Keyword": "barrel nipple manufacturer India",
-    "Secondary Keywords (3-5)": "barrel nipple supplier, forged barrel nipple, ASME B16.11 barrel nipple",
-    "Target Industries": "Oil & Gas | Plumbing | Power | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" NB | Pressure Class: 2000 / 3000 LBS | End Connection: Male NPT/BSPT Both Ends | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79, ASME B1.20.1",
+    "Secondary Keywords (3-5)": "barrel nipple supplier, barrel nipple size chart, stainless steel barrel nipple, barrel nipple length",
+    "Key Specs": "Specification | Value\nProduct | Barrel nipple: threaded both ends, plain centre\nMade from | Pipe, cut and threaded; it is not a forging\nLengths | IS 1239 (Part 2):2011, ASTM A733, or your own length\nShortest length to IS 1239 | 15 NB: 51 mm; 25 NB: 60 mm; 50 NB: 79 mm\nThreads | BSPT taper to IS 554, or NPT to ASME B1.20.1\nPipe and grades | ASTM A312 TP304, TP304L, TP316, TP316L; other grades: ask in your RFQ\nMaterial certificate | EN 10204 3.1, one per lot, traced to the heat\nState in the order | Size, overall length, thread, pipe schedule, grade",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Close Nipple' -> https://steelmanufacturer.in/forged-fittings/close-nipple/\n'Hex Nipple' -> https://steelmanufacturer.in/forged-fittings/hex-nipple/\n'Reducing Nipple' -> https://steelmanufacturer.in/forged-fittings/reducing-nipple/\n'Threaded Fittings' -> https://steelmanufacturer.in/forged-fittings/threaded-fittings/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Barrel Nipples have a plain, round, unthreaded center section between two male threaded ends, available in various lengths to suit the required span between fittings.",
-    "Key Features": "Plain round body with center shoulder ; Available in multiple lengths ; Both ends male threaded ; Smooth uniform finish ; Custom material grades and sizes",
-    "Applications": "Extended Fitting Connections | Utility Piping",
-    "Standards": "ASME B16.11, MSS SP-79, ASME B1.20.1",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
-    "Image": "/barrelnipple.webp",
+    "Product Description": "A barrel nipple is a simple part, but two details decide whether it fits: the thread and the length. Write NPT or BSPT taper, never BSP alone, and give the length from end to end, because the threads disappear inside the fittings. Sakshi Forge supplies barrel nipples in 304, 304L, 316 and 316L stainless, with an EN 10204 3.1 certificate traced to the heat number; other grades: ask in your RFQ.",
+    "Key Features": "Taper thread at both ends; Plain centre that a pipe wrench can grip; Length measured end to end; Wall set by the pipe schedule",
+    "Applications": "Joining two threaded fittings with a gap between them, Utility water and air lines, Gauge and drain connections, Threaded valve connections",
+    "Image": "/barrel-nipple-plain-centre.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Barrel Nipple?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–4\" NB, pressure class 2000–3000 LBS, male threaded both ends per ASME B16.11."
+        "q": "What is a barrel nipple?",
+        "a": "A short length of pipe with a taper thread at each end and a plain, unthreaded centre. The centre gives a pipe wrench something to grip and sets the gap between the two fittings."
       },
       {
-        "q": "What lengths are Barrel Nipples available in?",
-        "a": "Standard and custom lengths are available to match the required distance between connecting fittings."
+        "q": "What is the length of a 1/2 in barrel nipple?",
+        "a": "At least 51 mm in IS 1239 (Part 2). NPT nipples come in inch lengths instead, and at NPS 1/2 the first one with a plain centre is 2 in (50.8 mm)."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Barrel Nipple?",
-        "a": "Yes, MTC as per EN 10204 3.1 is issued with every supply along with inspection documentation."
+        "q": "What is the difference between a barrel nipple and a hex nipple?",
+        "a": "A barrel nipple is round, so it needs a pipe wrench and some bare pipe to hold. A hex nipple has a hexagon in the middle for a spanner."
+      },
+      {
+        "q": "Is a barrel nipple the same as a pipe nipple?",
+        "a": "Yes, if the pipe nipple has a plain centre. Pipe nipple is the wider name and also covers the close nipple, which has none."
+      },
+      {
+        "q": "Which schedule should a threaded stainless nipple be?",
+        "a": "Look at the metal left under the thread, not only at the pipe wall. On NPS 1/2 pipe with a BSPT thread, about 1.4 mm is left in Schedule 40S and about 2.4 mm in Schedule 80S."
+      },
+      {
+        "q": "Is a barrel nipple a forged fitting?",
+        "a": "No. It is cut from pipe and threaded, so it is ordered by pipe schedule and has no Class 2000 or 3000 rating. The contents list of ASME B16.11-2021, the forged fittings standard, names no nipples."
       }
-    ]
+    ],
+    "TL;DR": "A barrel nipple is a short piece of pipe with a taper thread at each end and a plain centre for the wrench. IS 1239 (Part 2) sets the shortest lengths: 51 mm at 15 NB, 60 mm at 25 NB and 79 mm at 50 NB. Order it by size, overall length, thread, pipe schedule and grade."
   },
   {
     "S.No": "221",
@@ -8239,36 +8259,46 @@
     "Category": "Forged Fittings",
     "Product Name": "Spacer Ring",
     "URL Slug": "forged-fittings/spacer-ring",
-    "Meta Title (<=60 chars)": "Spacer Ring Manufacturer in Mumbai | Fills the Flange Gap",
-    "Meta Description (<=160 chars)": "Spacer ring that fills the gap between two flanges, in 304/304L/316/316L, Mumbai. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Spacer Ring – Flange Isolation Spacer",
+    "Meta Title (<=60 chars)": "Spacer Ring Manufacturer in Mumbai | ASME B16.48 Sizes",
+    "Meta Description (<=160 chars)": "Spacer rings for flanges to ASME B16.48: OD, bore and thickness for Class 150, 300 and 600, NPS 1/2 to 24, stud length and weight. Quote in 30 min, 24×7.",
+    "H1 Tag": "Spacer Ring for Flanges: ASME B16.48 Sizes and Ordering",
     "Primary Keyword": "spacer ring manufacturer India",
-    "Secondary Keywords (3-5)": "spacer ring supplier, forged spacer ring, ASME B16.11 spacer ring",
-    "Target Industries": "Oil & Gas | Petrochemical | Power Generation | Refining",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/2\" – 24\" NB | Pressure Class: 150 / 300 / 600 / 900 LBS | End Connection: Flanged (matches mating flange bolt circle) | Finish: Black / Bright / Galvanized | Standards: ASME B16.5, ASME B16.48",
+    "Secondary Keywords (3-5)": "ring spacer, paddle spacer, flange spacer ring, spacer ring dimensions, ASME B16.48 spacer",
+    "Key Specs": "Specification | Value\nProduct | Spacer ring (ring spacer, paddle spacer)\nStandard | ASME B16.48, for flanges to ASME B16.5\nFits | Inside the flange bolts, one gasket on each side; no bolt holes\nSizes in the standard tables | NPS 1/2 to 24 in Class 150 to 1500; to NPS 12 in Class 2500\nExample, NPS 6 Class 150 | 219 mm OD × 168 mm bore × 12.7 mm thick\nHandle | One through hole of at least 12 mm; read the marking as well\nGrades | 304, 304L, 316, 316L stainless; other grades: ask in your RFQ\nMaterial certificate | EN 10204 3.1 for each lot, with the heat number",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Paddle Blank and Spacer' -> https://steelmanufacturer.in/flanges/paddle-blind-spacer-flanges/\n'Spectacle Blind' -> https://steelmanufacturer.in/flanges/spectacle-blind-flanges/\n'Bleed Ring' -> https://steelmanufacturer.in/forged-fittings/bleed-ring/\n'Stud Bolts' -> https://steelmanufacturer.in/fasteners/stud-bolts/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Spacer Rings are installed in place of a blind flange between two flange pairs to maintain line continuity or provide isolation length during maintenance, used together with isolation blinds and bleed rings.",
-    "Key Features": "Installed between flange pairs ; Maintains bolt-up dimension during isolation ; Precision machined flat faces ; High strength forged construction ; Custom material grades and sizes",
-    "Applications": "Flange Isolation Systems | Line-Break Maintenance | Turnaround Work",
-    "Standards": "ASME B16.5, ASME B16.48",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
-    "Image": "/spacerring.webp",
+    "Product Description": "A spacer ring holds the gap that a solid blank will fill later. That is why its thickness matters as much as its diameter: ring and blank must be equally thick, and both follow the pressure class of the flanges. Sakshi Forge supplies spacer rings in 304, 304L, 316 and 316L stainless, with an EN 10204 3.1 certificate for each lot. Send the NPS, class and facing of the flanges, or a drawing if you need a plain ring.",
+    "Key Features": "Open bore for normal flow; Same thickness as the blank it changes places with; Sits inside the bolts, so it has no bolt holes; Indicator hole in the handle",
+    "Applications": "Holding the gap for a paddle blank, Lines blanked at shutdowns, Large pipe that is blanked rarely, Filling a set length between two flanges",
+    "Image": "/spacer-ring-with-handle.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Spacer Ring?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/2\"–24\" NB, pressure class 150–900 LBS, per ASME B16.5 and ASME B16.48."
+        "q": "What is a spacer ring between flanges?",
+        "a": "A flat steel ring with an open bore that sits between two flanges, inside the bolts. It holds a gap of a set thickness, so that a solid blank can take its place when the line has to be shut off."
       },
       {
-        "q": "How is a Spacer Ring used with a Blind Flange?",
-        "a": "The Spacer Ring restores line continuity when the blind is removed, and is swapped with the blind during isolation and re-commissioning."
+        "q": "Is a spacer ring the same as a paddle spacer?",
+        "a": "Yes, when it has a handle and is made to ASME B16.48. Ring spacer and paddle spacer are both names for the open half of a paddle blank set."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Spacer Ring?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "What size is a 4 in Class 150 spacer ring?",
+        "a": "172 mm outside, 114 mm bore and 9.7 mm thick, in the ASME B16.48 sizes that Wermac publishes. In Class 300 it is 178 × 114 × 12.7 mm."
+      },
+      {
+        "q": "How do you tell a spacer from a blank after bolting?",
+        "a": "Look at the handle. A ring spacer has a hole through the end of its handle; the handle of a blank is solid. Large blanks sometimes get a lifting hole, so read the marking as well."
+      },
+      {
+        "q": "Can a spacer ring isolate a line?",
+        "a": "No, its bore is open. To isolate, take the ring out and fit a blank of the same thickness, with new gaskets."
+      },
+      {
+        "q": "Does a spacer ring need longer studs?",
+        "a": "Yes, if the joint was bolted without one before. Add the ring thickness and one more gasket, so 12.7 mm plus the gasket at NPS 6 Class 150."
       }
-    ]
+    ],
+    "TL;DR": "A spacer ring, or ring spacer, fits between two flanges and keeps a gap open, so that a solid blank of the same thickness can take its place later. ASME B16.48 sets its outside diameter, bore and thickness by pipe size and pressure class. It has no bolt holes and does not isolate the line."
   },
   {
     "S.No": "243",
@@ -8569,72 +8599,92 @@
     "Category": "Forged Fittings",
     "Product Name": "Sweepolet",
     "URL Slug": "forged-fittings/sweepolet",
-    "Meta Title (<=60 chars)": "Sweepolet Manufacturer in Mumbai | Contoured Butt-Weld Outlet",
-    "Meta Description (<=160 chars)": "Sweepolet: a butt-weld outlet contoured to the run pipe, in 304/304L/316/316L, Mumbai. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Sweepolet – Full-Encirclement Contoured Branch Fitting",
+    "Meta Title (<=60 chars)": "Sweepolet Manufacturer in Mumbai | Contoured Insert Outlet",
+    "Meta Description (<=160 chars)": "Sweepolet or weldolet? Where the weld sits, what SIF data to ask for, insert outlet heights in mm and what each design code needs. Quote in 30 min, 24×7.",
+    "H1 Tag": "Sweepolet: Contoured Insert Outlet, Welding and Ordering",
     "Primary Keyword": "sweepolet manufacturer India",
-    "Secondary Keywords (3-5)": "sweepolet supplier, forged sweepolet, ASME B16.11 sweepolet",
-    "Target Industries": "Oil & Gas | Pipeline | Petrochemical | Offshore",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Run Size: 2\" – 42\" NB | Branch Size: 2\" – 24\" NB | Schedule: Matches run/branch pipe schedule (Sch 40 – XXS) | End Connection: Buttweld | Standards: MSS SP-97, ASME B16.9",
+    "Secondary Keywords (3-5)": "sweepolet supplier, sweepolet vs weldolet, contoured insert outlet, sweepolet dimensions",
+    "Key Specs": "Specification | Value\nProduct | Sweepolet, contoured insert branch outlet\nWeld to the run | Full-penetration butt weld, in line with the run wall\nEnds | Butt weld, bevelled to ASME B16.25\nSize | Engineered to order from the run and branch sizes and walls\nCovers | Only the area around the branch; it is not a full-encirclement fitting\nGrades | ASTM A182 F304, F304L, F316, F316L; other grades: ask in your RFQ\nMaterial certificate | EN 10204 3.1 for every lot, traced to the heat number\nState in the order | Run size and wall, branch size and wall, design code, grade",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Weldolet' -> https://steelmanufacturer.in/forged-fittings/weldolet/\n'Branch Outlet' -> https://steelmanufacturer.in/forged-fittings/branch-outlet/\n'Stainless Steel Tee' -> https://steelmanufacturer.in/stainless-steel-tee/\n'Pipe Schedule Chart' -> https://steelmanufacturer.in/pipe-schedule-chart/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Sweepolets are a heavy-duty branch fitting with a smooth internal contour that fully encircles the header pipe, providing superior flow characteristics and fatigue resistance for critical high-pressure branch connections.",
-    "Key Features": "Smooth internal contoured bore ; Full encirclement of header pipe ; Superior fatigue and flow performance ; Buttweld branch and run connections ; Custom material grades and sizes",
-    "Applications": "High Pressure Pipeline Branch Connections | Header Tap-ins",
-    "Standards": "MSS SP-97, ASME B16.9",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
-    "Image": "/Stainless Steel Pipe Fittings.webp",
+    "Product Description": "The reason to buy a sweepolet is its weld. The insert replaces a piece of the run wall, so the joint can be examined like any other butt weld and carries load cycles better than a corner weld. It is engineered for the job, which is why two pipe sizes are not enough for a quotation. Sakshi Forge supplies contoured insert outlets in ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate for each lot; other grades: ask in your RFQ.",
+    "Key Features": "Set into the run wall, not on top of it; Attachment weld is a butt weld that can be radiographed; Smooth contour from run to branch; Engineered for the run and branch walls you give",
+    "Applications": "Headers with flow or acoustic vibration, Lines with many load cycles, Branch welds that must be radiographed, Marine and subsea piping",
+    "Image": "/sweepolet-contoured-insert-outlet.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Sweepolet?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, run size 2\"–42\" NB, branch size 2\"–24\" NB, buttweld ends per MSS SP-97 and ASME B16.9."
+        "q": "What is a sweepolet?",
+        "a": "A contoured branch outlet that is set into the wall of the run pipe and butt welded all round. Sweepolet is a registered name of Bonney Forge; a neutral way to write it is contoured insert outlet."
       },
       {
-        "q": "Why are Sweepolets preferred for large pipeline branch connections?",
-        "a": "Their smooth internal contour and full encirclement design reduce stress concentration and improve flow, making them suitable for high-pressure, fatigue-critical pipeline taps."
+        "q": "What is the difference between a sweepolet and a weldolet?",
+        "a": "The place of the weld. A weldolet is welded on top of the run pipe with a groove weld and a cover fillet. A sweepolet replaces a piece of the run wall and is joined to it by a butt weld."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Sweepolet?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "Is a sweepolet a full-encirclement fitting?",
+        "a": "No. It covers only the area around the branch. Fittings that wrap round the whole pipe are a different product."
+      },
+      {
+        "q": "Is there a standard size chart for sweepolets?",
+        "a": "Bonney Forge prints none, because each one is engineered to order for its application. The height table on this page is for a similar insert outlet and is meant for a first layout only."
+      },
+      {
+        "q": "Does a sweepolet weld have to be 100% radiographed?",
+        "a": "That depends on your design code and specification, not on the fitting. What the fitting does is make a full radiograph of the branch weld possible."
+      },
+      {
+        "q": "What does a sweepolet enquiry need?",
+        "a": "Run size and wall, branch size and wall, grade, quantity and design code. For ASME B31.4, B31.8, Section I or Section VIII, add design pressure, design temperature and corrosion allowance."
       }
-    ]
+    ],
+    "TL;DR": "A sweepolet is a contoured branch outlet that is set into the wall of the run pipe and butt welded all round, not welded on top of it like a weldolet. That gives a low stress intensification factor and a weld that can be radiographed. Each one is engineered to order, so give both walls and the design code."
   },
   {
     "S.No": "251",
     "Category": "Forged Fittings",
     "Product Name": "Nipolet",
     "URL Slug": "forged-fittings/nipolet",
-    "Meta Title (<=60 chars)": "Nipolet Manufacturer in Mumbai | Outlet with Built-In Nipple",
-    "Meta Description (<=160 chars)": "Nipolet: a branch outlet with a built-in nipple for vents and drains, in 304/304L/316/316L. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Nipolet – Weldolet with Integral Nipple Extension",
+    "Meta Title (<=60 chars)": "Nipolet Manufacturer in Mumbai | XS & XXS Sizes and Lengths",
+    "Meta Description (<=160 chars)": "Nipolets for valve take-offs, drains and vents: XS and XXS wall, bore and base width in mm, four standard lengths and an RFQ line. Quote in 30 min, 24×7.",
+    "H1 Tag": "Nipolet: Nipple Outlet Sizes, Lengths and Ordering",
     "Primary Keyword": "nipolet manufacturer India",
-    "Secondary Keywords (3-5)": "nipolet supplier, forged nipolet, ASME B16.11 nipolet",
-    "Target Industries": "Oil & Gas | Petrochemical | Power Generation | Marine",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Run Size: 1/2\" – 24\" NB | Branch Size: 1/8\" – 4\" NB | Pressure Class: 3000 / 6000 / 9000 LBS | End Connection: Buttweld Base x Threaded/Socket Weld Outlet | Standards: MSS SP-97, ASME B16.11",
+    "Secondary Keywords (3-5)": "nipolet supplier, nipolet dimensions, nipple outlet fitting, nipolet XS XXS",
+    "Key Specs": "Specification | Value\nProduct | Nipolet: outlet and nipple in one forging\nUsed for | Valve take-offs, drains and vents\nWall | XS or XXS\nBranch sizes in the size table | NPS 1/2 to 2\nStandard lengths | 3-1/2, 4-1/2, 5-1/2 and 6-1/2 in (88.9, 114.3, 139.7 and 165.1 mm)\nEnd | Plain (male socket weld) or male NPT thread\nGrades | ASTM A182 F304, F304L, F316, F316L; other grades: ask in your RFQ\nMaterial certificate | EN 10204 3.1 for each lot, with the heat number",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Sockolet' -> https://steelmanufacturer.in/forged-fittings/sockolet/\n'Weldolet' -> https://steelmanufacturer.in/forged-fittings/weldolet/\n'Branch Outlet' -> https://steelmanufacturer.in/forged-fittings/branch-outlet/\n'Boss' -> https://steelmanufacturer.in/forged-fittings/boss/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Nipolets combine a weldolet base with an extended nipple length, providing a buttweld-to-thread or buttweld-to-socket weld branch connection in a single forged piece.",
-    "Key Features": "Weldolet base with integral nipple extension ; Single-piece branch and outlet connection ; Buttweld base, threaded or socket weld outlet ; Reduces field welds and joints ; Custom material grades and sizes",
-    "Applications": "Small Bore Branch Connections | Instrumentation & Vent/Drain Points",
-    "Standards": "MSS SP-97, ASME B16.11",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
-    "Image": "/nipolet.webp",
+    "Product Description": "A nipolet order needs five details: branch size, wall, length, end type and run pipe size. Give the wall a second look, because it changes both the bore of the branch and the class of fitting the neck can join. Sakshi Forge supplies nipple outlets in ASTM A182 F304, F304L, F316 and F316L. Each lot comes with an EN 10204 3.1 certificate showing the heat number, and other grades can be quoted: ask in your RFQ.",
+    "Key Features": "Outlet and nipple in one forging; Plain end for a socket, or a male NPT thread; XS or XXS wall; Four standard lengths, others to order",
+    "Applications": "Valve take-offs from headers, High-point vents, Low-point drains, Instrument root valves",
+    "Image": "/nipolet-threaded-and-plain-end.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Nipolet?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, run size 1/2\"–24\" NB, branch size 1/8\"–4\" NB, pressure class 3000–9000 LBS, per MSS SP-97."
+        "q": "What is a nipolet?",
+        "a": "A branch outlet and a short nipple made as one forging. The base is welded to the run pipe, and the neck ends plain, for a socket weld valve, or with a male NPT thread. Nipolet is a registered name of Bonney Forge."
       },
       {
-        "q": "What advantage does a Nipolet offer over a Weldolet plus separate nipple?",
-        "a": "It combines the branch base and nipple extension into one forged piece, reducing the number of field welds and potential leak points."
+        "q": "What is the difference between a nipolet and a sockolet?",
+        "a": "A sockolet ends in a socket, so a separate nipple has to be welded in before a valve can go on. A nipolet already has that nipple, which saves one weld at each drain or vent."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Nipolet?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "What bore does a 1 in nipolet have?",
+        "a": "24.3 mm at the end in XS and 15.2 mm in XXS: the pipe outside diameter of 33.4 mm minus two walls. The bore widens towards the run pipe."
+      },
+      {
+        "q": "Which nipolet wall suits a Class 3000 fitting?",
+        "a": "For a Class 3000 socket, a plain end in XS. For a Class 3000 thread, XXS, because the matching pipe wall is Schedule 160 and nipolets are listed in XS and XXS only."
+      },
+      {
+        "q": "Which nipolet lengths are standard?",
+        "a": "3-1/2, 4-1/2, 5-1/2 and 6-1/2 in, measured from the crown of the run pipe to the end of the neck. Choose by insulation thickness first. Other lengths are made to order."
+      },
+      {
+        "q": "Does a nipolet order need the run pipe size?",
+        "a": "Yes, together with the wall of the nipolet. One base fits only a group of run sizes, and the groups for XS and XXS are different."
       }
-    ]
+    ],
+    "TL;DR": "A nipolet is a branch outlet and a short nipple in one forging, welded to the run pipe and used for drains, vents and valve take-offs. It comes in XS or XXS wall, NPS 1/2 to 2, in four standard lengths, with a plain end or a male NPT thread. It saves one weld at every take-off."
   },
   {
     "S.No": "252",
@@ -8683,36 +8733,46 @@
     "Category": "Forged Fittings",
     "Product Name": "Coupolet",
     "URL Slug": "forged-fittings/coupolet",
-    "Meta Title (<=60 chars)": "Coupolet Manufacturer in Mumbai | Threaded Branch Outlet",
-    "Meta Description (<=160 chars)": "Coupolet: a weld-on branch outlet with a threaded end, in 304/304L/316/316L, Mumbai. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Coupolet – Weldolet with Integral Coupling Outlet",
+    "Meta Title (<=60 chars)": "Coupolet Manufacturer in Mumbai | 300 lb Threaded Outlet",
+    "Meta Description (<=160 chars)": "Coupolet, the 300 lb NPT outlet for sprinkler and low-pressure lines: sizes in mm, run pipes each one fits, the Indian weld rule. Quote in 30 min, 24×7.",
+    "H1 Tag": "Coupolet: 300 lb Threaded Outlet Sizes and Ordering",
     "Primary Keyword": "coupolet manufacturer India",
-    "Secondary Keywords (3-5)": "coupolet supplier, forged coupolet, ASME B16.11 coupolet",
-    "Target Industries": "Oil & Gas | Petrochemical | Power Generation | Marine",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Run Size: 1/2\" – 24\" NB | Branch Size: 1/8\" – 4\" NB | Pressure Class: 3000 / 6000 / 9000 LBS | End Connection: Buttweld Base x Threaded/Socket Weld Coupling | Standards: MSS SP-97, ASME B16.11",
+    "Secondary Keywords (3-5)": "coupolet supplier, coupolet dimensions, 300 lb threaded outlet, sprinkler branch outlet",
+    "Key Specs": "Specification | Value\nProduct | Coupolet, threaded branch outlet\nRating | 300 lb; for Class 3000 or 6000, order a threadolet\nOutlet thread | NPT, female, per ASME B1.20.1\nBranch sizes in the size table | NPS 1/2 to 4\nHeight A | NPS 1/2: 23.8 mm; NPS 2: 42.9 mm; NPS 4: 76.2 mm\nGrades | ASTM A182 F304, F304L, F316, F316L; other grades: ask in your RFQ\nMaterial certificate | EN 10204 3.1, one per lot, traced to the heat\nState in the order | Branch size, run pipe size and wall, grade, and any UL or FM listing you need",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Threadolet' -> https://steelmanufacturer.in/forged-fittings/threadolet/\n'Sockolet' -> https://steelmanufacturer.in/forged-fittings/sockolet/\n'Half Coupling' -> https://steelmanufacturer.in/forged-fittings/half-coupling/\n'Branch Outlet' -> https://steelmanufacturer.in/forged-fittings/branch-outlet/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Coupolets combine a weldolet base with a threaded or socket weld coupling outlet, providing a reinforced branch connection point that accepts a standard pipe nipple or fitting.",
-    "Key Features": "Weldolet base with integral coupling outlet ; Accepts standard threaded/socket weld nipple ; Single-piece branch connection ; Reduces field welds and joints ; Custom material grades and sizes",
-    "Applications": "Small Bore Branch Connections | Removable Fitting Tap-ins",
-    "Standards": "MSS SP-97, ASME B16.11",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
-    "Image": "/coupolet.webp",
+    "Product Description": "Two sizes and a rating define a coupolet: the NPT branch size, the run pipe it sits on, and 300 lb. Each branch size from NPS 1/2 to 4 has its own height, and in most sizes that is not the height of a Class 3000 threaded outlet, so the two should not be mixed on one isometric. Sakshi Forge supplies these outlets in ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to the heat number; for other grades, ask in your RFQ.",
+    "Key Features": "Female NPT thread on a body welded to the run pipe; 300 lb rating for low-pressure lines; One base fits a group of run sizes; The branch pipe screws in without a weld of its own",
+    "Applications": "Fire sprinkler branch lines, Other low-pressure headers, Threaded drain and test points, Gauge points on low-pressure lines",
+    "Image": "/coupolet-300lb-threaded-outlet.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Coupolet?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, run size 1/2\"–24\" NB, branch size 1/8\"–4\" NB, pressure class 3000–9000 LBS, per MSS SP-97."
+        "q": "What is a coupolet?",
+        "a": "A branch outlet that is welded to the run pipe at its base and has a female NPT thread at the other end. It is the 300 lb member of the outlet family. Coupolet is a registered name of Bonney Forge."
       },
       {
-        "q": "How is a Coupolet different from a Nipolet?",
-        "a": "A Coupolet provides a coupling-style outlet that accepts a separate nipple or fitting, while a Nipolet has an integral nipple extension built in."
+        "q": "What is the difference between a coupolet and a threadolet?",
+        "a": "The rating. A coupolet is rated 300 lb; a threadolet is ordered as Class 3000 or 6000. Both have a female NPT thread, but against a reducing Class 3000 outlet the height differs in seven of the nine branch sizes."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Coupolet?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "How tall is a 1 in coupolet?",
+        "a": "30.2 mm (1-3/16 in) above the root gap, with a body 39.7 mm across, in Bonney Forge's catalogue. That is about 3 mm shorter than its reducing Class 3000 threaded outlet of the same size."
+      },
+      {
+        "q": "Can small coupolets be used on sprinkler lines in India?",
+        "a": "Ask before you order. IS 15105:2002 does not permit welded joints on pipes under 50 mm, so a small welded outlet may be refused even on a large main. Your fire consultant can confirm what the 2021 revision says."
+      },
+      {
+        "q": "What information does a coupolet order need?",
+        "a": "Branch size, run pipe size and wall, 300 lb, NPT, grade, quantity and certificate. If your insurer or fire officer wants a UL Listed or FM approved fitting, write that too."
+      },
+      {
+        "q": "Is a coupolet the same as a nipolet?",
+        "a": "No. A coupolet ends in a female thread, so a pipe or nipple screws into it. A nipolet has a built-in neck with a plain end or a male thread, and the neck goes into the valve."
       }
-    ]
+    ],
+    "TL;DR": "A coupolet is a small threaded branch outlet, rated 300 lb, for fire sprinkler and other low-pressure lines. Its base is welded over a hole in the run pipe, and the branch screws into a female NPT thread. Order it by branch size, run size and 300 lb. If the spec says Class 3000 or 6000, you need a threadolet."
   },
   {
     "S.No": "254",

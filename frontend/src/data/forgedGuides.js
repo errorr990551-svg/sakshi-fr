@@ -22,6 +22,12 @@
 // elbolet, socket weld tee/cross, socket weld cap and threaded tee pages saved 2026-12-05. Class 150 flange values from
 // chartGuides.js. mm = inches x 25.4; socket clearance = bore - pipe OD; depth after the gap = J - 1.6 mm;
 // 45 degree branch length = 1.414 x rise.
+// Batch 2026-12-24 (thin pages, batch B): coupolet, nipolet, sweepolet, barrel nipple, close nipple, spacer ring. All opened 2026-12-24:
+// Bonney Forge catalogue W-4-2020 (sizes in inches x 25.4), its product pages and the WFI product brochure (Vesselet heights, ordering data);
+// IS 1239 (Part 2):2011 Table 2, IS 554:1999 Table 1 and IS 15105:2002 clauses 10.1.9, 10.2.2-10.2.4 (law.resource.org); ASTM A733-25 store page;
+// Bluefin stainless nipple sheet 2026; Engineering ToolBox NPT and class/schedule pages; Wermac spade and ring spacer pages (ASME B16.48);
+// ASME contents lists of B16.11-2021, B16.48-2015, B31J-2023 and B31.3-2022. Worked out here: plain centre = length - two useful threads;
+// gap = length - two make-ups; wall under thread = (IS 554 minor diameter - bore) / 2; ring weight at 7.93 g/cm3. Drawings in public/diagrams are ours.
 const CTA = { label: 'Request a plug quotation', href: '/contact-us/' };
 const CTA_F = { label: 'Request a fitting quotation', href: '/contact-us/' };
 const SRC = 'Dimensions as published by Wermac from ASME B16.11; confirm them against the edition named on your order.';
@@ -1462,7 +1468,7 @@ export const FORGED_GUIDES = {
         "h2": "Weldolet or Welding Outlet: a Butt-Weld Branch on the Run Pipe",
         "paragraphs": [
           "Weldolet® is a registered name of Bonney Forge; the generic name is welding outlet. It is a forged branch fitting that sits on a hole cut in the run pipe. Its base is shaped to the curve of the run and welded to it, and the top is bevelled to take a butt weld to the branch pipe. The design is covered by MSS SP-97, and the fitting carries its own reinforcement, so no separate pad is needed around the branch.",
-          "Use it where the branch is too small for a full tee on a large header, or where a butt-welded branch is required. For a socket weld branch see the [socket weld outlet](/forged-fittings/sockolet/), and for a threaded one the [threaded outlet](/forged-fittings/threadolet/)."
+          "Use it where the branch is too small for a full tee on a large header, or where a butt-welded branch is required. For a socket weld branch see the [socket weld outlet](/forged-fittings/sockolet/), and for a threaded one the [threaded outlet](/forged-fittings/threadolet/). Where the branch weld must be radiographed, or the line vibrates, compare the [sweepolet](/forged-fittings/sweepolet/), which is set into the run wall."
         ]
       },
       {
@@ -1600,6 +1606,7 @@ export const FORGED_GUIDES = {
         "h2": "Sockolet or Another Outlet",
         "bullets": [
           "Butt-welded branch: [weldolet](/forged-fittings/weldolet/).",
+          "Drain, vent or valve take-off with the nipple built in, one weld less: [nipolet](/forged-fittings/nipolet/).",
           "Branch taken off the outside of an elbow: [elbolet](/forged-fittings/elbolet/).",
           "Branch leaving the run at 45°: [latrolet](/forged-fittings/latrolet/); the 2025 edition covers 45° outlets as well as 90°."
         ]
@@ -2101,7 +2108,7 @@ export const FORGED_GUIDES = {
         "h2": "A Welded Base With a Female NPT Branch",
         "paragraphs": [
           "Like any other O'let, the threadolet is attached to its run pipe by a full weld at the base; the difference is the branch end, which is a female NPT thread. Whatever goes into it, a nipple, plug, valve or gauge, is screwed in, so the branch joint itself carries no weld. Wermac lists it in two ratings, Class 3000 and Class 6000.",
-          "MSS SP-97 defines the family, and its outlet names are registered names of Bonney Forge, which is why many enquiries simply say \"threaded outlet to MSS SP-97\". The [branch outlet](/forged-fittings/branch-outlet/) page lists the other members."
+          "MSS SP-97 defines the family, and its outlet names are registered names of Bonney Forge, which is why many enquiries simply say \"threaded outlet to MSS SP-97\". The [branch outlet](/forged-fittings/branch-outlet/) page lists the other members. For a sprinkler or other low-pressure line rated 300 lb, the threaded outlet is the [coupolet](/forged-fittings/coupolet/)."
         ]
       },
       {
@@ -2583,7 +2590,7 @@ export const FORGED_GUIDES = {
       },
       {
         "h2": "Which B16.11-2021 Table Covers Each Threaded Fitting",
-        "paragraphs": ["ASME's contents for the 2021 edition list four threaded dimension tables, each with a companion C table. Use them to find the right page for a fitting."],
+        "paragraphs": ["ASME's contents for the 2021 edition list four threaded dimension tables, each with a companion C table. Use them to find the right page for a fitting.", "Nipples are in none of these tables. They are cut from pipe, so order a [barrel nipple](/forged-fittings/barrel-nipple/) or a [close nipple](/forged-fittings/close-nipple/) by pipe schedule, not by class."],
         "table": {
           "caption": "ASME B16.11-2021 threaded dimension tables (from ASME's contents) and the pages on this site that cover each fitting",
           "head": ["B16.11-2021 table", "Fittings in it", "On this site"],
@@ -2767,12 +2774,13 @@ export const FORGED_GUIDES = {
       {
         "h2": "The Outlet Family by Branch End and Position",
         "table": {
-          "caption": "Branch outlet types by branch end and position, as described in Wermac's general olet and elbolet pages (flangeolet from this site's own page)",
+          "caption": "Branch outlet types by branch end and position, as described in Wermac's general olet and elbolet pages (flangeolet and coupolet from this site's own pages)",
           "head": ["Type", "Branch end", "Where it goes", "Page"],
           "rows": [
             ["Weldolet (welding outlet)", "Butt weld", "90° on a straight run", "[Weldolet](/forged-fittings/weldolet/)"],
             ["Sockolet (socket weld outlet)", "Socket, Class 3000, 6000 or 9000", "90° on a straight run", "[Sockolet](/forged-fittings/sockolet/)"],
             ["Threadolet (threaded outlet)", "Female NPT, Class 3000 or 6000", "90° on a straight run", "[Threadolet](/forged-fittings/threadolet/)"],
+            ["Coupolet", "Female NPT, 300 lb", "90° on a low-pressure run", "[Coupolet](/forged-fittings/coupolet/)"],
             ["Latrolet", "Butt weld, socket weld or threaded", "45° lateral", "[Latrolet](/forged-fittings/latrolet/)"],
             ["Elbolet", "Butt weld, socket weld or threaded", "On a 90° elbow", "[Elbolet](/forged-fittings/elbolet/)"],
             ["Nipolet", "Integral nipple, male socket weld or male thread", "Valve take-offs, drains and vents", "[Nipolet](/forged-fittings/nipolet/)"],
@@ -2794,6 +2802,7 @@ export const FORGED_GUIDES = {
           "Butt-welded branch: weldolet; where fatigue governs, a sweepolet.",
           "Small-bore socket-welded branch: sockolet.",
           "Branch that a gauge, plug or valve screws into: threadolet.",
+          "Threaded branch rated 300 lb, on a sprinkler or other low-pressure line: coupolet.",
           "Branch at 45° to the flow: latrolet.",
           "Connection on a bend, such as a thermowell: elbolet.",
           "Valve take-off, drain or vent with a nipple built in: nipolet.",
@@ -2917,6 +2926,732 @@ export const FORGED_GUIDES = {
       "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf",
       "https://www.wermac.org/fittings/dim_thd_caps.html",
       "https://www.engineeringtoolbox.com/npt-national-pipe-taper-threads-d_750.html"
+    ]
+  },
+  'forged-fittings/coupolet': {
+    "updated": "2026-12-24",
+    "sections": [
+      {
+        "h2": "What Is a Coupolet Used For?",
+        "paragraphs": [
+          "Threaded outlets are normally forged for Class 3000 or 6000. The coupolet is the light one: a plain round body with a straight bore and a female NPT thread, rated 300 lb. Bonney Forge, which owns the name, describes it as made for fire sprinkler systems and other low-pressure piping.",
+          "It is still a welded outlet. The base is shaped to the run pipe and welded over a hole in it, and only the branch joint is threaded. The [branch outlet](/forged-fittings/branch-outlet/) page compares the rest of the family."
+        ]
+      },
+      {
+        "h2": "Coupolet Dimensions, NPS 1/2 to 4",
+        "paragraphs": [
+          "A is the height of the fitting above the root gap, B the outside diameter of its body and C the opening at the base. The last column gives the Class 3000 threaded outlet for the same branch, so you can see what moves if one is swapped for the other."
+        ],
+        "figure": {
+          "src": "/diagrams/coupolet-section.svg",
+          "alt": "Section of an NPS 2 coupolet on a run pipe: height A, body diameter B, base opening C, female NPT thread and weld",
+          "width": 640,
+          "height": 435,
+          "caption": "What A, B and C measure, drawn to scale for NPS 2. The weld and the root gap only show the position."
+        },
+        "table": {
+          "caption": "Coupolet (300 lb) dimensions, and the height of a reducing Class 3000 threaded outlet, in mm, converted from the inch sizes in Bonney Forge catalogue W-4-2020",
+          "head": ["Branch NPS", "Height A", "Body OD B", "Base opening C", "Threadolet height A"],
+          "rows": [
+            ["1/2", "23.8", "30.2", "19.3", "25.4"],
+            ["3/4", "25.4", "36.6", "24.4", "27.0"],
+            ["1", "30.2", "39.7", "31.8", "33.3"],
+            ["1-1/4", "33.3", "48.4", "41.0", "33.3"],
+            ["1-1/2", "39.7", "55.6", "46.8", "34.9"],
+            ["2", "42.9", "69.9", "59.0", "38.1"],
+            ["2-1/2", "46.0", "86.0", "75.0", "46.0"],
+            ["3", "63.5", "101.6", "88.0", "50.8"],
+            ["4", "76.2", "127.0", "113.0", "57.2"]
+          ]
+        },
+        "bullets": [
+          "Up to NPS 1 the coupolet is the shorter of the two, by 2 to 3 mm.",
+          "At NPS 1-1/4 and 2-1/2 the heights are the same.",
+          "At NPS 1-1/2 and 2 the coupolet is about 5 mm taller, at NPS 3 about 13 mm and at NPS 4 about 19 mm, so a swap moves the branch end."
+        ]
+      },
+      {
+        "h2": "Which Run Pipes Does One Coupolet Fit?",
+        "paragraphs": [
+          "The base is cut to a curve, and that curve has to sit on the run pipe with only a small gap. MSS SP-97 allows 1/16 in at the skirt and the crotch, as the maker's catalogue explains, so one fitting can serve several run sizes. In the table, a semicolon separates runs that need different fittings."
+        ],
+        "table": {
+          "caption": "Run pipe sizes (NPS) that share one coupolet base, from Bonney Forge catalogue W-4-2020",
+          "head": ["Branch NPS", "Run sizes, grouped by base"],
+          "rows": [
+            ["1/2", "1/2; 3/4; 1 to 1-1/4; 1-1/2 to 2-1/2; 3 to 8; 10 to 36"],
+            ["3/4", "3/4; 1; 1-1/4 to 2; 2-1/2 to 6; 8 to 36"],
+            ["1", "1; 1-1/4; 1-1/2 to 2; 2-1/2 to 4; 5 to 8; 10 to 36"],
+            ["1-1/4", "1-1/4; 1-1/2; 2 to 2-1/2; 3 to 4; 5 to 8; 10 to 36"],
+            ["1-1/2", "1-1/2; 2; 2-1/2; 3 to 4; 5 to 8; 10 to 16; 18 to 36"],
+            ["2", "2; 2-1/2; 3; 3-1/2; 4; 5; 6; 8; 10; 12 to 16; 18 to 36"]
+          ]
+        }
+      },
+      {
+        "h2": "Coupolet or Threadolet: Which One Do You Need?",
+        "bullets": [
+          "The piping spec asks for 300 lb threaded fittings on a sprinkler or other low-pressure line: coupolet.",
+          "The spec asks for Class 3000 or Class 6000: [threadolet](/forged-fittings/threadolet/).",
+          "The branch pipe is to be socket-welded, with no thread: [sockolet](/forged-fittings/sockolet/).",
+          "The thread is needed on a tank or vessel wall: [half coupling](/forged-fittings/half-coupling/)."
+        ]
+      },
+      {
+        "h2": "Does the Indian Sprinkler Code Allow the Weld?",
+        "paragraphs": [
+          "Check this before you order small sizes. Clause 10.1.9 of IS 15105:2002, the code of practice for automatic sprinkler systems, does not permit welded joints on pipes under 50 mm, and clause 10.2.4 says they should not be permitted for fittings under 50 mm. That could rule out a 1 in coupolet even on a 4 in main.",
+          "Where welding is allowed, the same edition asks for a set welding procedure and for welded parts to be galvanised or coated afterwards (10.2.3). Fittings must withstand at least 150% of the maximum working pressure (10.2.2). A revised edition, IS 15105:2021, has been issued, so ask your fire consultant which wording applies.",
+          "Approval is a separate question. Bonney Forge states that its own Coupolet is UL Listed and FM approved. That covers its product, not every fitting sold under the name. If your insurer or fire officer needs a listed fitting, say so in the RFQ."
+        ]
+      },
+      {
+        "h2": "Cut the Hole Before Welding",
+        "paragraphs": [
+          "The maker prints one warning under its size table: cut the hole before welding, to rule out \"blind holes\". A blind hole is an outlet welded onto a pipe that was never opened. From outside it looks finished, but no water can reach the branch."
+        ],
+        "bullets": [
+          "Trace the inside of the outlet on the run, cut the hole, and take the loose disc and burrs out of the pipe.",
+          "Set the root gap, tack at four points, fill the groove weld, then add the cover fillet.",
+          "Keep the cut discs and count them: one disc for every outlet on the spool."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: 2 in Outlets on a 6 in Header",
+        "paragraphs": [
+          "Example line: \"Threaded outlet, coupolet type, 300 lb, 2 in NPT female, for an NPS 6 Schedule 10S run, ASTM A182 F316L, 12 pieces, EN 10204 3.1 certificate, height and body diameter to be stated in the offer.\"",
+          "From the tables, each one should stand 42.9 mm above the root gap with a 69.9 mm body. A 2 in outlet for an NPS 6 run is also its own part: NPS 5 and NPS 8 runs take different ones."
+        ]
+      },
+      {
+        "h2": "Coupolet Checks and Mistakes",
+        "bullets": [
+          "Check the thread with an NPT plug gauge. Pipe threaded to IS 554 has the BSPT form and does not match it.",
+          "Set a loose outlet on a piece of the run pipe. The gap should look even all round.",
+          "Match branch size, run size, grade and heat number with the certificate.",
+          "Mistake: writing \"coupolet, Class 3000\". That line asks for two different parts at once.",
+          "Mistake: giving the branch size only. Without the run size nobody can pick the base.",
+          "Mistake: taking a UL or FM approval for granted because the name is the same."
+        ],
+        "cta": {
+          "label": "Request an outlet quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://bonneyforge.com/assets/files/BC_min.pdf",
+      "https://bonneyforge.com/products/olets-pipets/coupolet.php",
+      "https://law.resource.org/pub/in/bis/S03/is.15105.2002.pdf"
+    ]
+  },
+  'forged-fittings/nipolet': {
+    "updated": "2026-12-24",
+    "sections": [
+      {
+        "h2": "What Is a Nipolet Used For?",
+        "paragraphs": [
+          "Valve take-offs, drains and vents. The usual way to build one is in three parts: a sockolet on the header, a cut nipple welded into it, and the valve on the end. A nipolet makes the first two in one forging. With a socket weld valve the welds drop from three to two; with a threaded valve, from two to one.",
+          "The base is shaped to the run pipe and welded over a hole, like any other [branch outlet](/forged-fittings/branch-outlet/). The difference is the long neck. Bonney Forge, which owns the name, sells it in extra strong and double extra strong walls."
+        ]
+      },
+      {
+        "h2": "Nipolet Dimensions: Wall, Bore and Base Width",
+        "paragraphs": [
+          "The maker's catalogue lists branch sizes NPS 1/2 to 2 in two walls, XS and XXS. The wall sets the bore, so look at both before choosing."
+        ],
+        "table": {
+          "caption": "Nipolet by branch size, in mm. Wall: ASME B36.10M, as on our pipe schedule chart. Bore: pipe OD minus two walls. Base width: B in Bonney Forge catalogue W-4-2020, converted from inches",
+          "head": ["Branch NPS", "XS wall", "XS bore", "XS base", "XXS wall", "XXS bore", "XXS base"],
+          "rows": [
+            ["1/2", "3.73", "13.9", "34.9", "7.47", "6.4", "34.9"],
+            ["3/4", "3.91", "18.9", "44.5", "7.82", "11.0", "44.5"],
+            ["1", "4.55", "24.3", "54.0", "9.09", "15.2", "50.8"],
+            ["1-1/4", "4.85", "32.5", "65.1", "9.70", "22.8", "61.9"],
+            ["1-1/2", "5.08", "38.1", "73.0", "10.16", "27.9", "69.9"],
+            ["2", "5.54", "49.3", "88.9", "11.07", "38.2", "82.6"]
+          ]
+        },
+        "bullets": [
+          "On drains, the bore is the figure to watch. A 1/2 in XXS nipolet leaves 6.4 mm, less than half of the 13.9 mm in XS.",
+          "The bore is tapered, so it opens out towards the header: 15/16 in (23.8 mm) at the base of a 1/2 in XS nipolet."
+        ]
+      },
+      {
+        "h2": "XS or XXS: Matching the Fitting Class",
+        "paragraphs": [
+          "Nipolets are listed by wall, but the fittings they join are listed by class. ASME B16.11 pairs each class with a pipe wall, and the [boss](/forged-fittings/boss/) page shows the full table. For a nipolet it comes down to this:"
+        ],
+        "bullets": [
+          "Plain end into a Class 3000 socket weld fitting: XS.",
+          "Plain end into Class 6000: the pair is Schedule 160, which lies between the two standard walls, so XXS covers it.",
+          "Male thread into a Class 3000 threaded fitting: again Schedule 160, so XXS. With a thread, XS pairs with Class 2000 only.",
+          "Plain end into Class 9000, or male thread into Class 6000: XXS."
+        ]
+      },
+      {
+        "h2": "Which Length Clears Your Insulation?",
+        "paragraphs": [
+          "Four lengths are standard: 3-1/2, 4-1/2, 5-1/2 and 6-1/2 in, which is 88.9, 114.3, 139.7 and 165.1 mm. The length runs from the crown of the run pipe, above the root gap, to the end of the neck. Other lengths are made to order.",
+          "Insulation usually decides. With 50 mm of insulation, the 88.9 mm length leaves 38.9 mm showing for the valve end. With 75 mm it leaves only 13.9 mm, so take 114.3 mm, which leaves 39.3 mm."
+        ],
+        "figure": {
+          "src": "/diagrams/nipolet-lengths.svg",
+          "alt": "Four nipolets, 88.9, 114.3, 139.7 and 165.1 mm long, on a run pipe with lines at 50 mm and 75 mm of insulation",
+          "width": 640,
+          "height": 539,
+          "caption": "The four standard lengths of a 3/4 in XS nipolet, to scale, against 50 mm and 75 mm of insulation."
+        }
+      },
+      {
+        "h2": "Plain End or Male Thread?",
+        "bullets": [
+          "Plain end, which the maker calls male socket weld: it slides into the valve socket and is welded there. Nothing to seal, but the valve has to be cut off to change it.",
+          "Male NPT thread: the valve screws on and can come off again. The thread needs sealant, and it is cut into the wall.",
+          "The branch should end in a socket, a female thread or a butt weld instead: [sockolet](/forged-fittings/sockolet/), [threadolet](/forged-fittings/threadolet/) or [weldolet](/forged-fittings/weldolet/)."
+        ]
+      },
+      {
+        "h2": "Run Sizes Change With the Wall",
+        "paragraphs": [
+          "One base fits a group of run sizes, and the groups are not the same for XS and XXS. For a 3/4 in nipolet the maker lists these, with a semicolon between runs that need different fittings:"
+        ],
+        "bullets": [
+          "XS: 3/4; 1; 1-1/4 to 1-1/2; 2 to 2-1/2; 3 to 5; 6 to 12; 14 to 36; flat.",
+          "XXS: 3/4 to 1; 1-1/4 to 2; 2-1/2 to 6; 8 to 36; flat.",
+          "So give the run size and the wall together. For a 5 in run, the XS and XXS nipolets come from different groups."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: Drain Points on a 6 in Header",
+        "paragraphs": [
+          "Example line: \"Nipple outlet, nipolet type, 3/4 in XS, plain end, length 4-1/2 in, for an NPS 6 Schedule 40S run, ASTM A182 F316L, 20 pieces, EN 10204 3.1 certificate, dimension drawing with the offer.\"",
+          "Every part of that line fixes something. 3/4 in XS gives an 18.9 mm bore and a 44.5 mm base. 4-1/2 in puts the end 114.3 mm above the pipe. The NPS 6 run picks the base made for NPS 6 to 12."
+        ]
+      },
+      {
+        "h2": "Nipolet Checks and Mistakes",
+        "bullets": [
+          "Measure the length at the crown of the base. A loose nipolet measures longer overall, because the sides of the saddle hang below the crown.",
+          "Measure the neck. For 3/4 in XS, expect 26.67 mm outside and about 18.9 mm inside.",
+          "Mistake: ordering a \"Class 3000 nipolet\". The right wall differs for plain and threaded ends, so name the wall.",
+          "Mistake: choosing XXS for a dirty drain without looking at the bore.",
+          "Mistake: leaving out the end type. Plain and threaded nipolets share the same name and size."
+        ],
+        "cta": {
+          "label": "Request an outlet quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://bonneyforge.com/assets/files/BC_min.pdf",
+      "https://bonneyforge.com/products/olets-pipets/nipolet.php",
+      "https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html"
+    ]
+  },
+  'forged-fittings/sweepolet': {
+    "updated": "2026-12-24",
+    "sections": [
+      {
+        "h2": "Sweepolet or Weldolet: Where Does the Weld Go?",
+        "paragraphs": [
+          "A [weldolet](/forged-fittings/weldolet/) sits on top of the run pipe, so its weld fills a corner. A sweepolet is set into the wall of the run pipe, edge to edge, so its weld is a butt weld in line with the wall. Most of the other differences follow from that one."
+        ],
+        "figure": {
+          "src": "/diagrams/sweepolet-weld.svg",
+          "alt": "Sections of a weldolet and a sweepolet on a run pipe with the welds marked",
+          "width": 640,
+          "height": 389,
+          "caption": "Sections along the run pipe, not to scale. The weldolet weld fills a corner; the sweepolet weld joins two edges face to face."
+        },
+        "table": {
+          "caption": "Weldolet and sweepolet compared, from the catalogue and product pages of Bonney Forge, which owns both names",
+          "head": ["Point", "Weldolet", "Sweepolet"],
+          "rows": [
+            ["Position", "On the run, over the hole", "Set into the run wall"],
+            ["Hole traced from", "The inside of the outlet", "The outer edge of the fitting"],
+            ["Weld to the run", "Groove weld plus cover fillet", "Full-penetration butt weld"],
+            ["Sizes", "Listed in the catalogue", "Engineered to order"],
+            ["Weld examination", "Agree the method with your NDT team", "Radiography, ultrasonic and other standard methods"],
+            ["Chosen for", "General branches", "Vibration, load cycles, critical lines"]
+          ]
+        }
+      },
+      {
+        "h2": "When Is a Sweepolet Worth It?",
+        "paragraphs": [
+          "It needs more engineering and a more careful hole, so there should be a reason. The maker points to three:"
+        ],
+        "bullets": [
+          "Flow-induced or acoustic-induced vibration at the branch.",
+          "Many load cycles: the contour gives a low stress intensification factor and a long fatigue life.",
+          "A branch weld that has to be radiographed. ASME B31.3-2022 gives such branches their own drawing, Fig. 328.5.4E, \"Acceptable Details for Branch Attachments Suitable for 100% Radiography\".",
+          "If none of these applies, a weldolet does the job. If the branch is nearly as large as the run, compare a [reducing tee](/stainless-steel-tee/)."
+        ]
+      },
+      {
+        "h2": "What to Ask About the SIF",
+        "paragraphs": [
+          "The stress intensification factor, SIF or i-factor, is the multiplier a stress engineer puts on bending stress at a fitting. The lower it is, the more load cycles the joint can take. A supplier who offers a \"low SIF\" should be able to say how low and where the figure comes from.",
+          "The ASME document on the subject is B31J-2023. Its Table 1-1 lists stress intensification and flexibility factors, and its Appendix A gives the test procedure for finding one. So ask two things: is the figure from the table or from a test, and for which run and branch walls?"
+        ]
+      },
+      {
+        "h2": "Insert Outlet Heights for a First Layout",
+        "paragraphs": [
+          "The maker prints no size table for the Sweepolet, because each one is engineered for its job. For a first layout you can use the Vesselet, a contoured insert outlet in the WFI brochure on the same maker's site. Replace these figures with the height on your approval drawing."
+        ],
+        "table": {
+          "caption": "Butt weld Vesselet by branch size: nominal dimension A for STD × STD and XS × XS, read here as the outlet height, and approximate weight, from the WFI product brochure; mm and kg converted",
+          "head": ["Branch NPS", "Height A (in)", "Height A (mm)", "Weight (kg)"],
+          "rows": [
+            ["1", "1-1/4", "31.8", "0.5"],
+            ["1-1/2", "1-3/4", "44.5", "0.8"],
+            ["2", "1-1/2", "38.1", "1.4"],
+            ["3", "1-11/16", "42.9", "3.1"],
+            ["4", "2-1/16", "52.4", "5.5"],
+            ["6", "2-11/16", "68.3", "11.1"],
+            ["8", "3", "76.2", "20.0"],
+            ["10", "3-1/8", "79.4", "28.7"],
+            ["12", "3-5/16", "84.1", "44.6"],
+            ["16", "3-3/4", "95.3", "64.4"],
+            ["20", "5-1/8", "130.2", "94.3"],
+            ["24", "5-5/8", "142.9", "142.0"]
+          ]
+        }
+      },
+      {
+        "h2": "What to Send for Each Design Code",
+        "paragraphs": [
+          "Every enquiry needs the run size and wall, the branch size and wall, the material and the quantity. The design code decides the rest, as the WFI brochure sets out for its insert outlets."
+        ],
+        "table": {
+          "caption": "Ordering data for a contoured insert outlet by design code, from the WFI product brochure",
+          "head": ["Design code", "How strength is shown", "Also send"],
+          "rows": [
+            ["ASME B31.1, B31.3, Section III", "Burst tests of the product line", "Nothing more, unless your specification asks"],
+            ["ASME B31.4, B31.8, Section I, Section VIII", "Area replacement, worked out for the job", "Design pressure, design temperature, corrosion allowance"]
+          ]
+        },
+        "bullets": [
+          "For gas lines to ASME B31.8, ask which route the supplier will use. The brochure works by area replacement, while the Bonney Forge catalogue quotes paragraph 831.3.6 of the code, which also accepts a proof test, a measured stress analysis or engineering calculations."
+        ]
+      },
+      {
+        "h2": "How the Fitting Is Cut In",
+        "paragraphs": [
+          "Do not cut the hole until the fitting is on site. The line comes from the fitting's own edge, not from a catalogue figure. A hole traced from the inside of the outlet, as for a weldolet, is far too small. The maker's order of work is:"
+        ],
+        "bullets": [
+          "Set the fitting on the run and scribe round its outermost edge.",
+          "Cut to that line, parallel to the axis of the branch.",
+          "Make a second cut for the weld bevel in your procedure.",
+          "Brace the fitting, line up the centres and tack at four points.",
+          "Complete the full-penetration weld all round."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: 4 in Branch on a 10 in Line",
+        "paragraphs": [
+          "Example line: \"Contoured insert outlet, sweepolet type, run NPS 10, 9.27 mm wall × branch NPS 4, 6.02 mm wall, ASTM A182 F316L, butt weld ends to ASME B16.25, design code ASME B31.3, 4 pieces, approval drawing before manufacture, basis of the SIF to be stated, EN 10204 3.1 certificate.\"",
+          "Both walls are Schedule 40S here, read from the [pipe schedule chart](/pipe-schedule-chart/). Written in mm, they leave no doubt about the wall the insert has to meet."
+        ]
+      },
+      {
+        "h2": "Sweepolet Checks and Mistakes",
+        "bullets": [
+          "Check both bevels, both walls and the contour against the approved drawing.",
+          "Keep the radiograph or ultrasonic report of each attachment weld. It is what the fitting was bought for.",
+          "Mistake: calling it a full-encirclement fitting. A sweepolet covers only the area around the branch and does not wrap round the pipe.",
+          "Mistake: ordering by Class 3000 or 6000. A butt weld outlet goes by wall thickness.",
+          "Mistake: leaving out the run wall. The insert takes the place of part of that wall.",
+          "Mistake: sending ASME B31.8 or Section VIII work without pressure, temperature and corrosion allowance."
+        ],
+        "cta": {
+          "label": "Request an outlet quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://bonneyforge.com/assets/files/BC_min.pdf",
+      "https://bonneyforge.com/products/olets-pipets/sweepolet.php",
+      "https://bonneyforge.com/assets/files/20140331WFIProduct.pdf",
+      "https://www.asme.org/getmedia/6514398f-744e-445f-9ed6-2d6ef046707e/toc_b31j_2023.pdf",
+      "https://www.asme.org/getmedia/2d6bec7b-1177-4ee1-82ea-e5d5a86abab7/B31-3_2022_ToC.pdf"
+    ]
+  },
+  'forged-fittings/barrel-nipple': {
+    "updated": "2026-12-24",
+    "sections": [
+      {
+        "h2": "What Makes It a Barrel Nipple?",
+        "paragraphs": [
+          "In India the name has a fixed meaning. IS 1239 (Part 2):2011 draws three nipples: a running nipple with parallel threads, a close taper nipple whose two taper threads meet in the middle, and a barrel nipple with a taper thread at each end and a plain centre. Only the barrel nipple leaves bare pipe for a wrench.",
+          "Elsewhere the same part is simply a pipe nipple, ordered by length, as in ASTM A733. It is cut from pipe and threaded. It is not a forging, and it has no class of its own: the pipe schedule sets its strength."
+        ],
+        "figure": {
+          "src": "/diagrams/is1239-nipples.svg",
+          "alt": "Running, close taper and barrel nipples at 25 NB, 33, 46 and 60 mm long",
+          "width": 640,
+          "height": 357,
+          "caption": "The three nipples of IS 1239 (Part 2) at 25 NB in their shortest lengths, to scale."
+        }
+      },
+      {
+        "h2": "Barrel Nipple Size Chart: Lengths to IS 1239",
+        "paragraphs": [
+          "These are the shortest lengths the standard allows for a barrel nipple. The last column shows what is left between the threads."
+        ],
+        "table": {
+          "caption": "Barrel nipple length from IS 1239 (Part 2):2011, Table 2; BSPT threads per inch from IS 554:1999, Table 1. Plain centre is worked out here and rounded: length minus two useful threads of IS 554, before the thread run-out",
+          "head": ["Nominal bore (mm)", "NPS", "Shortest length (mm)", "Threads per inch", "Plain centre (mm)"],
+          "rows": [
+            ["6", "1/8", "32", "28", "19"],
+            ["8", "1/4", "38", "19", "19"],
+            ["10", "3/8", "38", "19", "18"],
+            ["15", "1/2", "51", "14", "25"],
+            ["20", "3/4", "54", "14", "25"],
+            ["25", "1", "60", "11", "26"],
+            ["32", "1-1/4", "70", "11", "32"],
+            ["40", "1-1/2", "70", "11", "32"],
+            ["50", "2", "79", "11", "32"],
+            ["65", "2-1/2", "89", "11", "36"],
+            ["80", "3", "102", "11", "42"],
+            ["100", "4", "114", "11", "42"],
+            ["125", "5", "124", "11", "44"],
+            ["150", "6", "127", "11", "47"]
+          ]
+        },
+        "bullets": [
+          "The lengths are minimums. The standard lets them run over by 3 mm up to 10 NB, 4.5 mm at 15 to 25 NB, 6 mm at 32 to 50 NB and 8 mm from 65 NB.",
+          "Need a longer one? Give the overall length, end to end."
+        ]
+      },
+      {
+        "h2": "NPT Nipples: the First Length With a Plain Centre",
+        "paragraphs": [
+          "NPT nipples come in inch lengths. One stainless range published in 2026 starts with the close nipple, goes up to 6 in by half inches and then to 12 in by whole inches. The shortest ones have no bare pipe. At NPS 1/2 the two threads take up 1-1/2 in, so a nipple of that length is thread from end to end."
+        ],
+        "table": {
+          "caption": "First listed NPT nipple length that leaves a plain centre. Thread length (approximate): Engineering ToolBox. Listed lengths: Bluefin stainless nipple sheet, 2026. Plain centre = length minus two threads, rounded",
+          "head": ["NPS", "Thread per end (in)", "First length with plain centre (in)", "Plain centre (mm)"],
+          "rows": [
+            ["1/8", "3/8", "1-1/2", "19"],
+            ["1/4", "5/8", "1-1/2", "6"],
+            ["3/8", "5/8", "1-1/2", "6"],
+            ["1/2", "3/4", "2", "13"],
+            ["3/4", "3/4", "2", "13"],
+            ["1", "7/8", "2", "6"],
+            ["1-1/4", "1", "2-1/2", "13"],
+            ["1-1/2", "1", "2-1/2", "13"],
+            ["2", "1", "2-1/2", "13"],
+            ["2-1/2", "1-1/2", "3-1/2", "13"],
+            ["3", "1-1/2", "3-1/2", "13"],
+            ["4", "1-5/8", "3-1/2", "6"],
+            ["5", "1-3/4", "4", "13"],
+            ["6", "1-3/4", "4", "13"]
+          ]
+        }
+      },
+      {
+        "h2": "Can a Stainless Nipple Be Ordered to IS 1239?",
+        "paragraphs": [
+          "Not as it stands. IS 1239 (Part 2) says barrel nipples are made from medium or heavy tube to IS 1239 (Part 1), and that is carbon steel tube for water, non-hazardous gas, air and steam. A stainless nipple can borrow the lengths and the IS 554 thread, but not the material.",
+          "So write it in two parts: lengths and threads as IS 1239 (Part 2), pipe to ASTM A312 TP304L or TP316L. Or order to ASTM A733, which covers both welded and seamless nipples in carbon steel and austenitic stainless steel, NPS 1/8 to 12, with NPT threads."
+        ]
+      },
+      {
+        "h2": "Which Nipple Should You Order?",
+        "bullets": [
+          "There is room for a pipe wrench between the fittings: barrel nipple.",
+          "The fittings have to sit as close as the threads allow: [close nipple](/forged-fittings/close-nipple/).",
+          "You want to tighten it with a spanner: [hex nipple](/forged-fittings/hex-nipple/).",
+          "The two ends are different sizes: [reducing nipple](/forged-fittings/reducing-nipple/).",
+          "The bore has to be polished for a clean utility: [electropolished barrel nipple](/electropolished-pipe-fittings/electropolished-barrel-nipple/)."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: 25 NB, 100 mm Long",
+        "paragraphs": [
+          "Example line: \"Barrel nipple, 25 NB (NPS 1), overall length 100 mm, R 1 taper thread both ends to IS 554, pipe ASTM A312 TP316L Schedule 80S, 50 pieces, EN 10204 3.1 certificate.\"",
+          "R is the IS 554 mark for a taper external thread, so \"R 1\" says BSPT and not NPT. Two useful threads of 16.8 mm leave about 66 mm of plain centre."
+        ]
+      },
+      {
+        "h2": "Barrel Nipple Checks and Mistakes",
+        "bullets": [
+          "Measure the overall length, then count the threads in one inch. The [NPT and BSPT table](/electropolished-pipe-fittings/electropolished-hex-nipple/) lists both by size; at NPS 1/2 and 3/4 the count is the same, so gauge those.",
+          "Measure the wall at the end face against the schedule ordered.",
+          "The pressure test clause of IS 1239 (Part 2), clause 11.1, names fittings and sockets, not nipples. If you want nipples tested, write it in the order.",
+          "Mistake: ordering a nipple to ASME B16.11. The contents list of its 2021 edition names elbows, tees, couplings, caps, plugs and bushings, but no nipples.",
+          "Mistake: writing \"BSP\" alone. It does not say taper or parallel.",
+          "Mistake: giving the gap between two fittings as the nipple length. The threads go inside the fittings, so add the make-up at both ends."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://law.resource.org/pub/in/bis/S10/is.1239.2.2011.pdf",
+      "https://law.resource.org/pub/in/bis/S01/is.554.1999.pdf",
+      "https://store.astm.org/a0733-25.html",
+      "https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Bluefin_Stainless_Steel_Pipe_Nipple_SpecSheet_Rev26.pdf",
+      "https://www.engineeringtoolbox.com/npt-national-pipe-taper-threads-d_750.html",
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"
+    ]
+  },
+  'forged-fittings/close-nipple': {
+    "updated": "2026-12-24",
+    "sections": [
+      {
+        "h2": "Three Short Nipples, Three Different Parts",
+        "paragraphs": [
+          "\"Close nipple\" on a drawing can mean any of three parts, and they are not the same length. Here they are at 15 NB (NPS 1/2)."
+        ],
+        "table": {
+          "caption": "Three short nipples at 15 NB, from a 2026 stainless nipple sheet with ASTM A733 dimensions and from IS 1239 (Part 2):2011, Table 2",
+          "head": ["Name and standard", "Threads", "Length"],
+          "rows": [
+            ["Close nipple, ASTM A733", "NPT taper, full length", "28.6 mm"],
+            ["Close taper nipple, IS 1239 (Part 2)", "BSPT taper from each end, meeting in the middle", "37 mm minimum"],
+            ["Running nipple, IS 1239 (Part 2)", "Parallel, full length", "27 mm minimum"]
+          ]
+        },
+        "bullets": [
+          "A running nipple does not seal on its own thread. IS 554 says parallel external pipe threads are not suitable as jointing threads.",
+          "None of the three has a hexagon. A nipple with one in the middle is a [hex nipple](/forged-fittings/hex-nipple/)."
+        ]
+      },
+      {
+        "h2": "Close Nipple Length Chart and the Gap It Leaves",
+        "paragraphs": [
+          "On an isometric the useful figure is not the length but the gap between the two fittings once both threads are made up. The table works it out for each size."
+        ],
+        "figure": {
+          "src": "/diagrams/close-nipple-gap.svg",
+          "alt": "Section of an NPS 1 close nipple screwed 14.3 mm into a fitting at each end, with a gap of 9.5 mm between the fittings",
+          "width": 640,
+          "height": 512,
+          "caption": "NPS 1 close nipple after make-up, to scale: 38.1 mm long, 14.3 mm inside each fitting, 9.5 mm between them."
+        },
+        "table": {
+          "caption": "NPT close nipple: length from the 2026 Bluefin stainless nipple sheet (dimensions per ASTM A733), make-up by hand and wrench from Engineering ToolBox. Gap = length minus two make-ups, rounded to 1 mm",
+          "head": ["NPS", "Length (in)", "Length (mm)", "Make-up per end (mm)", "Gap (mm)"],
+          "rows": [
+            ["1/8", "3/4", "19.1", "6.4", "6"],
+            ["1/4", "7/8", "22.2", "9.5", "3"],
+            ["3/8", "1", "25.4", "9.5", "6"],
+            ["1/2", "1-1/8", "28.6", "11.1", "6"],
+            ["3/4", "1-3/8", "34.9", "12.7", "10"],
+            ["1", "1-1/2", "38.1", "14.3", "10"],
+            ["1-1/4", "1-5/8", "41.3", "14.3", "13"],
+            ["1-1/2", "1-3/4", "44.5", "14.3", "16"],
+            ["2", "2", "50.8", "15.9", "19"],
+            ["2-1/2", "2-1/2", "63.5", "22.2", "19"],
+            ["3", "2-5/8", "66.7", "25.4", "16"],
+            ["4", "2-7/8", "73.0", "27.0", "19"],
+            ["5", "3", "76.2", "30.2", "16"],
+            ["6", "3-1/8", "79.4", "30.2", "19"]
+          ]
+        },
+        "bullets": ["The make-up is approximate. Use the gap to plan the layout, not as a tolerance."]
+      },
+      {
+        "h2": "Close Taper and Running Nipples: IS 1239 Lengths",
+        "paragraphs": [
+          "For BSPT lines the Indian standard gives its own lengths, in mm. Both kinds may be made from heavy tube only (clause 8.2). The next section shows why the wall matters so much here."
+        ],
+        "table": {
+          "caption": "Shortest lengths of close taper and running nipples from IS 1239 (Part 2):2011, Table 2",
+          "head": ["Nominal bore (mm)", "NPS", "Running nipple (mm)", "Close taper nipple (mm)"],
+          "rows": [
+            ["6", "1/8", "13", "19"],
+            ["8", "1/4", "19", "27"],
+            ["10", "3/8", "21", "28"],
+            ["15", "1/2", "27", "37"],
+            ["20", "3/4", "30", "39"],
+            ["25", "1", "33", "46"],
+            ["32", "1-1/4", "38", "51"],
+            ["40", "1-1/2", "38", "51"],
+            ["50", "2", "48", "60"],
+            ["65", "2-1/2", "51", "69"],
+            ["80", "3", "57", "75"],
+            ["100", "4", "70", "87"]
+          ]
+        }
+      },
+      {
+        "h2": "Schedule 40 or 80? Look Under the Thread",
+        "paragraphs": [
+          "A close nipple is threaded from end to end, so no part of it has the full wall. What counts is the metal between the root of the thread and the bore. At NPS 1/2 the thread takes about half of a Schedule 40S wall; Schedule 80S leaves two-thirds more.",
+          "The end of the nipple is thinner still, because the thread is tapered. That is a good reason to order Schedule 80S close nipples even where the rest of the line is Schedule 40S."
+        ],
+        "table": {
+          "caption": "Wall left under a BSPT thread on stainless pipe, in mm, worked out at the gauge plane: (IS 554 minor diameter minus pipe bore) divided by two. Pipe sizes from our pipe schedule chart",
+          "head": ["NPS", "Sch 40S wall", "40S under thread", "Sch 80S wall", "80S under thread"],
+          "rows": [
+            ["1/2", "2.77", "1.4", "3.73", "2.4"],
+            ["3/4", "2.87", "1.6", "3.91", "2.6"],
+            ["1", "3.38", "1.8", "4.55", "3.0"],
+            ["1-1/4", "3.56", "2.0", "4.85", "3.2"],
+            ["1-1/2", "3.68", "2.0", "5.08", "3.4"],
+            ["2", "3.91", "2.1", "5.54", "3.7"]
+          ]
+        }
+      },
+      {
+        "h2": "How Do You Tighten It?",
+        "paragraphs": [
+          "There is no bare pipe for a wrench and no flat for a spanner, and a wrench on the thread ruins it. Fitters use a nipple chuck, or screw a spare coupling onto the free end and turn that. If the joint will be opened often, order a hex nipple, or a [barrel nipple](/forged-fittings/barrel-nipple/) if there is room for one."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: NPS 1 Close Nipples",
+        "paragraphs": [
+          "Example line: \"Close nipple, NPS 1, 1-1/2 in long, NPT to ASME B1.20.1, threaded full length, dimensions to ASTM A733, pipe ASTM A312 TP304L Schedule 80S, 40 pieces, EN 10204 3.1 certificate.\"",
+          "Two NPS 1 fittings joined this way sit about 10 mm apart. For a BSPT line the same need reads: \"close taper nipple, 25 NB, 46 mm, R 1 thread to IS 554\"."
+        ]
+      },
+      {
+        "h2": "Close Nipple Checks and Mistakes",
+        "bullets": [
+          "Measure the length first. At NPS 1/2, 28.6 mm is the NPT close nipple; 37 mm or a little more is the IS 1239 close taper nipple.",
+          "Gauge the thread at both ends, and check the wall at the end face.",
+          "Mistake: ordering Schedule 40S because the welded line is Schedule 40S. The line has no thread cut into it.",
+          "Mistake: writing \"running nipple\" for a joint that has to seal on the thread.",
+          "Mistake: naming ASME B16.11. It is a standard for forged fittings, and its contents list has no nipples."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Bluefin_Stainless_Steel_Pipe_Nipple_SpecSheet_Rev26.pdf",
+      "https://store.astm.org/a0733-25.html",
+      "https://law.resource.org/pub/in/bis/S10/is.1239.2.2011.pdf",
+      "https://law.resource.org/pub/in/bis/S01/is.554.1999.pdf",
+      "https://www.engineeringtoolbox.com/npt-national-pipe-taper-threads-d_750.html",
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf"
+    ]
+  },
+  'forged-fittings/spacer-ring': {
+    "updated": "2026-12-24",
+    "sections": [
+      {
+        "h2": "What Is a Spacer Ring Used For?",
+        "paragraphs": [
+          "To keep a space. The ring sits between two flanges with a gasket on each side, and flow passes through its bore. When the line has to be isolated, the ring comes out and a solid blank of the same thickness goes in, without pulling the pipes apart.",
+          "It has no bolt holes: it sits inside the bolts. On drawings it is also called a ring spacer or paddle spacer. The solid half of the pair is a paddle blank, or spade, and the [paddle blank and spacer](/flanges/paddle-blind-spacer-flanges/) page covers ordering the two as a set."
+        ]
+      },
+      {
+        "h2": "Spacer Ring Dimensions: Class 150, 300 and 600",
+        "paragraphs": [
+          "Read the size from the flange NPS and the pressure class together. Each cell gives outside diameter × bore × thickness."
+        ],
+        "table": {
+          "caption": "Ring spacer outside diameter × bore × thickness in mm, for raised face flanges, ASME B16.48 sizes as published by Wermac",
+          "head": ["NPS", "Class 150", "Class 300", "Class 600"],
+          "rows": [
+            ["1/2", "45×16×3", "51×16×6.4", "51×16×6.4"],
+            ["3/4", "54×21×3", "64×21×6.4", "64×21×6.4"],
+            ["1", "64×27×3", "70×27×6.4", "70×27×6.4"],
+            ["1-1/2", "83×48×6.4", "92×48×6.4", "92×43×9.7"],
+            ["2", "102×61×6.4", "108×61×9.7", "108×55×9.7"],
+            ["3", "133×89×6.4", "146×89×9.7", "146×83×12.7"],
+            ["4", "172×114×9.7", "178×114×12.7", "191×108×15.7"],
+            ["6", "219×168×12.7", "248×168×15.7", "264×162×22.4"],
+            ["8", "276×219×12.7", "305×219×22.4", "318×212×28.4"],
+            ["10", "337×273×15.7", "359×273×25.4", "397×265×35.1"],
+            ["12", "406×324×19.1", "419×324×28.4", "454×315×41.1"],
+            ["16", "511×406×22.4", "536×406×38.1", "562×397×50.8"],
+            ["20", "603×508×28.4", "651×508×44.5", "679×497×63.5"],
+            ["24", "714×610×31.8", "772×610×50.8", "787×597×73.2"]
+          ]
+        },
+        "bullets": [
+          "Classes 900, 1500 and 2500 have their own tables in ASME B16.48.",
+          "From NPS 1-1/2 up, the bore in Class 150 and 300 is the outside diameter of the pipe, so the ring does not narrow the line.",
+          "For ring-joint flanges, the contents list of B16.48-2015 shows sizes for figure-8 blanks only. A ring-joint spacer needs a drawing."
+        ]
+      },
+      {
+        "h2": "Why the Class Matters",
+        "paragraphs": [
+          "At NPS 6, going from Class 150 to Class 600 changes all three figures. The outside diameter grows from 219 to 264 mm, the thickness from 12.7 to 22.4 mm, and the bore shrinks from 168 to 162 mm.",
+          "So a Class 150 ring in a Class 600 joint would sit loose inside the bolts. It would also hold a gap 9.7 mm too small for the Class 600 blank that has to go in later."
+        ]
+      },
+      {
+        "h2": "How Much Longer Must the Studs Be?",
+        "paragraphs": [
+          "Longer by the ring thickness plus one more gasket, because the joint now has two. With a 3 mm gasket that is 12.7 + 3 = 15.7 mm at NPS 6 Class 150, and 28.4 + 3 = 31.4 mm at NPS 12 Class 300.",
+          "Order the [stud bolts](/fasteners/stud-bolts/) with the ring. If the old studs turn out too short on the day of the shutdown, the joint cannot be closed."
+        ]
+      },
+      {
+        "h2": "The Hole in the Handle",
+        "paragraphs": [
+          "Once the joint is bolted up, nobody can see whether a ring or a solid blank is inside. ASME B16.48 has a section on telling them apart. As Wermac reports it, the handle of a ring spacer has one through hole of at least 12 mm near its end, and the handle of a blank is solid. The flange size and class should be marked on the handle as well.",
+          "So a hole should mean open and a solid handle blocked. Do not rely on the hole alone. The same page warns that heavy blanks are often given a lifting hole, and that many companies have their own handle rules. Read the marking too, and tell us your plant's rule when you order."
+        ],
+        "figure": {
+          "src": "/diagrams/spacer-ring-handle.svg",
+          "alt": "Front view of a spacer ring with a hole in its handle and a blank with a solid handle, both inside the flange bolts",
+          "width": 640,
+          "height": 509,
+          "caption": "NPS 6 Class 150 spacer ring and blank, to scale, inside the eight 3/4 in bolts of the flange."
+        }
+      },
+      {
+        "h2": "How Heavy Is a Spacer Ring?",
+        "paragraphs": [
+          "Worked out from the table for 304 stainless at 7.93 g/cm³, without the handle, a ring weighs about 1.6 kg at NPS 6 Class 150, 7 kg at NPS 12 Class 150 and 27 kg at NPS 24 Class 150. In Class 600 the NPS 24 ring weighs about 120 kg, so plan the lifting before the joint is opened."
+        ]
+      },
+      {
+        "h2": "Spacer Ring, Spectacle Blind or Bleed Ring?",
+        "bullets": [
+          "The line is blanked rarely, or the pipe is large: spacer ring with a separate paddle blank.",
+          "The line is blanked often and there is room to swing the plate: [spectacle blind](/flanges/spectacle-blind-flanges/).",
+          "You need a drain, vent or gauge point at the joint: [bleed ring](/forged-fittings/bleed-ring/).",
+          "You only have to fill a length, and no blank will ever go in: a plain ring to your drawing, without a handle."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: NPS 8 Class 300",
+        "paragraphs": [
+          "Example line: \"Ring spacer to ASME B16.48, NPS 8, Class 300, for raised face flanges to ASME B16.5, 316L plate or forging, handle with 12 mm indicator hole, size and class marked on the handle, 2 pieces, EN 10204 3.1 certificate.\" The part to expect is 305 × 219 × 22.4 mm.",
+          "Flat faces are the usual form; a raised face is the buyer's option, so write it if you want one. For a plain ring, send the outside diameter, bore, thickness, tolerance and face finish, and the NPS and class of the flanges it goes between."
+        ]
+      },
+      {
+        "h2": "Spacer Ring Checks and Mistakes",
+        "bullets": [
+          "Lay the ring on the flange. Wermac's rule is that it is slightly larger than the raised face, with the bolts just not touching it.",
+          "Measure the thickness at several points. It has to match the blank it will be swapped with.",
+          "Fit new gaskets every time the ring and the blank change places.",
+          "Mistake: asking for a ring that matches the bolt circle. It has no holes and must stay inside the bolts.",
+          "Mistake: ordering by NPS alone.",
+          "Mistake: treating the ring as isolation. Its bore is open, so only the solid blank shuts the line."
+        ],
+        "cta": {
+          "label": "Request a spacer ring quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.wermac.org/flanges/dimensions_spades_ring-spacer_paddle-blind_paddle-spacer.html",
+      "https://www.wermac.org/flanges/flanges_special_spectacle-blinds_spades_ring-spacers_paddle-spacers.html",
+      "https://www.asme.org/getmedia/29d40f25-33c4-4107-b9f3-e60843c219b6/35834.pdf"
     ]
   },
 };

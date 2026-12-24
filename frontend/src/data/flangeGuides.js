@@ -446,7 +446,7 @@ export const FLANGE_GUIDES = {
       {
         h2: 'Standard and Practice',
         paragraphs: [
-          'ASME B16.48 covers paddle blanks and spacers as well as figure-8 blanks, for NPS 1/2 through 24 between ASME B16.5 flanges in Classes 150 to 2500 (Class 400 is not listed). Full coverage is set out on the [spectacle blind](/flanges/spectacle-blind-flanges/) page.',
+          'ASME B16.48 covers paddle blanks and spacers as well as figure-8 blanks, for NPS 1/2 through 24 between ASME B16.5 flanges in Classes 150 to 2500 (Class 400 is not listed). Full coverage is set out on the [spectacle blind](/flanges/spectacle-blind-flanges/) page, and the outside diameter, bore and thickness of the spacer by size on the [spacer ring](/forged-fittings/spacer-ring/) page.',
         ],
       },
       {

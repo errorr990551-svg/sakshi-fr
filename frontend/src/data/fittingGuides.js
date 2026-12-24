@@ -970,7 +970,7 @@ export const FITTING_GUIDES = {
       {
         "h2": "Selection Notes",
         "bullets": [
-          "State the overall length and the schedule; a close nipple has very little plain body.",
+          "State the overall length and the schedule. The shortest lengths by size are on the [barrel nipple size chart](/forged-fittings/barrel-nipple/); a [close nipple](/forged-fittings/close-nipple/) has no plain body at all.",
           "Thread form NPT or BSPT must match both mating fittings.",
           "Electropolishing the bore suits clean utilities such as instrument air and purified-water sampling connections."
         ]

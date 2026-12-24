@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 326" width="640" height="435" role="img" aria-labelledby="t">
+<title id="t">Section through an NPS 2 coupolet on a run pipe: height A 42.9 mm above the root gap, body diameter B 69.9 mm, base opening C 59.0 mm, female NPT thread at the top, weld at the base</title>
+<defs><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#cfd5dd"/><line x1="0" y1="0" x2="0" y2="7" stroke="#8e98a7" stroke-width="1.6"/></pattern><pattern id="r" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="7" height="7" fill="#7d8899"/><line x1="0" y1="0" x2="0" y2="7" stroke="#566173" stroke-width="1.6"/></pattern><linearGradient id="c" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#7f8a99"/><stop offset=".35" stop-color="#e6eaef"/><stop offset="1" stop-color="#76818f"/></linearGradient><linearGradient id="v" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7f8a99"/><stop offset=".35" stop-color="#e6eaef"/><stop offset="1" stop-color="#76818f"/></linearGradient></defs>
+<rect width="480" height="326" rx="12" fill="#11141b"/>
+<text x="240" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#f3f4f6">NPS 2 coupolet in section, to scale</text>
+<path d="M98.6 269.9 L-92.8 269.9 L-92.8 281.1 L98.6 281.1 Z" fill="url(#r)"/>
+<path d="M80.7 120.6 L96.8 120.6 L102.8 124.2 L97.1 127.8 L103 131.5 L97.3 135.1 L103.2 138.8 L97.5 142.4 L103.5 146.1 L97.8 149.7 L103.7 153.4 L98 157 L103.9 160.6 L98.2 164.3 L104.2 167.9 L98.4 171.6 L104.4 175.2 L98.7 178.9 L104.6 182.5 L98.9 186.2 L104.8 189.8 L98.6 194.8 L98.6 262 L95.3 262 L80.7 245.5 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M98.6 269.9 L98.6 264 L95.3 262 L80.7 245.5 L76.8 242.2 L60.9 269.9 Z" fill="#ff8c42"/>
+<path d="M293.4 269.9 L405.6 269.9 L405.6 281.1 L293.4 281.1 Z" fill="url(#r)"/>
+<path d="M311.3 120.6 L295.2 120.6 L289.2 124.2 L294.9 127.8 L289 131.5 L294.7 135.1 L288.8 138.8 L294.5 142.4 L288.5 146.1 L294.2 149.7 L288.3 153.4 L294 157 L288.1 160.6 L293.8 164.3 L287.8 167.9 L293.6 171.6 L287.6 175.2 L293.3 178.9 L287.4 182.5 L293.1 186.2 L287.2 189.8 L293.4 194.8 L293.4 262 L296.7 262 L311.3 245.5 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M293.4 269.9 L293.4 264 L296.7 262 L311.3 245.5 L315.2 242.2 L331.1 269.9 Z" fill="#ff8c42"/>
+<line x1="80.7" y1="112.6" x2="80.7" y2="86.6" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="311.3" y1="112.6" x2="311.3" y2="86.6" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="80.7" y1="94.6" x2="311.3" y2="94.6" stroke="#ffc107" stroke-width="1.5"/><path d="M80.7 94.6 L86.7 91.9 L86.7 97.3 Z" fill="#ffc107"/><path d="M311.3 94.6 L305.3 97.3 L305.3 91.9 Z" fill="#ffc107"/>
+<text x="196" y="84.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ffc107">B  69.9 mm</text>
+<line x1="317.3" y1="120.6" x2="367.3" y2="120.6" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="335.3" y1="262" x2="367.3" y2="262" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="357.3" y1="120.6" x2="357.3" y2="262" stroke="#ffc107" stroke-width="1.5"/><path d="M357.3 120.6 L360 126.6 L354.6 126.6 Z" fill="#ffc107"/><path d="M357.3 262 L354.6 256 L360 256 Z" fill="#ffc107"/>
+<text x="367.3" y="187.3" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ffc107">A</text>
+<text x="367.3" y="207.3" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ffc107">42.9 mm</text>
+<line x1="98.6" y1="246" x2="293.4" y2="246" stroke="#ffc107" stroke-width="1.5"/><path d="M98.6 246 L104.6 243.3 L104.6 248.7 Z" fill="#ffc107"/><path d="M293.4 246 L287.4 248.7 L287.4 243.3 Z" fill="#ffc107"/>
+<text x="196" y="236" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ffc107">C  59.0 mm</text>
+<text x="196" y="154.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#f3f4f6">Female</text>
+<text x="196" y="173.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#f3f4f6">NPT thread</text>
+<line x1="152" y1="149.6" x2="104.6" y2="149.6" stroke="#f3f4f6" stroke-width="1"/>
+<line x1="240" y1="149.6" x2="287.4" y2="149.6" stroke="#f3f4f6" stroke-width="1"/>
+<text x="34" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ff8c42">Weld</text>
+<line x1="40" y1="234" x2="70.8" y2="263" stroke="#ff8c42" stroke-width="1.2"/>
+<text x="371.3" y="303.9" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#f3f4f6">Root gap</text>
+<line x1="367.3" y1="297.9" x2="296.7" y2="266.5" stroke="#f3f4f6" stroke-width="1"/>
+<text x="156" y="305.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#a9b1bd">Run pipe wall, hole cut first</text>
+</svg>

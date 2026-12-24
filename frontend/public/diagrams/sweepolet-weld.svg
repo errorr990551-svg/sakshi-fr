@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 292" width="640" height="389" role="img" aria-labelledby="t">
+<title id="t">Sections of a weldolet, welded in the corner on top of the run pipe, and a sweepolet, set into the run wall with a butt weld in line with it</title>
+<defs><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#cfd5dd"/><line x1="0" y1="0" x2="0" y2="7" stroke="#8e98a7" stroke-width="1.6"/></pattern><pattern id="r" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="7" height="7" fill="#7d8899"/><line x1="0" y1="0" x2="0" y2="7" stroke="#566173" stroke-width="1.6"/></pattern><linearGradient id="c" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#7f8a99"/><stop offset=".35" stop-color="#e6eaef"/><stop offset="1" stop-color="#76818f"/></linearGradient><linearGradient id="v" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7f8a99"/><stop offset=".35" stop-color="#e6eaef"/><stop offset="1" stop-color="#76818f"/></linearGradient></defs>
+<rect width="480" height="292" rx="12" fill="#11141b"/>
+<text x="240" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#f3f4f6">Where the branch weld sits</text>
+<line x1="240" y1="48" x2="240" y2="292" stroke="#2b3240" stroke-width="1"/>
+<path d="M87 204 L10 204 L10 224 L87 224 Z" fill="url(#r)"/>
+<path d="M92 88 L85 80 L83 80 L79 88 L79 122 L54 176 L84 200 L87 200 L87 186 L92 150 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M87 204 L87 201 L84 200 L54 176 L51 174 L38 204 Z" fill="#ff8c42"/>
+<path d="M153 204 L230 204 L230 224 L153 224 Z" fill="url(#r)"/>
+<path d="M148 88 L155 80 L157 80 L161 88 L161 122 L186 176 L156 200 L153 200 L153 186 L148 150 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M153 204 L153 201 L156 200 L186 176 L189 174 L202 204 Z" fill="#ff8c42"/>
+<path d="M276 204 L250 204 L250 224 L282 224 L284 222 Z" fill="url(#r)"/>
+<path d="M332 88 L325 80 L323 80 L319 88 L319 128 C318 170 308 196 294 204 L287 222 L289 224 L314 224 Q332 224 332 188 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M294 204 L290 201 L280 201 L276 204 L284 222 L283 225 L288 225 L287 222 Z" fill="#ff8c42"/>
+<path d="M444 204 L470 204 L470 224 L438 224 L436 222 Z" fill="url(#r)"/>
+<path d="M388 88 L395 80 L397 80 L401 88 L401 128 C402 170 412 196 426 204 L433 222 L431 224 L406 224 Q388 224 388 188 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M426 204 L430 201 L440 201 L444 204 L436 222 L437 225 L432 225 L433 222 Z" fill="#ff8c42"/>
+<text x="120" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#f3f4f6">Weldolet</text>
+<text x="360" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#f3f4f6">Sweepolet</text>
+<text x="226" y="158" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ff8c42">Weld</text>
+<line x1="206" y1="163" x2="194" y2="186" stroke="#ff8c42" stroke-width="1.2"/>
+<text x="470" y="158" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ff8c42">Weld</text>
+<line x1="452" y1="163" x2="441" y2="198" stroke="#ff8c42" stroke-width="1.2"/>
+<text x="120" y="254" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#f3f4f6">Sits on the run pipe.</text>
+<text x="120" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#f3f4f6">Weld fills the corner.</text>
+<text x="360" y="254" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#f3f4f6">Set into the run wall.</text>
+<text x="360" y="274" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#f3f4f6">Weld in line with the wall.</text>
+</svg>

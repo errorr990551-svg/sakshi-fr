@@ -19,6 +19,7 @@ import marketCitiesData from './data/market_cities.json';
 import { gradePages, standardPages } from './data/seo_master_data';
 import epBuildSpecData from './data/ep_build_spec_data.json';
 import { SPEC_GUIDES } from './data/specGuides.js';
+import { FITTING_GUIDES } from './data/fittingGuides.js';
 import { epRelatedGroups } from './utils/epRelated';
 import { relatedProductsFor } from './utils/productLinks';
 import { categoryProducts, crossLinkSlugs } from './utils/categoryProducts';
@@ -434,8 +435,9 @@ function buildSitemapGroups() {
   ].filter((g) => g.links.length || (g.children && g.children.length));
 }
 
-// Adds what the page would otherwise import from the large data files (custom city copy,
-// related products, category products, the city directory, related EP links), so the page's own code stays small.
+// Adds what the page would otherwise import from the large data files (custom city copy, related
+// products, the product's own guide, category products, the city directory, related EP links),
+// so the page's own code stays small.
 export function resolveRoute(path) {
   const route = matchRoute(path);
   if (route.type === 'market-city') {
@@ -443,6 +445,7 @@ export function resolveRoute(path) {
   }
   if (route.type === 'product') {
     route.relatedProducts = relatedProductsFor(route.data);
+    route.guide = FITTING_GUIDES[route.data['URL Slug']] || null;
   }
   if (route.type === 'market-area') {
     route.cities = marketCitiesData.map(({ city, state, country, path: cityPath, slug }) => ({ city, state, country: country || 'India', path: cityPath, slug }));

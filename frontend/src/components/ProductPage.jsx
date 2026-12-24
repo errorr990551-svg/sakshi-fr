@@ -7,9 +7,10 @@ import DetailedProductPage from './DetailedProductPage';
 import { responsiveImg } from '../utils/imgSize';
 import CategoryGuide from './CategoryGuide';
 import BuyerSpecCard from './BuyerSpecCard';
-import { FITTING_GUIDES } from '../data/fittingGuides.js';
 
-export default function ProductPage({ product, relatedProducts = [], onEnquireClick }) {
+// `guide` is this product's entry in src/data/fittingGuides.js, attached in routes.js so the page
+// carries only its own guide text
+export default function ProductPage({ product, guide = null, relatedProducts = [], onEnquireClick }) {
   const isDetailed = !!product['What Is This Product? (150-200 words)'];
 
   if (isDetailed) {
@@ -357,10 +358,10 @@ export default function ProductPage({ product, relatedProducts = [], onEnquireCl
         </div>
       </section>
 
-      {/* Page-specific guide (src/data/fittingGuides.js); its FAQs live in the product's FAQs field */}
-      {FITTING_GUIDES[product['URL Slug']] && <CategoryGuide guide={FITTING_GUIDES[product['URL Slug']]} />}
+      {/* Page-specific guide; its FAQs live in the product's FAQs field */}
+      {guide && <CategoryGuide guide={guide} />}
 
-      {!FITTING_GUIDES[product['URL Slug']] && <BuyerSpecCard product={product} onEnquireClick={onEnquireClick} />}
+      {!guide && <BuyerSpecCard product={product} onEnquireClick={onEnquireClick} />}
 
       {/* 3. Product FAQs Accordion */}
       <section style={{ backgroundColor: 'var(--bg-dark-800)', borderTop: '1px solid var(--border-color)', borderBottom: '1px solid var(--border-color)', padding: '5rem 0' }}>

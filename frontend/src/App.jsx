@@ -220,6 +220,7 @@ function App({ path, route, Page }) {
       {resolvedRoute.type === 'product' && (
         <Page 
           product={resolvedRoute.data} 
+          guide={resolvedRoute.guide}
           relatedProducts={resolvedRoute.relatedProducts}
           onEnquireClick={handleOpenEnquiry} 
         />

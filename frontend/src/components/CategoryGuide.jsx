@@ -178,7 +178,7 @@ const SOURCE_TITLES = {
   'https://bonneyforge.com/products/olets-pipets/sweepolet.php': 'Sweepolet product page: contoured butt weld insert outlet (Bonney Forge)',
   'https://bonneyforge.com/assets/files/20140331WFIProduct.pdf': 'WFI product brochure: Vesselet insert outlets, heights and ordering data by design code (Bonney Forge)',
   'https://law.resource.org/pub/in/bis/S03/is.15105.2002.pdf': 'IS 15105:2002: Design and installation of fixed automatic sprinkler fire extinguishing systems, code of practice (Bureau of Indian Standards)',
-  'https://law.resource.org/pub/in/bis/S10/is.1239.2.2011.pdf': 'IS 1239 (Part 2):2011: Steel tubes, tubulars and other steel fittings, Table 2, nipples (Bureau of Indian Standards)',
+  'https://law.resource.org/pub/in/bis/S10/is.1239.2.2011.pdf': 'IS 1239 (Part 2):2011: Steel tubes, tubulars and other steel fittings (Bureau of Indian Standards)',
   'https://law.resource.org/pub/in/bis/S01/is.554.1999.pdf': 'IS 554:1999 (ISO 7-1:1994): Pipe threads where pressure-tight joints are made on the threads (Bureau of Indian Standards)',
   'https://store.astm.org/a0733-25.html': 'ASTM A733-25: Welded and seamless carbon steel and austenitic stainless steel pipe nipples (ASTM)',
   'https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Bluefin_Stainless_Steel_Pipe_Nipple_SpecSheet_Rev26.pdf': 'Stainless steel pipe nipples: specification sheet with lengths by size, 2026 (Bluefin)',
@@ -187,6 +187,19 @@ const SOURCE_TITLES = {
   'https://www.asme.org/getmedia/29d40f25-33c4-4107-b9f3-e60843c219b6/35834.pdf': 'ASME B16.48-2015, Line Blanks: title page and contents (ASME)',
   'https://www.asme.org/getmedia/6514398f-744e-445f-9ed6-2d6ef046707e/toc_b31j_2023.pdf': 'ASME B31J-2023, stress intensification and flexibility factors for metallic piping: contents (ASME)',
   'https://www.asme.org/getmedia/2d6bec7b-1177-4ee1-82ea-e5d5a86abab7/B31-3_2022_ToC.pdf': 'ASME B31.3-2022, Process Piping: contents (ASME)',
+  // Sources of the seven nipple, swage, return bend and adapter guides, opened 2026-12-24
+  'https://cdn.standards.iteh.ai/samples/30111/a50ac69221c24896b091e41bc60a11df/ISO-4144-2003.pdf': 'ISO 4144:2003: Stainless steel fittings threaded in accordance with ISO 7-1, preview pages (iTeh Standards)',
+  'https://store.astm.org/a0182_a0182m-26b.html': 'ASTM A182/A182M-26b: Forged or rolled alloy and stainless steel pipe flanges, forged fittings, valves and parts (ASTM)',
+  'https://store.astm.org/a0479_a0479m-26.html': 'ASTM A479/A479M-26: Stainless steel bars and shapes for boilers and other pressure vessels (ASTM)',
+  'https://store.astm.org/a0403_a0403m-26b.html': 'ASTM A403/A403M-26b: Wrought austenitic stainless steel piping fittings (ASTM)',
+  'https://www.engineeringtoolbox.com/steel-pipes-dimensions-d_43.html': 'Steel pipe dimensions to ASME B36.10 and B36.19 (Engineering ToolBox)',
+  'https://www.engineeringtoolbox.com/butt-weld-fittings-dimensions-d_1127.html': 'Butt weld fitting dimensions to ASME B16.9 (Engineering ToolBox)',
+  'https://www.wermac.org/fittings/dim_swage_nipples_millimeters.html': 'Swage nipple dimensions in mm to MSS SP-95, with tolerances (Wermac)',
+  'https://www.wermac.org/pipes/te_be_pe.html': 'Pipe ends: threaded, bevelled and plain, and the codes for them (Wermac)',
+  'https://www.wermac.org/fittings/buttweld_fittings_part4.html': 'Reducers and swage nipples: concentric, eccentric, top flat and bottom flat (Wermac)',
+  'https://www.wermac.org/fittings/dim_reducers.html': 'Butt weld reducer dimensions to ASME B16.9 (Wermac)',
+  'https://www.wermac.org/fittings/dim_elbows_c.html': '180 degree return bend dimensions, long and short radius, ASME B16.9 (Wermac)',
+  'https://bonneyforge.com/products/forged-fittings/reducer-inserts.php': 'Reducer inserts to MSS SP-79 (Bonney Forge)',
   'https://www.blog.projectmaterials.com/quick-answers/pipe-fittings/what-is-coupling/': 'What is a coupling? Full vs half coupling (projectmaterials)',
 };
 

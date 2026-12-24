@@ -6981,36 +6981,42 @@
     "Category": "Forged Fittings",
     "Product Name": "180° Return Bend",
     "URL Slug": "forged-fittings/180-degree-return-bend",
-    "Meta Title (<=60 chars)": "180° Return Bend Manufacturer in Mumbai | Forged Stainless",
-    "Meta Description (<=160 chars)": "Forged 180° return bend that turns a line back on itself, in 304/304L/316/316L. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "180° Return Bend – U-Shaped Forged Fitting",
+    "Meta Title (<=60 chars)": "180° Return Bend Manufacturer in Mumbai | Sizes in mm",
+    "Meta Description (<=160 chars)": "180° return bend dimensions in mm, 1/2 to 4 in: threaded, long radius and short radius centres, gap between legs, RFQ lines. Quote in 30 min, 24×7.",
+    "H1 Tag": "180° Return Bend: Centre-to-Centre Sizes and Ordering",
     "Primary Keyword": "180° return bend manufacturer India",
-    "Secondary Keywords (3-5)": "180° return bend supplier, forged 180° return bend, ASME B16.11 180° return bend",
-    "Target Industries": "Power Generation | Oil & Gas | HVAC | Marine | Process Industries",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" NB | Pressure Class: 2000 / 3000 / 6000 LBS | End Connection: Threaded (NPT/BSPT) or Socket Weld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Secondary Keywords (3-5)": "180° return bend supplier, return bend dimensions, 180 degree return bend centre to centre, stainless steel return bend",
+    "Key Specs": "Specification | Value\nProduct | 180° return bend\nTypes | Threaded; butt weld long radius; butt weld short radius\nStandard | Butt weld: ASME B16.9. Threaded: dimensions of IS 1239 (Part 2), Table 5\nCentres at NPS 1 | Threaded 114 mm; long radius 76 mm; short radius 51 mm\nCentres at NPS 2 | Threaded 190 mm; long radius 152 mm; short radius 102 mm\nMaterial | Butt weld: ASTM A403. Threaded: pipe to ASTM A312\nGrades | 304, 304L, 316, 316L; other grades: ask in your RFQ\nMaterial certificate | EN 10204 3.1, one per lot, traced to the heat",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Buttweld Elbows' -> https://steelmanufacturer.in/buttweld-fittings/buttweld-elbows/\n'Buttweld Bends' -> https://steelmanufacturer.in/buttweld-fittings/buttweld-bends/\n'Union' -> https://steelmanufacturer.in/forged-fittings/union/\n'Pipe Schedule Chart' -> https://steelmanufacturer.in/pipe-schedule-chart/",
     "CTA": "Request Price & Specs",
-    "Product Description": "180° Return Bends reverse the direction of flow by 180°, commonly used in heat exchangers, condensers, and boiler tube assemblies. Available in close pattern and long pattern configurations with threaded or socket weld ends.",
-    "Key Features": "Full 180° flow reversal in one fitting ; Close and long pattern options ; Threaded or socket weld ends ; Uniform bore for consistent flow ; Custom material grades and sizes",
-    "Applications": "Heat Exchanger Tubing | Boiler Piping | Condenser Assemblies",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
-    "Image": "/180° Return Bend.webp",
+    "Product Description": "In a coil or a heater the pipe has to come back parallel to itself, and the distance between the two legs decides whether a bend fits. This page gives that distance for the threaded, long radius and short radius types. Sakshi Forge supplies 180° return bends in 304, 304L, 316 and 316L stainless, with an EN 10204 3.1 certificate traced to the heat number; other grades: ask in your RFQ.",
+    "Key Features": "Turns the line through 180 degrees; Threaded or butt weld ends; Long or short radius for butt weld; Ordered by the distance between centres",
+    "Applications": "Heating and cooling coils, Condensers and heat exchangers, Pipe runs that fold back, Loops on skids",
+    "Image": "/return-bend-180-threaded-ends.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the 180° Return Bend?",
-        "a": "Manufactured in SS 304/316, CS A105 and alloy steel, size 1/8\"–4\" NB, pressure class 2000–6000 LBS, threaded or socket weld ends per ASME B16.11 and MSS SP-79."
+        "q": "What is a 180° return bend used for?",
+        "a": "To bring a pipe back parallel to itself, as in heating coils, condensers and heat exchangers. One bend does the work of two elbows and saves a weld."
       },
       {
-        "q": "What is the difference between close pattern and long pattern return bends?",
-        "a": "Close pattern bends have a tighter turn radius for compact assemblies, while long pattern bends offer a larger radius for smoother flow and easier fabrication."
+        "q": "What is the centre-to-centre distance of a 1 in return bend?",
+        "a": "114 mm for a threaded bend to IS 1239 (Part 2), 76 mm for a long radius butt weld bend and 51 mm for a short radius one. Say which type you need."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the 180° Return Bend?",
-        "a": "Yes, every batch is accompanied by MTC as per EN 10204 3.1 and full inspection documentation."
+        "q": "What is the difference between long radius and short radius?",
+        "a": "The size of the curve. From NPS 1 up, a long radius bend is turned on 1.5 times the nominal size and a short radius bend on 1 times. The short one saves space."
+      },
+      {
+        "q": "Is a 180° return bend covered by ASME B16.11?",
+        "a": "No. B16.11 lists elbows, tees, couplings, caps and plugs, but no return bend. Butt weld return bends are in ASME B16.9."
+      },
+      {
+        "q": "Can two 90° elbows replace a return bend?",
+        "a": "Yes, and it is the way to get a centre distance that no table has. Two butt weld elbows with a cut length of pipe between them do it, at the price of two more welds."
       }
-    ]
+    ],
+    "TL;DR": "A 180° return bend turns a pipe back beside itself. Order it by the distance between the two centres, because one pipe size comes in three versions: at NPS 1, 114 mm threaded, 76 mm long radius and 51 mm short radius. Butt weld bends follow ASME B16.9. ASME B16.11 lists no return bend."
   },
   {
     "S.No": "211",
@@ -7305,36 +7311,46 @@
     "Category": "Forged Fittings",
     "Product Name": "Hex Nipple",
     "URL Slug": "forged-fittings/hex-nipple",
-    "Meta Title (<=60 chars)": "Hex Nipple Manufacturer in Mumbai | Forged, Threaded Both Ends",
-    "Meta Description (<=160 chars)": "Forged hex nipple: a wrench hex in the middle, male thread on both ends, in 304/304L/316/316L. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Hex Nipple – Hexagonal Body Pipe Nipple",
+    "Meta Title (<=60 chars)": "Hex Nipple Manufacturer in Mumbai | Size Chart in mm",
+    "Meta Description (<=160 chars)": "Hex nipple size chart in mm, 1/8 to 4 in: length, flats and bore to IS 1239, which standard fits NPT and BSPT, and RFQ lines. Quote in 30 min, 24×7.",
+    "H1 Tag": "Hex Nipple: Size Chart, Standards and Ordering",
     "Primary Keyword": "hex nipple manufacturer India",
-    "Secondary Keywords (3-5)": "hex nipple supplier, forged hex nipple, ASME B16.11 hex nipple",
-    "Target Industries": "Oil & Gas | Instrumentation | Power | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" NB | Pressure Class: 2000 / 3000 / 6000 LBS | End Connection: Male NPT/BSPT Both Ends | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Secondary Keywords (3-5)": "hex nipple supplier, hex nipple size chart, stainless steel hex nipple, hex nipple dimensions",
+    "Key Specs": "Specification | Value\nProduct | Hex nipple: male thread at both ends, hexagon in the middle\nStandard | BSPT: ISO 4144 type N1, or IS 1239 (Part 2) Table 28. NPT: thread to ASME B1.20.1, with length and bore on the order\nSizes in the chart | NPS 1/8 to 4\nShortest length to IS 1239 | 15 NB: 43 mm; 25 NB: 52 mm; 50 NB: 68 mm\nAcross flats to IS 1239 | 15 NB: 23 mm; 25 NB: 35.3 mm; 50 NB: 61.1 mm\nMaterial | ASTM A479 for bar, ASTM A182 for forgings\nGrades | 304, 304L, 316, 316L; other grades: ask in your RFQ\nMaterial certificate | EN 10204 3.1, one per lot, traced to the heat",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Reducing Nipple' -> https://steelmanufacturer.in/forged-fittings/reducing-nipple/\n'Barrel Nipple' -> https://steelmanufacturer.in/forged-fittings/barrel-nipple/\n'Close Nipple' -> https://steelmanufacturer.in/forged-fittings/close-nipple/\n'Hex Bushing' -> https://steelmanufacturer.in/forged-fittings/hex-bushing/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Hex Nipples have a hexagonal center section that allows a wrench to grip the fitting during installation, used to connect two threaded fittings directly.",
-    "Key Features": "Hexagonal center for wrench grip ; Short, compact connector ; Both ends male threaded ; Uniform thread quality ; Custom material grades and sizes",
-    "Applications": "Fitting-to-Fitting Connections | Instrumentation Assemblies",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "Two threads, a hexagon and a bore: a hex nipple is simple to make and easy to order wrongly, because no ASME table fills in what the order leaves out. The size chart below gives length, flats and bore for every size from 1/8 to 4 in. Sakshi Forge supplies hex nipples in 304, 304L, 316 and 316L stainless, with an EN 10204 3.1 certificate traced to the heat number; other grades: ask in your RFQ.",
+    "Key Features": "Hexagon in the middle for a spanner; Taper thread at both ends; NPT, BSPT, or one of each; Machined from bar or forged, as ordered",
+    "Applications": "Joining a valve to a tee or an elbow, Gauge and instrument connections, Pump and equipment ports, Threaded manifolds",
     "Image": "/hexnipple.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Hex Nipple?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–4\" NB, pressure class 2000–6000 LBS, male threaded both ends per ASME B16.11 and MSS SP-79."
+        "q": "What is a hex nipple used for?",
+        "a": "To join two parts with female threads that sit close together, such as a valve and a tee. The hexagon lets a spanner turn it without touching the threads."
       },
       {
-        "q": "How is a Hex Nipple different from a Barrel Nipple?",
-        "a": "A Hex Nipple has a hexagonal center section for wrench tightening, while a Barrel Nipple has a plain round body."
+        "q": "Which standard covers hex nipples?",
+        "a": "For BSPT threads, ISO 4144 in stainless or IS 1239 (Part 2), Table 28. ASME B16.11 lists no nipples, so an NPT hex nipple is ordered by thread, length and bore."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Hex Nipple?",
-        "a": "Yes, MTC as per EN 10204 3.1 is issued with every supply along with inspection documentation."
+        "q": "What is the length of a 1/2 in hex nipple?",
+        "a": "At least 43 mm overall, with 23 mm across the flats, in IS 1239 (Part 2). For an NPT hex nipple, write the length you need, because ASME B16.11 gives none."
+      },
+      {
+        "q": "What is the difference between a hex nipple and a hex bushing?",
+        "a": "A hex nipple has a male thread at both ends and joins two female parts. A hex bushing has a male thread outside and a female thread inside, and it makes one port smaller."
+      },
+      {
+        "q": "How much pressure can a hex nipple take?",
+        "a": "Nipples to ISO 4144 are rated 20 bar up to 40 °C and 15 bar at 150 °C, without shock. For an NPT nipple, your engineer has to check the wall left under the thread against the design pressure."
+      },
+      {
+        "q": "Should I use a hex nipple or a barrel nipple?",
+        "a": "A hex nipple when the two fittings sit close and there is room for a spanner. A barrel nipple when you need some distance between them; a pipe wrench grips it on the plain centre."
       }
-    ]
+    ],
+    "TL;DR": "A hex nipple is a short fitting with a male thread at each end and a hexagon in the middle for the spanner. It joins two female threads. ASME B16.11 has no table for it, so order it by size, thread, length and bore. At 25 NB it is at least 52 mm long and 35.3 mm across the flats (IS 1239)."
   },
   {
     "S.No": "219",
@@ -7434,35 +7450,41 @@
     "Product Name": "Reducing Nipple",
     "URL Slug": "forged-fittings/reducing-nipple",
     "Meta Title (<=60 chars)": "Reducing Nipple Manufacturer in Mumbai | Two Thread Sizes",
-    "Meta Description (<=160 chars)": "Reducing nipple that joins two thread sizes in one piece, in 304/304L/316/316L, Mumbai. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Reducing Nipple – Two-Size Threaded Nipple",
+    "Meta Description (<=160 chars)": "Reducing hex nipple: how much area the small end leaves at each size, ISO 4144 type N2, how to write NPT, and an RFQ line. Quote in 30 min, 24×7.",
+    "H1 Tag": "Reducing Nipple: Sizes, Open Bore and Ordering",
     "Primary Keyword": "reducing nipple manufacturer India",
-    "Secondary Keywords (3-5)": "reducing nipple supplier, forged reducing nipple, ASME B16.11 reducing nipple",
-    "Target Industries": "Oil & Gas | Instrumentation | Power | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/4\" x 1/8\" – 4\" x 3\" NB | Pressure Class: 2000 / 3000 LBS | End Connection: Male NPT/BSPT Both Ends | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Secondary Keywords (3-5)": "reducing nipple supplier, reducing hex nipple, stainless steel reducing nipple, reducing nipple sizes",
+    "Key Specs": "Specification | Value\nProduct | Reducing hex nipple: two male threads of different size\nStandard | BSPT: ISO 4144 type N2. NPT: thread to ASME B1.20.1, with length and bore on the order\nArea the small end leaves open | 1 × 3/4: 62%; 1 × 1/2: 33%; 2 × 1: 26%\nSmall end bore, Schedule 160 | NPS 1/2: 11.8 mm; NPS 3/4: 15.6 mm; NPS 1: 20.7 mm\nThreads | NPT or BSPT, named for each end\nGrades | 304, 304L, 316, 316L; other grades: ask in your RFQ\nMaterial certificate | EN 10204 3.1 for each lot, with the heat number\nState in the order | Both sizes, larger first; thread of each end; bore; length; grade",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Hex Nipple' -> https://steelmanufacturer.in/forged-fittings/hex-nipple/\n'Reducing Coupling' -> https://steelmanufacturer.in/forged-fittings/reducing-coupling/\n'Reducing Bushing' -> https://steelmanufacturer.in/forged-fittings/reducing-bushing/\n'Swage Nipple (Concentric)' -> https://steelmanufacturer.in/forged-fittings/swage-nipple-concentric/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Reducing Nipples have two different thread sizes at each end, allowing a direct size transition between two fittings without a separate reducer or bushing.",
-    "Key Features": "Two different end sizes on one nipple ; Male threaded both ends ; Smooth stepped or tapered transition ; Compact single-piece solution ; Custom material grades and sizes",
-    "Applications": "Fitting Size Transitions | Instrumentation Assemblies",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
-    "Image": "/Stainless Steel Pipe Fittings.webp",
+    "Product Description": "Where two threaded ports of different size sit close together, one reducing nipple does the work of a hex nipple and a bushing. The question to settle is the bore, since the small end decides how much gets through. Sakshi Forge supplies reducing hex nipples in 304, 304L, 316 and 316L stainless steel. Each lot comes with an EN 10204 3.1 certificate that carries the heat number; for other grades, ask in your RFQ.",
+    "Key Features": "Two thread sizes in one piece; Hexagon between the threads for a spanner; NPT or BSPT, named for each end; Straight or stepped bore to order",
+    "Applications": "Joining two ports of different size, Gauge and instrument connections, Drain and vent points, Pump and equipment ports",
+    "Image": "/reducing-hex-nipple-two-thread-sizes.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Reducing Nipple?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, sizes from 1/4\"x1/8\" to 4\"x3\" NB, pressure class 2000–3000 LBS, per ASME B16.11."
+        "q": "What is a reducing nipple?",
+        "a": "A short fitting with a male thread of one size at one end, a smaller male thread at the other, and a hexagon between them. It joins two female threads of different size."
       },
       {
-        "q": "How is a Reducing Nipple different from a Swage Nipple?",
-        "a": "A Reducing Nipple is threaded with a short body, while a Swage Nipple has a longer tapered body connecting two different pipe sizes."
+        "q": "Is a reducing nipple the same as a swage nipple?",
+        "a": "No. A reducing hex nipple is short and threaded at both ends. A swage nipple is longer, follows MSS SP-95 and can also have plain or bevelled ends for welding."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Reducing Nipple?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "How do you write the size of a reducing nipple?",
+        "a": "Larger size first, with the thread: 1 × 1/2 NPT. If the two threads are different types, write each one out: 1 NPT × R 1/2."
+      },
+      {
+        "q": "Does a reducing nipple restrict the flow?",
+        "a": "Yes, at the small end. A 1 × 1/2 nipple leaves about a third of the area of the large end, and a 1 × 3/4 nipple about 62%."
+      },
+      {
+        "q": "Is there an ASME standard for reducing nipples?",
+        "a": "ASME B16.11-2021 lists none. For BSPT threads, ISO 4144 has type N2. For NPT, order by thread, length and bore."
       }
-    ]
+    ],
+    "TL;DR": "A reducing nipple is a short fitting with male threads of two different sizes and a hexagon between them. It joins two female threads, one larger than the other. The small end sets the bore: a 1 × 1/2 nipple leaves about a third of the area of the large end. Write the larger size first and name the thread of each end."
   },
   {
     "S.No": "222",
@@ -7470,35 +7492,45 @@
     "Product Name": "Swage Nipple (Concentric)",
     "URL Slug": "forged-fittings/swage-nipple-concentric",
     "Meta Title (<=60 chars)": "Concentric Swage Nipple Manufacturer | MSS SP-95 | Mumbai",
-    "Meta Description (<=160 chars)": "Concentric swage nipple to MSS SP-95: size step on one centreline, in 304/304L/316/316L. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Swage Nipple (Concentric) – Centerline-Aligned Pipe Reducer",
+    "Meta Description (<=160 chars)": "Concentric swage nipples to MSS SP-95: lengths in mm, BLE, PSE and TSE end codes, wall schedules and a worked RFQ line. Quote in 30 min, 24×7.",
+    "H1 Tag": "Concentric Swage Nipple: Lengths, End Codes and Ordering",
     "Primary Keyword": "swage nipple (concentric) manufacturer India",
-    "Secondary Keywords (3-5)": "swage nipple (concentric) supplier, forged swage nipple (concentric), ASME B16.11 swage nipple (concentric)",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/2\" x 1/4\" – 4\" x 2\" NB | Pressure Class: Schedule 40 / 80 / 160 / XXS | End Connection: Threaded (NPT) or Plain End | Finish: Black / Bright / Galvanized | Standards: MSS SP-95, ASME B16.11",
+    "Secondary Keywords (3-5)": "concentric swage nipple supplier, swage nipple dimensions, MSS SP-95 swage nipple, swage nipple BLE TSE",
+    "Key Specs": "Specification | Value\nProduct | Swage nipple, concentric\nStandard | MSS SP-95\nOverall length, by large end | NPS 1: 88.9 mm; NPS 2: 165.1 mm; NPS 4: 228.6 mm\nEnds | Plain, bevelled or threaded, written as codes such as BLE/TSE\nWall | By schedule, given for each end\nGrades | 304, 304L, 316, 316L; other grades: ask in your RFQ\nMaterial certificate | EN 10204 3.1, one per lot, traced to the heat\nState in the order | Both sizes, end codes, both schedules, thread, grade",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Swage Nipple (Eccentric)' -> https://steelmanufacturer.in/forged-fittings/swage-nipple-eccentric/\n'Buttweld Reducers' -> https://steelmanufacturer.in/buttweld-fittings/buttweld-reducers/\n'Reducing Nipple' -> https://steelmanufacturer.in/forged-fittings/reducing-nipple/\n'Pipe Schedule Chart' -> https://steelmanufacturer.in/pipe-schedule-chart/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Concentric Swage Nipples taper symmetrically from a larger to a smaller diameter along a common centerline, used to connect pipes of different sizes while keeping the flow centered.",
-    "Key Features": "Symmetric, centerline-aligned taper ; Threaded or plain (weld) ends ; Smooth flow transition ; Available in standard and heavy patterns ; Custom material grades and sizes",
-    "Applications": "Centered Flow Pipe Reductions | Skid Piping | Header Transitions",
-    "Standards": "MSS SP-95, ASME B16.11",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
-    "Image": "/swagnippleconcentric.webp",
+    "Product Description": "A swage nipple does two jobs in one part: it changes the pipe size and it changes the end, for example from a butt weld to a thread. That takes one fitting and one joint out of the line. Sakshi Forge supplies concentric swage nipples to MSS SP-95 in 304, 304L, 316 and 316L, with an EN 10204 3.1 certificate per lot, traced to the heat; other grades: ask in your RFQ.",
+    "Key Features": "Both ends on one centre line; Changes the size and the end type in one part; Plain, bevelled or threaded ends; Schedule given separately for each end",
+    "Applications": "Butt welded line to a threaded valve, Socket welded line to a smaller size, Vertical lines with a size change, Pump discharge and skid piping",
+    "Image": "/swage-nipple-concentric-bevelled-threaded.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Concentric Swage Nipple?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, sizes from 1/2\"x1/4\" to 4\"x2\" NB, in Schedule 40/80/160/XXS, per MSS SP-95."
+        "q": "What is a swage nipple used for?",
+        "a": "To step from one pipe size to a smaller one and change the type of end in the same part, for example from a butt welded NPS 2 line to a threaded NPS 1 valve."
       },
       {
-        "q": "When should a Concentric Swage Nipple be used over an Eccentric one?",
-        "a": "Concentric swages are used where the pipe centerline must stay aligned, common in vertical lines and non-draining horizontal runs."
+        "q": "Which standard covers swage nipples?",
+        "a": "MSS SP-95, which covers swaged nipples and bull plugs. ASME B16.11 is the standard for forged socket weld and threaded fittings, and its contents list has no swage nipple."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Concentric Swage Nipple?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "How long is a 2 × 1 in swage nipple?",
+        "a": "165.1 mm (6-1/2 in) from end to end. The length depends on the large end only, so every swage nipple with an NPS 2 large end is that long."
+      },
+      {
+        "q": "What does BLE/TSE mean?",
+        "a": "Bevelled large end, threaded small end. The large end is butt welded to the line, and the small end screws into a female thread."
+      },
+      {
+        "q": "What is the difference between a swage nipple and a reducer?",
+        "a": "A butt weld reducer is short and bevelled at both ends. A swage nipple is longer and can have plain, bevelled or threaded ends, so it also joins sockets and threads."
+      },
+      {
+        "q": "What pressure can a swage nipple take?",
+        "a": "Wermac gives it the working pressure of straight seamless pipe with the same wall. Check each end separately, and allow for the metal that a thread takes away."
       }
-    ]
+    ],
+    "TL;DR": "A concentric swage nipple steps from one pipe size to a smaller one with both ends on the same centre line. The standard is MSS SP-95, not ASME B16.11. Order it by both sizes, the end codes (such as BLE/TSE), the schedule of each end and the grade. At NPS 2 × 1 it is 165.1 mm long."
   },
   {
     "S.No": "223",
@@ -7506,35 +7538,41 @@
     "Product Name": "Swage Nipple (Eccentric)",
     "URL Slug": "forged-fittings/swage-nipple-eccentric",
     "Meta Title (<=60 chars)": "Eccentric Swage Nipple Manufacturer | MSS SP-95 | Mumbai",
-    "Meta Description (<=160 chars)": "Eccentric swage nipple to MSS SP-95, offset so one side stays flat, in 304/304L/316/316L. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Swage Nipple (Eccentric) – Offset-Taper Pipe Reducer",
+    "Meta Description (<=160 chars)": "Eccentric swage nipples to MSS SP-95: centre line offset in mm, flat side up or down, threaded ends and an RFQ line. Quote in 30 min, 24×7.",
+    "H1 Tag": "Eccentric Swage Nipple: Offset, Flat Side and Ordering",
     "Primary Keyword": "swage nipple (eccentric) manufacturer India",
-    "Secondary Keywords (3-5)": "swage nipple (eccentric) supplier, forged swage nipple (eccentric), ASME B16.11 swage nipple (eccentric)",
-    "Target Industries": "Oil & Gas | Power Generation | Water Treatment | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/2\" x 1/4\" – 4\" x 2\" NB | Pressure Class: Schedule 40 / 80 / 160 / XXS | End Connection: Threaded (NPT) or Plain End | Finish: Black / Bright / Galvanized | Standards: MSS SP-95, ASME B16.11",
+    "Secondary Keywords (3-5)": "eccentric swage nipple supplier, eccentric swage nipple dimensions, eccentric swage offset, MSS SP-95 eccentric swage",
+    "Key Specs": "Specification | Value\nProduct | Swage nipple, eccentric\nStandard | MSS SP-95\nCentre line offset | 1 × 1/2: 6.0 mm; 2 × 1: 13.5 mm; 3 × 2: 14.3 mm\nOverall length, by large end | NPS 1: 88.9 mm; NPS 2: 165.1 mm; NPS 3: 203.2 mm\nEnds | Plain, bevelled or threaded; one end plain or bevelled if the flat side must be set\nGrades | 304, 304L, 316, 316L; other grades: ask in your RFQ\nMaterial certificate | EN 10204 3.1 for each lot, with the heat number\nState in the order | Both sizes, end codes, both schedules, grade",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Swage Nipple (Concentric)' -> https://steelmanufacturer.in/forged-fittings/swage-nipple-concentric/\n'Buttweld Reducers' -> https://steelmanufacturer.in/buttweld-fittings/buttweld-reducers/\n'Reducing Nipple' -> https://steelmanufacturer.in/forged-fittings/reducing-nipple/\n'Pipe Schedule Chart' -> https://steelmanufacturer.in/pipe-schedule-chart/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Eccentric Swage Nipples taper from a larger to a smaller diameter with one side kept flat/flush, commonly used in horizontal pump suction lines to prevent air pockets or allow full drainage.",
-    "Key Features": "Offset taper with one flush side ; Prevents air pockets in suction lines ; Threaded or plain (weld) ends ; Available in standard and heavy patterns ; Custom material grades and sizes",
-    "Applications": "Pump Suction Lines | Drainage-Critical Reductions | Skid Piping",
-    "Standards": "MSS SP-95, ASME B16.11",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
-    "Image": "/swagnippleeccentric.webp",
+    "Product Description": "On a level line, a size change around one centre leaves a pocket above the small pipe and another below it. An eccentric swage nipple puts the whole step on one side and keeps the other side flat. Sakshi Forge supplies eccentric swage nipples to MSS SP-95 in 304, 304L, 316 and 316L stainless. Every lot has an EN 10204 3.1 certificate with the heat number, and other grades can be quoted: ask in your RFQ.",
+    "Key Features": "One side flat from end to end; Whole step on the other side; Same length as the concentric type; Plain, bevelled or threaded ends",
+    "Applications": "Pump suction lines, Lines that have to drain, Pipe racks with one support level, Horizontal lines with a size change",
+    "Image": "/swage-nipple-eccentric-flat-side.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Eccentric Swage Nipple?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, sizes from 1/2\"x1/4\" to 4\"x2\" NB, in Schedule 40/80/160/XXS, per MSS SP-95."
+        "q": "What is an eccentric swage nipple used for?",
+        "a": "For a size change in a horizontal line where gas or liquid must not be trapped, such as a pump suction or a line that has to drain."
       },
       {
-        "q": "Why is an Eccentric Swage Nipple preferred for pump suction lines?",
-        "a": "Its flush top or bottom side prevents air pockets and allows full drainage, avoiding cavitation at the pump suction."
+        "q": "Should the flat side be up or down?",
+        "a": "Up at a pump suction, so that gas cannot collect. Down in a pipe rack or in a line that has to drain, so that the bottom of the pipe stays level."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Eccentric Swage Nipple?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "How do you work out the offset?",
+        "a": "Take the small outside diameter from the large one and halve the result. For NPS 2 × 1 that is 60.3 less 33.4, divided by two: 13.5 mm."
+      },
+      {
+        "q": "What do TF and BF mean on a drawing?",
+        "a": "Top flat and bottom flat. They tell the fitter how to turn the part. They make no difference to the part itself, so they do not belong in the order line."
+      },
+      {
+        "q": "Can both ends be threaded?",
+        "a": "They can be made that way, but then the flat side ends up wherever the thread gets tight. Make one end plain or bevelled if its position matters."
       }
-    ]
+    ],
+    "TL;DR": "An eccentric swage nipple steps down to a smaller pipe with one side kept flat, so the centre line moves: by 13.5 mm at NPS 2 × 1. Flat side up stops gas collecting at a pump suction. Flat side down lets a line drain. Order it to MSS SP-95 with both sizes, the end codes, the schedules and the grade."
   },
   {
     "S.No": "224",
@@ -7973,72 +8011,84 @@
     "Category": "Forged Fittings",
     "Product Name": "Adapter",
     "URL Slug": "forged-fittings/adapter",
-    "Meta Title (<=60 chars)": "Forged Adapter Manufacturer in Mumbai | Change of End Type",
-    "Meta Description (<=160 chars)": "Forged adapter that joins two different end types, in 304/304L/316/316L, Mumbai. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Adapter – Connection Type Transition Fitting",
+    "Meta Title (<=60 chars)": "Pipe Adapter Manufacturer in Mumbai | Threaded & Weld Ends",
+    "Meta Description (<=160 chars)": "Which pipe adapter to order: NPT to BSPT, thread to socket weld or butt weld, how to write each end, two RFQ lines. Quote in 30 min, 24×7.",
+    "H1 Tag": "Pipe Adapter: Which End Types to Order",
     "Primary Keyword": "adapter manufacturer India",
-    "Secondary Keywords (3-5)": "adapter supplier, forged adapter, ASME B16.11 adapter",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" NB | Pressure Class: 2000 / 3000 / 6000 LBS | End Connection: Threaded x Socket Weld / Buttweld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Secondary Keywords (3-5)": "pipe adapter supplier, NPT to BSPT adapter, threaded to socket weld adapter, stainless steel pipe adapter",
+    "Key Specs": "Specification | Value\nProduct | Pipe adapter: two different ends in one fitting\nCommon pairs | NPT × BSPT, thread × socket weld, thread × butt weld\nDimensions | To the agreed drawing; no adapter table in ASME B16.11-2021\nThread standards | NPT: ASME B1.20.1. BSPT: ISO 7-1\nWeld end standards | Socket: ASME B16.11. Bevel: ASME B16.25\nGrades | 304, 304L, 316, 316L; other grades: ask in your RFQ\nMaterial certificate | EN 10204 3.1 for each lot, with the heat number\nState in the order | Each end on its own line: size, type, male or female, standard",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Male Adapter' -> https://steelmanufacturer.in/forged-fittings/male-adapter/\n'Female Adapter' -> https://steelmanufacturer.in/forged-fittings/female-adapter/\n'Reducing Bushing' -> https://steelmanufacturer.in/forged-fittings/reducing-bushing/\n'Threaded Flanges' -> https://steelmanufacturer.in/flanges/threaded-flanges/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Adapters convert between two different connection types, such as threaded to socket weld or threaded to buttweld, allowing dissimilar fittings or pipe ends to be joined.",
-    "Key Features": "Connects two different joint types ; Threaded, socket weld or buttweld combinations ; Precision machined transition ; High strength forged body ; Custom material grades and sizes",
-    "Applications": "Connection Type Transitions | Retrofit Piping | Mixed-Joint Systems",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "An adapter order is only as good as its second end. Name a size alone, and the supplier has to guess the thread, the gender or the weld preparation. The two tables below help you name the part and write both ends. Sakshi Forge supplies adapters in 304, 304L, 316 and 316L stainless steel, and each lot has an EN 10204 3.1 certificate; other grades: ask in your RFQ.",
+    "Key Features": "Two different ends in one fitting; Threaded, socket weld or butt weld; Each end made to its own standard; Length and bore to an agreed drawing",
+    "Applications": "Threaded valves on welded lines, Imported equipment with the other thread, Gauge and instrument connections, Changes to an existing line",
     "Image": "/adapter.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Adapter?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–4\" NB, pressure class 2000–6000 LBS, in threaded/socket weld/buttweld combinations per ASME B16.11."
+        "q": "What does a pipe adapter do?",
+        "a": "It joins two ends that do not fit each other: a weld end and a thread, a male and a female thread, or NPT and BSPT."
       },
       {
-        "q": "When is an Adapter fitting needed?",
-        "a": "It is needed when two pipe or fitting ends of different connection types (e.g. threaded and welded) must be joined."
+        "q": "Which standard covers pipe adapters?",
+        "a": "ASME B16.11-2021 lists no adapters, so there is no table in it to order from. Each end follows its own standard, such as ASME B1.20.1 for an NPT thread, and the length comes from an agreed drawing."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Adapter?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "Can I screw NPT into a BSPT port?",
+        "a": "No. The thread angles differ, 60° against 55°, so the joint binds or leaks even at the sizes where the pitch is the same. Use an adapter with one thread of each kind."
+      },
+      {
+        "q": "What is the difference between an adapter and a bushing?",
+        "a": "A bushing sits inside a port and makes its thread smaller. An adapter sits between two parts and changes the type of end, and sometimes the size as well."
+      },
+      {
+        "q": "How do I write an adapter order?",
+        "a": "One line for each end: size, type, male or female, and standard. Then add the bore or schedule, the grade, the quantity and the certificate."
       }
-    ]
+    ],
+    "TL;DR": "A pipe adapter joins two ends that do not match, such as a weld end and a thread, or NPT and BSPT. ASME B16.11 has no adapter table, so the order has to describe both ends in full: size, type, male or female, and the standard of each end. Then add the bore, the grade and the certificate."
   },
   {
     "S.No": "236",
     "Category": "Forged Fittings",
     "Product Name": "Male Adapter",
     "URL Slug": "forged-fittings/male-adapter",
-    "Meta Title (<=60 chars)": "Male Adapter Manufacturer in Mumbai | Forged, Male Thread End",
-    "Meta Description (<=160 chars)": "Forged male adapter with a male thread on one end, in 304/304L/316/316L, Mumbai. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Male Adapter – Male Thread to Weld/Socket Transition",
+    "Meta Title (<=60 chars)": "Male Adapter Manufacturer in Mumbai | Weld End × Male Thread",
+    "Meta Description (<=160 chars)": "Male adapters for welded lines: socket or butt weld end × male NPT, thread make-up in mm, when to weld, and an RFQ line. Quote in 30 min, 24×7.",
+    "H1 Tag": "Male Adapter: Weld End to Male Thread",
     "Primary Keyword": "male adapter manufacturer India",
-    "Secondary Keywords (3-5)": "male adapter supplier, forged male adapter, ASME B16.11 male adapter",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 4\" NB | Pressure Class: 2000 / 3000 / 6000 LBS | End Connection: Male NPT/BSPT x Socket Weld/Buttweld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-79",
+    "Secondary Keywords (3-5)": "male adapter supplier, socket weld to male NPT adapter, butt weld to male NPT adapter, stainless steel male adapter",
+    "Key Specs": "Specification | Value\nProduct | Male adapter: weld end × male thread\nWeld end | Socket to ASME B16.11, or bevelled butt weld end to ASME B16.25\nThread | Male NPT to ASME B1.20.1, or male BSPT (R) to ISO 7-1\nDimensions | Length to the agreed drawing; B16.11-2021 has no table for adapters\nThread left showing when tight | NPS 1/2: 7.9 mm; NPS 1: 7.9 mm; NPS 2: 9.5 mm (NPT, approximate)\nThread name on drawings | NPT(M) or MNPT for the male end\nGrades | ASTM A182 F304, F304L, F316, F316L; other grades: ask in your RFQ\nMaterial certificate | EN 10204 3.1, one per lot, traced to the heat",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Female Adapter' -> https://steelmanufacturer.in/forged-fittings/female-adapter/\n'Adapter' -> https://steelmanufacturer.in/forged-fittings/adapter/\n'Union' -> https://steelmanufacturer.in/forged-fittings/union/\n'Socket Weld Fittings' -> https://steelmanufacturer.in/forged-fittings/socket-weld-fittings/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Male Adapters have a male threaded end on one side and a socket weld or buttweld end on the other, used to transition from a threaded fitting to a welded pipe system.",
-    "Key Features": "Male threaded end on one side ; Socket weld or buttweld end on the other ; Precision machined transition ; High strength forged body ; Custom material grades and sizes",
-    "Applications": "Threaded-to-Weld Transitions | Valve & Equipment Connections",
-    "Standards": "ASME B16.11, MSS SP-79",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
-    "Image": "/male adapter.webp",
+    "Product Description": "A male adapter is where a welded line meets a threaded port. It is a small part, but the order of work matters: weld it, let it cool, then screw it in. Sakshi Forge supplies male adapters in ASTM A182 F304, F304L, F316 and F316L, with one EN 10204 3.1 certificate for each lot, linked to the heat. For any other grade, send your RFQ.",
+    "Key Features": "Weld end on one side and male thread on the other; Socket weld or butt weld; NPT or BSPT thread; One threaded joint instead of two",
+    "Applications": "Threaded valves on welded lines, Pump and equipment ports, Instrument manifolds, Drain and sampling points",
+    "Image": "/male-adapter-npt-socket-weld.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Male Adapter?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–4\" NB, pressure class 2000–6000 LBS, male NPT x socket weld/buttweld per ASME B16.11."
+        "q": "What is a male adapter used for?",
+        "a": "To connect a welded pipe to a part with a female thread, such as a valve, a pump or an instrument manifold."
       },
       {
-        "q": "Where is a Male Adapter typically used?",
-        "a": "It is used to connect a female-threaded valve or equipment port to a welded pipe run."
+        "q": "What is the difference between a male adapter and a hex nipple?",
+        "a": "A hex nipple is threaded at both ends. A male adapter has one male thread and one weld end, so it leaves one threaded joint instead of two."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Male Adapter?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "Should I weld the adapter before I screw it in?",
+        "a": "Yes. Weld it, let it cool, then make up the thread with sealant. Welding beside a finished threaded joint heats the sealant and the valve seat."
+      },
+      {
+        "q": "How much thread should stay outside the valve?",
+        "a": "At NPS 1 about 8 mm of a 22.2 mm NPT thread, after tightening by hand and wrench. If no thread is left showing, gauge both parts."
+      },
+      {
+        "q": "Can a male adapter have a BSPT thread?",
+        "a": "Yes. Write it as R with the size, such as R 1, to ISO 7-1. An NPT adapter must not go into a BSPT port."
       }
-    ]
+    ],
+    "TL;DR": "A male adapter gives a welded pipe a male thread: one end is a socket weld or a butt weld, the other a male NPT or BSPT thread. It screws into a valve, a pump or an instrument port. Weld it first and screw it in afterwards. At NPS 1 about 8 mm of thread stays in view, which is normal."
   },
   {
     "S.No": "237",
@@ -8703,7 +8753,7 @@
     "Product Description": "Much of a flangeolet order is really a flange order: the outlet flange has to bolt to the valve or spool on the branch, so its OD, bolt circle, holes and facing must match. Our own flange chart lists, for an NPS 2 flange to ASME B16.5 Class 150, an OD of 152 mm, four holes of 19.0 mm and a bolt circle of 120.6 mm. Sakshi Forge supplies flanged branch outlets in ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate per lot carrying the heat number; other grades: ask in your RFQ.",
     "Key Features": "Outlet end is a flange for a bolted branch; Body welded to the run pipe like other outlets; Flange end specified by standard, class and facing; Design basis and approval stated on the order",
     "Applications": "Valve take-offs from headers, Flanged instrument and relief connections, Branch spools that must be removable, Pump and equipment connections",
-    "Image": "/flangeolet.webp",
+    "Image": "/flangeolet-flanged-branch-outlet.webp",
     "FAQs": [
       {
         "q": "What is a flangeolet?",
@@ -9689,18 +9739,17 @@
     "Secondary Keywords": "EP electropolished-pipe-nipple, sanitary electropolished-pipe-nipple fittings supplier",
     "Product Description": "Electropolished Pipe Nipples connect two threaded sanitary fittings, manufactured with a smooth, low-Ra interior and passivated surface suitable for high-purity service.",
     "TL;DR": "Electropolished Pipe Nipple: supplied by Sakshi Forge, Mumbai, in SS 316L/304L, Ra ≤ 15 µin (0.38 µm) ID electropolished finish. EN 10204 3.1 MTC + PMI standard. Quote within 30 minutes: +91 82913 66340.",
-    "Key Specs": "Specification | Value\nProduct | Electropolished Pipe Nipple\nGrade | SS 316L / 316, SS 304L (as specified)\nSize Range | 1/8\" – 4\" NB\nSurface Finish | Ra ≤15 µin (0.38 µm)\nEnd Connection | Male NPT/BSPT Both Ends\nStandards | ASME B16.11, ASTM A182/A479\nTarget Industries | Pharmaceutical | Biotechnology | Food & Beverage | Semiconductor",
+    "Key Specs": "Specification | Value\nProduct | Electropolished Pipe Nipple\nGrade | SS 316L / 316, SS 304L (as specified)\nSize Range | 1/8\" – 4\" NB\nSurface Finish | Ra ≤15 µin (0.38 µm)\nEnd Connection | Male NPT/BSPT Both Ends\nStandards | ASTM A312 pipe; ASTM A733 for NPT nipples; threads to ASME B1.20.1 (NPT) or ISO 7-1 (BSPT)",
     "Target Industries": "Pharmaceutical | Biotechnology | Food & Beverage | Semiconductor",
-    "Applications": "Fitting-to-Fitting Hygienic Connections | Instrumentation Hook-ups",
-    "Key Features": "Male threaded both ends Smooth, low-Ra interior finish Electropolished to Ra ≤15 µin (0.38 µm) Passivated for corrosion resistance Custom lengths and finishes available",
-    "Standards": "ASME B16.11, ASTM A182/A479",
-    "Available Grades": "SS 316L / 316, SS 304L (as specified)",
+    "Applications": "Fitting-to-Fitting Connections on Utility Lines, Instrumentation Hook-ups",
+    "Key Features": "Male threaded both ends; Smooth, low-Ra interior finish; Electropolished to Ra ≤15 µin (0.38 µm); Passivated for corrosion resistance; Custom lengths and finishes available",
+    "Standards": "ASTM A312 pipe; ASTM A733 for NPT nipples; threads to ASME B1.20.1 (NPT) or ISO 7-1 (BSPT)",
     "CTA": "Get a Quote",
-    "Image": "/electropolish_pipes.webp",
+    "Image": "/barrel-nipple-plain-centre.webp",
     "FAQs": [
       {
         "q": "What are the specifications of the Electropolished Pipe Nipple?",
-        "a": "Available in SS 316L/316, size 1/8\"–4\" NB, electropolished to Ra ≤15 µin (0.38 µm), male threaded both ends per ASME B16.11."
+        "a": "Available in SS 316L/316, size 1/8\"–4\" NB, electropolished to Ra ≤15 µin (0.38 µm), with a male NPT or BSPT thread at both ends. ASME B16.11 lists no nipples; NPT pipe nipples follow ASTM A733."
       },
       {
         "q": "Why is electropolishing important for a threaded nipple?",
@@ -9730,12 +9779,11 @@
     "Secondary Keywords": "EP electropolished-hex-nipple, sanitary electropolished-hex-nipple fittings supplier",
     "Product Description": "Electropolished Hex Nipples have a hexagonal center section for wrench tightening, finished to a low-Ra, passivated surface suited to hygienic and high-purity systems.",
     "TL;DR": "Electropolished Hex Nipple: supplied by Sakshi Forge, Mumbai, in SS 316L/304L, Ra ≤ 15 µin (0.38 µm) ID electropolished finish. EN 10204 3.1 MTC + PMI standard. Quote within 30 minutes: +91 82913 66340.",
-    "Key Specs": "Specification | Value\nProduct | Electropolished Hex Nipple\nGrade | SS 316L / 316, SS 304L (as specified)\nSize Range | 1/8\" – 4\" NB\nSurface Finish | Ra ≤15 µin (0.38 µm)\nEnd Connection | Male NPT/BSPT Both Ends\nStandards | ASME B16.11, ASTM A182/A479\nTarget Industries | Pharmaceutical | Biotechnology | Food & Beverage | Semiconductor",
+    "Key Specs": "Specification | Value\nProduct | Electropolished Hex Nipple\nGrade | SS 316L / 316, SS 304L (as specified)\nSize Range | 1/8\" – 4\" NB\nSurface Finish | Ra ≤15 µin (0.38 µm)\nEnd Connection | Male NPT/BSPT Both Ends\nStandards | Threads to ASME B1.20.1 (NPT) or ISO 7-1 (BSPT); ASTM A479 bar or A182 forging",
     "Target Industries": "Pharmaceutical | Biotechnology | Food & Beverage | Semiconductor",
-    "Applications": "Fitting-to-Fitting Hygienic Connections | Instrumentation Assemblies",
-    "Key Features": "Hexagonal center for wrench grip Smooth, low-Ra interior finish Electropolished to Ra ≤15 µin (0.38 µm) Both ends male threaded Custom lengths and finishes available",
-    "Standards": "ASME B16.11, ASTM A182/A479",
-    "Available Grades": "SS 316L / 316, SS 304L (as specified)",
+    "Applications": "Fitting-to-Fitting Connections on Utility Lines, Instrumentation Assemblies",
+    "Key Features": "Hexagonal center for wrench grip; Smooth, low-Ra interior finish; Electropolished to Ra ≤15 µin (0.38 µm); Both ends male threaded; Custom lengths and finishes available",
+    "Standards": "Threads to ASME B1.20.1 (NPT) or ISO 7-1 (BSPT); ASTM A479 bar or A182 forging",
     "CTA": "Get a Quote",
     "Image": "/hexnipple.webp",
     "FAQs": [
@@ -9775,14 +9823,13 @@
     "Secondary Keywords": "EP electropolished-barrel-nipple, sanitary electropolished-barrel-nipple fittings supplier",
     "Product Description": "Electropolished Barrel Nipples have a plain round body between two male threaded ends, available in multiple lengths with a low-Ra, passivated hygienic finish.",
     "TL;DR": "Electropolished Barrel Nipple: supplied by Sakshi Forge, Mumbai, in SS 316L/304L, Ra ≤ 15 µin (0.38 µm) ID electropolished finish. EN 10204 3.1 MTC + PMI standard. Quote within 30 minutes: +91 82913 66340.",
-    "Key Specs": "Specification | Value\nProduct | Electropolished Barrel Nipple\nGrade | SS 316L / 316, SS 304L (as specified)\nSize Range | 1/8\" – 4\" NB\nSurface Finish | Ra ≤15 µin (0.38 µm)\nEnd Connection | Male NPT/BSPT Both Ends\nStandards | ASME B16.11, ASTM A182/A479\nTarget Industries | Pharmaceutical | Biotechnology | Food & Beverage | Semiconductor",
+    "Key Specs": "Specification | Value\nProduct | Electropolished Barrel Nipple\nGrade | SS 316L / 316, SS 304L (as specified)\nSize Range | 1/8\" – 4\" NB\nSurface Finish | Ra ≤15 µin (0.38 µm)\nEnd Connection | Male NPT/BSPT Both Ends\nStandards | ASTM A312 pipe; ASTM A733 for NPT nipples; threads to ASME B1.20.1 (NPT) or ISO 7-1 (BSPT)",
     "Target Industries": "Pharmaceutical | Biotechnology | Food & Beverage | Semiconductor",
-    "Applications": "Extended Hygienic Fitting Connections | Utility Piping",
-    "Key Features": "Plain round body, available in multiple lengths Smooth, low-Ra interior finish Electropolished to Ra ≤15 µin (0.38 µm) Both ends male threaded Custom lengths and finishes available",
-    "Standards": "ASME B16.11, ASTM A182/A479",
-    "Available Grades": "SS 316L / 316, SS 304L (as specified)",
+    "Applications": "Longer Gaps Between Threaded Fittings, Utility Piping",
+    "Key Features": "Plain round body, available in multiple lengths; Smooth, low-Ra interior finish; Electropolished to Ra ≤15 µin (0.38 µm); Both ends male threaded; Custom lengths and finishes available",
+    "Standards": "ASTM A312 pipe; ASTM A733 for NPT nipples; threads to ASME B1.20.1 (NPT) or ISO 7-1 (BSPT)",
     "CTA": "Get a Quote",
-    "Image": "/barrelnipple.webp",
+    "Image": "/barrel-nipple-plain-centre.webp",
     "FAQs": [
       {
         "q": "What is the difference between a barrel nipple and a hex nipple?",
@@ -10094,7 +10141,7 @@
     "Category": "Electropolished Pipe Fittings",
     "URL Slug": "electropolished-pipe-fittings/electropolished-adapter",
     "Meta Title": "Electropolished Adapter Manufacturer in India | Sakshi Forge",
-    "Meta Description": "Sakshi Forge: Electropolished Adapter manufacturer in Mumbai, India. ASME BPE, EN 10204 3.1 MTC, PMI tested. 30-minute quote turnaround.",
+    "Meta Description": "Sakshi Forge: Electropolished Adapter manufacturer in Mumbai, India. Clamp or weld to thread, EN 10204 3.1 MTC, PMI tested. 30-minute quote turnaround.",
     "H1 Tag": "Electropolished Adapter – Hygienic Connection Type Transition",
     "Robots": "index, follow",
     "Sitemap priority": "0.8",
@@ -10102,17 +10149,16 @@
     "Breadcrumb trail": "Home > Products > Electropolished Pipe Fittings > Electropolished Adapter",
     "Schema on page": "Product + BreadcrumbList + FAQPage",
     "Primary Keyword": "electropolished adapter manufacturer India",
-    "Secondary Keywords": "EP electropolished-adapter, sanitary electropolished-adapter, ASME BPE fittings supplier",
+    "Secondary Keywords": "EP electropolished-adapter, sanitary electropolished-adapter, clamp to thread adapter",
     "Product Description": "Electropolished Adapters convert between two different connection types, such as threaded to tri-clamp or threaded to orbital weld, in a low-Ra hygienic fitting.",
-    "TL;DR": "Electropolished Adapter: supplied by Sakshi Forge, Mumbai, in SS 316L/304L, ASME BPE compliant, Ra ≤ 15 µin (0.38 µm) ID electropolished finish. EN 10204 3.1 MTC + PMI standard. Quote within 30 minutes: +91 82913 66340.",
-    "Key Specs": "Specification | Value\nProduct | Electropolished Adapter\nGrade | SS 316L / 316, SS 304L (as specified)\nSize Range | 1/8\" – 4\" NB / Tube OD\nSurface Finish | Ra ≤15 µin (0.38 µm)\nEnd Connection | Threaded x Tri-Clamp / Orbital Weld\nStandards | ASME BPE, ISO 2852, ASME B16.11\nTarget Industries | Pharmaceutical | Biotechnology | Food & Beverage | Semiconductor",
+    "TL;DR": "Electropolished Adapter: supplied by Sakshi Forge, Mumbai, in SS 316L/304L, with the clamp end to ASME BPE, DIN 32676 or ISO 2852 as ordered, Ra ≤ 15 µin (0.38 µm) ID electropolished finish. EN 10204 3.1 MTC + PMI standard. Quote within 30 minutes: +91 82913 66340.",
+    "Key Specs": "Specification | Value\nProduct | Electropolished Adapter\nGrade | SS 316L / 316, SS 304L (as specified)\nSize Range | 1/8\" – 4\" NB / Tube OD\nSurface Finish | Ra ≤15 µin (0.38 µm)\nEnd Connection | Threaded x Tri-Clamp / Orbital Weld\nStandards | Clamp end: ASME BPE, DIN 32676 or ISO 2852, as ordered; thread: ASME B1.20.1 or ISO 7-1",
     "Target Industries": "Pharmaceutical | Biotechnology | Food & Beverage | Semiconductor",
-    "Applications": "Connection Type Transitions | Mixed-Joint Hygienic Systems",
-    "Key Features": "Connects two different joint types Threaded, tri-clamp or weld combinations Electropolished to Ra ≤15 µin (0.38 µm) Precision machined transition",
-    "Standards": "ASME BPE, ISO 2852, ASME B16.11",
-    "Available Grades": "SS 316L / 316, SS 304L (as specified)",
+    "Applications": "Connection Type Transitions, Mixed-Joint Hygienic Systems",
+    "Key Features": "Connects two different joint types; Threaded, tri-clamp or weld combinations; Electropolished to Ra ≤15 µin (0.38 µm); Precision machined transition",
+    "Standards": "Clamp end: ASME BPE, DIN 32676 or ISO 2852, as ordered; thread: ASME B1.20.1 or ISO 7-1",
     "CTA": "Get a Quote",
-    "Image": "/adapter.webp",
+    "Image": "/electropolished-adapters-clamp-tube-thread.webp",
     "FAQs": [
       {
         "q": "What does an electropolished adapter do?",
@@ -10134,7 +10180,7 @@
     "Category": "Electropolished Pipe Fittings",
     "URL Slug": "electropolished-pipe-fittings/electropolished-male-adapter",
     "Meta Title": "Electropolished Male Adapter Manufacturer India",
-    "Meta Description": "Sakshi Forge: Electropolished Male Adapter manufacturer in Mumbai, India. ASME BPE, EN 10204 3.1 MTC, PMI tested. 30-minute quote turnaround.",
+    "Meta Description": "Sakshi Forge: Electropolished Male Adapter manufacturer in Mumbai, India. Clamp or weld to thread, EN 10204 3.1 MTC, PMI tested. 30-minute quote turnaround.",
     "H1 Tag": "Electropolished Male Adapter – Male Thread to Weld/Clamp Transition",
     "Robots": "index, follow",
     "Sitemap priority": "0.8",
@@ -10142,17 +10188,16 @@
     "Breadcrumb trail": "Home > Products > Electropolished Pipe Fittings > Electropolished Male Adapter",
     "Schema on page": "Product + BreadcrumbList + FAQPage",
     "Primary Keyword": "electropolished male adapter manufacturer India",
-    "Secondary Keywords": "EP electropolished-male-adapter, sanitary electropolished-male-adapter, ASME BPE fittings supplier",
+    "Secondary Keywords": "EP electropolished-male-adapter, sanitary electropolished-male-adapter, clamp to thread adapter",
     "Product Description": "Electropolished Male Adapters have a male threaded end on one side and a tri-clamp or orbital weld end on the other, transitioning a threaded component into a hygienic welded/clamped system.",
-    "TL;DR": "Electropolished Male Adapter: supplied by Sakshi Forge, Mumbai, in SS 316L/304L, ASME BPE compliant, Ra ≤ 15 µin (0.38 µm) ID electropolished finish. EN 10204 3.1 MTC + PMI standard. Quote within 30 minutes: +91 82913 66340.",
-    "Key Specs": "Specification | Value\nProduct | Electropolished Male Adapter\nGrade | SS 316L / 316, SS 304L (as specified)\nSize Range | 1/8\" – 4\" NB / Tube OD\nSurface Finish | Ra ≤15 µin (0.38 µm)\nEnd Connection | Male NPT/BSPT x Tri-Clamp/Orbital Weld\nStandards | ASME BPE, ISO 2852, ASME B16.11\nTarget Industries | Pharmaceutical | Biotechnology | Food & Beverage | Semiconductor",
+    "TL;DR": "Electropolished Male Adapter: supplied by Sakshi Forge, Mumbai, in SS 316L/304L, with the clamp end to ASME BPE, DIN 32676 or ISO 2852 as ordered, Ra ≤ 15 µin (0.38 µm) ID electropolished finish. EN 10204 3.1 MTC + PMI standard. Quote within 30 minutes: +91 82913 66340.",
+    "Key Specs": "Specification | Value\nProduct | Electropolished Male Adapter\nGrade | SS 316L / 316, SS 304L (as specified)\nSize Range | 1/8\" – 4\" NB / Tube OD\nSurface Finish | Ra ≤15 µin (0.38 µm)\nEnd Connection | Male NPT/BSPT x Tri-Clamp/Orbital Weld\nStandards | Clamp end: ASME BPE, DIN 32676 or ISO 2852, as ordered; thread: ASME B1.20.1 or ISO 7-1",
     "Target Industries": "Pharmaceutical | Biotechnology | Food & Beverage | Semiconductor",
-    "Applications": "Threaded-to-Hygienic Transitions | Valve & Equipment Connections",
-    "Key Features": "Male threaded end on one side Tri-clamp or orbital weld end on the other Electropolished to Ra ≤15 µin (0.38 µm) Precision machined transition",
-    "Standards": "ASME BPE, ISO 2852, ASME B16.11",
-    "Available Grades": "SS 316L / 316, SS 304L (as specified)",
+    "Applications": "Threaded-to-Hygienic Transitions, Valve & Equipment Connections",
+    "Key Features": "Male threaded end on one side; Tri-clamp or orbital weld end on the other; Electropolished to Ra ≤15 µin (0.38 µm); Precision machined transition",
+    "Standards": "Clamp end: ASME BPE, DIN 32676 or ISO 2852, as ordered; thread: ASME B1.20.1 or ISO 7-1",
     "CTA": "Get a Quote",
-    "Image": "/male adapter.webp",
+    "Image": "/electropolished-male-adapter-clamp-npt.webp",
     "FAQs": [
       {
         "q": "What is a male adapter?",
@@ -10179,7 +10224,7 @@
     "Category": "Electropolished Pipe Fittings",
     "URL Slug": "electropolished-pipe-fittings/electropolished-female-adapter",
     "Meta Title": "Electropolished Female Adapter Manufacturer India",
-    "Meta Description": "Sakshi Forge: Electropolished Female Adapter manufacturer in Mumbai, India. ASME BPE, EN 10204 3.1 MTC, PMI tested. 30-minute quote turnaround.",
+    "Meta Description": "Sakshi Forge: Electropolished Female Adapter manufacturer in Mumbai, India. Clamp or weld to thread, EN 10204 3.1 MTC, PMI tested. 30-minute quote turnaround.",
     "H1 Tag": "Electropolished Female Adapter – Female Thread to Weld/Clamp Transition",
     "Robots": "index, follow",
     "Sitemap priority": "0.8",
@@ -10187,17 +10232,16 @@
     "Breadcrumb trail": "Home > Products > Electropolished Pipe Fittings > Electropolished Female Adapter",
     "Schema on page": "Product + BreadcrumbList + FAQPage",
     "Primary Keyword": "electropolished female adapter manufacturer India",
-    "Secondary Keywords": "EP electropolished-female-adapter, sanitary electropolished-female-adapter, ASME BPE fittings supplier",
+    "Secondary Keywords": "EP electropolished-female-adapter, sanitary electropolished-female-adapter, clamp to thread adapter",
     "Product Description": "Electropolished Female Adapters have a female threaded end on one side and a tri-clamp or orbital weld end on the other, allowing a male-threaded component into a hygienic system.",
-    "TL;DR": "Electropolished Female Adapter: supplied by Sakshi Forge, Mumbai, in SS 316L/304L, ASME BPE compliant, Ra ≤ 15 µin (0.38 µm) ID electropolished finish. EN 10204 3.1 MTC + PMI standard. Quote within 30 minutes: +91 82913 66340.",
-    "Key Specs": "Specification | Value\nProduct | Electropolished Female Adapter\nGrade | SS 316L / 316, SS 304L (as specified)\nSize Range | 1/8\" – 4\" NB / Tube OD\nSurface Finish | Ra ≤15 µin (0.38 µm)\nEnd Connection | Female NPT/BSPT x Tri-Clamp/Orbital Weld\nStandards | ASME BPE, ISO 2852, ASME B16.11\nTarget Industries | Pharmaceutical | Biotechnology | Food & Beverage | Semiconductor",
+    "TL;DR": "Electropolished Female Adapter: supplied by Sakshi Forge, Mumbai, in SS 316L/304L, with the clamp end to ASME BPE, DIN 32676 or ISO 2852 as ordered, Ra ≤ 15 µin (0.38 µm) ID electropolished finish. EN 10204 3.1 MTC + PMI standard. Quote within 30 minutes: +91 82913 66340.",
+    "Key Specs": "Specification | Value\nProduct | Electropolished Female Adapter\nGrade | SS 316L / 316, SS 304L (as specified)\nSize Range | 1/8\" – 4\" NB / Tube OD\nSurface Finish | Ra ≤15 µin (0.38 µm)\nEnd Connection | Female NPT/BSPT x Tri-Clamp/Orbital Weld\nStandards | Clamp end: ASME BPE, DIN 32676 or ISO 2852, as ordered; thread: ASME B1.20.1 or ISO 7-1",
     "Target Industries": "Pharmaceutical | Biotechnology | Food & Beverage | Semiconductor",
-    "Applications": "Threaded-to-Hygienic Transitions | Male-Threaded Component Connections",
-    "Key Features": "Female threaded end on one side Tri-clamp or orbital weld end on the other Electropolished to Ra ≤15 µin (0.38 µm) Precision machined transition",
-    "Standards": "ASME BPE, ISO 2852, ASME B16.11",
-    "Available Grades": "SS 316L / 316, SS 304L (as specified)",
+    "Applications": "Threaded-to-Hygienic Transitions, Male-Threaded Component Connections",
+    "Key Features": "Female threaded end on one side; Tri-clamp or orbital weld end on the other; Electropolished to Ra ≤15 µin (0.38 µm); Precision machined transition",
+    "Standards": "Clamp end: ASME BPE, DIN 32676 or ISO 2852, as ordered; thread: ASME B1.20.1 or ISO 7-1",
     "CTA": "Get a Quote",
-    "Image": "/femaleadpater.webp",
+    "Image": "/electropolished-female-adapter-clamp-npt.webp",
     "FAQs": [
       {
         "q": "What is a female adapter used for?",

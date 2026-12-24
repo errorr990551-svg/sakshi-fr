@@ -141,11 +141,16 @@ export function flangeMat(g) {
 }
 const fittingMat = (g) => !g ? 'ASTM A403 WP316L-S' : g.fam === 'aus' ? (/^\d{3}[A-Za-z]*$/.test(g.name) ? `ASTM A403 WP${g.name}-S` : `ASTM A403, UNS ${g.uns}`) : g.fam === 'duplex' ? `ASTM A815, UNS ${g.uns}` : `${g.name} to the purchaser's specification`;
 
+// ASME B16.11 lists elbows, tees, crosses, couplings, caps, plugs, bushings and bosses. Outlets, unions, swage nipples
+// and bull plugs have their own MSS standard; nipples, adapters, return bends, laterals and rings have no B16.11 table.
+const forgedStd = (n) => /olet|outlet/i.test(n) ? 'MSS SP-97' : /union/i.test(n) ? 'MSS SP-83' : /swage|bull plug/i.test(n) ? 'MSS SP-95'
+  : /nipple|adapter|return bend|lateral|\bring\b/i.test(n) ? '' : 'ASME B16.11';
+
 const SPEC = {
   bar: (g) => g?.fam === 'duplex' ? 'ASTM A276 / A479' : g?.fam === 'ph' ? 'ASTM A564' : g?.fam === 'ni' || g?.fam === 'ti' ? 'the ASTM B bar specification for this alloy' : 'ASTM A276 (general) or A479 (pressure parts)',
   pipe: (g) => g?.fam === 'duplex' ? 'ASTM A790' : g?.fam === 'ph' ? 'the purchaser\'s specification (PH grades are not A312 grades)' : 'ASTM A312',
   sheet: (g) => alloyB(g, 'plate/sheet') || (g?.fam === 'ph' ? 'ASTM A693' : 'ASTM A240'), coil: (g) => alloyB(g, 'strip/coil') || (g?.fam === 'ph' ? 'ASTM A693' : 'ASTM A240'), shim: () => 'ASTM A240 / A666', angle: () => 'ASTM A276',
-  flange: (g) => g?.fam === 'ni' ? 'ASME B16.5 / ASTM B564' : 'ASME B16.5 / ASTM A182', forged: () => 'ASME B16.11 / ASTM A182',
+  flange: (g) => g?.fam === 'ni' ? 'ASME B16.5 / ASTM B564' : 'ASME B16.5 / ASTM A182', forged: (g, n) => [forgedStd(n), 'ASTM A182'].filter(Boolean).join(' / '),
   buttweld: (g) => g?.fam === 'duplex' ? 'ASME B16.9 / ASTM A815' : 'ASME B16.9 / ASTM A403',
   dairy: () => 'ASME BPE or the drawing standard', fastener: (g) => g && g.fam !== 'aus' ? 'ISO 4014/4017 or ASME B18.2.1 dimensions; material to the alloy\'s own specification' : 'ISO 3506-1 / ASTM F593', stud: () => 'ASTM A193 / A194', tube: () => 'ASTM A269 / A213',
 };
@@ -213,6 +218,8 @@ export function buildBuyerSpec(p) {
   const b165 = form === 'flange' && g && g.b165 ? `, ASME B16.5 material group ${g.b165} (the group picks the pressure–temperature rating table)` : '';
   const gradeLine = g ? `${name} in ${g.name}: UNS ${g.uns}${g.en ? `, EN ${g.en}` : ''}${g.pren ? `, PREN about ${g.pren}` : ''}${b165}. ${g.note[0].toUpperCase()}${g.note.slice(1)}.`
     : generic ? `Core grades and their other names: ${BASE4.map((x) => `${x.name} = UNS ${x.uns} / EN ${x.en}`).join('; ')}.` : '';
+  const spec = SPEC[form] ? SPEC[form](g, name) : '';
+  const checks = form === 'forged' && !/B16\.11/.test(spec) ? CHECKS.forged.map((c) => c.replace('ASME B16.11', 'the standard or drawing named on the order')) : CHECKS[form];
   let calc = null;
   // no grade named and not a generic page: no density can be assumed
   if ((g || generic || cs) && ['bar', 'pipe', 'tube', 'sheet', 'shim', 'coil', 'angle'].includes(form)) calc = weightCalc(form, g, cs, name);
@@ -220,12 +227,12 @@ export function buildBuyerSpec(p) {
   return {
     form,
     grade: g,
-    spec: SPEC[form] ? SPEC[form](g) : '',
+    spec,
     gradeLine,
     calc,
     po: poLine(p, form, g),
     // one form check per page, picked by name, so pages of one form don't all repeat the same list; the full list is on /procurement-tools/
-    checks: [g && g.L ? `Carbon on the 3.1 certificate of the ${name} is 0.030% or less, as ${g.name} requires.` : `Heat number on the 3.1 certificate matches the marking or tag on each ${name} piece.`, CHECKS[form][[...name].reduce((h, c) => h + c.charCodeAt(0), 0) % CHECKS[form].length]],
-    rfqItem: { product: name, grade: g ? g.name : '', standard: SPEC[form] ? SPEC[form](g) : '', size: '', qty: '', unit: ['bar', 'pipe', 'tube', 'angle'].includes(form) ? 'm' : ['sheet', 'shim', 'coil'].includes(form) ? 'kg' : 'pcs' },
+    checks: [g && g.L ? `Carbon on the 3.1 certificate of the ${name} is 0.030% or less, as ${g.name} requires.` : `Heat number on the 3.1 certificate matches the marking or tag on each ${name} piece.`, checks[[...name].reduce((h, c) => h + c.charCodeAt(0), 0) % checks.length]],
+    rfqItem: { product: name, grade: g ? g.name : '', standard: spec, size: '', qty: '', unit: ['bar', 'pipe', 'tube', 'angle'].includes(form) ? 'm' : ['sheet', 'shim', 'coil'].includes(form) ? 'kg' : 'pcs' },
   };
 }

@@ -59,3 +59,17 @@ test('forged-fitting order line follows the fitting named', () => {
   assert.match(po('Swage Nipple (Concentric)'), /MSS SP-95/);
   assert.match(po('Street Elbow'), /male × female/);
 });
+
+test('forged-fitting standard follows the fitting named', () => {
+  const card = (name) => buildBuyerSpec({ Category: 'Forged Fittings', 'Product Name': name });
+  for (const n of ['Coupling', 'Street Elbow', 'Hex Bushing', 'Equal Tee', 'Socket Weld Boss']) assert.equal(card(n).spec, 'ASME B16.11 / ASTM A182', n);
+  assert.equal(card('Reducing Union').spec, 'MSS SP-83 / ASTM A182');
+  assert.equal(card('Weldolet').spec, 'MSS SP-97 / ASTM A182');
+  assert.equal(card('Bull Plug').spec, 'MSS SP-95 / ASTM A182');
+  assert.equal(card('Swage Nipple (Eccentric)').rfqItem.standard, 'MSS SP-95 / ASTM A182');
+  for (const n of ['Hex Nipple', 'Reducing Nipple', 'Adapter', 'Male Adapter', '180° Return Bend', 'Lateral Tee', 'Spacer Ring']) {
+    const c = card(n);
+    assert.equal(c.spec, 'ASTM A182', n);
+    assert.doesNotMatch(JSON.stringify([c.spec, c.po, c.checks, c.rfqItem]), /B16\.11/, n);
+  }
+});

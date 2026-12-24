@@ -28,6 +28,13 @@
 // Bluefin stainless nipple sheet 2026; Engineering ToolBox NPT and class/schedule pages; Wermac spade and ring spacer pages (ASME B16.48);
 // ASME contents lists of B16.11-2021, B16.48-2015, B31J-2023 and B31.3-2022. Worked out here: plain centre = length - two useful threads;
 // gap = length - two make-ups; wall under thread = (IS 554 minor diameter - bore) / 2; ring weight at 7.93 g/cm3. Drawings in public/diagrams are ours.
+// Batch 2026-12-24 (pages that named the wrong standard): hex nipple, reducing nipple, both swage nipples, 180 degree return bend, adapter,
+// male adapter. ASME's contents list of B16.11-2021 has none of them. All opened 2026-12-24: IS 1239 (Part 2):2011 Tables 5, 28 and 29 and IS 554:1999
+// (law.resource.org); ISO 4144:2003 preview pages, Tables 1 to 3 (standards.iteh.ai); ASTM store pages A182-26b, A403-26b, A479-26; Wermac swage nipple
+// (MSS SP-95), reducer and return bend (ASME B16.9) charts, end codes and TF/BF text; Engineering ToolBox NPT, class/schedule and pipe size pages.
+// Worked out here: bore = pipe OD - 2 walls; open area = (small bore / large bore) squared; offset = (large OD - small OD) / 2; gap between legs =
+// centres - pipe OD; thread still showing = thread length - make-up. IS 1239 Table 28 prints the 25 NB hexagon as 20 mm; only 10 fits its length.
+// Drawings in public/diagrams are ours.
 const CTA = { label: 'Request a plug quotation', href: '/contact-us/' };
 const CTA_F = { label: 'Request a fitting quotation', href: '/contact-us/' };
 const SRC = 'Dimensions as published by Wermac from ASME B16.11; confirm them against the edition named on your order.';
@@ -2912,7 +2919,7 @@ export const FORGED_GUIDES = {
           "Gauge the female thread with an NPT plug gauge; measure the socket depth, or check the butt weld end against the pipe.",
           "Confirm the length and diameters against the approved drawing, and the grade and heat number against the certificate.",
           "Mistake: ordering \"female adapter, NPS 1\" without saying what the other end is.",
-          "Mistake: a BSP or ISO 7-1 female thread where the mating part is NPT.",
+          "Mistake: a BSP or ISO 7-1 female thread where the mating part is NPT. An [adapter](/forged-fittings/adapter/) with one thread of each kind joins the two.",
           "Mistake: fitting an adapter where a union is needed because the joint will be opened."
         ],
         "cta": {
@@ -3652,6 +3659,767 @@ export const FORGED_GUIDES = {
       "https://www.wermac.org/flanges/dimensions_spades_ring-spacer_paddle-blind_paddle-spacer.html",
       "https://www.wermac.org/flanges/flanges_special_spectacle-blinds_spades_ring-spacers_paddle-spacers.html",
       "https://www.asme.org/getmedia/29d40f25-33c4-4107-b9f3-e60843c219b6/35834.pdf"
+    ]
+  },
+  'forged-fittings/hex-nipple': {
+    "updated": "2026-12-24",
+    "sections": [
+      {
+        "h2": "Which Standard Covers a Hex Nipple?",
+        "paragraphs": [
+          "Not ASME B16.11. The contents list of its 2021 edition names elbows, tees, couplings, caps, plugs and bushings, but no nipples. What you can name depends on the thread."
+        ],
+        "bullets": [
+          "BSPT in stainless: ISO 4144. It lists hexagon nipples as type N1 (equal) and N2 (reducing), with threads to ISO 7-1.",
+          "BSPT in Indian sizes: IS 1239 (Part 2), Table 28, shown below. That standard never mentions stainless steel, so give the grade and its ASTM standard on a line of their own.",
+          "NPT: the thread is ASME B1.20.1. B16.11 has no sizes to go with it, so write the overall length and the bore."
+        ]
+      },
+      {
+        "h2": "Hex Nipple Size Chart in mm",
+        "paragraphs": [
+          "These are the equal hexagon nipples of IS 1239 (Part 2), from 1/8 to 4 in. The length is the least the standard allows, and the bore is the largest."
+        ],
+        "figure": {
+          "src": "/diagrams/hex-nipple-dimensions.svg",
+          "alt": "Side and end view of a 25 NB hex nipple: two 21 mm threads and a 10 mm hexagon make 52 mm, 35.3 mm across the flats, 25 mm bore",
+          "width": 640,
+          "height": 404,
+          "caption": "25 NB hex nipple to IS 1239 (Part 2), to scale: length A, width across flats B and bore C."
+        },
+        "table": {
+          "caption": "Equal hexagon nipples in mm: shortest overall length A, width across flats B and largest bore C. IS 1239 (Part 2):2011, Table 28",
+          "head": ["Nominal bore", "NPS", "Length A", "Across flats B", "Bore C"],
+          "rows": [
+            ["6", "1/8", "25", "13.1", "5.5"],
+            ["8", "1/4", "31", "15.5", "6.5"],
+            ["10", "3/8", "33", "17.9", "9.5"],
+            ["15", "1/2", "43", "23", "12.5"],
+            ["20", "3/4", "48", "27.8", "19"],
+            ["25", "1", "52", "35.3", "25"],
+            ["32", "1-1/4", "59", "47.2", "32"],
+            ["40", "1-1/2", "61", "52", "38"],
+            ["50", "2", "68", "61.1", "51"],
+            ["65", "2-1/2", "80", "79", "64"],
+            ["80", "3", "89", "92", "76"],
+            ["100", "4", "102", "117", "100"]
+          ]
+        },
+        "bullets": [
+          "Length A is two threads plus the hexagon. At 25 NB that is 21 + 10 + 21 = 52 mm.",
+          "The printed table gives the hexagon at 25 NB as 20 mm thick. Every other row adds up to A, and this one only does with 10, so we read the 20 as a misprint."
+        ]
+      },
+      {
+        "h2": "Is There a Class 3000 Hex Nipple?",
+        "paragraphs": [
+          "Catalogues offer them, and some put ASME B16.11 or BS 3799 next to the class. But B16.11 has no dimensions for a nipple, so the class alone does not say how thick the wall will be. The bore does. If an offer names BS 3799, ask for the dimension table that goes with it.",
+          "Engineering ToolBox pairs threaded Class 2000 with Schedule 80 pipe, Class 3000 with Schedule 160 and Class 6000 with XXS. The table turns that into a bore you can write on the order."
+        ],
+        "table": {
+          "caption": "Bore in mm of the pipe that goes with each class of threaded fitting: outside diameter minus two walls. Class and schedule pairs from Engineering ToolBox, pipe sizes from our pipe schedule chart",
+          "head": ["NPS", "Class 2000 (Sch 80)", "Class 3000 (Sch 160)", "Class 6000 (XXS)"],
+          "rows": [
+            ["1/2", "13.9", "11.8", "6.4"],
+            ["3/4", "18.9", "15.6", "11.0"],
+            ["1", "24.3", "20.7", "15.2"],
+            ["1-1/4", "32.5", "29.5", "22.8"],
+            ["1-1/2", "38.1", "34.0", "27.9"],
+            ["2", "49.3", "42.9", "38.2"],
+            ["2-1/2", "59.0", "54.0", "45.0"],
+            ["3", "73.7", "66.6", "58.4"],
+            ["4", "97.2", "87.3", "80.1"]
+          ]
+        },
+        "bullets": [
+          "An IS 1239 nipple may be bored out to 25 mm at NPS 1, against 20.7 mm for Schedule 160. Do not fit one in a Class 3000 line."
+        ]
+      },
+      {
+        "h2": "Forged or Machined From Bar?",
+        "paragraphs": [
+          "Ask, because the material standard changes with the answer. A forged nipple is ordered to ASTM A182. For a nipple machined straight from bar, A182 itself points to the bar standards (clause 1.2). For stainless bar that is ASTM A479, and it covers hexagons. The 3.1 certificate should name the same standard as your order."
+        ]
+      },
+      {
+        "h2": "How Much Pressure Can It Take?",
+        "paragraphs": [
+          "ISO 4144 gives one rating for all its stainless fittings: 20 bar from −20 to 40 °C, 16.5 bar at 100 °C, 15 bar at 150 °C and 14 bar at 200 °C. These are non-shock pressures, and they leave out the loads from the piping.",
+          "B16.11 gives no rating for an NPT nipple. Its strength is the wall left [under the thread](/forged-fittings/close-nipple/), so your engineer has to check the bore and the grade against the design pressure."
+        ]
+      },
+      {
+        "h2": "When Is a Hex Nipple the Wrong Part?",
+        "bullets": [
+          "Neither fitting can turn. A nipple screws into both, so one side has to rotate. Use a [union](/forged-fittings/union/).",
+          "One port only needs a smaller thread. A [hex bushing](/forged-fittings/hex-bushing/) does that inside the port.",
+          "The two ports differ in size. Use a [reducing nipple](/forged-fittings/reducing-nipple/).",
+          "The fittings must stand further apart. A [barrel nipple](/forged-fittings/barrel-nipple/) comes in longer lengths.",
+          "One side is a welded pipe. A [male adapter](/forged-fittings/male-adapter/) does it with one thread instead of two."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: NPS 1 in NPT or BSPT",
+        "paragraphs": [
+          "NPT line: \"Hex nipple, NPS 1, NPT both ends to ASME B1.20.1, bore 20.7 mm (Schedule 160), machined from hexagon bar to ASTM A479 316L, 50 pieces, EN 10204 3.1 certificate.\"",
+          "BSPT line: \"Hexagon nipple, equal, size 1, ISO 4144 type N1, R thread to ISO 7-1, stainless steel 316, 50 pieces, EN 10204 3.1 certificate.\" If the two ends differ, write each one, such as R 1 × 1 NPT."
+        ]
+      },
+      {
+        "h2": "Hex Nipple Checks and Mistakes",
+        "bullets": [
+          "Measure the bore first. At NPS 1 it is 24.3 mm for Schedule 80 and 20.7 mm for Schedule 160, and a caliper shows that at once.",
+          "Gauge both threads. The [NPT and BSPT table](/electropolished-pipe-fittings/electropolished-hex-nipple/) shows how close the two are at each size.",
+          "Compare the certificate with the order: grade, heat number, and A479 or A182.",
+          "Mistake: writing Class 3000 and no bore.",
+          "Mistake: writing \"IS 1239, SS 316\" as if one standard covered both.",
+          "Mistake: turning the nipple with a pipe wrench on its thread. The hexagon is there for the spanner."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://law.resource.org/pub/in/bis/S10/is.1239.2.2011.pdf",
+      "https://cdn.standards.iteh.ai/samples/30111/a50ac69221c24896b091e41bc60a11df/ISO-4144-2003.pdf",
+      "https://store.astm.org/a0182_a0182m-26b.html",
+      "https://store.astm.org/a0479_a0479m-26.html",
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf",
+      "https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html",
+      "https://www.engineeringtoolbox.com/steel-pipes-dimensions-d_43.html"
+    ]
+  },
+  'forged-fittings/reducing-nipple': {
+    "updated": "2026-12-24",
+    "sections": [
+      {
+        "h2": "How Much Flow Does the Small End Leave?",
+        "paragraphs": [
+          "Less than the sizes suggest, because area goes with the square of the bore. The small end of a 1 × 1/2 nipple is half the nominal size of the large end, and it has a third of the area."
+        ],
+        "figure": {
+          "src": "/diagrams/reducing-nipple-bore.svg",
+          "alt": "Four pairs of circles to scale, the small bore inside the large one: 1 × 3/4 62% open, 1 × 1/2 33%, 2 × 1-1/2 62%, 2 × 1 26%",
+          "width": 640,
+          "height": 357,
+          "caption": "Yellow is the bore of the small end, inside the bore of the large end. All four are drawn to the same scale."
+        },
+        "table": {
+          "caption": "Largest bore of a male taper end from ISO 4144:2003, Table 3, and the share of the area the small end leaves open: small bore divided by large bore, squared",
+          "head": ["NPS", "Large end bore (mm)", "Small end bore (mm)", "Area left open"],
+          "rows": [
+            ["1/2 × 1/4", "15.0", "8.0", "28%"],
+            ["1/2 × 3/8", "15.0", "11.5", "59%"],
+            ["3/4 × 1/2", "20.5", "15.0", "54%"],
+            ["1 × 1/2", "26.0", "15.0", "33%"],
+            ["1 × 3/4", "26.0", "20.5", "62%"],
+            ["1-1/2 × 3/4", "40.0", "20.5", "26%"],
+            ["1-1/2 × 1", "40.0", "26.0", "42%"],
+            ["2 × 1", "51.0", "26.0", "26%"],
+            ["2 × 1-1/2", "51.0", "40.0", "62%"],
+            ["3 × 2", "77.5", "51.0", "43%"],
+            ["4 × 3", "101.5", "77.5", "58%"]
+          ]
+        },
+        "bullets": [
+          "One size down leaves 47 to 74% of the area. Two sizes down leaves 23 to 46%.",
+          "ISO 4144 allows a thinner wall on fittings that are not cast, so a machined nipple can have a slightly larger bore.",
+          "On a gauge or instrument line almost nothing flows, so the step does not matter. On a drain, a pump or a filling line it does."
+        ]
+      },
+      {
+        "h2": "Reducing Hex Nipple or Swage Nipple?",
+        "paragraphs": [
+          "Both step from one pipe size to a smaller one, and both have male ends. A reducing hex nipple is short, threaded at each end, with a hexagon for the spanner. A swage nipple is made from seamless pipe or bar, is much longer, and can have plain, bevelled or threaded ends."
+        ],
+        "bullets": [
+          "Two female threads of different size, close together: reducing hex nipple.",
+          "One end has to be welded: [concentric swage nipple](/forged-fittings/swage-nipple-concentric/).",
+          "A horizontal line that must drain or vent: [eccentric swage nipple](/forged-fittings/swage-nipple-eccentric/).",
+          "One of the two ends is a male pipe: see the [three ways to change size](/forged-fittings/reducing-coupling/) on the reducing coupling page."
+        ]
+      },
+      {
+        "h2": "Which Standard Do You Write?",
+        "paragraphs": [
+          "For BSPT in stainless, write ISO 4144 type N2: hexagon nipple, reducing. The Indian standard does not help here. IS 1239 (Part 2) has a hexagon nipple in Table 28, but only with equal ends. ASME B16.11-2021 lists no nipples of any kind.",
+          "So an NPT reducing nipple is ordered by description: both sizes, the thread at each end to ASME B1.20.1, the bore and the length."
+        ]
+      },
+      {
+        "h2": "Which Bore Should You Ask For?",
+        "paragraphs": [
+          "Let the small end decide. It has the least metal, so it sets both the wall and the flow. The pipe that goes with threaded Class 3000 is Schedule 160, which has a bore of 11.8 mm at NPS 1/2. The [hex nipple page](/forged-fittings/hex-nipple/) lists the bore for each size and class.",
+          "A straight hole of that size through a 1 × 1/2 nipple leaves extra metal at the large end, which does no harm. If you want each end bored to suit its own pipe, write \"stepped bore\" and give both figures."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: 1 × 1/2 in NPT",
+        "paragraphs": [
+          "Example line: \"Reducing hex nipple, NPS 1 × 1/2, NPT both ends to ASME B1.20.1, straight bore 11.8 mm, machined from hexagon bar to ASTM A479 316L, 25 pieces, EN 10204 3.1 certificate.\"",
+          "Write the larger size first. If the threads differ, name each one beside its size: 1 NPT × R 1/2."
+        ]
+      },
+      {
+        "h2": "Reducing Nipple Checks and Mistakes",
+        "bullets": [
+          "Gauge both ends, and look at the small thread for dents: it has less metal behind it.",
+          "Measure the bore from the small end and compare it with the order.",
+          "With a stepped bore, look through it against the light. The two holes should share one centre.",
+          "Mistake: writing one size only, or the small size first.",
+          "Mistake: making a big step out of two reducing nipples and a coupling. Every extra thread is one more place to leak.",
+          "Mistake: using one on a horizontal pump suction, where the step can hold a pocket of gas."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://cdn.standards.iteh.ai/samples/30111/a50ac69221c24896b091e41bc60a11df/ISO-4144-2003.pdf",
+      "https://law.resource.org/pub/in/bis/S10/is.1239.2.2011.pdf",
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf",
+      "https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html",
+      "https://store.astm.org/a0479_a0479m-26.html",
+      "https://www.wermac.org/fittings/buttweld_fittings_part4.html"
+    ]
+  },
+  'forged-fittings/swage-nipple-concentric': {
+    "updated": "2026-12-24",
+    "sections": [
+      {
+        "h2": "Swage Nipple or Butt Weld Reducer?",
+        "paragraphs": [
+          "Take the swage nipple when one end has to be threaded or has to go into a socket. A reducer to ASME B16.9 is bevelled at both ends, so it can only be butt welded.",
+          "It is also the longer part. At NPS 2 × 1 a swage nipple is 165.1 mm long and a reducer is 76 mm. The extra length is straight pipe at each end, which is what a thread or a socket needs."
+        ],
+        "figure": {
+          "src": "/diagrams/swage-nipple-reducer.svg",
+          "alt": "Sections of an NPS 2 × 1 swage nipple, 165.1 mm long with one bevelled and one threaded end, and of a 76 mm butt weld reducer",
+          "width": 640,
+          "height": 649,
+          "caption": "NPS 2 × 1 as a swage nipple and as a butt weld reducer, in section and to the same scale. The shape of the taper is only an example."
+        },
+        "table": {
+          "caption": "End-to-end length of swage nipples to MSS SP-95 and of butt weld reducers to ASME B16.9, as published by Wermac",
+          "head": ["Large end (NPS)", "Swage nipple (in)", "Swage nipple (mm)", "B16.9 reducer (mm)"],
+          "rows": [
+            ["1/2", "2-3/4", "69.9", "none listed"],
+            ["3/4", "3", "76.2", "38"],
+            ["1", "3-1/2", "88.9", "51"],
+            ["1-1/4", "4", "101.6", "51"],
+            ["1-1/2", "4-1/2", "114.3", "64"],
+            ["2", "6-1/2", "165.1", "76"],
+            ["2-1/2", "7", "177.8", "89"],
+            ["3", "8", "203.2", "89"],
+            ["4", "9", "228.6", "102"]
+          ]
+        },
+        "bullets": [
+          "Only the large end sets the length. A 2 × 1-1/2 and a 2 × 1/2 swage nipple are both 165.1 mm long."
+        ]
+      },
+      {
+        "h2": "What Do BLE, PSE and TSE Mean?",
+        "paragraphs": [
+          "The first letter is the type of end: P for plain, B for bevelled, T for threaded. The other two say where it is: LE is the large end, SE the small end and BE both ends. Unless both ends are the same, a swage nipple needs two codes."
+        ],
+        "table": {
+          "caption": "End codes as explained by Wermac, with the joint each pair makes",
+          "head": ["Code", "Large end", "Small end", "Joins"],
+          "rows": [
+            ["BLE/TSE", "Bevelled", "Threaded", "Butt welded line to a threaded valve"],
+            ["BLE/PSE", "Bevelled", "Plain", "Butt welded line to a socket"],
+            ["PLE/TSE", "Plain", "Threaded", "Socket welded line to a threaded port"],
+            ["TBE", "Threaded", "Threaded", "Two female threads"],
+            ["PBE", "Plain", "Plain", "Two sockets"],
+            ["BBE", "Bevelled", "Bevelled", "Two butt welds"]
+          ]
+        },
+        "bullets": [
+          "PLE/TLE is a slip to look for. Both codes name the large end; PLE/TSE is the form that makes sense."
+        ]
+      },
+      {
+        "h2": "How Do You Choose the Wall?",
+        "paragraphs": [
+          "By schedule, not by class. Wermac gives swage nipples the working pressure of straight seamless pipe with the same wall, and lists STD, XS, Schedule 160 and XXS.",
+          "Each end should match the pipe it joins, so one swage nipple can carry two schedules, large end first: Schedule 40S × 80S. A threaded small end is the usual reason for the heavier wall, because [the thread is cut into it](/forged-fittings/close-nipple/)."
+        ]
+      },
+      {
+        "h2": "What Goes on the Material Line?",
+        "paragraphs": [
+          "It depends on how the part is made. If it starts as seamless pipe, the base material is ASTM A312. If it is machined from bar, it is ASTM A479. A finished fitting can also be certified to ASTM A403, which covers wrought stainless fittings for pressure piping. Ask which one is offered, and check that your piping class accepts it."
+        ]
+      },
+      {
+        "h2": "When Is Concentric the Wrong Choice?",
+        "paragraphs": [
+          "On a horizontal line that has to vent or drain. The small pipe sits in the middle of the large one, so gas can collect above it and liquid below it. Wermac gives the usual rule for reducers: concentric in vertical lines, eccentric in horizontal ones. So on a level line, use an [eccentric swage nipple](/forged-fittings/swage-nipple-eccentric/)."
+        ],
+        "bullets": [
+          "Both ends butt welded and little space: a [butt weld reducer](/buttweld-fittings/buttweld-reducers/) is shorter.",
+          "Both ends threaded and little space: a [reducing nipple](/forged-fittings/reducing-nipple/)."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: NPS 2 × 1 From Weld to Thread",
+        "paragraphs": [
+          "Example line: \"Swage nipple, concentric, MSS SP-95, NPS 2 × 1, BLE/TSE, Schedule 40S × 80S, NPT to ASME B1.20.1, 316L from seamless pipe to ASTM A312, 12 pieces, EN 10204 3.1 certificate.\"",
+          "The part to expect is 165.1 mm long, with an outside diameter of 60.3 mm at the large end and 33.4 mm at the small end."
+        ]
+      },
+      {
+        "h2": "Concentric Swage Nipple Checks and Mistakes",
+        "bullets": [
+          "Length: within about 1.5 mm of the chart, up to NPS 1-1/2.",
+          "Wall at both ends: at least 87.5% of nominal. On NPS 2 Schedule 40S that is 3.42 mm.",
+          "Thread gauged, and the bevelled end held against the pipe it will be welded to.",
+          "Mistake: naming ASME B16.11 or B16.9. The standard is MSS SP-95.",
+          "Mistake: asking for Class 3000. Give a schedule.",
+          "Mistake: leaving out the end codes. The same two sizes can be any of the six parts in the table above."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.wermac.org/fittings/dim_swage_nipples_millimeters.html",
+      "https://www.wermac.org/fittings/dim_reducers.html",
+      "https://www.wermac.org/pipes/te_be_pe.html",
+      "https://www.wermac.org/fittings/buttweld_fittings_part4.html",
+      "https://webstore.ansi.org/standards/mss/msssp952024",
+      "https://store.astm.org/a0403_a0403m-26b.html",
+      "https://store.astm.org/a0479_a0479m-26.html"
+    ]
+  },
+  'forged-fittings/swage-nipple-eccentric': {
+    "updated": "2026-12-24",
+    "sections": [
+      {
+        "h2": "How Far Does the Centre Line Move?",
+        "paragraphs": [
+          "By half the difference between the two outside diameters. That is 13.5 mm at NPS 2 × 1 and 27 mm at NPS 4 × 2. Put the figure on the isometric, because the smaller pipe runs on a new centre line from there on."
+        ],
+        "figure": {
+          "src": "/diagrams/eccentric-swage-offset.svg",
+          "alt": "An NPS 2 × 1 eccentric swage nipple drawn twice, with the flat side up and with the flat side down; the centre line moves 13.5 mm",
+          "width": 640,
+          "height": 616,
+          "caption": "The same NPS 2 × 1 part fitted both ways, to scale. The shape of the taper is only an example."
+        },
+        "table": {
+          "caption": "Offset and step in mm, worked out from the pipe outside diameters; overall length to MSS SP-95 as published by Wermac",
+          "head": ["NPS", "Centre line offset", "Step on the sloping side", "Overall length"],
+          "rows": [
+            ["1/2 × 1/4", "3.8", "7.6", "69.9"],
+            ["3/4 × 1/2", "2.7", "5.3", "76.2"],
+            ["1 × 1/2", "6.0", "12.1", "88.9"],
+            ["1 × 3/4", "3.4", "6.7", "88.9"],
+            ["1-1/2 × 3/4", "10.8", "21.6", "114.3"],
+            ["1-1/2 × 1", "7.4", "14.9", "114.3"],
+            ["2 × 1", "13.5", "26.9", "165.1"],
+            ["2 × 1-1/2", "6.0", "12.1", "165.1"],
+            ["3 × 1-1/2", "20.3", "40.6", "203.2"],
+            ["3 × 2", "14.3", "28.6", "203.2"],
+            ["4 × 2", "27.0", "54.0", "228.6"]
+          ]
+        },
+        "bullets": ["The schedule changes the bore, not the offset."]
+      },
+      {
+        "h2": "Flat Side Up or Flat Side Down?",
+        "paragraphs": [
+          "That depends on what must not be trapped. The part is the same either way; the fitter turns it. So TF or BF belongs on the isometric, and the order only has to say eccentric."
+        ],
+        "bullets": [
+          "Flat side up, marked TF for top flat: a horizontal pump suction. The step leaves no high spot where gas can collect.",
+          "Flat side down, marked BF for bottom flat: pipe racks, so the pipe stays at one level on its supports, and lines that have to drain."
+        ]
+      },
+      {
+        "h2": "Can an Eccentric Swage Have Threaded Ends?",
+        "paragraphs": [
+          "Yes, but think about which end sets the position. A taper thread stops where it gets tight, so a threaded end leaves the flat side wherever it happens to stop. Turning it back to line it up loosens the seal.",
+          "The way round it is to make one end plain or bevelled and weld that end with the flat side where the drawing wants it. The other end can then be threaded. In end codes that is BLE/TSE or PLE/TSE; the [concentric swage nipple](/forged-fittings/swage-nipple-concentric/) page explains the codes."
+        ]
+      },
+      {
+        "h2": "Is It Flat on the Inside Too?",
+        "paragraphs": [
+          "Only if both ends have the same wall. The flat is on the outside, so a thicker small end makes a small step on the inside. Schedule 40S at NPS 2 is 3.91 mm and Schedule 80S at NPS 1 is 4.55 mm, which leaves a step of 0.64 mm in the bottom of a draining line. If that matters to you, ask for walls that match."
+        ]
+      },
+      {
+        "h2": "Eccentric Swage, Eccentric Reducer or Concentric Swage?",
+        "bullets": [
+          "Horizontal line with a threaded or socket weld end: eccentric swage nipple.",
+          "Horizontal line, butt welded at both ends: eccentric [butt weld reducer](/buttweld-fittings/buttweld-reducers/). At NPS 2 it is less than half as long.",
+          "Vertical line: [concentric swage nipple](/forged-fittings/swage-nipple-concentric/).",
+          "Threaded at both ends and short: [reducing nipple](/forged-fittings/reducing-nipple/), but that has no flat side."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: NPS 3 × 2 for a Pump Suction",
+        "paragraphs": [
+          "Example line: \"Swage nipple, eccentric, MSS SP-95, NPS 3 × 2, BLE/PSE, Schedule 40S both ends, 316L from seamless pipe to ASTM A312, 4 pieces, EN 10204 3.1 certificate.\"",
+          "It is 203.2 mm long. On the isometric, write TF and show the NPS 2 centre line 14.3 mm above the NPS 3 one."
+        ]
+      },
+      {
+        "h2": "Eccentric Swage Nipple Checks and Mistakes",
+        "bullets": [
+          "Lay the flat side on a level plate. It should touch at both ends without rocking.",
+          "Measure the step on the other side: 28.6 mm at NPS 3 × 2.",
+          "Wall at both ends: at least 87.5% of nominal.",
+          "Mistake: one centre line on the drawing for both pipe sizes.",
+          "Mistake: copying BF from the pipe rack drawing to the pump suction.",
+          "Mistake: fitting a concentric swage because one was already on the shelf. The gas pocket then stays for the life of the line."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.wermac.org/fittings/dim_swage_nipples_millimeters.html",
+      "https://www.wermac.org/fittings/buttweld_fittings_part4.html",
+      "https://www.wermac.org/pipes/te_be_pe.html",
+      "https://www.wermac.org/fittings/dim_reducers.html",
+      "https://webstore.ansi.org/standards/mss/msssp952024",
+      "https://www.engineeringtoolbox.com/steel-pipes-dimensions-d_43.html"
+    ]
+  },
+  'forged-fittings/180-degree-return-bend': {
+    "updated": "2026-12-24",
+    "sections": [
+      {
+        "h2": "Return Bend Dimensions: Centres and Height",
+        "paragraphs": [
+          "Start with the centre distance, because it has to match the spacing of your two pipes. The same pipe size comes in three versions, and they are far apart: 51, 76 or 114 mm at NPS 1."
+        ],
+        "figure": {
+          "src": "/diagrams/return-bend-sizes.svg",
+          "alt": "Three NPS 1 return bends to the same scale: threaded 114 mm between centres and 140 mm high, long radius 76 and 56 mm, short radius 51 and 41 mm",
+          "width": 640,
+          "height": 413,
+          "caption": "Three return bends for the same NPS 1 pipe. Below: centre-to-centre. At the side: back-to-face."
+        },
+        "table": {
+          "caption": "Centre-to-centre / back-to-face in mm. Threaded: IS 1239 (Part 2):2011, Table 5, approximate dimensions. Butt weld: ASME B16.9 sizes as published by Wermac",
+          "head": ["NPS", "Threaded, IS 1239", "Long radius, B16.9", "Short radius, B16.9"],
+          "rows": [
+            ["1/2", "89 / 102", "76 / 48", "not listed"],
+            ["3/4", "102 / 121", "76 / 51", "not listed"],
+            ["1", "114 / 140", "76 / 56", "51 / 41"],
+            ["1-1/4", "127 / 152", "95 / 70", "64 / 52"],
+            ["1-1/2", "165 / 178", "114 / 83", "76 / 62"],
+            ["2", "190 / 210", "152 / 106", "102 / 81"],
+            ["2-1/2", "305 / 292", "190 / 132", "127 / 100"],
+            ["3", "356 / 330", "229 / 159", "152 / 121"],
+            ["4", "457 / 400", "305 / 210", "203 / 159"]
+          ]
+        }
+      },
+      {
+        "h2": "How Much Room Is Left Between the Legs?",
+        "paragraphs": [
+          "Take one outside diameter off the centre distance. What remains has to hold the insulation, the clamps and the spanner."
+        ],
+        "table": {
+          "caption": "Clear distance between the two legs in mm: centre distance minus pipe outside diameter, worked out here and rounded",
+          "head": ["NPS", "Threaded", "Long radius", "Short radius"],
+          "rows": [
+            ["1/2", "68", "55", "not listed"],
+            ["3/4", "75", "49", "not listed"],
+            ["1", "81", "43", "18"],
+            ["1-1/4", "85", "53", "22"],
+            ["1-1/2", "117", "66", "28"],
+            ["2", "130", "92", "42"],
+            ["2-1/2", "232", "117", "54"],
+            ["3", "267", "140", "63"],
+            ["4", "343", "191", "89"]
+          ]
+        },
+        "bullets": [
+          "A short radius bend at NPS 1 leaves 18 mm. That is 9 mm of insulation for each leg, and nothing between them."
+        ]
+      },
+      {
+        "h2": "Which Return Bend Do You Need?",
+        "bullets": [
+          "Screwed pipes: a threaded return bend, with the centre distance written on the order.",
+          "Welded coil with normal spacing: butt weld, long radius.",
+          "Welded coil with tight spacing: butt weld, short radius. Wermac lists none at NPS 1/2 and 3/4.",
+          "A spacing the table does not have: two [butt weld elbows](/buttweld-fittings/buttweld-elbows/) with a cut length of pipe between them."
+        ]
+      },
+      {
+        "h2": "What Standard and Material Do You Write?",
+        "paragraphs": [
+          "Not ASME B16.11, which lists no return bends. And not MSS SP-79, which is a standard for reducer inserts. Use the line that fits your ends."
+        ],
+        "bullets": [
+          "Threaded: centres and height as IS 1239 (Part 2), Table 5. That standard makes them from heavy steel tube and never mentions stainless, so name the pipe instead, such as ASTM A312 TP316L, Schedule 80S.",
+          "Butt weld: ASME B16.9, with ASTM A403 WP316L and the schedule of your pipe. An old drawing may name ASME B16.28 for a short radius bend; those sizes are now in B16.9.",
+          "Socket weld: there is no table to name, so agree a drawing."
+        ]
+      },
+      {
+        "h2": "Will Both Ends Line Up?",
+        "paragraphs": [
+          "Not perfectly, so plan for it. IS 1239 lets the two ends be 1.5° out of parallel, which is about 26 mm over a leg of 1 m. ASME B16.9 allows 6 mm either way on the centre distance, up to NPS 8.",
+          "A threaded bend has a second problem. Once it is tight on one pipe, it cannot be turned onto the other. One leg needs a [union](/forged-fittings/union/) close to the bend."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: Butt Weld and Threaded",
+        "paragraphs": [
+          "Butt weld: \"180° return, long radius, ASME B16.9, NPS 2, Schedule 10S, ASTM A403 WP316L-S, 8 pieces, EN 10204 3.1 certificate.\" Expect 152 mm between centres and 106 mm from back to face.",
+          "Threaded: \"Return bend, 180°, 25 NB, 114 mm centres, R 1 taper thread both ends to IS 554, pipe ASTM A312 TP304L Schedule 80S, 8 pieces, EN 10204 3.1 certificate.\""
+        ]
+      },
+      {
+        "h2": "Return Bend Checks and Mistakes",
+        "bullets": [
+          "Measure the centre distance at the end faces and again near the curve. If the two differ, the legs are not parallel.",
+          "Check the wall on the outside of the curve, where bending thins it.",
+          "Lay the bend flat. Both ends should sit on the table.",
+          "Mistake: ordering by pipe size alone. At NPS 1, three different bends answer to it.",
+          "Mistake: taking long radius for the widest spacing. In every size of the table the threaded bend is wider.",
+          "Mistake: mixing threaded and butt weld bends in one row of a coil. The pipes will not stay in line."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://law.resource.org/pub/in/bis/S10/is.1239.2.2011.pdf",
+      "https://www.wermac.org/fittings/dim_elbows_c.html",
+      "https://www.engineeringtoolbox.com/butt-weld-fittings-dimensions-d_1127.html",
+      "https://law.resource.org/pub/in/bis/S01/is.554.1999.pdf",
+      "https://store.astm.org/a0403_a0403m-26b.html",
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf",
+      "https://bonneyforge.com/products/forged-fittings/reducer-inserts.php"
+    ]
+  },
+  'forged-fittings/adapter': {
+    "updated": "2026-12-24",
+    "sections": [
+      {
+        "h2": "Which Adapter Do You Need?",
+        "paragraphs": [
+          "Look at the two ends you already have, not at the name of the part. This table goes from the pair of ends to what you should order."
+        ],
+        "table": {
+          "caption": "Common pairs of ends and the part that joins them",
+          "head": ["On one side", "On the other side", "Part to order"],
+          "rows": [
+            ["Welded pipe", "Female thread in a valve or pump", "[Male adapter](/forged-fittings/male-adapter/)"],
+            ["Welded pipe", "Male thread on a gauge or nipple", "[Female adapter](/forged-fittings/female-adapter/)"],
+            ["Female NPT", "Female BSPT", "Adapter, male NPT × male BSPT"],
+            ["Male NPT", "Female BSPT", "Adapter, female NPT × male BSPT"],
+            ["Female thread", "Smaller male thread", "[Reducing bushing](/forged-fittings/reducing-bushing/)"],
+            ["Clamp ferrule", "Any pipe thread", "[Electropolished adapter](/electropolished-pipe-fittings/electropolished-adapter/)"],
+            ["Flange", "Male pipe thread", "[Threaded flange](/flanges/threaded-flanges/)"]
+          ]
+        }
+      },
+      {
+        "h2": "How Do You Describe Each End?",
+        "paragraphs": [
+          "ASME B16.11 has no table for adapters, so the order has to carry the design. Give each end a line of its own, in these words."
+        ],
+        "figure": {
+          "src": "/diagrams/adapter-end-types.svg",
+          "alt": "Sections of four pipe ends: male thread, female thread, socket weld with the pipe inside, and bevelled butt weld end",
+          "width": 640,
+          "height": 373,
+          "caption": "The four end types you will name most often, in section."
+        },
+        "table": {
+          "caption": "What to write for each end of an adapter, the standard that end follows, and what to check",
+          "head": ["End", "Write", "Standard", "Check"],
+          "rows": [
+            ["NPT thread", "1 NPT, male or female", "ASME B1.20.1", "Thread gauge"],
+            ["BSPT thread", "R 1 (male) or Rc 1 (female)", "ISO 7-1", "Thread gauge"],
+            ["Socket weld", "NPS 1 SW, Class 3000", "ASME B16.11", "Bore and depth"],
+            ["Butt weld", "NPS 1 BW, Schedule 40S", "ASME B16.25", "Wall and bevel"],
+            ["Plain end", "NPS 1 plain, Schedule 80S", "The pipe standard", "Outside diameter"]
+          ]
+        },
+        "bullets": [
+          "A thread marked G is parallel. It seals on a washer or a ring, not on the thread, and the [thread designation table](/electropolished-pipe-fittings/electropolished-male-adapter/) explains the marks."
+        ]
+      },
+      {
+        "h2": "Can One Class Cover Both Ends?",
+        "paragraphs": [
+          "Not always. Engineering ToolBox pairs Class 3000 with Schedule 160 pipe at a threaded end, but with Schedule 80 pipe at a socket weld end. On one adapter that gives two bores: at NPS 1, 20.7 mm behind the thread and 24.3 mm behind the socket.",
+          "So write the pipe schedule beside the class at each end. The smaller bore sets the flow, and the drawing should show where it changes."
+        ]
+      },
+      {
+        "h2": "Why Not Screw NPT Into BSPT?",
+        "paragraphs": [
+          "Because it starts to go in and then leaks. NPT has a 60° thread angle and BSPT has 55°. At NPS 1/2 and 3/4 both have 14 threads per inch, so the first turns feel right. An adapter gives each side its own thread. The electropolished hex nipple page lists the [threads per inch by size](/electropolished-pipe-fittings/electropolished-hex-nipple/)."
+        ]
+      },
+      {
+        "h2": "When Is an Adapter the Wrong Answer?",
+        "bullets": [
+          "The joint will be opened for service: fit a [union](/forged-fittings/union/).",
+          "The port only needs a smaller thread: a [hex bushing](/forged-fittings/hex-bushing/) takes less room.",
+          "The valve or pump is not bought yet: order it with the end you need, and save a joint.",
+          "The line is cleaned in place: threads hold product, so use a clamp or an orbital weld there."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: Two Adapters",
+        "paragraphs": [
+          "NPT to BSPT: \"Adapter, end 1: 1 NPT male to ASME B1.20.1; end 2: R 1 male to ISO 7-1; bore 20.7 mm; machined from hexagon bar to ASTM A479 316L; 10 pieces; EN 10204 3.1 certificate.\"",
+          "Thread to weld: \"Adapter, end 1: 3/4 NPT female; end 2: NPS 3/4 butt weld, Schedule 40S, bevelled to ASME B16.25; ASTM A182 F316L; length to the supplier's drawing for approval; 10 pieces; EN 10204 3.1 certificate.\""
+        ]
+      },
+      {
+        "h2": "Adapter Checks and Mistakes",
+        "bullets": [
+          "Gauge each thread with its own gauge. An NPT gauge says nothing about a BSPT end.",
+          "Measure the bore at both ends and compare it with the approved drawing.",
+          "Match the grade and the heat number with the certificate.",
+          "Mistake: ordering \"adapter, 1 inch\". It gives one size and no ends.",
+          "Mistake: writing BSP without R, Rc, Rp or G beside it.",
+          "Mistake: writing ASME B16.11 for the whole part. It can describe the socket, but not the adapter."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf",
+      "https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html",
+      "https://www.engineeringtoolbox.com/npt-national-pipe-taper-threads-d_750.html",
+      "https://law.resource.org/pub/in/bis/S01/is.554.1999.pdf",
+      "https://store.astm.org/a0479_a0479m-26.html",
+      "https://store.astm.org/a0182_a0182m-26b.html"
+    ]
+  },
+  'forged-fittings/male-adapter': {
+    "updated": "2026-12-24",
+    "sections": [
+      {
+        "h2": "Four Ways to End a Welded Line in a Male Thread",
+        "paragraphs": [
+          "A male adapter is one of four parts that do this job. They differ in how many threaded joints you end up with, and in how they weld on."
+        ],
+        "table": {
+          "caption": "Ways to give a welded pipe a male thread",
+          "head": ["Part", "Threaded joints", "Choose it when", "Welds on by"],
+          "rows": [
+            ["Male adapter", "1", "Space is short and a spanner must hold the body", "Socket or butt weld"],
+            ["Pipe nipple threaded at one end", "1", "The port also needs some length of pipe", "Butt weld, or plain end in a socket"],
+            ["[Swage nipple](/forged-fittings/swage-nipple-concentric/) BLE/TSE", "1", "The port is smaller than the line", "Butt weld"],
+            [
+              "[Female adapter](/forged-fittings/female-adapter/) and [hex nipple](/forged-fittings/hex-nipple/)",
+              "2",
+              "A female adapter is already on the line",
+              "Socket or butt weld"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "How Much Thread Should Still Show?",
+        "paragraphs": [
+          "Some of it. An NPS 1 male thread is about 22.2 mm long, and about 14.3 mm of it goes into the valve by hand and wrench. So some 8 mm stays in view, and that is normal."
+        ],
+        "figure": {
+          "src": "/diagrams/male-adapter-makeup.svg",
+          "alt": "Section of an NPS 1 male adapter tightened into a valve: 14.3 mm of thread inside, 7.9 mm showing before the hexagon",
+          "width": 640,
+          "height": 525,
+          "caption": "NPS 1 male NPT end after tightening by hand and wrench. The lengths along the thread are to scale; the body is only an example."
+        },
+        "table": {
+          "caption": "Male NPT thread in mm: thread length and make-up by hand and wrench from Engineering ToolBox (approximate, inches × 25.4). The last column is the difference, worked out before rounding",
+          "head": ["NPS", "Thread length", "Goes in", "Still showing"],
+          "rows": [
+            ["1/2", "19.1", "11.1", "7.9"],
+            ["3/4", "19.1", "12.7", "6.4"],
+            ["1", "22.2", "14.3", "7.9"],
+            ["1-1/4", "25.4", "14.3", "11.1"],
+            ["1-1/2", "25.4", "14.3", "11.1"],
+            ["2", "25.4", "15.9", "9.5"],
+            ["2-1/2", "38.1", "22.2", "15.9"],
+            ["3", "38.1", "25.4", "12.7"],
+            ["4", "41.3", "27.0", "14.3"]
+          ]
+        },
+        "bullets": [
+          "If the hexagon reaches the valve, stop and gauge both parts. Either the male thread is cut too small or the port is too large."
+        ]
+      },
+      {
+        "h2": "Weld First or Screw First?",
+        "paragraphs": [
+          "Weld first. Let the adapter cool, then put sealant on the thread and screw it in. The other way round, the heat runs into the sealed thread and into the valve seat.",
+          "Then ask what can still turn. If the pipe is fixed at its far end and the valve is bolted down, neither side can rotate, and the thread cannot be made up at all. Put a [union](/forged-fittings/union/) between them, or use a flanged valve."
+        ]
+      },
+      {
+        "h2": "Socket Weld or Butt Weld on the Other End?",
+        "paragraphs": [
+          "Follow the line. A socket suits small pipe that is already joined with socket weld fittings: the pipe slides in and needs no bevel. The [socket weld fittings](/forged-fittings/socket-weld-fittings/) page covers the gap to leave at the bottom of the socket.",
+          "A butt weld end leaves no gap in the bore, but its wall has to match the pipe, so give the schedule."
+        ]
+      },
+      {
+        "h2": "Male or Female Adapter?",
+        "paragraphs": [
+          "Look at the part you are joining. A valve, pump or instrument with a threaded hole needs the male adapter. A gauge or a nipple with a thread on the outside needs the [female adapter](/forged-fittings/female-adapter/). For a clean line with clamps, see the [electropolished male adapter](/electropolished-pipe-fittings/electropolished-male-adapter/)."
+        ]
+      },
+      {
+        "h2": "Worked RFQ: NPS 1 Valve on a Socket Welded Line",
+        "paragraphs": [
+          "Example line: \"Male adapter, end 1: 1 NPT male to ASME B1.20.1; end 2: NPS 1 socket weld, Class 3000, for Schedule 80S pipe; hexagon body; ASTM A182 F316L; length to the supplier's drawing for approval; 20 pieces; EN 10204 3.1 certificate.\"",
+          "Ask for the bore on the drawing as well. Class 3000 does not mean the same wall at a thread and at a socket, as the [adapter page](/forged-fittings/adapter/) shows."
+        ]
+      },
+      {
+        "h2": "Male Adapter Checks and Mistakes",
+        "bullets": [
+          "Try a ring gauge on the male thread, and measure the bore and depth of the socket.",
+          "Measure the thread length against the table before the parts go to site.",
+          "Mistake: \"male adapter, 1 inch\" with no word about the weld end.",
+          "Mistake: BSPT on the adapter and NPT in the valve. At NPS 1/2 and 3/4 they start to screw together, so nobody notices until the leak test.",
+          "Mistake: tightening until the hexagon touches the valve.",
+          "Mistake: writing ASME B16.11 as the standard of the part. Its contents list has no adapters."
+        ],
+        "cta": {
+          "label": "Request a fitting quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.engineeringtoolbox.com/npt-national-pipe-taper-threads-d_750.html",
+      "https://www.asme.org/getmedia/1349c5c1-3243-46be-9821-51d4e89c56a7/b16-11_2021_toc.pdf",
+      "https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html",
+      "https://www.wermac.org/pipes/te_be_pe.html",
+      "https://store.astm.org/a0182_a0182m-26b.html",
+      "https://law.resource.org/pub/in/bis/S01/is.554.1999.pdf"
     ]
   },
 };

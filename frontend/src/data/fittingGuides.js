@@ -488,7 +488,7 @@ export const FITTING_GUIDES = {
       {
         "h2": "Ordering Return Bends",
         "bullets": [
-          "Tube OD, wall and centre-to-centre dimension.",
+          "Tube OD, wall and centre-to-centre dimension. For pipe sizes, the centre distances are in the table on the [180° return bend](/forged-fittings/180-degree-return-bend/) page.",
           "End types and dimension series.",
           "Grade, internal Ra and documents: EN 10204 3.1 certificate traced to heat number, PMI record per piece and a measured Ra report for each electropolished lot."
         ],
@@ -866,7 +866,7 @@ export const FITTING_GUIDES = {
     ]
   },
   "electropolished-pipe-fittings/electropolished-hex-nipple": {
-    "updated": "2026-11-28",
+    "updated": "2026-12-24",
     "sections": [
       {
         "h2": "Hex Nipples for Threaded Small-Bore Connections",
@@ -941,7 +941,7 @@ export const FITTING_GUIDES = {
         "bullets": [
           "Hex nipples give a short, rigid connection; for a longer plain body, see [barrel nipples](/electropolished-pipe-fittings/electropolished-barrel-nipple/).",
           "Choose the thread sealant for the fluid and temperature.",
-          "Pressure class follows the mating fittings."
+          "A pressure class does not fix the wall of a hex nipple. State the bore or the schedule; the [hex nipple size chart](/forged-fittings/hex-nipple/) has a table of both."
         ]
       },
       {

@@ -488,7 +488,7 @@ export const CATEGORY_GUIDES = {
           caption: 'Forged fittings grouped by what they do in the line',
           head: ['Job in the line', 'Fittings'],
           rows: [
-            ['Turn the flow', '[90° elbow](/forged-fittings/90-degree-elbow/), [45° elbow](/forged-fittings/45-degree-elbow/), [street elbow](/forged-fittings/street-elbow/)'],
+            ['Turn the flow', '[90° elbow](/forged-fittings/90-degree-elbow/), [45° elbow](/forged-fittings/45-degree-elbow/), [street elbow](/forged-fittings/street-elbow/), [180° return bend](/forged-fittings/180-degree-return-bend/)'],
             ['Split or branch', '[Equal tee](/forged-fittings/equal-tee/), [reducing tee](/forged-fittings/reducing-tee/), [cross](/forged-fittings/cross/)'],
             ['Join two pipes in line', '[Full coupling](/forged-fittings/full-coupling/), [reducing coupling](/forged-fittings/reducing-coupling/), [union](/forged-fittings/union/), [hex nipple](/forged-fittings/hex-nipple/)'],
             ['Take a branch off a run', '[Half coupling](/forged-fittings/half-coupling/), [weldolet](/forged-fittings/weldolet/), [sockolet](/forged-fittings/sockolet/), [threadolet](/forged-fittings/threadolet/)'],

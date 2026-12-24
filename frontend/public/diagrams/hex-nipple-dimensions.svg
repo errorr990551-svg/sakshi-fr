@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 303" width="640" height="404" role="img" aria-labelledby="t">
+<title id="t">Hex nipple at 25 NB with its dimensions in mm: overall length A 52, thread L 21 at each end, hexagon thickness T 10, width across flats B 35.3, largest bore C 25</title>
+<defs><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#cfd5dd"/><line x1="0" y1="0" x2="0" y2="7" stroke="#8e98a7" stroke-width="1.6"/></pattern><pattern id="r" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="7" height="7" fill="#7d8899"/><line x1="0" y1="0" x2="0" y2="7" stroke="#566173" stroke-width="1.6"/></pattern><linearGradient id="c" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#7f8a99"/><stop offset=".35" stop-color="#e6eaef"/><stop offset="1" stop-color="#76818f"/></linearGradient><linearGradient id="v" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7f8a99"/><stop offset=".35" stop-color="#e6eaef"/><stop offset="1" stop-color="#76818f"/></linearGradient></defs>
+<rect width="480" height="303" rx="12" fill="#11141b"/>
+<text x="240" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#f3f4f6">Hex nipple, 25 NB (NPS 1), in mm</text>
+<path d="M30 146 L30 88.2 L34.5 82.3 L39 87.9 L43.5 82 L48 87.6 L52.5 81.7 L57 87.4 L61.5 81.4 L66 87.1 L70.5 81.2 L75 86.8 L79.5 80.9 L84 86.5 L88.5 80.6 L93 86.2 L97.5 80.3 L105.7 80.9 L111.9 80.9 L111.9 211.1 L105.7 211.1 L97.5 211.7 L93 205.8 L88.5 211.4 L84 205.5 L79.5 211.1 L75 205.2 L70.5 210.8 L66 204.9 L61.5 210.6 L57 204.6 L52.5 210.3 L48 204.4 L43.5 210 L39 204.1 L34.5 209.7 L30 203.8 Z" fill="url(#v)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M232.8 146 L232.8 88.2 L228.3 82.3 L223.8 87.9 L219.3 82 L214.8 87.6 L210.3 81.7 L205.8 87.4 L201.3 81.4 L196.8 87.1 L192.3 81.2 L187.8 86.8 L183.3 80.9 L178.8 86.5 L174.3 80.6 L169.8 86.2 L165.3 80.3 L157.1 80.9 L150.9 80.9 L150.9 211.1 L157.1 211.1 L165.3 211.7 L169.8 205.8 L174.3 211.4 L178.8 205.5 L183.3 211.1 L187.8 205.2 L192.3 210.8 L196.8 204.9 L201.3 210.6 L205.8 204.6 L210.3 210.3 L214.8 204.4 L219.3 210 L223.8 204.1 L228.3 209.7 L232.8 203.8 Z" fill="url(#v)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M111.9 72.4 L116.6 66.5 L146.2 66.5 L150.9 72.4 L150.9 219.6 L146.2 225.5 L116.6 225.5 L111.9 219.6 Z" fill="url(#v)" stroke="#eef1f5" stroke-width="1.2"/>
+<line x1="111.9" y1="106.3" x2="150.9" y2="106.3" stroke="#5e6978" stroke-width="1.2"/>
+<line x1="111.9" y1="185.7" x2="150.9" y2="185.7" stroke="#5e6978" stroke-width="1.2"/>
+<line x1="30" y1="97.2" x2="232.8" y2="97.2" stroke="#2b3240" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="30" y1="194.8" x2="232.8" y2="194.8" stroke="#2b3240" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="30" y1="215.1" x2="30" y2="284.5" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="111.9" y1="229.5" x2="111.9" y2="254.5" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="150.9" y1="229.5" x2="150.9" y2="254.5" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="232.8" y1="215.1" x2="232.8" y2="284.5" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="30" y1="247.5" x2="111.9" y2="247.5" stroke="#ffc107" stroke-width="1.5"/><path d="M30 247.5 L36 244.8 L36 250.2 Z" fill="#ffc107"/><path d="M111.9 247.5 L105.9 250.2 L105.9 244.8 Z" fill="#ffc107"/>
+<line x1="111.9" y1="247.5" x2="150.9" y2="247.5" stroke="#ffc107" stroke-width="1.5"/><path d="M111.9 247.5 L117.9 244.8 L117.9 250.2 Z" fill="#ffc107"/><path d="M150.9 247.5 L144.9 250.2 L144.9 244.8 Z" fill="#ffc107"/>
+<line x1="150.9" y1="247.5" x2="232.8" y2="247.5" stroke="#ffc107" stroke-width="1.5"/><path d="M150.9 247.5 L156.9 244.8 L156.9 250.2 Z" fill="#ffc107"/><path d="M232.8 247.5 L226.8 250.2 L226.8 244.8 Z" fill="#ffc107"/>
+<line x1="30" y1="277.5" x2="232.8" y2="277.5" stroke="#ffc107" stroke-width="1.5"/><path d="M30 277.5 L36 274.8 L36 280.2 Z" fill="#ffc107"/><path d="M232.8 277.5 L226.8 280.2 L226.8 274.8 Z" fill="#ffc107"/>
+<rect x="46.9" y="237.5" width="48" height="18" fill="#11141b"/><text x="70.9" y="252.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffc107">L 21</text>
+<rect x="107.4" y="237.5" width="48" height="18" fill="#11141b"/><text x="131.4" y="252.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffc107">T 10</text>
+<rect x="167.8" y="237.5" width="48" height="18" fill="#11141b"/><text x="191.8" y="252.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffc107">L 21</text>
+<rect x="101.4" y="267.5" width="60" height="18" fill="#11141b"/><text x="131.4" y="282.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ffc107">A 52</text>
+<path d="M372 66.5 L440.8 106.3 L440.8 185.7 L372 225.5 L303.2 185.7 L303.2 106.3 Z" fill="url(#v)" stroke="#eef1f5" stroke-width="1.2"/>
+<circle cx="372" cy="146" r="64.8" fill="#9aa5b4" stroke="#eef1f5" stroke-width="1"/>
+<circle cx="372" cy="146" r="48.8" fill="#11141b" stroke="#eef1f5" stroke-width="1"/>
+<line x1="324.2" y1="154" x2="419.8" y2="154" stroke="#ffc107" stroke-width="1.5"/><path d="M324.2 154 L330.2 151.3 L330.2 156.7 Z" fill="#ffc107"/><path d="M419.8 154 L413.8 156.7 L413.8 151.3 Z" fill="#ffc107"/>
+<text x="372" y="142" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ffc107">C 25</text>
+<line x1="303.2" y1="191.7" x2="303.2" y2="284.5" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="440.8" y1="191.7" x2="440.8" y2="284.5" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="303.2" y1="277.5" x2="440.8" y2="277.5" stroke="#ffc107" stroke-width="1.5"/><path d="M303.2 277.5 L309.2 274.8 L309.2 280.2 Z" fill="#ffc107"/><path d="M440.8 277.5 L434.8 280.2 L434.8 274.8 Z" fill="#ffc107"/>
+<rect x="338" y="267.5" width="68" height="18" fill="#11141b"/>
+<text x="372" y="282.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ffc107">B 35.3</text>
+</svg>

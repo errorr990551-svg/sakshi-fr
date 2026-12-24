@@ -77,18 +77,27 @@ jobs:
           echo "Waiting 3 seconds for file system sync..."
           sleep 3
 
-          echo "Triggering deploy_extract.php on Hostinger..."
-          RESPONSE=$(curl -s -S -L --max-time 120 "https://steelmanufacturer.in/deploy_extract.php?secret=${DEPLOY_SECRET}")
-          echo "Server Response: $RESPONSE"
+          # The FTP login opens either the site's own folder or a second public_html folder inside it.
+          # Try both addresses. The script always unpacks into the site's own folder.
+          DEPLOYED=""
+          for FOLDER in "" "public_html/"; do
+            echo "Triggering /${FOLDER}deploy_extract.php on Hostinger..."
+            RESPONSE=$(curl -s -S -L --max-time 120 "https://steelmanufacturer.in/${FOLDER}deploy_extract.php?secret=${DEPLOY_SECRET}") || true
+            echo "Server Response: ${RESPONSE:0:300}"
+            if [[ "$RESPONSE" == *'"status":"success"'* ]]; then
+              DEPLOYED="yes"
+              break
+            fi
+          done
 
-          if [[ "$RESPONSE" == *"success"* ]]; then
-            echo "🎉 Extraction successful! All 2,300+ pages deployed instantly on Hostinger."
+          if [[ -n "$DEPLOYED" ]]; then
+            echo "🎉 Extraction successful! The new version is live on Hostinger."
           else
             echo "❌ Extraction failed or script was not reachable."
             echo "------------------------------------------------------"
             echo "Troubleshooting Tips:"
-            echo "1. If you got a 404 error, check your FTP account path in Hostinger:"
-            echo "   - If your FTP account lands in /public_html, FTP_SERVER_DIR should be './'"
+            echo "1. If both addresses gave a 404 page, check your FTP account's folder in Hostinger:"
+            echo "   - It should be the public_html folder of steelmanufacturer.in, with FTP_SERVER_DIR set to './'"
             echo "   - If using Hostinger Master FTP account, add a GitHub Secret: FTP_SERVER_DIR = public_html/"
             echo "2. Check if PHP ZipArchive is enabled in Hostinger PHP extensions."
             echo "------------------------------------------------------"

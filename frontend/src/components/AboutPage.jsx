@@ -11,7 +11,7 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
     { number: 'ISO', label: '9001:2015 Certified' },
     { number: '3.1', label: 'EN 10204 Certificates' },
     { number: 'NABL', label: 'Lab Chemical Analysis' },
-    { number: '24 hrs', label: 'Quote Turnaround' }
+    { number: '30 min', label: 'Quote Turnaround' }
   ];
 
   const processes = [
@@ -245,7 +245,7 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
               <div className="feature-card" style={{ backgroundColor: 'var(--bg-dark-800)', padding: '1.75rem', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
                 <h3 style={{ fontSize: '1.15rem', color: 'var(--primary-yellow)', marginBottom: '0.5rem' }}>Straight answers</h3>
                 <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: '1.6', margin: 0 }}>
-                  Technical questions get technical answers, and quotes come within 24 hours.
+                  Technical questions get technical answers, and quotes come within 30 minutes.
                 </p>
               </div>
 
@@ -365,8 +365,8 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
                 'Controlled heat treatment (normalising and annealing) for uniform structure',
                 'CNC machining for tight tolerances on faces, bores and bolt holes',
                 'In-house electropolishing line for pipes and fittings, inside and out',
-                'Testing and inspection area for PMI, Ra, hydro, ultrasonic and chemical analysis',
-                'Material storage and export packing area'
+                'Testing and inspection area for PMI, Ra, ultrasonic and chemical analysis',
+                'Material storage and packing area'
               ].map((item, idx) => (
                 <li key={idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.75rem', backgroundColor: 'var(--bg-dark-800)', padding: '1rem', borderRadius: '6px', border: '1px solid var(--border-color)' }}>
                   <CheckCircle size={18} style={{ color: 'var(--primary-yellow)', flexShrink: 0, marginTop: '2px' }} />
@@ -378,12 +378,12 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
             {/* Facility & Product Inspection Photos Grid */}
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '1.25rem' }}>
               <div style={{ borderRadius: '8px', overflow: 'hidden', border: '1px solid var(--border-color)', backgroundColor: 'var(--bg-dark-900)' }}>
-                <img {...imgSize("/about_history.webp")} loading="lazy" src="/about_history.webp" alt="Heavy hydraulic forging press and billet inventory at Sakshi Forge" style={{ width: '100%', height: '220px', objectFit: 'cover', display: 'block' }} />
-                <div style={{ padding: '0.75rem', backgroundColor: 'var(--bg-dark-800)', fontSize: '0.82rem', color: '#e2e8f0' }}>Heavy hydraulic forging press and billet inventory</div>
+                <img {...imgSize("/ra-check-inside-pipe.webp")} loading="lazy" src="/ra-check-inside-pipe.webp" alt="Mitutoyo surface roughness tester reading Ra 0.197 µm beside an open pipe end" style={{ width: '100%', height: '220px', objectFit: 'cover', display: 'block' }} />
+                <div style={{ padding: '0.75rem', backgroundColor: 'var(--bg-dark-800)', fontSize: '0.82rem', color: '#e2e8f0' }}>Surface roughness check inside a pipe: the tester reads Ra 0.197 µm</div>
               </div>
               <div style={{ borderRadius: '8px', overflow: 'hidden', border: '1px solid var(--border-color)', backgroundColor: 'var(--bg-dark-900)' }}>
-                <img {...imgSize("/about_structure.webp")} loading="lazy" src="/about_structure.webp" alt="CNC machining and turning line for ASME B16.5 flanges at Sakshi Forge" style={{ width: '100%', height: '220px', objectFit: 'cover', display: 'block' }} />
-                <div style={{ padding: '0.75rem', backgroundColor: 'var(--bg-dark-800)', fontSize: '0.82rem', color: '#e2e8f0' }}>CNC automated machining centers & facing lathes</div>
+                <img {...imgSize("/WhatsApp Image 2026-08-13 at 1.47.31 PM (2).webp")} loading="lazy" src="/WhatsApp Image 2026-08-13 at 1.47.31 PM (2).webp" alt="View down the bore of an 8 inch OD x 3 mm electropolished pipe" style={{ width: '100%', height: '220px', objectFit: 'cover', display: 'block' }} />
+                <div style={{ padding: '0.75rem', backgroundColor: 'var(--bg-dark-800)', fontSize: '0.82rem', color: '#e2e8f0' }}>Inside an 8 inch OD × 3 mm pipe, electropolished inside with a matt outside</div>
               </div>
               <div style={{ borderRadius: '8px', overflow: 'hidden', border: '1px solid var(--border-color)', backgroundColor: 'var(--bg-dark-900)' }}>
                 <img {...imgSize("/WhatsApp Image 2026-10-03 at 9.37.31 PM.webp")} loading="lazy" src="/WhatsApp Image 2026-10-03 at 9.37.31 PM.webp" alt="SS 316L seamless end caps 50NB SCH40 with heat number SFE50 stamped at Sakshi Forge" style={{ width: '100%', height: '220px', objectFit: 'cover', display: 'block' }} />
@@ -398,8 +398,8 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
                 <div style={{ padding: '0.75rem', backgroundColor: 'var(--bg-dark-800)', fontSize: '0.82rem', color: '#e2e8f0' }}>Sakshi Forge branded 50NB SCH40 316L seamless end cap</div>
               </div>
               <div style={{ borderRadius: '8px', overflow: 'hidden', border: '1px solid var(--border-color)', backgroundColor: 'var(--bg-dark-900)' }}>
-                <img {...imgSize("/electropolish_pipes.webp")} loading="lazy" src="/electropolish_pipes.webp" alt="In-house electropolishing line, QA inspection and export staging area at Sakshi Forge" style={{ width: '100%', height: '220px', objectFit: 'cover', display: 'block' }} />
-                <div style={{ padding: '0.75rem', backgroundColor: 'var(--bg-dark-800)', fontSize: '0.82rem', color: '#e2e8f0' }}>Electropolishing line, QA inspection and export staging area</div>
+                <img {...imgSize("/electropolish_pipes.webp")} loading="lazy" src="/electropolish_pipes.webp" alt="Electropolished stainless steel pipes with bevelled ends on a rack" style={{ width: '100%', height: '220px', objectFit: 'cover', display: 'block' }} />
+                <div style={{ padding: '0.75rem', backgroundColor: 'var(--bg-dark-800)', fontSize: '0.82rem', color: '#e2e8f0' }}>Electropolished stainless steel pipes with bevelled ends</div>
               </div>
             </div>
           </div>
@@ -466,7 +466,7 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
                 'ISO 9001:2015 certified quality management system',
                 '100% PMI testing on every consignment',
                 'EN 10204 3.1 MTCs with full mill traceability',
-                'Ra surface roughness, hydro, passivation and ferrite testing on electropolished products',
+                'Internal Ra report with every electropolished lot',
                 'Ultrasonic and MPI testing on forged items',
                 'Chemical and mechanical analysis to the specified standard'
               ].map((item, idx) => (
@@ -557,7 +557,7 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
                 <h3 style={{ fontSize: '1.25rem', color: '#fff', marginBottom: '0.25rem' }}>Quality and Technical Team</h3>
                 <div style={{ color: 'var(--primary-yellow)', fontSize: '0.85rem', fontWeight: '700', textTransform: 'uppercase', letterSpacing: '0.05em', marginBottom: '1rem' }}>Metallurgical & QA Division</div>
                 <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: '1.6', margin: 0 }}>
-                  Our QA and engineering team checks every consignment before it leaves the plant. They run PMI, surface roughness, hydro and chemical tests, and prepare the certificates and inspection reports that come with your order. They are also the people who answer your technical questions when you call.
+                  Our QA and engineering team checks every consignment before it leaves the plant. They run PMI and surface roughness checks, and prepare the certificates and inspection reports that come with your order. They are also the people who answer your technical questions when you call.
                 </p>
               </div>
 
@@ -601,11 +601,11 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
               </div>
               <div style={{ backgroundColor: 'var(--bg-dark-900)', padding: '1.5rem', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
                 <h3 style={{ fontSize: '1.15rem', color: 'var(--primary-yellow)', marginBottom: '0.4rem' }}>Fast, clear quotes</h3>
-                <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', margin: 0 }}>24-hour quote turnaround.</p>
+                <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', margin: 0 }}>30-minute quote turnaround.</p>
               </div>
               <div style={{ backgroundColor: 'var(--bg-dark-900)', padding: '1.5rem', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
-                <h3 style={{ fontSize: '1.15rem', color: 'var(--primary-yellow)', marginBottom: '0.4rem' }}>Export experience</h3>
-                <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', margin: 0 }}>Supplying the USA, UAE, Europe and Southeast Asia.</p>
+                <h3 style={{ fontSize: '1.15rem', color: 'var(--primary-yellow)', marginBottom: '0.4rem' }}>Dispatch terms in writing</h3>
+                <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', margin: 0 }}>Dispatch and transit are confirmed in writing with each quotation.</p>
               </div>
             </div>
           </div>
@@ -618,12 +618,12 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
           <div style={{ maxWidth: '960px', margin: '0 auto' }}>
             <span className="hero-tag" style={{ border: 'none', backgroundColor: 'rgba(255, 193, 7, 0.08)' }}>Logistics Network</span>
             <h2 style={{ fontSize: '2.3rem', marginBottom: '1.25rem', lineHeight: '1.25' }}>
-              Based in Mumbai, Supplying India and the World
+              Based in Mumbai, Supplying Across India
             </h2>
             <div className="accent-line-left" style={{ marginBottom: '1.5rem' }}></div>
 
             <p className="about-p" style={{ fontSize: '1.05rem', lineHeight: '1.8', marginBottom: '1.5rem' }}>
-              We deliver across India, with regular supply to Mumbai, Delhi NCR, Hyderabad, Visakhapatnam and Indore, and export to the USA, UAE, Europe and Southeast Asia.
+              We supply process plants and industrial estates across India from Mumbai. Dispatch and transit are confirmed in writing with each quotation, for export orders too.
             </p>
 
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', marginTop: '1rem' }}>
@@ -671,7 +671,7 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
               <span className="hero-tag" style={{ border: 'none', backgroundColor: 'rgba(255, 193, 7, 0.08)' }}>Get a Factory-Direct Quote</span>
               <h2 style={{ fontSize: '2.2rem', margin: '0.75rem 0' }}>Let's Talk About Your Project</h2>
               <p style={{ color: 'var(--text-secondary)', fontSize: '1.05rem' }}>
-                Send us your grade, size, quantity and standard. We'll quote within 24 hours.
+                Send us your grade, size, quantity and standard. We'll quote within 30 minutes.
               </p>
               <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap', marginTop: '1.5rem' }}>
                 <button onClick={() => onEnquireClick('About Page Bottom RFQ')} className="btn btn-primary" style={{ padding: '0.85rem 2rem', fontWeight: '700' }}>

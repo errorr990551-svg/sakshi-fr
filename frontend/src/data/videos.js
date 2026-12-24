@@ -5,18 +5,17 @@ const STEPS = [
   'Each pipe is cut, deburred and thoroughly degreased.',
   'In a controlled electrolytic bath, microscopic peaks are removed from the surface.',
   'Rinsed and passivated for superior corrosion resistance.',
-  'Every pipe is tested for surface roughness and inner finish (borescope and visual inspection).',
-  'Trusted by pharma, food, dairy and semiconductor industries.',
+  'Every pipe is tested for surface roughness and inner finish.',
 ];
 
 export const EP_PROCESS_VIDEO = {
   name: 'How Sakshi Forge Electropolishes Stainless Steel Pipes',
-  description: 'A 47-second look at how Sakshi Forge electropolished stainless steel pipes are made: certified SS 304 and 316L raw material, cutting, deburring and degreasing, electropolishing in a controlled electrolytic bath, DI water rinse and passivation, then surface roughness, borescope and visual inspection.',
-  contentUrl: '/videos/electropolished-pipes-process.mp4',
+  description: 'A 41-second look at how Sakshi Forge electropolished stainless steel pipes are made: certified SS 304 and 316L raw material, cutting, deburring and degreasing, electropolishing in a controlled electrolytic bath, DI water rinse and passivation, then surface roughness and inner finish checks.',
+  contentUrl: '/videos/electropolished-pipes-process-v2.mp4',
   thumbnailUrl: '/videos/electropolished-pipes-process.webp',
-  captionsUrl: '/videos/electropolished-pipes-process.vtt',
+  captionsUrl: '/videos/electropolished-pipes-process-v2.vtt',
   uploadDate: '2026-11-27T00:00:00+05:30',
-  duration: 'PT47S',
+  duration: 'PT41S',
   width: 1280,
   height: 720,
   steps: STEPS,

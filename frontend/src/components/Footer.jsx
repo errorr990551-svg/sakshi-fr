@@ -22,7 +22,7 @@ export default function Footer({ onNavigate, onEnquireClick, hasUnlockedContact 
               <span className="logo-text">Sakshi <span>Forge</span></span>
             </a>
             <p>
-              Sakshi Forge is an ISO 9001:2015 certified manufacturer of electropolished pipes, industrial flanges, forged fittings, round bars and stainless steel components in Mumbai, India. We deliver 100% PMI-tested material with EN 10204 3.1 MTCs to customers across India and worldwide.
+              Sakshi Forge is an ISO 9001:2015 certified manufacturer of electropolished pipes, industrial flanges, forged fittings, round bars and stainless steel components in Mumbai, India. We supply 100% PMI-tested material with EN 10204 3.1 MTCs across India, and quote for delivery abroad.
             </p>
 
             {hasUnlockedContact ? (
@@ -103,6 +103,7 @@ export default function Footer({ onNavigate, onEnquireClick, hasUnlockedContact 
               <li><a href="/catalogue/" onClick={(e) => handleLinkClick(e, '/catalogue/')}>Download Catalogue PDF</a></li>
               <li><a href="/team/" onClick={(e) => handleLinkClick(e, '/team/')}>Leadership & QA Team</a></li>
               <li><a href="/clients/" onClick={(e) => handleLinkClick(e, '/clients/')}>Our Clients & Industries</a></li>
+              <li><a href="/case-studies/" onClick={(e) => handleLinkClick(e, '/case-studies/')}>EP Case Studies by Industry</a></li>
             </ul>
           </div>
 

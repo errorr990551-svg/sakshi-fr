@@ -42,6 +42,7 @@ async function runPrerender() {
   const { madhyaPradeshCityData } = await import('./src/data/madhyaPradeshCityData.js');
   const { andhraPradeshCityData } = await import('./src/data/andhraPradeshCityData.js');
   const { blogPosts } = await import('./src/data/blogData.js');
+  const { caseStudies, caseHub } = await import('./src/data/caseStudies.js');
 
   // 2. Load template and data models
   const templatePath = path.join(__dirname, 'dist/index.html');
@@ -154,8 +155,8 @@ async function runPrerender() {
 
   // Workbook New Pages & Tools
   const extraPages = [
-    { url: `${BASE_URL}/gallery/`, type: 'gallery', slug: 'gallery', title: 'Factory Media & Video Gallery | Sakshi Forge Manufacturing Infrastructure', description: 'Watch live videos and explore photos of Sakshi Forge forging presses, heat treatment furnaces, CNC lathes, and industrial steel flange inventory.', data: null },
-    { url: `${BASE_URL}/clients/`, type: 'clients', slug: 'clients', title: 'Our Clients & Industries | Sakshi Forge', description: 'Sakshi Forge supplies ISO 9001:2015 certified flanges and fittings globally.', data: null },
+    { url: `${BASE_URL}/gallery/`, type: 'gallery', slug: 'gallery', title: 'Photo & Video Gallery | Sakshi Forge, Mumbai', description: 'Photos and short videos from Sakshi Forge, Mumbai: electropolished pipes and end caps, a surface roughness (Ra) check inside a pipe, wrapping and truck loading.', data: null },
+    { url: `${BASE_URL}/clients/`, type: 'clients', slug: 'clients', title: 'Our Clients & Industries | Sakshi Forge', description: 'Industries Sakshi Forge supplies from Mumbai: oil and gas, pharma, chemical, power, marine and heavy engineering. EN 10204 3.1 certificate with every order.', data: null },
     { url: `${BASE_URL}/catalogue/`, type: 'catalogue', slug: 'catalogue', title: 'Electropolished Pipe & Tube Catalogue (PDF) | Sakshi Forge', description: 'Free 3-page PDF of our electropolished pipe and tube range: standards, grades, SF1/SF4 finishes, 3.1 documents, tube OD and pipe schedule tables.', data: null },
     { url: `${BASE_URL}/team/`, type: 'team', slug: 'team', title: 'Leadership & Engineering Team | Sakshi Forge', description: 'Meet the Sakshi Forge leadership, metallurgy and quality assurance team behind our stainless steel flanges, forged fittings and electropolished pipes.', data: null },
     { url: `${BASE_URL}/stainless-steel-elbow/`, type: 'stainless-steel-elbow', slug: 'stainless-steel-elbow', title: 'Stainless Steel Elbow Manufacturer in India | Sakshi Forge', description: 'SS elbow supplier in Mumbai: ASME B16.9 buttweld 45°, 90° and 180° elbows in A403 WP304 to WP316L, and B16.11 forged elbows. 3.1 certificate, PMI.', data: null },
@@ -163,9 +164,9 @@ async function runPrerender() {
     { url: `${BASE_URL}/ss-316-316l-pipe-fittings-flanges/`, type: 'grade', slug: 'ss-316-316l-pipe-fittings-flanges', title: 'SS 316/316L Pipes, Fittings & Flanges | Sakshi Forge', description: 'SS 316 / 316L pipes, pipe fittings, flanges and forged fittings from Sakshi Forge for chemical, pharma and food plants, with mill test certificates.', data: null },
     { url: `${BASE_URL}/duplex-2205-products/`, type: 'grade', slug: 'duplex-2205-products', title: 'Duplex 2205 Flanges & Fittings | Sakshi Forge', description: 'Duplex 2205 (UNS S31803 / S32205) flanges, pipe fittings and forged fittings from Sakshi Forge for chloride-rich, high-strength process service.', data: null },
     { url: `${BASE_URL}/super-duplex-2507-products/`, type: 'grade', slug: 'super-duplex-2507-products', title: 'Super Duplex 2507 Products | Sakshi Forge', description: 'Super duplex 2507 (UNS S32750) flanges, pipe fittings and forged fittings from Sakshi Forge for offshore, desalination and severe chloride duty.', data: null },
-    { url: `${BASE_URL}/inconel-625-flanges/`, type: 'grade', slug: 'inconel-625-flanges', title: 'Inconel 625 Flanges Supplier in Mumbai | ASTM B564 N06625', description: 'Inconel 625 flanges to ASTM B564 (UNS N06625, 2.4856) from Mumbai: Grade 1 or 2, ASME B16.5 types, 3.1 certificate and PMI on every piece. Quote in 24 hours.', data: null },
-    { url: `${BASE_URL}/asme-b16-11-forged-fittings/`, type: 'standard', slug: 'asme-b16-11-forged-fittings', title: 'ASME B16.11 Forged Fittings Manufacturer | Class 2000–9000', description: 'B16.11 socket weld and NPT fittings in A182 F304/F316L: which class exists for each end, pipe wall per class, unions, olets. 3.1 MTC, PMI. Quote in 24 hours.', data: null },
-    { url: `${BASE_URL}/asme-b16-5-flanges/`, type: 'standard', slug: 'asme-b16-5-flanges', title: 'ASME B16.5 Flanges Manufacturer in Mumbai | Sakshi Forge', description: 'ASME B16.5 flanges in A182 F304/F304L/F316/F316L: classes and sizes the standard covers, rating by material group, RFQ list. 3.1 MTC, quote in 24 hours.', data: null },
+    { url: `${BASE_URL}/inconel-625-flanges/`, type: 'grade', slug: 'inconel-625-flanges', title: 'Inconel 625 Flanges Supplier in Mumbai | ASTM B564 N06625', description: 'Inconel 625 flanges to ASTM B564 (UNS N06625, 2.4856) from Mumbai: Grade 1 or 2, ASME B16.5 types, 3.1 certificate and PMI on every piece. Quote in 30 min.', data: null },
+    { url: `${BASE_URL}/asme-b16-11-forged-fittings/`, type: 'standard', slug: 'asme-b16-11-forged-fittings', title: 'ASME B16.11 Forged Fittings Manufacturer | Class 2000–9000', description: 'B16.11 socket weld and NPT fittings in A182 F304/F316L: which class exists for each end, pipe wall per class, unions, olets. 3.1 MTC, PMI. Quote in 30 min.', data: null },
+    { url: `${BASE_URL}/asme-b16-5-flanges/`, type: 'standard', slug: 'asme-b16-5-flanges', title: 'ASME B16.5 Flanges Manufacturer in Mumbai | Sakshi Forge', description: 'ASME B16.5 flanges in A182 F304/F304L/F316/F316L: classes and sizes the standard covers, rating by material group, RFQ list. 3.1 MTC, quote in 30 min.', data: null },
     { url: `${BASE_URL}/astm-a105-flanges/`, type: 'standard', slug: 'astm-a105-flanges', title: 'ASTM A105 Carbon Steel Flanges Manufacturer', description: 'ASTM A105 carbon steel forged flanges from Sakshi Forge: weld neck, slip-on, blind and socket weld flanges to ASME B16.5 dimensions.', data: null },
     { url: `${BASE_URL}/astm-a270-sanitary-tube/`, type: 'standard', slug: 'astm-a270-sanitary-tube', title: 'ASTM A270 Sanitary Tubes | EP & BA Finish', description: 'ASTM A270 sanitary stainless steel tubing in 304L and 316L with electropolished (EP) and bright annealed (BA) finishes for food, dairy and pharma lines.', data: null },
     { url: `${BASE_URL}/flange-dimension-chart/`, type: 'chart-tool', slug: 'flange-dimension-chart', title: 'ASME B16.5 Class 150 Flange Dimensions in mm', description: 'ASME B16.5 Class 150 flange dimensions in mm, NPS 1/2 to 12: outside diameter, bolt circle, bolt holes and hole size. NPS 2 is 152 mm OD, 4 holes.', data: { toolType: 'flange-dimension-chart' } },
@@ -231,6 +232,21 @@ async function runPrerender() {
       robots: 'index, follow',
       keywords: post.tags ? post.tags.join(', ') : '',
       data: post
+    });
+  });
+
+  // Industry case studies: hub and pages (same layout and schema as blog posts)
+  [caseHub, ...caseStudies].forEach(cs => {
+    const slug = cs.slug ? `case-studies/${cs.slug}` : 'case-studies';
+    routes.push({
+      url: `${BASE_URL}/${slug}/`,
+      type: 'case-study',
+      slug,
+      title: `${cs.seoTitle} | Sakshi Forge`,
+      description: cs.desc,
+      robots: 'index, follow',
+      keywords: cs.tags.join(', '),
+      data: cs
     });
   });
 
@@ -409,6 +425,34 @@ async function runPrerender() {
         "@type": "FAQPage",
         "mainEntity": ELBOW_GUIDE.faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
       });
+    }
+
+    if (route.type === 'case-study' && route.data) {
+      const post = route.data;
+      const isoDate = (d) => { const t = new Date(d); return isNaN(t) ? undefined : t.toISOString().slice(0, 10); };
+      const crumbs = [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": `${BASE_URL}/` },
+        { "@type": "ListItem", "position": 2, "name": "Case Studies", "item": `${BASE_URL}/case-studies/` }
+      ];
+      if (post.slug) crumbs.push({ "@type": "ListItem", "position": 3, "name": post.title, "item": route.url });
+      schemasGraph.push({ "@type": "BreadcrumbList", "itemListElement": crumbs });
+      schemasGraph.push({
+        "@type": "BlogPosting",
+        "@id": `${route.url}#article`,
+        "headline": post.title,
+        "description": post.desc,
+        "datePublished": isoDate(post.date),
+        "dateModified": isoDate(post.date),
+        "author": { "@type": "Organization", "name": "Sakshi Forge" },
+        "publisher": { "@id": `${BASE_URL}/#org` },
+        "mainEntityOfPage": { "@type": "WebPage", "@id": route.url }
+      });
+      if (post.faqs && post.faqs.length) {
+        schemasGraph.push({
+          "@type": "FAQPage",
+          "mainEntity": post.faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
+        });
+      }
     }
 
     if (route.type === 'blog-post' && route.data) {

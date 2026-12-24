@@ -202,7 +202,7 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
                 className="btn btn-primary btn-lg" 
                 style={{ padding: '0.9rem 1.85rem', fontWeight: '700' }}
               >
-                {['A', 'E', 'I', 'O', 'U'].includes(cityData.city[0].toUpperCase()) ? 'Get an' : 'Get a'} {cityData.city} Quote within 24 Hours <ArrowRight size={16} />
+                {['A', 'E', 'I', 'O', 'U'].includes(cityData.city[0].toUpperCase()) ? 'Get an' : 'Get a'} {cityData.city} Quote within 30 Minutes <ArrowRight size={16} />
               </button>
               <a 
                 href="/catalogue/" 
@@ -825,12 +825,12 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
         <div className="container">
           <div style={{ maxWidth: '980px', margin: '0 auto' }}>
             <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
-              <span className="hero-tag" style={{ border: 'none', backgroundColor: 'rgba(255, 193, 7, 0.08)' }}>24-Hour Quote</span>
+              <span className="hero-tag" style={{ border: 'none', backgroundColor: 'rgba(255, 193, 7, 0.08)' }}>30-Minute Quote</span>
               <h2 style={{ fontSize: '2.3rem', margin: '0.75rem 0' }}>
                 Specify Electropolished Pipe for Your {cityData.city} Plant
               </h2>
               <p style={{ color: 'var(--text-secondary)', fontSize: '1.05rem', maxWidth: '700px', margin: '0 auto' }}>
-                Tell us the grade, finish and quantity. Your quote arrives within 24 hours.
+                Tell us the grade, finish and quantity. Your quote arrives within 30 minutes, 24×7.
               </p>
             </div>
 

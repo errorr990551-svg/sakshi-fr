@@ -259,6 +259,10 @@ function App({ path, route, Page }) {
         <Page post={resolvedRoute.data} onEnquireClick={handleOpenEnquiry} />
       )}
 
+      {resolvedRoute.type === 'case-study' && (
+        <Page post={resolvedRoute.data} onEnquireClick={handleOpenEnquiry} />
+      )}
+
       {resolvedRoute.type === 'privacy-policy' && (
         <Page />
       )}
@@ -349,7 +353,7 @@ function App({ path, route, Page }) {
       )}
 
       {/* Call To Action Banner */}
-      {resolvedRoute.type !== 'contact-us' && resolvedRoute.type !== 'market-city' && resolvedRoute.type !== 'maharashtra-city' && resolvedRoute.type !== 'home' && resolvedRoute.type !== 'about' && resolvedRoute.type !== 'tamil-nadu-hub' && resolvedRoute.type !== 'karnataka-hub' && resolvedRoute.type !== 'gujarat-hub' && resolvedRoute.type !== 'telangana-hub' && resolvedRoute.type !== 'west-bengal-hub' && resolvedRoute.type !== 'madhya-pradesh-hub' && resolvedRoute.type !== 'andhra-pradesh-hub' && (
+      {resolvedRoute.type !== 'contact-us' && resolvedRoute.type !== 'product' && resolvedRoute.type !== 'market-city' && resolvedRoute.type !== 'maharashtra-city' && resolvedRoute.type !== 'home' && resolvedRoute.type !== 'about' && resolvedRoute.type !== 'tamil-nadu-hub' && resolvedRoute.type !== 'karnataka-hub' && resolvedRoute.type !== 'gujarat-hub' && resolvedRoute.type !== 'telangana-hub' && resolvedRoute.type !== 'west-bengal-hub' && resolvedRoute.type !== 'madhya-pradesh-hub' && resolvedRoute.type !== 'andhra-pradesh-hub' && (
         <section className="cta-sec section-padding">
           <div className="container">
             <div className="cta-grid">

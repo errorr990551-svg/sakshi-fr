@@ -157,7 +157,7 @@ export const CATEGORY_GUIDES = {
         h2: 'Buying SS Electropolished Pipes from a Mumbai Supplier',
         paragraphs: [
           'Sakshi Forge supplies SS 304L and 316L electropolished pipes and tubes from Shop No. 05, 3rd Kumbharwada, Mumbai 400004, to plants across India. Every length is PMI checked, every electropolished lot ships with its Ra report, and every lot carries an EN 10204 3.1 certificate traced to the heat number. Chemical analysis is done in a NABL-accredited lab, and the quality system is ISO 9001:2015.',
-          'A complete enquiry gets a quotation within 24 hours. Call +91 82913 66340 or write to info@steelmanufacturer.in.',
+          'A complete enquiry gets a quotation within 30 minutes, 24×7. Call +91 82913 66340 or write to info@steelmanufacturer.in.',
         ],
         bullets: [
           'Grade: 304L or 316L (904L is also supplied electropolished).',
@@ -185,7 +185,7 @@ export const CATEGORY_GUIDES = {
     faqs: [
       {
         q: 'Where can I buy SS electropolished pipes in Mumbai?',
-        a: 'Sakshi Forge, Shop No. 05, 3rd Kumbharwada, Mumbai 400004, supplies SS 304L and 316L electropolished pipes and tubes to ASTM A270 with SF1 or SF4 finish. Each lot has an Ra report and an EN 10204 3.1 certificate traced to the heat number, and every length is PMI checked. Send grade, size, finish and quantity for a quotation within 24 hours.'
+        a: 'Sakshi Forge, Shop No. 05, 3rd Kumbharwada, Mumbai 400004, supplies SS 304L and 316L electropolished pipes and tubes to ASTM A270 with SF1 or SF4 finish. Each lot has an Ra report and an EN 10204 3.1 certificate traced to the heat number, and every length is PMI checked. Send grade, size, finish and quantity for a quotation within 30 minutes, 24×7.'
       },
       {
         q: 'Can electropolished pipe be welded without losing its finish?',
@@ -412,7 +412,7 @@ export const CATEGORY_GUIDES = {
           'Quantity per size, and any extra tests your specification names.',
         ],
         paragraphs: [
-          'We send a written quotation within 24 hours of a complete enquiry and confirm the delivery time in writing with it.',
+          'We send a written quotation within 30 minutes of a complete enquiry and confirm the delivery time in writing with it.',
         ],
         cta: {
           label: 'Request a flange quotation',
@@ -423,7 +423,7 @@ export const CATEGORY_GUIDES = {
     faqs: [
       {
         q: 'Where can I buy forged flanges in Mumbai?',
-        a: `Sakshi Forge supplies forged flanges from ${ADDRESS_LINE}, to buyers in Mumbai and across India. Call ${PHONE} or send your list through the contact page; we send a written quotation within 24 hours of a complete enquiry and confirm the delivery time in writing with it.`,
+        a: `Sakshi Forge supplies forged flanges from ${ADDRESS_LINE}, to buyers in Mumbai and across India. Call ${PHONE} or send your list through the contact page; we send a written quotation within 30 minutes of a complete enquiry and confirm the delivery time in writing with it.`,
       },
       {
         q: 'Are your flanges forged?',

@@ -20,7 +20,7 @@ export default function ProcessVideo() {
         >
           <track kind="captions" srcLang="en" label="English" src={V.captionsUrl} />
         </video>
-        <figcaption style={{ fontSize: '0.875rem', color: '#94a3b8', marginTop: '0.5rem' }}>{V.name} (0:47)</figcaption>
+        <figcaption style={{ fontSize: '0.875rem', color: '#94a3b8', marginTop: '0.5rem' }}>{V.name} (0:41)</figcaption>
       </figure>
       <h3 style={{ fontSize: '1.1rem', fontWeight: 600, color: '#fff', margin: '1.25rem 0 0.75rem' }}>What the video shows</h3>
       <ol style={{ listStyle: 'decimal', paddingLeft: '1.25rem', color: '#cbd5e1', fontSize: '0.95rem', lineHeight: 1.6 }}>

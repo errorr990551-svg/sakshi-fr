@@ -321,7 +321,7 @@ export const SPEC_GUIDES = {
           "Instrument: ASTM A269 TP316L seamless, 1/4 in OD x 0.035 in wall, annealed, C 0.030% max, ID electropolished Ra 0.38 µm max.",
           "Exchanger tube: ASTM A249 TP316L welded, 3/4 in OD x 0.065 in wall, ID SF4, ID weld bead to drawing.",
           "Add length per piece and total metres per size. Every lot comes with an EN 10204 3.1 certificate traced to heat number, NABL-lab chemistry, PMI on every length and an Ra report per EP lot.",
-          "Send it through the contact page; we reply with a quotation within 24 hours."
+          "Send it through the contact page; we reply with a quotation within 30 minutes, 24x7."
         ],
         cta: { label: "Request a 316L EP tube quotation", href: "/contact-us/" }
       }
@@ -434,7 +434,7 @@ export const SPEC_GUIDES = {
           "Intergranular corrosion test (A262 Practice E or A708) if your specification requires one.",
           "Length per piece and total metres per size.",
           "Documents: EN 10204 3.1 certificate traced to heat number, NABL-lab chemistry, PMI on every length (it tells 904L from 316L by its nickel and copper) and an Ra report per EP lot.",
-          "Send it through the contact page; we reply with a quotation within 24 hours."
+          "Send it through the contact page; we reply with a quotation within 30 minutes, 24x7."
         ],
         cta: { label: "Request a 904L EP pipe or tube quotation", href: "/contact-us/" }
       }
@@ -917,7 +917,7 @@ export const SPEC_GUIDES = {
       {
         h2: 'Avoiding Over-Specification',
         paragraphs: [
-          'Every step below SF4 adds cost and rejection risk. Specify the tightest finish only where the process needs it, for example in WFI distribution or critical product contact, and use SF4 or SF5 elsewhere. Splitting the line list by required finish often reduces project cost noticeably without any hygienic compromise.'
+          'Every step below SF4 adds cost and rejection risk. Specify the tightest finish only where the process needs it, for example in WFI distribution or critical product contact, and use SF4 elsewhere. Splitting the line list by required finish often reduces project cost noticeably without any hygienic compromise.'
         ]
       },
       {
@@ -926,7 +926,7 @@ export const SPEC_GUIDES = {
           'Ra limit in µm or µin, and whether it is a maximum or an average.',
           'Measurement standard, cut-off length, number and location of readings.',
           'Any additional criteria: Rz or Rmax, visual acceptance, borescope inspection.',
-          'Which lines need the tight finish and which can use SF4 or SF5.',
+          'Which lines need the tight finish and which can use SF4.',
           'Measured Ra report per lot, EN 10204 3.1 certificate and PMI per length.'
         ],
         cta: { label: 'Request a low-Ra EP pipe quotation', href: '/contact-us/' }
@@ -936,7 +936,7 @@ export const SPEC_GUIDES = {
       { q: 'What is the lowest Ra for electropolished pipe?', a: 'ASME BPE SF4 sets 0.38 µm (15 µin) maximum. Tighter limits are possible for selected services and are quoted against the written specification, because they depend on the starting tube and the mechanical polishing before electropolishing.' },
       { q: 'How should Ra be specified on a purchase order?', a: 'State the limit and whether it is a maximum or an average, the measurement standard and cut-off length, the number and location of readings, and any additional criteria such as Rz or visual acceptance.' },
       { q: 'Can a pipe pass Ra and still be rejected?', a: 'Yes. Ra averages out isolated pits, scratches and inclusions. ASME BPE adds visual acceptance criteria, and some owners add peak parameters or borescope inspection.' },
-      { q: 'Does a lower Ra always justify its cost?', a: 'No. Specify the tightest finish only where the process needs it and use SF4 or SF5 elsewhere; splitting the line list by required finish usually reduces cost without hygienic compromise.' }
+      { q: 'Does a lower Ra always justify its cost?', a: 'No. Specify the tightest finish only where the process needs it and use SF4 elsewhere; splitting the line list by required finish usually reduces cost without hygienic compromise.' }
     ]
   },
 
@@ -1217,7 +1217,7 @@ export const SPEC_GUIDES = {
           'Dimension series and sizes, with the fittings they connect to ([dairy fittings](/dairy-fittings/), clamp or SMS).',
           'Internal finish per line and the Ra limit, if your customer or auditor sets one.',
           'Documents: EN 10204 3.1 certificate traced to heat number, PMI per length and a measured Ra report for each electropolished lot.',
-          'We quote within 24 hours; delivery time depends on the order and is confirmed with the quotation.'
+          'We quote within 30 minutes; delivery time depends on the order and is confirmed with the quotation.'
         ],
         cta: { label: 'Request a dairy EP pipe quotation', href: '/contact-us/' }
       }

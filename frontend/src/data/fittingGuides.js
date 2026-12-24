@@ -1739,7 +1739,7 @@ export const FITTING_GUIDES = {
           "EN 10204 3.1 certificate traced to the heat number.",
           "PMI on every length to confirm the grade.",
           "Measured Ra report for each electropolished lot.",
-          "Hydrostatic, ultrasonic and dye-penetrant testing.",
+          "Hydrostatic, ultrasonic or dye-penetrant test records when your order calls for them, confirmed in the quotation.",
           "Ferrite / ASTM A923 test report on request.",
           "Ends capped and each length sleeved to protect the electropolished surface."
         ],
@@ -1748,9 +1748,9 @@ export const FITTING_GUIDES = {
         ]
       },
       {
-        "h2": "How to get a duplex electropolished pipe quote in 24 hours",
+        "h2": "How to get a duplex electropolished pipe quote in 30 minutes",
         "paragraphs": [
-          "Include these details and you will receive a written quotation within 24 hours:"
+          "Include these details and you will receive a written quotation within 30 minutes:"
         ],
         "bullets": [
           "Grade and UNS number (S31803, S32205, S32750 or S32760).",

@@ -6,6 +6,7 @@ export default function Header({ currentPage, onNavigate, onEnquireClick }) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState(null);
+  const [dismissedDropdown, setDismissedDropdown] = useState(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -25,6 +26,31 @@ export default function Header({ currentPage, onNavigate, onEnquireClick }) {
     setIsMenuOpen(false);
     setActiveDropdown(null);
   };
+
+  // Esc closes a menu that is open only because the mouse is over it
+  useEffect(() => {
+    if (!activeDropdown) return;
+    const onKey = (e) => { if (e.key === 'Escape') setDismissedDropdown(activeDropdown); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [activeDropdown]);
+
+  // Desktop dropdowns open on hover or keyboard focus. When focus is inside, Esc closes the menu and
+  // puts focus back on its top link; it opens again on the next hover, or when focus leaves and returns.
+  const dropdownProps = (name) => ({
+    className: `nav-dropdown-item ${activeDropdown === name ? 'dropdown-active' : ''} ${dismissedDropdown === name ? 'dropdown-dismissed' : ''}`,
+    onMouseEnter: () => { setActiveDropdown(name); setDismissedDropdown(null); },
+    onMouseLeave: (e) => {
+      setActiveDropdown(null);
+      if (!e.currentTarget.contains(document.activeElement)) setDismissedDropdown(null);
+    },
+    onBlur: (e) => { if (!e.currentTarget.contains(e.relatedTarget)) setDismissedDropdown(null); },
+    onKeyDown: (e) => {
+      if (e.key !== 'Escape') return;
+      setDismissedDropdown(name);
+      e.currentTarget.querySelector('.nav-link').focus();
+    }
+  });
 
   return (
     <header className={`header-wrapper ${isScrolled ? 'header-scrolled' : ''} ${isMenuOpen ? 'menu-open' : ''}`}>
@@ -56,11 +82,7 @@ export default function Header({ currentPage, onNavigate, onEnquireClick }) {
             </li>
 
             {/* Products Dropdown */}
-            <li 
-              className={`nav-dropdown-item ${activeDropdown === 'products' ? 'dropdown-active' : ''}`}
-              onMouseEnter={() => setActiveDropdown('products')}
-              onMouseLeave={() => setActiveDropdown(null)}
-            >
+            <li {...dropdownProps('products')}>
               <a 
                 href="/products/" 
                 className={`nav-link ${currentPage === 'products' ? 'active' : ''}`} 
@@ -88,11 +110,7 @@ export default function Header({ currentPage, onNavigate, onEnquireClick }) {
             </li>
 
             {/* Resources Dropdown */}
-            <li 
-              className={`nav-dropdown-item ${activeDropdown === 'resources' ? 'dropdown-active' : ''}`}
-              onMouseEnter={() => setActiveDropdown('resources')}
-              onMouseLeave={() => setActiveDropdown(null)}
-            >
+            <li {...dropdownProps('resources')}>
               <a 
                 href="/weight-calculator/" 
                 className="nav-link"
@@ -143,11 +161,7 @@ export default function Header({ currentPage, onNavigate, onEnquireClick }) {
             </li>
 
             {/* About Dropdown */}
-            <li 
-              className={`nav-dropdown-item ${activeDropdown === 'about' ? 'dropdown-active' : ''}`}
-              onMouseEnter={() => setActiveDropdown('about')}
-              onMouseLeave={() => setActiveDropdown(null)}
-            >
+            <li {...dropdownProps('about')}>
               <a 
                 href="/about-us/" 
                 className={`nav-link ${currentPage === 'about' ? 'active' : ''}`} 
@@ -163,6 +177,7 @@ export default function Header({ currentPage, onNavigate, onEnquireClick }) {
                 <li><a href="/gallery/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/gallery/'); }}>Gallery</a></li>
                 <li><a href="/team/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/team/'); }}>Leadership & QA Team</a></li>
                 <li><a href="/clients/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/clients/'); }}>Clients & Industries</a></li>
+                <li><a href="/case-studies/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/case-studies/'); }}>Case Studies</a></li>
                 <li><a href="/quality-assurance/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/quality-assurance/'); }}>Quality Assurance</a></li>
                 <li><a href="/certifications/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/certifications/'); }}>ISO & Standards Certs</a></li>
               </ul>

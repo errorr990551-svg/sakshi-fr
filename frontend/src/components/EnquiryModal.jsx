@@ -11,6 +11,14 @@ export default function EnquiryModal({ isOpen, onClose, preselectedProduct = '',
     if (isOpen) trackEvent('rfq_open', { page: window.location.pathname, product_interest: preselectedProduct || 'none', rfq_version: RFQ_VERSION });
   }, [isOpen, preselectedProduct]);
 
+  // Esc closes the form, like the X button and a click outside it
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKey = (e) => { if (e.key === 'Escape') onClose(); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [isOpen, onClose]);
+
   // Unmounting on close resets the form, so every open starts from the page's own prefill
   if (!isOpen) return null;
 
@@ -23,7 +31,7 @@ export default function EnquiryModal({ isOpen, onClose, preselectedProduct = '',
 
         <div className="modal-header-wrap" style={{ borderBottom: 'none', paddingBottom: '0.25rem' }}>
           <h2 style={{ fontSize: '1.5rem', fontWeight: '800', lineHeight: '1.25', color: '#ffffff', textTransform: 'none', marginBottom: '0.35rem' }}>
-            {customTitle || <>Get your quote in <span>24 hours</span></>}
+            {customTitle || <>Get your quote in <span>30 minutes</span></>}
           </h2>
           {isContactDetailsForm && (
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', margin: 0 }}>

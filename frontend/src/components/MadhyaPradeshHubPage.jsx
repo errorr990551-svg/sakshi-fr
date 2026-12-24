@@ -152,7 +152,7 @@ export default function MadhyaPradeshHubPage({ onEnquireClick, onShowContactDeta
               className="btn btn-primary btn-lg"
               style={{ padding: '0.85rem 1.75rem', fontWeight: '700' }}
             >
-              Request MP Quote in 24 Hours <ArrowRight size={16} />
+              Request MP Quote in 30 Minutes <ArrowRight size={16} />
             </button>
             <button 
               onClick={handleShowContact}
@@ -297,7 +297,7 @@ export default function MadhyaPradeshHubPage({ onEnquireClick, onShowContactDeta
                 Full Regulatory Document Pack
               </div>
               <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: '1.6', margin: 0 }}>
-                Audited export pharma units and food processors receive heat-number traceability, profilometer Ra surface reports (internal Ra ≤0.4 µm), 100% PMI certificates, hydro test certificates, and passivation records on every single lot.
+                Audited export pharma units and food processors receive an EN 10204 3.1 certificate traced to the heat number, PMI on every length, and an internal Ra report (Ra ≤0.4 µm) for every electropolished lot.
               </p>
             </div>
           </div>

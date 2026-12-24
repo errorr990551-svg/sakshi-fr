@@ -274,11 +274,11 @@ export default function DetailedProductPage({ product, onEnquireClick }) {
                   </div>
                   <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
                     <Truck size={20} style={{ color: 'var(--primary-yellow)' }} />
-                    <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>Global Sea & Air Freight</span>
+                    <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>Dispatch confirmed in writing</span>
                   </div>
                   <div style={{ display: 'flex', gap: '0.75rem', alignItems: 'center' }}>
                     <Sparkles size={20} style={{ color: 'var(--primary-yellow)' }} />
-                    <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>Electro-Chemical Finish Certificate</span>
+                    <span style={{ fontSize: '0.9rem', color: 'var(--text-secondary)' }}>PMI on every length</span>
                   </div>
                 </div>
 
@@ -301,7 +301,7 @@ export default function DetailedProductPage({ product, onEnquireClick }) {
 
                 <div style={{ textAlign: 'center' }}>
                   <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-                    Response turnaround: Under 2 hours
+                    Quote within 30 minutes, 24×7
                   </span>
                 </div>
               </div>
@@ -751,7 +751,7 @@ export default function DetailedProductPage({ product, onEnquireClick }) {
         <div className="container">
           <div className="section-header" style={{ marginBottom: '3.5rem' }}>
             <h2>Why Choose <span>Sakshi Forge</span></h2>
-            <p>Our commitment to sterile, high-purity processing makes us a trusted manufacturing partner globally.</p>
+            <p>What comes with a seamless pipe order from Sakshi Forge, Mumbai.</p>
             <div className="accent-line"></div>
           </div>
 

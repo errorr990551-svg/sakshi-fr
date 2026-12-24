@@ -14,6 +14,7 @@ import { REDIRECTED_PATHS, isRedirectedPath } from './data/redirects';
 import productsData from './data/products.json';
 import categoriesData from './data/categories.json';
 import { blogPosts } from './data/blogData';
+import { caseStudies, caseHub } from './data/caseStudies';
 import marketCitiesData from './data/market_cities.json';
 import { gradePages, standardPages } from './data/seo_master_data';
 import epBuildSpecData from './data/ep_build_spec_data.json';
@@ -111,6 +112,16 @@ function matchRoute(currentPath) {
     const post = blogPosts.find(p => p.slug === blogSlug || p.id === blogSlug);
     if (post) {
       return { type: 'blog-post', data: post };
+    }
+  }
+  if (cleanPath === '/case-studies') {
+    return { type: 'case-study', data: caseHub };
+  }
+  if (cleanPath.startsWith('/case-studies/')) {
+    const caseSlug = cleanPath.replace(/^\/case-studies\//, '').replace(/\/+$/, '');
+    const study = caseStudies.find(c => c.slug === caseSlug);
+    if (study) {
+      return { type: 'case-study', data: study };
     }
   }
   if (cleanPath === '/privacy-policy') {
@@ -341,7 +352,8 @@ function buildSitemapGroups() {
   const company = links([
     link('Home', '/'), link('About Us', '/about-us/'), link('Quality Assurance', '/quality-assurance/'),
     link('Certifications', '/certifications/'), link('Testing & Inspection', '/testing-inspection/'),
-    link('Industries We Serve', '/industries/'), link('Clients', '/clients/'), link('Our Team', '/team/'),
+    link('Industries We Serve', '/industries/'), link('Clients', '/clients/'), link('Case Studies', '/case-studies/'),
+    link('Our Team', '/team/'),
     link('Gallery', '/gallery/'), link('Catalogue', '/catalogue/'), link('Contact Us', '/contact-us/'),
     link('Market Area', '/market-area/'), link('Blog', '/blog/'), link('Sitemap', '/sitemap/'),
     link('Privacy Policy', '/privacy-policy/'), link('Terms & Conditions', '/terms-and-conditions/'),
@@ -399,6 +411,8 @@ function buildSitemapGroups() {
   const india = byRegion(true);
   const world = byRegion(false);
 
+  const cases = links(caseStudies.map((c) => link(c.title, `/case-studies/${c.slug}/`)));
+
   const blog = links([
     ...blogPosts.map((p) => link(p.title, `/blog/${p.slug}/`)),
     ...ep('Blog'),
@@ -411,6 +425,7 @@ function buildSitemapGroups() {
     { title: 'Standards', links: standards },
     { title: 'Grades', links: grades },
     { title: 'Industries', links: industries },
+    { title: 'Case Studies', url: '/case-studies/', links: cases },
     { title: 'Resources & Tools', links: resources },
     { title: 'Export', links: exportPages },
     { title: 'Market Area: India', url: '/market-area/', links: [], children: india },

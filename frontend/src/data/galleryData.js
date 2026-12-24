@@ -3,8 +3,8 @@ export const galleryItems = [
     id: 'img-endcap-1',
     type: 'image',
     title: 'SS 316L Seamless End Caps 50NB SCH40 (Heat No: SFE50)',
-    category: 'Product Inventory',
-    filterTag: 'Products & Stock',
+    category: 'Products',
+    filterTag: 'Products',
     src: '/WhatsApp Image 2026-10-03 at 9.37.31 PM.webp',
     description: 'Precision forged and electropolished SS 316L seamless pipe end caps with mill heat number SFE50 stamp and SF brand identity.'
   },
@@ -12,8 +12,8 @@ export const galleryItems = [
     id: 'img-endcap-2',
     type: 'image',
     title: '50NB SCH40 Seamless End Caps - Bevelled Weld Ends & Internal Finish',
-    category: 'Product Inventory',
-    filterTag: 'Products & Stock',
+    category: 'Products',
+    filterTag: 'Products',
     src: '/WhatsApp Image 2026-10-03 at 9.37.32 PM.webp',
     description: 'Internal and external surface inspection of 50NB Schedule 40 seamless end caps showcasing clean bevelled edges and mirror finish.'
   },
@@ -29,20 +29,20 @@ export const galleryItems = [
   {
     id: 'vid-1',
     type: 'video',
-    title: 'High-Precision Steel Forging & Furnace Heating',
+    title: 'Wrapped Pipes on the Truck',
     category: 'Video Tour',
     filterTag: 'Videos',
     src: '/WhatsApp Video 2026-08-13 at 1.36.10 PM.mp4',
-    description: 'Live video footage from inside our manufacturing facility showing heat treatment and hot precision forging of steel billets.'
+    description: 'Wrapped pipes roped down in the truck bed before they leave.'
   },
   {
     id: 'vid-2',
     type: 'video',
-    title: 'Heavy Hydraulic Press & Machining Operations',
+    title: 'Surface Roughness (Ra) Check Inside a Pipe',
     category: 'Video Tour',
     filterTag: 'Videos',
     src: '/WhatsApp Video 2026-08-13 at 1.42.29 PM.mp4',
-    description: 'Automated hydraulic forging hammer operating under extreme pressure to shape industrial steel flanges and components.'
+    description: 'A surface roughness tester with its probe inside the bore of a wrapped pipe. The display reads Ra 0.197 µm.'
   },
   {
     id: 'vid-3',
@@ -50,143 +50,143 @@ export const galleryItems = [
     title: 'How Our Electropolished Pipes Are Made',
     category: 'Video Tour',
     filterTag: 'Videos',
-    src: '/videos/electropolished-pipes-process.mp4',
+    src: '/videos/electropolished-pipes-process-v2.mp4',
     poster: '/videos/electropolished-pipes-process.webp',
-    description: 'Certified SS 304 and 316L pipe is cut, deburred and degreased, electropolished in a controlled electrolytic bath, rinsed and passivated, then tested for surface roughness and inner finish (borescope and visual inspection).'
+    description: 'Certified SS 304 and 316L pipe is cut, deburred and degreased, electropolished in a controlled electrolytic bath, rinsed and passivated, then tested for surface roughness and inner finish.'
   },
   {
     id: 'img-1',
     type: 'image',
-    title: 'Forged Steel Flange Stock & Machining',
-    category: 'Factory & Forging',
-    filterTag: 'Factory & Forging',
+    title: 'Pipes Wrapped from End to End',
+    category: 'Packing & Dispatch',
+    filterTag: 'Packing & Dispatch',
     src: '/WhatsApp Image 2026-08-13 at 1.35.50 PM.webp',
-    description: 'High grade forged steel ring flanges awaiting precision lathe turning and hole drilling.'
+    description: 'Finished pipes wrapped over their full length, with the ends covered.'
   },
   {
     id: 'img-2',
     type: 'image',
-    title: 'Stainless Steel Round Bars & Raw Material',
-    category: 'Raw Material',
-    filterTag: 'Products & Stock',
+    title: 'Full-Length Pipes After Wrapping',
+    category: 'Packing & Dispatch',
+    filterTag: 'Packing & Dispatch',
     src: '/WhatsApp Image 2026-08-13 at 1.35.51 PM.webp',
-    description: 'Certified grade SS 304/316 round bars stacked ready for forge cutting and processing.'
+    description: 'Two full-length pipes side by side after wrapping.'
   },
   {
     id: 'img-3',
     type: 'image',
-    title: 'Precision CNC Lathe Turning',
-    category: 'Machining & Production',
-    filterTag: 'Factory & Forging',
+    title: 'Wrapped Pipes Being Roped Down',
+    category: 'Packing & Dispatch',
+    filterTag: 'Packing & Dispatch',
     src: '/WhatsApp Image 2026-08-13 at 1.35.53 PM.webp',
-    description: 'Computer-controlled turning lathe crafting fine surface finishes on raised-face weld neck flanges.'
+    description: 'The load is roped down before the truck leaves.'
   },
   {
     id: 'img-4',
     type: 'image',
-    title: 'Forging Hammer Workshop',
-    category: 'Factory & Forging',
-    filterTag: 'Factory & Forging',
+    title: 'Wrapped Pipes Loaded on a Truck',
+    category: 'Packing & Dispatch',
+    filterTag: 'Packing & Dispatch',
     src: '/WhatsApp Image 2026-08-13 at 1.35.54 PM.webp',
-    description: 'Heavy industrial hammer and furnace area for hot-die steel forging.'
+    description: 'Wrapped pipes loaded in the truck bed, seen from behind.'
   },
   {
     id: 'img-5',
     type: 'image',
-    title: 'Finished Pipe Fittings Inventory',
-    category: 'Product Inventory',
-    filterTag: 'Products & Stock',
+    title: 'Covered Pipe Ends on the Truck',
+    category: 'Packing & Dispatch',
+    filterTag: 'Packing & Dispatch',
     src: '/WhatsApp Image 2026-08-13 at 1.35.57 PM.webp',
-    description: 'Quality inspected stainless steel elbow, tee, and reducer fittings stacked for dispatch.'
+    description: 'Pipe ends stay covered during loading, with a rope across the load.'
   },
   {
     id: 'img-6',
     type: 'image',
-    title: 'High-Pressure Testing & Inspection',
-    category: 'Quality Assurance',
-    filterTag: 'Quality Assurance',
+    title: 'Rows of Wrapped Pipes in the Truck Bed',
+    category: 'Packing & Dispatch',
+    filterTag: 'Packing & Dispatch',
     src: '/WhatsApp Image 2026-08-13 at 1.35.59 PM.webp',
-    description: 'Quality assurance inspector measuring flange dimensions with digital vernier calipers.'
+    description: 'Wrapped pipes laid in rows along the truck bed.'
   },
   {
     id: 'img-7',
     type: 'image',
-    title: 'Heat-Treated Forged Rings',
-    category: 'Factory & Forging',
-    filterTag: 'Factory & Forging',
+    title: 'Loaded Truck, Ready to Leave',
+    category: 'Packing & Dispatch',
+    filterTag: 'Packing & Dispatch',
     src: '/WhatsApp Image 2026-08-13 at 1.36.01 PM.webp',
-    description: 'Normalised and heat-treated steel forged rings undergoing cooling phase.'
+    description: 'Wrapped pipes on the truck at night, after loading.'
   },
   {
     id: 'img-8',
     type: 'image',
-    title: 'Automated Metal Sawing Station',
-    category: 'Machining & Production',
-    filterTag: 'Factory & Forging',
+    title: 'Wrapped Pipes in Several Diameters',
+    category: 'Packing & Dispatch',
+    filterTag: 'Packing & Dispatch',
     src: '/WhatsApp Image 2026-08-13 at 1.36.04 PM.webp',
-    description: 'Heavy-duty band saw cutting raw steel round bars into exact billet sizes.'
+    description: 'Pipes of different diameters, each wrapped and covered at the end.'
   },
   {
     id: 'img-9',
     type: 'image',
-    title: 'Industrial Flange Warehouse Stock',
-    category: 'Product Inventory',
-    filterTag: 'Products & Stock',
+    title: 'Wrapped Pipes and Tie-Down Rope',
+    category: 'Packing & Dispatch',
+    filterTag: 'Packing & Dispatch',
     src: '/WhatsApp Image 2026-08-13 at 1.36.08 PM.webp',
-    description: 'Organized storage racks with slip-on, weld-neck, and blind flanges.'
+    description: 'Wrapped pipes on the truck bed beside the tie-down rope.'
   },
   {
     id: 'img-10',
     type: 'image',
-    title: 'Heavy Forged Rings & Flanges',
-    category: 'Factory & Forging',
-    filterTag: 'Factory & Forging',
+    title: 'Bright-Finish Pipes in Clear Film',
+    category: 'Products',
+    filterTag: 'Products',
     src: '/WhatsApp Image 2026-08-13 at 1.38.01 PM.webp',
-    description: 'Large diameter forged steel rings after heavy hydraulic forging.'
+    description: 'Large and small diameter pipes in clear protective film, before the outer wrapping.'
   },
   {
     id: 'img-11',
     type: 'image',
-    title: 'Workshop Milling Operations',
-    category: 'Machining & Production',
-    filterTag: 'Factory & Forging',
+    title: 'Stainless Steel Pipes Before the Outer Wrapping',
+    category: 'Products',
+    filterTag: 'Products',
     src: '/WhatsApp Image 2026-08-13 at 1.38.03 PM.webp',
-    description: 'Precision drilling and facing operation on heavy alloy steel flanges.'
+    description: 'Three pipe diameters in clear film, with the ends still open.'
   },
   {
     id: 'img-14',
     type: 'image',
-    title: 'Forged Threaded Fittings Collection',
-    category: 'Product Inventory',
-    filterTag: 'Products & Stock',
+    title: 'Inside an 8 Inch OD × 3 mm Electropolished Pipe',
+    category: 'Products',
+    filterTag: 'Products',
     src: '/WhatsApp Image 2026-08-13 at 1.47.31 PM (2).webp',
-    description: 'High pressure 3000# and 6000# threaded hex nipples and couplings.'
+    description: 'View down the bore of an 8 inch OD × 3 mm pipe, electropolished inside with a matt outside.'
   },
   {
     id: 'img-17',
     type: 'image',
-    title: 'Steel Billet Pre-Heating Furnace',
-    category: 'Factory & Forging',
-    filterTag: 'Factory & Forging',
+    title: 'Bubble Wrap over a Finished Pipe',
+    category: 'Packing & Dispatch',
+    filterTag: 'Packing & Dispatch',
     src: '/WhatsApp Image 2026-08-13 at 1.48.05 PM.webp',
-    description: 'Continuous gas-fired furnace for heating billets to forging temperature.'
+    description: 'A layer of bubble wrap going over the film to protect the finish.'
   },
   {
     id: 'img-18',
     type: 'image',
-    title: 'Ultrasonic & Magnetic Testing Area',
-    category: 'Quality Control',
-    filterTag: 'Quality Assurance',
+    title: 'Open End of a Film-Wrapped Pipe',
+    category: 'Products',
+    filterTag: 'Products',
     src: '/WhatsApp Image 2026-08-13 at 1.48.06 PM.webp',
-    description: 'NDT flaw detection testing setup verifying zero micro-cracks.'
+    description: 'A finished pipe in clear film, seen from its open end.'
   },
   {
     id: 'img-19',
     type: 'image',
-    title: 'Finished Stainless Steel Flanges',
-    category: 'Product Inventory',
-    filterTag: 'Products & Stock',
+    title: 'View Down the Bore of a Finished Pipe',
+    category: 'Products',
+    filterTag: 'Products',
     src: '/WhatsApp Image 2026-08-13 at 1.48.08 PM.webp',
-    description: 'Anti-rust oiled and rust-protected stainless steel flanges ready for dispatch.'
+    description: 'Light from the far end reflecting along the inside surface.'
   }
 ];

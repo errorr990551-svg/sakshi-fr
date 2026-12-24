@@ -283,7 +283,7 @@ export default function CityPage({ cityData, custom = null, onEnquireClick, hasU
       { num: '2', title: '100% PMI & EN 10204 3.1 MTC Certified', desc: 'Every length is PMI-checked and ships with an EN 10204 3.1 certificate traced to its heat number.' },
       { num: '3', title: 'Dispatch from Mumbai', desc: `Each length is end-capped and sleeved, then dispatched from Mumbai to ${cityData.city} with its EN 10204 3.1 certificate and Ra report.` },
       { num: '4', title: 'EP Tube and EP Fittings on One Quote', desc: 'EP tube plus EP elbows, tees and reducers, quoted together so the finish matches across the line.' },
-      { num: '5', title: 'Quote in 24 Hours', desc: 'Send OD × wall, grade, finish and quantity; a written quote comes back within 24 hours.' }
+      { num: '5', title: 'Quote in 30 Minutes, 24×7', desc: 'Send OD × wall, grade, finish and quantity; a written quote comes back within 30 minutes, any hour.' }
     ];
     const points = [];
     const regex = /\((\d+)\)\s*(.*?)(?=\s*\(\d+\)|$)/g;
@@ -666,7 +666,7 @@ export default function CityPage({ cityData, custom = null, onEnquireClick, hasU
         <section style={{ padding: '5rem 0', backgroundColor: 'var(--bg-dark-900)' }}>
           <div className="container" style={{ maxWidth: '980px', backgroundColor: 'var(--bg-dark-800)', borderRadius: '12px', border: '1px solid var(--border-color)', padding: '3rem 2rem' }}>
             <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
-              <span style={{ color: 'var(--primary-yellow)', fontSize: '0.8rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '0.08em', display: 'block', marginBottom: '0.5rem' }}>24-Hour Quote Turnaround</span>
+              <span style={{ color: 'var(--primary-yellow)', fontSize: '0.8rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '0.08em', display: 'block', marginBottom: '0.5rem' }}>30-Minute Quote Turnaround</span>
               <h2 style={{ fontSize: '2.2rem', fontWeight: '800', margin: '0 0 1rem 0' }}>{custom.cta.title}</h2>
               <p style={{ color: 'var(--text-secondary)', fontSize: '1.05rem', maxWidth: '750px', margin: '0 auto 2rem auto', lineHeight: '1.7' }}>
                 {custom.cta.desc}
@@ -853,7 +853,7 @@ export default function CityPage({ cityData, custom = null, onEnquireClick, hasU
                   'ISO 9001:2015 Certified',
                   'EN 10204 3.1 MTC Provided',
                   '100% PMI Tested Metallurgy',
-                  'Quote within 24 Hours'
+                  'Quote within 30 Minutes'
                 ]).map((badge, idx) => (
                   <div key={idx} style={{
                     display: 'flex',
@@ -1086,7 +1086,7 @@ export default function CityPage({ cityData, custom = null, onEnquireClick, hasU
       {!localContent && (
         <>
       {/* 3. Surface Roughness & Electropolishing Comparison Table */}
-      <section style={{ padding: '6.5rem 0', backgroundColor: 'var(--bg-dark-900)' }}>
+      <section id="ep-vs-mp" style={{ padding: '6.5rem 0', backgroundColor: 'var(--bg-dark-900)' }}>
         <div className="container">
           <div className="section-header" style={{ marginBottom: '4rem', textAlign: 'center' }}>
             <span style={{ color: 'var(--primary-yellow)', fontSize: '0.85rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '0.1em' }}>TECHNICAL COMPARISON</span>
@@ -1153,7 +1153,7 @@ export default function CityPage({ cityData, custom = null, onEnquireClick, hasU
       </section>
 
       {/* 4. Grade Chemistry & Specifications */}
-      <section style={{ padding: '6.5rem 0', backgroundColor: 'var(--bg-dark-800)', borderTop: '1px solid var(--border-color)', borderBottom: '1px solid var(--border-color)' }}>
+      <section id="grades" style={{ padding: '6.5rem 0', backgroundColor: 'var(--bg-dark-800)', borderTop: '1px solid var(--border-color)', borderBottom: '1px solid var(--border-color)' }}>
         <div className="container">
           <div className="section-header" style={{ marginBottom: '4rem', textAlign: 'center' }}>
             <span style={{ color: 'var(--primary-yellow)', fontSize: '0.85rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '0.1em' }}>METALLURGY & STANDARDS</span>
@@ -1280,7 +1280,7 @@ export default function CityPage({ cityData, custom = null, onEnquireClick, hasU
 
       {/* 4.6 Logistics, Route & Video (if custom city provides logistics) */}
       {custom?.logistics && (
-        <section style={{ padding: '5rem 0', backgroundColor: 'var(--bg-dark-800)', borderBottom: '1px solid var(--border-color)' }}>
+        <section id="shipping" style={{ padding: '5rem 0', backgroundColor: 'var(--bg-dark-800)', borderBottom: '1px solid var(--border-color)' }}>
           <div className="container">
             <div className="section-header" style={{ marginBottom: '3rem', textAlign: 'center' }}>
               <span style={{ color: 'var(--primary-yellow)', fontSize: '0.85rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '0.1em' }}>EXPORT SUPPLY CHAIN</span>
@@ -1313,7 +1313,7 @@ export default function CityPage({ cityData, custom = null, onEnquireClick, hasU
 
             {/* Process steps */}
             {custom.logistics.processSteps && (
-              <div style={{ maxWidth: '850px', margin: '0 auto 2.5rem auto', display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
+              <div id="process" style={{ scrollMarginTop: '7rem', maxWidth: '850px', margin: '0 auto 2.5rem auto', display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
                 {custom.logistics.processSteps.map((step) => (
                   <div key={step.num} style={{ display: 'flex', alignItems: 'flex-start', gap: '1rem', backgroundColor: 'var(--bg-dark-900)', padding: '1rem 1.25rem', borderRadius: '10px', border: '1px solid var(--border-color)' }}>
                     <div style={{ width: '28px', height: '28px', borderRadius: '50%', backgroundColor: 'var(--primary-yellow-glow)', color: 'var(--primary-yellow)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: '800', fontSize: '0.85rem', flexShrink: 0 }}>
@@ -1758,8 +1758,8 @@ export default function CityPage({ cityData, custom = null, onEnquireClick, hasU
             </h2>
             <p style={{ color: 'var(--text-secondary)', fontSize: '1.1rem', maxWidth: '750px', margin: '0 auto 3rem auto', lineHeight: '1.7', fontWeight: '400' }}>
               {rfqData?.body || (isInternational
-                ? `Send OD × wall, grade, finish and quantity for ASTM A270 electropolished 304L, 316L or 904L tube and EP fittings. Quote within 24 hours, with dispatch and transit confirmed in writing.`
-                : `Send OD × wall, grade, finish and quantity for ASTM A270 electropolished SS 316L pipe and EP fittings. Quote within 24 hours, with an EN 10204 3.1 certificate traced to heat number.`)}
+                ? `Send OD × wall, grade, finish and quantity for ASTM A270 electropolished 304L, 316L or 904L tube and EP fittings. Quote within 30 minutes, 24×7, with dispatch and transit confirmed in writing.`
+                : `Send OD × wall, grade, finish and quantity for ASTM A270 electropolished SS 316L pipe and EP fittings. Quote within 30 minutes, 24×7, with an EN 10204 3.1 certificate traced to heat number.`)}
             </p>
             
             <div style={{ display: 'flex', gap: '1.25rem', justifyContent: 'center', flexWrap: 'wrap' }}>

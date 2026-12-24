@@ -3,6 +3,7 @@ import { withSlash } from './router';
 import { isRedirectedPath } from '../data/redirects';
 import productsData from '../data/products.json';
 import { blogPosts } from '../data/blogData';
+import { caseStudies } from '../data/caseStudies';
 
 // Crawlable links between the electropolished pipe/tube pages, built from the
 // parent field in ep_build_spec_data.json: the parent page, its child pages and
@@ -39,8 +40,11 @@ function hubGroups() {
     ...spec.filter((g) => g.urls.length).map((g) => ({ heading: g.heading, links: g.urls.map((url) => ({ url, label: labelFor(url) })) })),
     fittings.length > 0 && { heading: 'Electropolished fittings', links: fittings },
     posts.length > 0 && { heading: 'Electropolished pipe guides', links: posts },
+    { heading: 'Industry case studies', links: caseLinks(caseStudies) },
   ].filter(Boolean);
 }
+
+const caseLinks = (list) => list.map((c) => ({ url: `/case-studies/${c.slug}/`, label: c.title }));
 
 // [{ heading, links: [{ url, label }] }] for the page at `path`
 export function epRelatedGroups(path, maxSiblings = 12) {
@@ -54,9 +58,12 @@ export function epRelatedGroups(path, maxSiblings = 12) {
     ? [...byUrl.values()].filter((p) => withSlash(p.parent || '') === parent && withSlash(p.url) !== self).map((p) => withSlash(p.url)).slice(0, maxSiblings)
     : [];
 
+  // Industry pages also link to the case study written for that industry
+  const cases = caseStudies.filter((c) => c.industryUrls.includes(self));
   return [
     parent && { heading: 'Back to', urls: [parent] },
     children.length > 0 && { heading: 'In this section', urls: children },
     siblings.length > 0 && { heading: 'Related pages', urls: siblings }
-  ].filter(Boolean).map((g) => ({ heading: g.heading, links: g.urls.map((url) => ({ url, label: labelFor(url) })) }));
+  ].filter(Boolean).map((g) => ({ heading: g.heading, links: g.urls.map((url) => ({ url, label: labelFor(url) })) }))
+    .concat(cases.length ? [{ heading: 'Industry case study', links: caseLinks(cases) }] : []);
 }

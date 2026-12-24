@@ -18,7 +18,7 @@ const table = (head, rows) => `
 <table class="tech-table"${head.length > 3 ? ' style="min-width:640px"' : ''}>
 <thead><tr>${head.map((h) => `<th>${h}</th>`).join('')}</tr></thead>
 <tbody>
-${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('\n')}
+${rows.map((r) => `<tr>${r.map((c, i) => `<td${i === 0 && head.length > 3 ? ' style="overflow-wrap:normal"' : ''}>${c}</td>`).join('')}</tr>`).join('\n')}
 </tbody>
 </table>
 </div>`;

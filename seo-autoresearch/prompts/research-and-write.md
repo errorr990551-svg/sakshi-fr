@@ -33,8 +33,12 @@ Do this in order, and show me the gap list before you write:
    heat number; PMI on every length; Ra report per EP lot; quotation within 30 minutes, 24×7;
    SF1 and SF4; address, phone, email from the contact page; electropolished in-house in the
    Mumbai area (owner, 19 Dec 2026; never a street address or plant name); every product family
-   on the site is supplied (owner, 19 Dec 2026). Case studies only as published industry examples
-   with cited sources, labelled "not a Sakshi Forge customer project".
+   on the site is supplied (owner, 19 Dec 2026); office hours Monday to Saturday, 9 AM to 7 PM IST
+   (owner, 24 Dec 2026). Case studies only as published industry examples with cited sources,
+   labelled "not a Sakshi Forge customer project".
+   Confirmed real by the owner on 24 Dec 2026, keep as published and add no new ones: the two buyer
+   quotes and four project highlights on /clients/, the ASNT Level II title on /team/, and the NDT
+   Level III author of the hydrostatic testing post.
    **Never write:** prices, MOQ, stock, lead or transit times, customer names, ratings, reviews,
    certificates we do not hold, "best price", SF5/SF6, UHP claims, borescope, our own hydro test.
    If you need a fact about us that is not on this list, ask me first.

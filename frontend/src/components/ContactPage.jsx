@@ -124,7 +124,8 @@ export default function ContactPage({ onEnquireClick, hasUnlockedContact = false
                   <div>
                     <h3 style={{ fontSize: '0.9rem', color: 'var(--text-muted)', textTransform: 'uppercase', fontWeight: '700', marginBottom: '0.25rem' }}>Business Hours</h3>
                     <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)' }}>
-                      Monday - Saturday: 9:00 AM - 7:00 PM IST
+                      Quotes: within 30 minutes, 24×7<br />
+                      Office: Monday - Saturday, 9:00 AM - 7:00 PM IST
                     </p>
                   </div>
                 </div>

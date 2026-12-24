@@ -213,7 +213,7 @@ export default function GujaratHubPage({ onEnquireClick, onShowContactDetails })
                     <span style={{ fontSize: '0.72rem', fontWeight: '800', textTransform: 'uppercase', color: 'var(--primary-yellow)', letterSpacing: '0.06em' }}>
                       {city.tag}
                     </span>
-                    <span style={{ fontSize: '0.75rem', color: '#64748b' }}>
+                    <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>
                       <MapPin size={12} style={{ display: 'inline', marginRight: '3px' }} /> Gujarat
                     </span>
                   </div>

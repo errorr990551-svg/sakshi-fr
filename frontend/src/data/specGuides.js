@@ -917,7 +917,7 @@ export const SPEC_GUIDES = {
       {
         h2: 'Avoiding Over-Specification',
         paragraphs: [
-          'Every step below SF4 adds cost and rejection risk. Specify the tightest finish only where the process needs it, for example in WFI distribution or critical product contact, and use SF4 or SF5 elsewhere. Splitting the line list by required finish often reduces project cost noticeably without any hygienic compromise.'
+          'Every step below SF4 adds cost and rejection risk. Specify the tightest finish only where the process needs it, for example in WFI distribution or critical product contact, and use SF4 elsewhere. Splitting the line list by required finish often reduces project cost noticeably without any hygienic compromise.'
         ]
       },
       {
@@ -926,7 +926,7 @@ export const SPEC_GUIDES = {
           'Ra limit in µm or µin, and whether it is a maximum or an average.',
           'Measurement standard, cut-off length, number and location of readings.',
           'Any additional criteria: Rz or Rmax, visual acceptance, borescope inspection.',
-          'Which lines need the tight finish and which can use SF4 or SF5.',
+          'Which lines need the tight finish and which can use SF4.',
           'Measured Ra report per lot, EN 10204 3.1 certificate and PMI per length.'
         ],
         cta: { label: 'Request a low-Ra EP pipe quotation', href: '/contact-us/' }
@@ -936,7 +936,7 @@ export const SPEC_GUIDES = {
       { q: 'What is the lowest Ra for electropolished pipe?', a: 'ASME BPE SF4 sets 0.38 µm (15 µin) maximum. Tighter limits are possible for selected services and are quoted against the written specification, because they depend on the starting tube and the mechanical polishing before electropolishing.' },
       { q: 'How should Ra be specified on a purchase order?', a: 'State the limit and whether it is a maximum or an average, the measurement standard and cut-off length, the number and location of readings, and any additional criteria such as Rz or visual acceptance.' },
       { q: 'Can a pipe pass Ra and still be rejected?', a: 'Yes. Ra averages out isolated pits, scratches and inclusions. ASME BPE adds visual acceptance criteria, and some owners add peak parameters or borescope inspection.' },
-      { q: 'Does a lower Ra always justify its cost?', a: 'No. Specify the tightest finish only where the process needs it and use SF4 or SF5 elsewhere; splitting the line list by required finish usually reduces cost without hygienic compromise.' }
+      { q: 'Does a lower Ra always justify its cost?', a: 'No. Specify the tightest finish only where the process needs it and use SF4 elsewhere; splitting the line list by required finish usually reduces cost without hygienic compromise.' }
     ]
   },
 

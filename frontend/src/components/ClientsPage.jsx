@@ -54,7 +54,7 @@ export default function ClientsPage({ onEnquireClick }) {
             Our Clients & <span>Industries We Serve</span>
           </h1>
           <p style={{ color: 'var(--text-secondary)', maxWidth: '750px', margin: '0 auto', fontSize: '1.05rem', lineHeight: '1.6' }}>
-            Sakshi Forge supplies ISO 9001:2015 certified industrial flanges, forged steel fittings, and electropolished pipes to leading EPCs, refineries, and manufacturing plants across India, North America, and the Middle East.
+            Sakshi Forge is an ISO 9001:2015 certified manufacturer in Mumbai. We supply industrial flanges, forged steel fittings and electropolished pipes for the industries below, with an EN 10204 3.1 certificate traced to the heat number.
           </p>
         </div>
       </section>

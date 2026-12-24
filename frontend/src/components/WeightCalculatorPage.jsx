@@ -418,7 +418,7 @@ export default function WeightCalculatorPage({ onEnquireClick }) {
                   <p style={{ fontSize: '1rem', fontWeight: '500' }}>
                     Enter dimensions on the left and click Calculate to view theoretical metal weights.
                   </p>
-                  <p style={{ fontSize: '0.8rem', opacity: 0.8 }}>
+                  <p style={{ fontSize: '0.8rem' }}>
                     Note: Values are calculated based on standard material density tolerances.
                   </p>
                 </div>

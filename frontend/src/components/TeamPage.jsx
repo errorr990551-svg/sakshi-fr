@@ -6,12 +6,12 @@ export default function TeamPage({ onEnquireClick }) {
   const leadership = [
     { name: 'Executive Leadership Team', role: 'Managing Directors & Founders', experience: 'Forging & Metallurgy', desc: 'Expertise in steel drop forging, heavy machining, and international B2B industrial piping supply.' },
     { name: 'Senior Metallurgical & Engineering Head', role: 'Head of Production & Engineering', experience: 'ASME & ASTM Standards Specialist', desc: 'Directs forging heat treatment, normalization, and precision CNC flange machining to ASME B16.5 & DIN specifications.' },
-    { name: 'Quality Assurance & Inspection Lead', role: 'Chief QA/QC Auditor (ASNT Level II)', experience: 'PMI, MPI & Hydrostatic Testing Certified', desc: 'Oversees 100% material inspection using Olympus XRF Spectrometers, Ultrasonic flaw detectors, and MTC 3.1 verification.' }
+    { name: 'Quality Assurance & Inspection Lead', role: 'Chief QA/QC Auditor (ASNT Level II)', experience: 'PMI, MPI & Certificate Review', desc: 'Oversees 100% material inspection using Olympus XRF Spectrometers, Ultrasonic flaw detectors, and MTC 3.1 verification.' }
   ];
 
   const testingProof = [
     { title: 'Positive Material Identification (PMI)', detail: 'Handheld XRF analyzer testing on 100% of alloy and stainless steel dispatches to guarantee chemical compliance.' },
-    { title: 'Hydrostatic & Pneumatic Testing', detail: 'High-pressure water test benches for flange rating validation up to Class 2500.' },
+    { title: 'NABL-Accredited Lab Analysis', detail: 'Chemical analysis for each heat comes from a NABL-accredited laboratory.' },
     { title: 'Non-Destructive Testing (NDT)', detail: 'Magnetic Particle Inspection (MPI) and Dye Penetrant Testing (DPT) for defect-free surface integrity.' },
     { title: 'EN 10204 3.1 Certification', detail: 'Traceable raw material heat numbers mapped to physical test reports for full quality compliance.' }
   ];

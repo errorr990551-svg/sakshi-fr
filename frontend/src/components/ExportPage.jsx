@@ -26,7 +26,7 @@ export default function ExportPage({ countryType, onEnquireClick }) {
       desc: 'Direct manufacturer supplying high-pressure flanges, duplex 2205 fittings, and EP pipes to Jebel Ali Port, Dubai, Abu Dhabi, and Sharjah energy projects.',
       slug: 'flange-supplier-uae',
       highlights: [
-        'Rapid 7-day sea freight transit from Nhava Sheva to Jebel Ali Port (Dubai).',
+        'Dispatch and transit are confirmed in writing with each quotation.',
         'NACE MR0175 / ISO 15156 sour gas compliance for UAE oil & gas fields.',
         'Custom heavy forging capabilities for high-pressure oilfield manifolds.',
         'Competitive USD / AED commercial quotes returned within 30 minutes.'
@@ -41,8 +41,8 @@ export default function ExportPage({ countryType, onEnquireClick }) {
       slug: 'flange-supplier-saudi-arabia',
       highlights: [
         'Aramco-spec ready metallurgy and NACE MR0175 corrosion resistant testing.',
-        'Fast shipping to Dammam Port and King Abdulaziz Port.',
-        'EN 10204 3.1 MTC with mechanical, chemical, and hydro testing reports.',
+        'Dispatch and transit are confirmed in writing with each quotation.',
+        'EN 10204 3.1 test certificates traced to the heat number, with PMI on every length.',
         'Export packing in steel-banded seaworthy wooden boxes with moisture protection.'
       ]
     }
@@ -115,7 +115,7 @@ export default function ExportPage({ countryType, onEnquireClick }) {
               Request USD / Global Currency Export Quote
             </h2>
             <p style={{ color: 'var(--text-secondary)', maxWidth: '600px', margin: '0 auto 1.5rem auto' }}>
-              Get direct mill prices, shipping freight options, and dispatch timelines within 30 minutes.
+              Send sizes, grade, quantity, destination port and delivery term. We reply with a quote within 30 minutes, 24×7.
             </p>
             <button onClick={() => onEnquireClick(`Export RFQ for ${current.countryName}`)} className="btn btn-primary btn-lg" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
               Contact Export Sales Team <ArrowRight size={18} />

@@ -317,7 +317,7 @@ export default function AndhraPradeshHubPage({ onEnquireClick, onShowContactDeta
               <div style={{ color: 'var(--primary-yellow)', marginBottom: '1rem' }}><ShieldCheck size={28} /></div>
               <h3 style={{ fontSize: '1.15rem', fontWeight: '700', marginBottom: '0.5rem', color: '#ffffff' }}>Audited Pharma Validation Pack</h3>
               <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: '1.6' }}>
-                For audited API and formulation exporters in JN Pharma City Parawada and Visakhapatnam SEZ, every length ships with MTC EN 10204 3.1, heat numbers, Ra profilometer surface reports, hydro test results and passivation records.
+                For audited API and formulation exporters in JN Pharma City Parawada and Visakhapatnam SEZ, every order ships with an EN 10204 3.1 certificate traced to the heat number, PMI on every length, and an internal Ra report for each electropolished lot.
               </p>
             </div>
 

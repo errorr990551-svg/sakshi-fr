@@ -88,7 +88,7 @@ export default function GalleryPage({ onEnquireClick }) {
   const [activeFilter, setActiveFilter] = useState('All');
   const [lightboxIndex, setLightboxIndex] = useState(null);
 
-  const filters = ['All', 'Videos', 'Factory & Forging', 'Products & Stock', 'Quality Assurance'];
+  const filters = ['All', 'Videos', 'Products', 'Packing & Dispatch', 'Quality Assurance'];
 
   const filteredItems = activeFilter === 'All'
     ? galleryItems
@@ -123,12 +123,12 @@ export default function GalleryPage({ onEnquireClick }) {
           <Breadcrumbs customCrumbs={[{ label: 'Home', path: '/' }, { label: 'Gallery' }]} />
 
           <div className="gallery-hero-header">
-            <span className="hero-tag">FACTORY & INFRASTRUCTURE VISUALS</span>
+            <span className="hero-tag">PRODUCT & DISPATCH PHOTOS</span>
             <h1 className="gallery-hero-title">
-              Sakshi Forge <span>Manufacturing & Media Gallery</span>
+              Sakshi Forge <span>Photo & Video Gallery</span>
             </h1>
             <p className="gallery-hero-subtitle">
-              Explore live videos and high-definition photography showcasing our hot forging presses, high-precision CNC machining centers, raw material inventory, and export-ready forged steel products.
+              Photos and short videos of our own electropolished pipes and seamless end caps: the inside finish, a surface roughness check, wrapping, and loading on the truck.
             </p>
           </div>
 

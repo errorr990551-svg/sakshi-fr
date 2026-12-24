@@ -43,6 +43,8 @@ RewriteRule ^andhra-pradesh/?$ https://steelmanufacturer.in/market-area/andhra-p
 RewriteRule ^odisha/?$ https://steelmanufacturer.in/market-area/ [L,R=301]
 RewriteRule ^306-stainless-steel-round-bar/?$ https://steelmanufacturer.in/304-stainless-steel-round-bar/ [L,R=301]
 RewriteRule ^forged-pipe-fittings-guide-pressure-classes-standards/?$ https://steelmanufacturer.in/blog/asme-b16-11-forged-fittings-guide/ [L,R=301]
+# Process video re-cut under a new name (the old file is cached for 30 days)
+RewriteRule ^videos/electropolished-pipes-process\.(mp4|vtt)$ https://steelmanufacturer.in/videos/electropolished-pipes-process-v2.$1 [L,R=301]
 
 
 # C2. Old WordPress URLs with a clear equivalent page -> 301 to it

@@ -345,6 +345,15 @@ nav {
   transform: translateY(0);
 }
 
+/* Closed with Esc while still hovered or focused (Header.jsx); on mobile the menus are always open */
+@media (min-width: 993px) {
+  .nav-dropdown-item.dropdown-dismissed .dropdown-menu {
+    opacity: 0;
+    visibility: hidden;
+    transition: none;
+  }
+}
+
 .dropdown-menu li {
   list-style: none;
   margin: 0;

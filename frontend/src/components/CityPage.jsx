@@ -1086,7 +1086,7 @@ export default function CityPage({ cityData, custom = null, onEnquireClick, hasU
       {!localContent && (
         <>
       {/* 3. Surface Roughness & Electropolishing Comparison Table */}
-      <section style={{ padding: '6.5rem 0', backgroundColor: 'var(--bg-dark-900)' }}>
+      <section id="ep-vs-mp" style={{ padding: '6.5rem 0', backgroundColor: 'var(--bg-dark-900)' }}>
         <div className="container">
           <div className="section-header" style={{ marginBottom: '4rem', textAlign: 'center' }}>
             <span style={{ color: 'var(--primary-yellow)', fontSize: '0.85rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '0.1em' }}>TECHNICAL COMPARISON</span>
@@ -1153,7 +1153,7 @@ export default function CityPage({ cityData, custom = null, onEnquireClick, hasU
       </section>
 
       {/* 4. Grade Chemistry & Specifications */}
-      <section style={{ padding: '6.5rem 0', backgroundColor: 'var(--bg-dark-800)', borderTop: '1px solid var(--border-color)', borderBottom: '1px solid var(--border-color)' }}>
+      <section id="grades" style={{ padding: '6.5rem 0', backgroundColor: 'var(--bg-dark-800)', borderTop: '1px solid var(--border-color)', borderBottom: '1px solid var(--border-color)' }}>
         <div className="container">
           <div className="section-header" style={{ marginBottom: '4rem', textAlign: 'center' }}>
             <span style={{ color: 'var(--primary-yellow)', fontSize: '0.85rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '0.1em' }}>METALLURGY & STANDARDS</span>
@@ -1280,7 +1280,7 @@ export default function CityPage({ cityData, custom = null, onEnquireClick, hasU
 
       {/* 4.6 Logistics, Route & Video (if custom city provides logistics) */}
       {custom?.logistics && (
-        <section style={{ padding: '5rem 0', backgroundColor: 'var(--bg-dark-800)', borderBottom: '1px solid var(--border-color)' }}>
+        <section id="shipping" style={{ padding: '5rem 0', backgroundColor: 'var(--bg-dark-800)', borderBottom: '1px solid var(--border-color)' }}>
           <div className="container">
             <div className="section-header" style={{ marginBottom: '3rem', textAlign: 'center' }}>
               <span style={{ color: 'var(--primary-yellow)', fontSize: '0.85rem', fontWeight: '800', textTransform: 'uppercase', letterSpacing: '0.1em' }}>EXPORT SUPPLY CHAIN</span>
@@ -1313,7 +1313,7 @@ export default function CityPage({ cityData, custom = null, onEnquireClick, hasU
 
             {/* Process steps */}
             {custom.logistics.processSteps && (
-              <div style={{ maxWidth: '850px', margin: '0 auto 2.5rem auto', display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
+              <div id="process" style={{ scrollMarginTop: '7rem', maxWidth: '850px', margin: '0 auto 2.5rem auto', display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
                 {custom.logistics.processSteps.map((step) => (
                   <div key={step.num} style={{ display: 'flex', alignItems: 'flex-start', gap: '1rem', backgroundColor: 'var(--bg-dark-900)', padding: '1rem 1.25rem', borderRadius: '10px', border: '1px solid var(--border-color)' }}>
                     <div style={{ width: '28px', height: '28px', borderRadius: '50%', backgroundColor: 'var(--primary-yellow-glow)', color: 'var(--primary-yellow)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: '800', fontSize: '0.85rem', flexShrink: 0 }}>

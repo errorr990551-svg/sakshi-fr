@@ -1738,7 +1738,7 @@ export const FITTING_GUIDES = {
           "EN 10204 3.1 certificate traced to the heat number.",
           "PMI on every length to confirm the grade.",
           "Measured Ra report for each electropolished lot.",
-          "Hydrostatic, ultrasonic and dye-penetrant testing.",
+          "Hydrostatic, ultrasonic or dye-penetrant test records when your order calls for them, confirmed in the quotation.",
           "Ferrite / ASTM A923 test report on request.",
           "Ends capped and each length sleeved to protect the electropolished surface."
         ],

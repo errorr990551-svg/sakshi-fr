@@ -311,7 +311,7 @@ export default function CategoryPage({ category, products: filteredProducts = []
               Pan-India Supply Network
             </span>
             <h3 style={{ fontSize: '1.4rem', fontWeight: '750', marginTop: '0.35rem', color: '#fff' }}>
-              Supply & Express Dispatch to 30 Major Industrial Hubs
+              Supply to 30 Major Industrial Hubs
             </h3>
             <p style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', margin: 0 }}>
               Sakshi Forge is based in Mumbai and dispatches electropolished stainless steel pipes, fittings and flanges directly to engineering and process plants across India:
@@ -363,7 +363,7 @@ export default function CategoryPage({ category, products: filteredProducts = []
              <div className="cta-left">
                <h2>Request Quote for <span>{category['Parent Category']}</span></h2>
                <p style={{ marginTop: '0.5rem', color: 'var(--text-secondary)' }}>
-                 Get certified material specifications, competitive volume pricing, and guaranteed delivery schedules from India's trusted custom steel manufacturers.
+                 Send your sizes, grade and quantity. We reply with a quote within 30 minutes, 24×7, and confirm dispatch and transit in writing.
                </p>
              </div>
              <div className="cta-btn-wrap">

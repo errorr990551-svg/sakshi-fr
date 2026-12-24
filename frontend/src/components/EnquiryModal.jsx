@@ -11,6 +11,14 @@ export default function EnquiryModal({ isOpen, onClose, preselectedProduct = '',
     if (isOpen) trackEvent('rfq_open', { page: window.location.pathname, product_interest: preselectedProduct || 'none', rfq_version: RFQ_VERSION });
   }, [isOpen, preselectedProduct]);
 
+  // Esc closes the form, like the X button and a click outside it
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKey = (e) => { if (e.key === 'Escape') onClose(); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [isOpen, onClose]);
+
   // Unmounting on close resets the form, so every open starts from the page's own prefill
   if (!isOpen) return null;
 

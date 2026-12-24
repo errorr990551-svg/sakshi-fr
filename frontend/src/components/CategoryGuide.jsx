@@ -19,9 +19,11 @@ function RichText({ text }) {
 }
 
 function Table({ table }) {
+  // A wordy table with four or more columns scrolls sideways inside its box on a phone instead of squeezing each column.
+  const wordy = table.head.length > 3 && Math.max(...table.rows.map((r) => r.join('').length)) > 90;
   return (
     <div style={{ overflowX: 'auto', margin: '1.25rem 0 1.5rem', containerType: 'inline-size' }}>
-      <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.9rem' }}>
+      <table style={{ width: '100%', minWidth: wordy ? '620px' : undefined, borderCollapse: 'collapse', fontSize: '0.9rem' }}>
         {/* Pinned and capped to the visible width, so a wide table on a phone does not clip its caption. */}
         <caption style={{ textAlign: 'left', color: 'var(--text-secondary)', marginBottom: '0.5rem', position: 'sticky', left: 0, maxWidth: '100cqw' }}>{table.caption}</caption>
         <thead>

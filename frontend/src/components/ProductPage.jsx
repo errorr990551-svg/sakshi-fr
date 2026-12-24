@@ -198,7 +198,7 @@ export default function ProductPage({ product, relatedProducts = [], onEnquireCl
                   style={{ 
                     border: '1px solid var(--border-color)', 
                     borderRadius: '8px', 
-                    overflow: 'hidden',
+                    overflowX: 'auto',
                     backgroundColor: 'var(--bg-dark-800)'
                   }}
                 >

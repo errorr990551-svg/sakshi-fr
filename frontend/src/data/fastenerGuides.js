@@ -36,7 +36,7 @@ const CHEM_HEAD = ['Element', 'Min %', 'Max %'];
 
 export const FASTENER_GUIDES = {
   'stainless-steel-fasteners': {
-    updated: '2026-12-15',
+    updated: '2026-12-24',
     sources: [A193, A194, A320, F593, F594, ISO3506, BOSSARD, A1082, F468, F467],
     sections: [
       {
@@ -65,7 +65,7 @@ export const FASTENER_GUIDES = {
         bullets: [
           '[304 fasteners](/304-stainless-steel-fasteners/) (A193 B8, ISO A2): air, fresh water and mild process fluids without chlorides.',
           '[316 fasteners](/316-stainless-steel-fasteners/) (A193 B8M, ISO A4): 2.00–3.00% molybdenum improves resistance to chloride pitting, so use 316 where salt, brine or chloride-bearing fluid reaches the joint.',
-          '[Duplex 2205](/duplex-2205-fasteners/) and [lean duplex 2304](/duplex-2304-fasteners/): much better resistance to chloride stress-corrosion cracking than 304 or 316, with higher strength. ASME limits both to 600 °F (about 315 °C).',
+          '[Duplex 2205](/duplex-2205-fasteners/) and [lean duplex 2304](/duplex-2304-fasteners/): much better resistance to chloride stress-corrosion cracking than 304 or 316, with higher strength. ASME limits both to 600 °F (316 °C).',
           '[Super duplex S32760](/super-duplex-s32760-fasteners/): PREN above 40, the highest of the stainless grades on this page.',
           'Nickel alloys: [Inconel 625](/inconel-625-fasteners/) for seawater and chloride service, [Inconel 718](/inconel-718-fasteners/) for high-strength bolting up to 1300 °F (704 °C), [Hastelloy C276](/hastelloy-c276-fasteners/) and [C22](/hastelloy-c22-fasteners/) for mixed acids and chlorides, [Monel 400](/monel-400-fasteners/) for hydrofluoric acid and flowing seawater, [alloy 20](/alloy-20-fasteners/) and [Incoloy 825](/incoloy-825-fasteners/) for sulfuric acid, and [Inconel 600](/inconel-600-fasteners/) for high-temperature oxidizing service.',
         ],
@@ -98,14 +98,14 @@ export const FASTENER_GUIDES = {
           'Pairing a B8M stud with a 304 nut, or the reverse. The joint is only as corrosion resistant as its weakest part.',
           'Expecting small-size strength from large Class 2 studs. B8M Class 2 yield falls from 95 ksi (3/4 in and under) to 50 ksi (over 1-1/4 to 1-1/2 in), and Class 2 stops at 1-1/2 in.',
           'Ordering strain-hardened (Class 2) bolting without reading Appendix X1 of A193, which the standard asks purchasers to understand first.',
-          'Using duplex bolts above 600 °F (about 315 °C). ASME stops there because of 885 °F (475 °C) embrittlement.',
+          'Using duplex bolts above 600 °F (316 °C). ASME stops there because of 885 °F (475 °C) embrittlement.',
         ],
       },
     ],
   },
 
   '304-stainless-steel-fasteners': {
-    updated: '2026-12-15',
+    updated: '2026-12-24',
     sources: [A193, A194, A320, F593, F594, ISO3506, BOSSARD],
     sections: [
       {
@@ -138,7 +138,7 @@ export const FASTENER_GUIDES = {
             ['Over 3/4 to 1 in', '75 / 30', '115 / 80'],
             ['Over 1 to 1-1/4 in', '75 / 30', '105 / 65'],
             ['Over 1-1/4 to 1-1/2 in', '75 / 30', '100 / 50'],
-            ['Hardness, max', '223 HBW or 96 HRB', '321 HBW or 35 HRC'],
+            ['Hardness, max', '223 HBW or 96 HRB (241 HBW or 100 HRB at 3/4 in and under)', '321 HBW or 35 HRC'],
           ],
         },
         bullets: [
@@ -171,7 +171,7 @@ export const FASTENER_GUIDES = {
         bullets: [
           'Stud ends marked B8 and nuts marked 8, matching the certificate.',
           'Certificate chemistry inside the B8 limits: chromium 18.0–20.0%, nickel 8.0–11.0%, carbon 0.08% maximum.',
-          'Hardness no higher than 223 HBW or 96 HRB for Class 1, and 321 HBW or 35 HRC for Class 2.',
+          'Hardness for Class 1: no higher than 223 HBW or 96 HRB, though A193 allows up to 241 HBW or 100 HRB at 3/4 in and under. Class 2: no higher than 321 HBW or 35 HRC.',
           'Mistake: treating A2-70 and B8 Class 1 as the same. A2-70 is a metric class with 700 MPa minimum tensile strength; B8 Class 1 is 75 ksi (515 MPa). They are different standards with different tests.',
           'Mistake: ordering Class 2 for a large stud. Over 1-1/4 to 1-1/2 in, B8 Class 2 yield is 50 ksi, half the 100 ksi of the small sizes.',
         ],
@@ -180,7 +180,7 @@ export const FASTENER_GUIDES = {
   },
 
   '316-stainless-steel-fasteners': {
-    updated: '2026-12-15',
+    updated: '2026-12-24',
     sources: [A193, A194, F593, F594, ISO3506, BOSSARD, ATI_2304, ATI_2205],
     sections: [
       {
@@ -218,7 +218,7 @@ export const FASTENER_GUIDES = {
         },
         bullets: [
           'B8M Class 2 is 15 ksi below B8 Class 2 in tensile at 3/4 in and under (110 against 125 ksi), so do not carry a 304 strength figure into a 316 design.',
-          'Hardness limits: Class 1, 223 HBW or 96 HRB; Class 2, 321 HBW or 35 HRC. Reduction of area for B8M Class 2 is 45% minimum at all four sizes.',
+          'Hardness limits: Class 1, 223 HBW or 96 HRB (241 HBW or 100 HRB at 3/4 in and under); Class 2, 321 HBW or 35 HRC. Reduction of area for B8M Class 2 is 45% minimum at all four sizes.',
         ],
       },
       {
@@ -228,7 +228,7 @@ export const FASTENER_GUIDES = {
         ],
         bullets: [
           'Which one when: 316 (B8M or A4) for chloride exposure at ambient temperature; [duplex 2205](/duplex-2205-fasteners/) where chloride stress-corrosion cracking is a risk, or where the bolt needs more strength; [super duplex S32760](/super-duplex-s32760-fasteners/) when the specification asks for PREN over 40.',
-          'Duplex bolts stop at 600 °F (about 315 °C) under ASME rules because of 885 °F embrittlement, so hot joints stay with austenitic grades or nickel alloys.',
+          'Duplex bolts stop at 600 °F (316 °C) under ASME rules because of 885 °F embrittlement, so hot joints stay with austenitic grades or nickel alloys.',
           'Matching flanges: [316 stainless steel flanges](/316-stainless-steel-flange/). For flange stud sets in other grades, see [stud bolts](/fasteners/stud-bolts/).',
         ],
       },
@@ -254,7 +254,7 @@ export const FASTENER_GUIDES = {
   },
 
   'inconel-600-fasteners': {
-    updated: '2026-12-15',
+    updated: '2026-12-24',
     sources: [SMC_600, SMC_625, SMC_718, A193],
     sections: [
       {
@@ -322,7 +322,7 @@ export const FASTENER_GUIDES = {
   },
 
   'inconel-625-fasteners': {
-    updated: '2026-12-15',
+    updated: '2026-12-24',
     sources: [SMC_625, SMC_718],
     sections: [
       {
@@ -397,7 +397,7 @@ export const FASTENER_GUIDES = {
   },
 
   'inconel-718-fasteners': {
-    updated: '2026-12-15',
+    updated: '2026-12-24',
     sources: [SMC_718, A1014, SMC_625],
     sections: [
       {
@@ -470,7 +470,7 @@ export const FASTENER_GUIDES = {
   },
 
   'hastelloy-c276-fasteners': {
-    updated: '2026-12-15',
+    updated: '2026-12-24',
     sources: [SMC_C276, SMC_22, F468],
     sections: [
       {
@@ -550,7 +550,7 @@ export const FASTENER_GUIDES = {
   },
 
   'hastelloy-c22-fasteners': {
-    updated: '2026-12-15',
+    updated: '2026-12-24',
     sources: [SMC_22, SMC_C276],
     sections: [
       {
@@ -624,7 +624,7 @@ export const FASTENER_GUIDES = {
   },
 
   'monel-400-fasteners': {
-    updated: '2026-12-15',
+    updated: '2026-12-24',
     sources: [SMC_400, F468, F467],
     sections: [
       {
@@ -696,7 +696,7 @@ export const FASTENER_GUIDES = {
   },
 
   'duplex-2205-fasteners': {
-    updated: '2026-12-15',
+    updated: '2026-12-24',
     sources: [ATI_2205, ATI_2205_PAGE, ATI_2304, A1082, ISO3506],
     sections: [
       {
@@ -770,7 +770,7 @@ export const FASTENER_GUIDES = {
   },
 
   'duplex-2304-fasteners': {
-    updated: '2026-12-15',
+    updated: '2026-12-24',
     sources: [ATI_2304, ATI_2205, A1082],
     sections: [
       {
@@ -825,7 +825,7 @@ export const FASTENER_GUIDES = {
       {
         h2: 'Temperature Limit, Toughness and the Order',
         paragraphs: [
-          'The ASME Code limits 2304 to 600 °F (315 °C) because duplex steels suffer 885 °F (475 °C) embrittlement after exposure above about 600 °F. At low temperature, ATI says 2304 keeps enough toughness to exceed the commonly required Charpy impact energy of 40 J at -40 °C.',
+          'The ASME Code limits 2304 to 600 °F (316 °C) because duplex steels suffer 885 °F (475 °C) embrittlement after exposure above about 600 °F. At low temperature, ATI says 2304 keeps enough toughness to exceed the commonly required Charpy impact energy of 40 J at -40 °C.',
         ],
         bullets: [
           'Write on the order: hex bolts, duplex UNS S32304, bar to ASTM A276, annealed, minimum tensile and yield stated, M16 × 80, with nuts in S32304, EN 10204 3.1 certificate, qty __.',
@@ -845,7 +845,7 @@ export const FASTENER_GUIDES = {
   },
 
   'super-duplex-s32760-fasteners': {
-    updated: '2026-12-15',
+    updated: '2026-12-24',
     sources: [RA_Z100, ATI_2205],
     sections: [
       {
@@ -914,7 +914,7 @@ export const FASTENER_GUIDES = {
   },
 
   'alloy-20-fasteners': {
-    updated: '2026-12-15',
+    updated: '2026-12-24',
     sources: [RA_A20, CT_20, SMC_825],
     sections: [
       {
@@ -977,7 +977,7 @@ export const FASTENER_GUIDES = {
   },
 
   'incoloy-825-fasteners': {
-    updated: '2026-12-15',
+    updated: '2026-12-24',
     sources: [SMC_825, RA_A20],
     sections: [
       {

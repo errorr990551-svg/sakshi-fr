@@ -36,15 +36,21 @@ if (empty($expected_secret) || empty($provided_secret) || !hash_equals($expected
 @set_time_limit(300);
 ignore_user_abort(true);
 
-$target_dir = __DIR__;
-$zip_file = $target_dir . '/deploy.zip';
+// The FTP login may open a second public_html folder inside the site's own one.
+// The site is only served from the outer folder, so always unpack there.
+$package_dir = __DIR__;
+$target_dir = $package_dir;
+if (basename($package_dir) === 'public_html' && basename(dirname($package_dir)) === 'public_html') {
+    $target_dir = dirname($package_dir);
+}
+$zip_file = $package_dir . '/deploy.zip';
 
 // 3. Check for deploy.zip
 if (!file_exists($zip_file)) {
     http_response_code(404);
     echo json_encode([
         'status' => 'error',
-        'message' => "Archive deploy.zip not found in directory: {$target_dir}"
+        'message' => "Archive deploy.zip not found in directory: {$package_dir}"
     ]);
     exit;
 }

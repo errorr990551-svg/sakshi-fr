@@ -3,6 +3,7 @@ import { CheckCircle2, Loader2, AlertCircle, Phone, Mail, MapPin, Gift, Clock, A
 import { trackEvent, trackLeadSubmission } from '../utils/analytics';
 import { ADDRESS_LINE } from '../data/business.js';
 import { EMPTY_RFQ, RFQ_VERSION, productInterest, rfqErrors, isBot, toPayload } from '../utils/rfq.js';
+import { markRfqSent } from '../utils/enquiryPopup.js';
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://sakshi-fr.errorr990551.workers.dev';
 
@@ -61,6 +62,7 @@ export default function RfqForm({ formType, product = '', prefill = null, onDone
         setIsSubmitted(true);
         // The RFQ was sent: a blocked storage must not turn that into an error message
         try { localStorage.setItem('contactDetailsUnlocked', 'true'); } catch { /* storage blocked */ }
+        markRfqSent();
         trackLeadSubmission({
           formType,
           product: productInterest(product),

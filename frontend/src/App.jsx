@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import EPRelatedLinks from './components/EPRelatedLinks';
@@ -8,6 +8,7 @@ import EnquiryModal from './components/EnquiryModal';
 import { ArrowRight } from 'lucide-react';
 import { REDIRECTED_PATHS } from './data/redirects';
 import { navigate } from './utils/router';
+import { POPUP_DELAY, visitorIsBusy, rfqSent } from './utils/enquiryPopup';
 
 // `route` ({ type, data, ... }) comes from routes.js: resolved at build time and embedded in
 // each prerendered page. `Page` is that route type's component (see pages.js).
@@ -49,22 +50,20 @@ function App({ path, route, Page }) {
     setEnquiryCustomTitle('');
   };
 
-  // Trigger automatic Enquiry Popup for new visitors on any page
+  // Timed enquiry popup, on every page (rules in utils/enquiryPopup.js). Counts seconds in view,
+  // so a page opened in a background tab doesn't greet the visitor with the popup.
+  const enquiryShown = useRef(false); // already opened on this page, by the timer or by a button
+  useEffect(() => { if (isEnquiryOpen) enquiryShown.current = true; }, [isEnquiryOpen]);
   useEffect(() => {
-    if (typeof window === 'undefined') return;
-    let start;
-    // Storage blocked (e.g. all cookies blocked): skip the pop-up instead of crashing the page
-    try {
-      if (sessionStorage.getItem('hasSeenEnquiryPopup')) return;
-      // Every link loads a new page, so count the 25 s from the first page of the visit, not this one
-      start = Number(sessionStorage.getItem('enquiryPopupStart')) || Date.now();
-      sessionStorage.setItem('enquiryPopupStart', String(start));
-    } catch { return; }
-    const timer = setTimeout(() => {
-      setIsEnquiryOpen(true);
-      try { sessionStorage.setItem('hasSeenEnquiryPopup', 'true'); } catch { /* storage blocked */ }
-    }, Math.max(25000 - (Date.now() - start), 3000));
-    return () => clearTimeout(timer);
+    let seconds = 0;
+    const timer = setInterval(() => {
+      if (document.hidden) return;
+      seconds += 1;
+      if (seconds < POPUP_DELAY || visitorIsBusy()) return;
+      clearInterval(timer);
+      if (!enquiryShown.current && !rfqSent()) setIsEnquiryOpen(true);
+    }, 1000);
+    return () => clearInterval(timer);
   }, []);
 
   // Every URL is a prerendered page, so links load the next page. A history entry with a

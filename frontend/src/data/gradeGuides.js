@@ -448,11 +448,12 @@ export const GRADE_GUIDES = {
         ],
         "table": {
           "caption": "The three 304 grades in ASTM A403-22b",
-          "head": ["Grade", "UNS", "Carbon", "Use it for"],
+          "compact": true,
+          "head": ["Grade", "UNS", "Carbon, %", "Use it for"],
           "rows": [
-            ["WP304", "S30400", "0.08% max", "Lines that match 304 pipe on the drawing"],
-            ["WP304L", "S30403", "0.030% max", "Welded lines at normal temperature"],
-            ["WP304H", "S30409", "0.04–0.10%", "Hot lines designed for the H grade"]
+            ["WP304", "S30400", "0.08 max", "Lines that match 304 pipe on the drawing"],
+            ["WP304L", "S30403", "0.030 max", "Welded lines at normal temperature"],
+            ["WP304H", "S30409", "0.04–0.10", "Hot lines designed for the H grade"]
           ]
         },
         "bullets": [

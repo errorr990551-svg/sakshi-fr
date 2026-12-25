@@ -647,16 +647,17 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "How Strong Is K-500 in Each Condition?",
         "paragraphs": [
-          "The condition matters more than the grade name. Annealed K-500 can yield at 276 MPa. The same alloy, hot-finished and aged, starts at 690 MPa."
+          "The condition matters more than the grade name. Annealed K-500 can yield at 276 MPa. The same alloy, hot-finished and aged, starts at 690 MPa. Ageing costs some stretch before breaking: elongation is 20–30% there, against 25–45% annealed."
         ],
         "table": {
           "caption": "Monel K-500 rod and bar: nominal ranges by condition, from Special Metals. They are not specification limits",
-          "head": ["Condition", "Tensile, MPa", "Yield, MPa", "Elongation, %", "Hardness"],
+          "compact": true,
+          "head": ["Condition", "Tensile, MPa", "Yield, MPa", "Hardness"],
           "rows": [
-            ["Annealed", "621–758", "276–414", "25–45", "75–90 HRB"],
-            ["Hot-finished, not aged", "621–1069", "276–758", "20–45", "75 HRB to 35 HRC"],
-            ["Annealed, then aged", "896–1138", "586–827", "20–35", "24–35 HRC"],
-            ["Hot-finished, then aged", "965–1310", "690–1034", "20–30", "27–38 HRC"]
+            ["Annealed", "621–758", "276–414", "75–90 HRB"],
+            ["Hot-finished, not aged", "621–1069", "276–758", "75 HRB to 35 HRC"],
+            ["Annealed, then aged", "896–1138", "586–827", "24–35 HRC"],
+            ["Hot-finished, then aged", "965–1310", "690–1034", "27–38 HRC"]
           ]
         }
       },
@@ -1027,15 +1028,16 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "Annealed or Aged: How Big Is the Difference?",
         "paragraphs": [
-          "About three times in yield strength. That is why the condition belongs in the first line of the order, next to the UNS number."
+          "About three times in yield strength. That is why the condition belongs in the first line of the order, next to the UNS number. Typical elongation falls from 56% to 27%, and the maker's own specification asks for at least 18%."
         ],
         "table": {
           "caption": "Incoloy 925 round bar at room temperature: typical values, and the minimum in Special Metals' own specification HA 46",
-          "head": ["Condition", "Tensile, MPa", "Yield, MPa", "Elongation, %", "Hardness"],
+          "compact": true,
+          "head": ["Condition", "Tensile, MPa", "Yield, MPa", "Hardness"],
           "rows": [
-            ["Solution annealed", "685", "271", "56", "76 HRB"],
-            ["Solution annealed and aged", "1154", "832", "27", "32 HRC"],
-            ["Aged, minimum in SMC spec HA 46", "965", "758", "18", "26–38 HRC"]
+            ["Solution annealed", "685", "271", "76 HRB"],
+            ["Solution annealed and aged", "1154", "832", "32 HRC"],
+            ["Aged, minimum in SMC spec HA 46", "965", "758", "26–38 HRC"]
           ]
         }
       },
@@ -1190,14 +1192,15 @@ export const ALLOY_FLANGE_GUIDES = {
         ],
         "table": {
           "caption": "317 and 317L next to 316L. ASTM A182-24 limits and the ASME B16.5 material groups",
+          "compact": true,
           "head": ["Point", "316L", "317", "317L"],
           "rows": [
             ["A182 grade", "F316L", "F317", "F317L"],
             ["UNS number", "S31603", "S31700", "S31703"],
-            ["Molybdenum", "2.0–3.0%", "3.0–4.0%", "3.0–4.0%"],
-            ["Carbon, max", "0.030%", "0.08%", "0.030%"],
-            ["Tensile min", "485 MPa", "515 MPa", "485 MPa"],
-            ["Yield min", "170 MPa", "205 MPa", "170 MPa"],
+            ["Molybdenum, %", "2.0–3.0", "3.0–4.0", "3.0–4.0"],
+            ["Carbon, max %", "0.030", "0.08", "0.030"],
+            ["Tensile, min MPa", "485", "515", "485"],
+            ["Yield, min MPa", "170", "205", "170"],
             ["B16.5 group", "2.3", "2.2", "2.3"]
           ]
         },
@@ -1553,18 +1556,17 @@ export const ALLOY_FLANGE_GUIDES = {
         ],
         "table": {
           "caption": "Hastelloy grades for flanges, by service. Uses from the producer datasheets cited on each grade page; groups from the ASME B16.5 material list",
-          "head": ["Medium or service", "Grade", "UNS", "B16.5 group"],
+          "head": ["Medium or service", "Grade and UNS number", "B16.5 group"],
           "rows": [
             [
               "Hydrochloric acid with no oxidiser",
-              "[B-3](/flanges/hastelloy-b3-flange/); [B-2](/flanges/hastelloy-b2-flange/) on older drawings",
-              "N10675; N10665",
+              "[B-3](/flanges/hastelloy-b3-flange/), N10675. On older drawings [B-2](/flanges/hastelloy-b2-flange/), N10665",
               "3.7"
             ],
-            ["Mixed acids, general chemical duty", "[C-276](/flanges/hastelloy-c276-flange/)", "N10276", "3.8"],
-            ["Ferric or cupric salts, chlorine, strong oxidisers", "[C-22](/flanges/hastelloy-c22-flange/)", "N06022", "3.8"],
-            ["Sulphuric, hydrofluoric and dilute hydrochloric acid", "[C-2000](/flanges/hastelloy-c2000-flange/)", "N06200", "3.8"],
-            ["Hot gas and furnaces, no wet acid", "[X](/flanges/hastelloy-x-flange/)", "N06002", "3.9, plate only"]
+            ["Mixed acids, general chemical duty", "[C-276](/flanges/hastelloy-c276-flange/), N10276", "3.8"],
+            ["Ferric or cupric salts, chlorine, strong oxidisers", "[C-22](/flanges/hastelloy-c22-flange/), N06022", "3.8"],
+            ["Sulphuric, hydrofluoric and dilute hydrochloric acid", "[C-2000](/flanges/hastelloy-c2000-flange/), N06200", "3.8"],
+            ["Hot gas and furnaces, no wet acid", "[X](/flanges/hastelloy-x-flange/), N06002", "3.9, plate only"]
           ]
         }
       },

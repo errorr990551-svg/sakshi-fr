@@ -811,12 +811,13 @@ export const FLANGE_GUIDES = {
           "caption": "The same steel carries a different ASTM number in each part of the line."
         },
         "table": {
-          "caption": "One P11 line, three standards. ASTM A335-24, A234-23a and A182-24. All three allow 1.00–1.50% chromium and 0.44–0.65% molybdenum",
-          "head": ["Part", "Order as", "Tensile / yield, min", "Tempering, min"],
+          "caption": "One P11 line, three standards. ASTM A335-24, A234-23a and A182-24. All three allow 1.00–1.50% chromium and 0.44–0.65% molybdenum. Strengths are minimums",
+          "head": ["Part", "ASTM grade", "Tensile / yield, MPa", "Temper at, min"],
           "rows": [
-            ["Pipe", "ASTM A335 P11", "415 / 205 MPa", "650 °C"],
-            ["Elbow, tee, reducer", "ASTM A234 WP11 Class 1 or 2", "415 / 205 or 485 / 275 MPa", "620 °C"],
-            ["Flange", "ASTM A182 F11 Class 2", "485 / 275 MPa", "620 °C"]
+            ["Pipe", "A335 P11", "415 / 205", "650 °C"],
+            ["Elbow, tee, reducer", "A234 WP11 Class 1", "415 / 205", "620 °C"],
+            ["Same parts, stronger", "A234 WP11 Class 2", "485 / 275", "620 °C"],
+            ["Flange", "A182 F11 Class 2", "485 / 275", "620 °C"]
           ]
         }
       },
@@ -826,12 +827,12 @@ export const FLANGE_GUIDES = {
           "Class 2 for a flange to ASME B16.5. It is the only F11 class in the material list of that standard, in Group 1.9. Write the class on the order, because \"A182 F11\" alone leaves the choice to the supplier."
         ],
         "table": {
-          "caption": "The three strength classes of F11 in ASTM A182-24",
-          "head": ["F11 class", "Tensile, min", "Yield, min", "Hardness, HBW", "In B16.5"],
+          "caption": "The three strength classes of F11 in ASTM A182-24. Strengths are minimums",
+          "head": ["F11 class", "Tensile / yield, MPa", "Hardness, HBW", "B16.5 group"],
           "rows": [
-            ["Class 1", "415 MPa", "205 MPa", "121–174", "No"],
-            ["Class 2", "485 MPa", "275 MPa", "143–207", "Group 1.9"],
-            ["Class 3", "515 MPa", "310 MPa", "156–207", "No"]
+            ["Class 1", "415 / 205", "121–174", "None"],
+            ["Class 2", "485 / 275", "143–207", "1.9"],
+            ["Class 3", "515 / 310", "156–207", "None"]
           ]
         },
         "bullets": [
@@ -985,8 +986,9 @@ export const FLANGE_GUIDES = {
           "The number is the ageing temperature in °F. A higher number means a softer and tougher steel. From H900 to H1150-M the yield strength falls by more than half, and the impact energy grows almost seven times."
         ],
         "table": {
-          "caption": "17-4 PH by condition: typical values from the Rolled Alloys datasheet, converted. Not specification minimums",
-          "head": ["Condition", "Tensile, MPa", "Yield, MPa", "Hardness, HRC", "Impact, J"],
+          "caption": "17-4 PH by condition: typical values from the Rolled Alloys datasheet, converted. Not specification minimums. HRC is the hardness",
+          "compact": true,
+          "head": ["Condition", "Tensile, MPa", "Yield, MPa", "HRC", "Impact, J"],
           "rows": [
             ["H900", "1379", "1276", "44", "20"],
             ["H925", "1310", "1207", "42", "34"],
@@ -1067,12 +1069,15 @@ export const FLANGE_GUIDES = {
         ],
         "table": {
           "caption": "F316, F316L and F316Ti in ASTM A182-24, with the ASME B16.5 material group",
+          "compact": true,
           "head": ["Point", "F316", "F316L", "F316Ti"],
           "rows": [
-            ["UNS / EN number", "S31600 / 1.4401", "S31603 / 1.4404", "S31635 / 1.4571"],
-            ["Carbon, max", "0.08%", "0.030%", "0.08%"],
-            ["Titanium", "None", "None", "5 × (C + N), up to 0.70%"],
-            ["Tensile / yield, min", "515 / 205 MPa", "485 / 170 MPa", "515 / 205 MPa"],
+            ["UNS number", "S31600", "S31603", "S31635"],
+            ["EN number", "1.4401", "1.4404", "1.4571"],
+            ["Carbon, max %", "0.08", "0.030", "0.08"],
+            ["Titanium, %", "None", "None", "5 × (C + N), up to 0.70"],
+            ["Tensile, min MPa", "515", "485", "515"],
+            ["Yield, min MPa", "205", "170", "205"],
             ["B16.5 group", "2.2", "2.3", "Not listed"]
           ]
         }
@@ -1225,7 +1230,7 @@ export const FLANGE_GUIDES = {
             ["Carbon", "0.08% max", "0.04–0.10%"],
             ["Niobium", "10 × C, up to 1.10%", "8 × C, up to 1.10%"],
             ["Solution annealing, min", "1040 °C", "1095 °C"],
-            ["Tensile / yield, min", "515 / 205 MPa", "515 / 205 MPa"],
+            ["Tensile / yield, min MPa", "515 / 205", "515 / 205"],
             ["Grain size test", "Not required", "Required"],
             ["B16.5 group", "2.5", "2.5"]
           ]
@@ -1400,13 +1405,14 @@ export const FLANGE_GUIDES = {
         ],
         "table": {
           "caption": "Length through the hub in mm, raised face included. ASME B16.5 weld neck (WN) and slip-on (SO), from the Wermac dimension tables",
-          "head": ["Size", "WN 150", "WN 300", "WN 600", "SO 150", "SO 300", "SO 600"],
+          "compact": true,
+          "head": ["NPS", "WN 150", "WN 300", "WN 600", "SO 150", "SO 300", "SO 600"],
           "rows": [
-            ["NPS 1", "55.6", "61.6", "68.4", "17.6", "26.6", "33.4"],
-            ["NPS 2", "63.6", "69.6", "79.4", "25.6", "33.6", "43.4"],
-            ["NPS 4", "76.6", "85.6", "108.4", "33.6", "47.6", "60.4"],
-            ["NPS 6", "88.6", "98.6", "123.4", "39.6", "52.6", "73.4"],
-            ["NPS 8", "101.6", "111.6", "139.4", "44.6", "61.6", "82.4"]
+            ["1", "55.6", "61.6", "68.4", "17.6", "26.6", "33.4"],
+            ["2", "63.6", "69.6", "79.4", "25.6", "33.6", "43.4"],
+            ["4", "76.6", "85.6", "108.4", "33.6", "47.6", "60.4"],
+            ["6", "88.6", "98.6", "123.4", "39.6", "52.6", "73.4"],
+            ["8", "101.6", "111.6", "139.4", "44.6", "61.6", "82.4"]
           ]
         },
         "bullets": [

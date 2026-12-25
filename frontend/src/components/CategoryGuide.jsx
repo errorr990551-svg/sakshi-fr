@@ -21,17 +21,19 @@ function RichText({ text }) {
 function Table({ table }) {
   // A wordy table with four or more columns scrolls sideways inside its box on a phone instead of squeezing each column.
   const wordy = table.head.length > 3 && Math.max(...table.rows.map((r) => r.join('').length)) > 90;
+  // `compact: true` on a table tightens the side padding, so four to seven short columns fit a 360 px phone.
+  const pad = table.compact ? '0.6rem 0.4rem' : '0.6rem';
   return (
     <div style={{ overflowX: 'auto', margin: '1.25rem 0 1.5rem', containerType: 'inline-size' }}>
       <table style={{ width: '100%', minWidth: wordy ? '620px' : undefined, borderCollapse: 'collapse', fontSize: '0.9rem' }}>
         {/* Pinned and capped to the visible width, so a wide table on a phone does not clip its caption. */}
         <caption style={{ textAlign: 'left', color: 'var(--text-secondary)', marginBottom: '0.5rem', position: 'sticky', left: 0, maxWidth: '100cqw' }}>{table.caption}</caption>
         <thead>
-          <tr>{table.head.map((h) => <th key={h} scope="col" style={{ textAlign: 'left', padding: '0.6rem', borderBottom: '2px solid var(--border-color)', color: 'var(--primary-yellow)' }}>{h}</th>)}</tr>
+          <tr>{table.head.map((h) => <th key={h} scope="col" style={{ textAlign: 'left', padding: pad, borderBottom: '2px solid var(--border-color)', color: 'var(--primary-yellow)' }}>{h}</th>)}</tr>
         </thead>
         <tbody>
           {table.rows.map((r) => (
-            <tr key={r[0]}>{r.map((c, i) => <td key={i} style={{ padding: '0.6rem', borderBottom: '1px solid var(--border-color)', color: 'var(--text-secondary)', whiteSpace: c.length <= 14 ? 'nowrap' : undefined }}><RichText text={c} /></td>)}</tr>
+            <tr key={r[0]}>{r.map((c, i) => <td key={i} style={{ padding: pad, borderBottom: '1px solid var(--border-color)', color: 'var(--text-secondary)', whiteSpace: c.length <= 14 ? 'nowrap' : undefined }}><RichText text={c} /></td>)}</tr>
           ))}
         </tbody>
       </table>

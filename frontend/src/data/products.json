@@ -11857,7 +11857,7 @@
     "TL;DR": "SS 301 Flange (UNS S30100): High-strength metastable austenitic stainless steel flange available in 1/2\" to 24\" NB, Class 150-600. Supplied with EN 10204 3.1 MTC & PMI report.",
     "Target Industries": "Transportation | Structural Engineering | General Fabrication | Architectural",
     "Key Specs": "Specification | Value\nProduct | SS 301 Flange\nStandard | ASME B16.5 / ASME B16.47\nUNS No | S30100\nSize Range | 1/2\" – 24\" NB\nPressure Class | 150 / 300 / 600 LBS\nFlange Types | Weld Neck, Slip-On, Blind, Socket Weld\nFace Type | RF / FF\nBase Spec | ASTM A182",
-    "Internal Links Raw": "'Flanges' -> https://steelmanufacturer.in/flanges/\n'Weld Neck Flanges' -> https://steelmanufacturer.in/flanges/weld-neck-flanges/\n'Slip On Flanges' -> https://steelmanufacturer.in/flanges/slip-on-flanges/\n'Blind Flanges' -> https://steelmanufacturer.in/flanges/blind-flanges/",
+    "Internal Links Raw": "'Stainless Steel Flange' -> https://steelmanufacturer.in/stainless-steel-flange/\n'SS 303 Flange' -> https://steelmanufacturer.in/flanges/ss-303-flange/\n'SS 304H Flange' -> https://steelmanufacturer.in/flanges/ss-304h-flange/\n'Flanges' -> https://steelmanufacturer.in/flanges/",
     "Image": "/Stainless Steel Flanges.webp",
     "Image Alt Texts": "Hero: \"SS 301 Flange manufactured by Sakshi Forge Mumbai India\"",
     "Key Features": "High strength through cold work-hardening; Good ductility for forming operations; Moderate corrosion resistance; Non-magnetic in annealed condition; Custom sizes, classes and face finishes",
@@ -11877,7 +11877,8 @@
         "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the SS 301 Flange?",
         "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with PMI test reports."
       }
-    ]
+    ],
+    "Internal Links": "'Stainless Steel Flange' -> https://steelmanufacturer.in/stainless-steel-flange/\n'SS 303 Flange' -> https://steelmanufacturer.in/flanges/ss-303-flange/\n'SS 304H Flange' -> https://steelmanufacturer.in/flanges/ss-304h-flange/\n'Flanges' -> https://steelmanufacturer.in/flanges/"
   },
   {
     "S.No": "324",
@@ -11900,7 +11901,7 @@
     "TL;DR": "SS 302 Flange (UNS S30200): General purpose austenitic stainless steel flange available in 1/2\" to 24\" NB, Class 150-600. Supplied with EN 10204 3.1 MTC & PMI report.",
     "Target Industries": "General Engineering | Food Processing | Chemical Processing | Marine",
     "Key Specs": "Specification | Value\nProduct | SS 302 Flange\nStandard | ASME B16.5 / ASME B16.47\nUNS No | S30200\nSize Range | 1/2\" – 24\" NB\nPressure Class | 150 / 300 / 600 LBS\nFlange Types | Weld Neck, Slip-On, Blind, Socket Weld\nFace Type | RF / FF\nBase Spec | ASTM A182",
-    "Internal Links Raw": "'Flanges' -> https://steelmanufacturer.in/flanges/\n'Weld Neck Flanges' -> https://steelmanufacturer.in/flanges/weld-neck-flanges/\n'Slip On Flanges' -> https://steelmanufacturer.in/flanges/slip-on-flanges/\n'Blind Flanges' -> https://steelmanufacturer.in/flanges/blind-flanges/",
+    "Internal Links Raw": "'Stainless Steel Flange' -> https://steelmanufacturer.in/stainless-steel-flange/\n'SS 303 Flange' -> https://steelmanufacturer.in/flanges/ss-303-flange/\n'SS 304H Flange' -> https://steelmanufacturer.in/flanges/ss-304h-flange/\n'Flanges' -> https://steelmanufacturer.in/flanges/",
     "Image": "/Stainless Steel Flanges.webp",
     "Image Alt Texts": "Hero: \"SS 302 Flange manufactured by Sakshi Forge Mumbai India\"",
     "Key Features": "Good general corrosion resistance; Good weldability and formability; Non-magnetic austenitic structure; Suitable for moderate temperature service; Custom sizes, classes and face finishes",
@@ -11920,7 +11921,8 @@
         "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the SS 302 Flange?",
         "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with PMI test reports."
       }
-    ]
+    ],
+    "Internal Links": "'Stainless Steel Flange' -> https://steelmanufacturer.in/stainless-steel-flange/\n'SS 303 Flange' -> https://steelmanufacturer.in/flanges/ss-303-flange/\n'SS 304H Flange' -> https://steelmanufacturer.in/flanges/ss-304h-flange/\n'Flanges' -> https://steelmanufacturer.in/flanges/"
   },
   {
     "S.No": "325",
@@ -11966,7 +11968,7 @@
         "a": "Better not. The maker advises against 303 for liquids under high pressure, and ASME B16.5 gives it no class. A threaded F304L flange does the same job and has one."
       }
     ],
-    "TL;DR": "303 is 304 stainless steel with extra sulphur, so that it cuts fast on a lathe. That makes it good for machined adaptors and plates and wrong for pipelines. ASTM A182 rules it out, its maker advises against welding, and ASME B16.5 gives it no pressure. For a pipe flange order F304L or F316L."
+    "TL;DR": "303 is 304 stainless steel with extra sulphur, so that it cuts fast on a lathe. That makes it good for machined adaptors and plates and wrong for pipelines. ASTM A182 rules it out, the maker Carpenter advises against welding, and ASME B16.5 gives it no pressure. For a pipe flange order F304L or F316L."
   },
   {
     "S.No": "326",
@@ -11983,7 +11985,7 @@
     "Internal Links": "'SS 347H Flange' -> https://steelmanufacturer.in/347h-stainless-steel-flange/\n'SS 321 Flange' -> https://steelmanufacturer.in/321-stainless-steel-flange-1/\n'SS 309S Flange' -> https://steelmanufacturer.in/flanges/ss-309s-flange/\n'Incoloy 800H Flange' -> https://steelmanufacturer.in/flanges/incoloy-800h-flange/",
     "CTA": "Request Price & Specs",
     "Product Description": "Many 304 flanges carry two grades on the stamp, and only one of the two usual pairs fits a hot line. The sections below show which pair to accept and how much strength is left at your temperature. Sakshi Forge supplies F304H and dual certified F304/F304H flanges, with carbon and grain size on the EN 10204 3.1 certificate.",
-    "Key Features": "Carbon guaranteed between 0.04 and 0.10%; Keeps most of its design stress up to 538 °C; Grain size tested as ASTM A182 requires; Same class table as F304",
+    "Key Features": "Carbon guaranteed between 0.04 and 0.10%; Keeps about 70% of its design stress at 538 °C; Grain size tested as ASTM A182 requires; Same class table as F304",
     "Applications": "Superheated steam lines, Furnace and heater outlets, Hot gas piping, Pressure vessel nozzles",
     "Image": "/Stainless Steel Flanges.webp",
     "FAQs": [
@@ -13176,7 +13178,7 @@
     "TL;DR": "Inconel X-750 Flange (UNS N07750 / ASTM B637): Age-hardenable superalloy flange with excellent relaxation resistance up to 815°C for turbine hardware and high-load joints.",
     "Target Industries": "Aerospace | Gas Turbines | Nuclear Power",
     "Key Specs": "Specification | Value\nProduct | Inconel X-750 Flange\nStandard | ASME B16.5 (modified for superalloy)\nUNS No | N07750\nSize Range | 1/2\" – 10\" NB\nPressure Class | 150 / 300 / 600 / 900 LBS\nFlange Types | Weld Neck, Slip-On, Blind, Socket Weld\nFace Type | RF / RTJ\nBase Spec | ASTM B637",
-    "Internal Links Raw": "'Inconel 718 Flange' -> https://steelmanufacturer.in/flanges/inconel-718-flange/\n'Inconel 617 Flange' -> https://steelmanufacturer.in/flanges/inconel-617-flange/\n'Inconel 600 Flange' -> https://steelmanufacturer.in/flanges/inconel-600-flange/\n'Flanges' -> https://steelmanufacturer.in/flanges/",
+    "Internal Links Raw": "'Inconel 718 Flange' -> https://steelmanufacturer.in/flanges/inconel-718-flange/\n'Incoloy 901 Flange' -> https://steelmanufacturer.in/flanges/incoloy-901-flange/\n'Inconel 617 Flange' -> https://steelmanufacturer.in/flanges/inconel-617-flange/\n'Flanges' -> https://steelmanufacturer.in/flanges/",
     "Image": "/Stainless Steel Flanges.webp",
     "Image Alt Texts": "Hero: \"Inconel X-750 Flange manufactured by Sakshi Forge Mumbai India\"",
     "Key Features": "Age-hardenable for high strength and relaxation resistance; Good oxidation resistance up to ~815°C; Retains strength under sustained high-temperature load; Suitable for gas turbine and nuclear applications; Custom sizes, classes and face finishes",
@@ -13197,7 +13199,7 @@
         "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with PMI test reports."
       }
     ],
-    "Internal Links": "'Inconel 718 Flange' -> https://steelmanufacturer.in/flanges/inconel-718-flange/\n'Inconel 617 Flange' -> https://steelmanufacturer.in/flanges/inconel-617-flange/\n'Inconel 600 Flange' -> https://steelmanufacturer.in/flanges/inconel-600-flange/\n'Flanges' -> https://steelmanufacturer.in/flanges/"
+    "Internal Links": "'Inconel 718 Flange' -> https://steelmanufacturer.in/flanges/inconel-718-flange/\n'Incoloy 901 Flange' -> https://steelmanufacturer.in/flanges/incoloy-901-flange/\n'Inconel 617 Flange' -> https://steelmanufacturer.in/flanges/inconel-617-flange/\n'Flanges' -> https://steelmanufacturer.in/flanges/"
   },
   {
     "S.No": "353",
@@ -14107,7 +14109,7 @@
     "TL;DR": "Titanium Grade 12 Flange (UNS R53400 / ASTM B381 F12): Mo-Ni alloyed titanium flange offering higher yield strength and crevice resistance as a cost-effective alternative to Grade 7.",
     "Target Industries": "Chemical Processing | Marine | Desalination",
     "Key Specs": "Specification | Value\nProduct | Titanium Grade 12 Flange\nStandard | ASME B16.5\nUNS No | R53400\nSize Range | 1/2\" – 20\" NB\nPressure Class | 150 / 300 / 600 LBS\nFlange Types | Weld Neck, Slip-On, Blind, Socket Weld\nFace Type | RF / FF\nBase Spec | ASTM B381 Grade F12",
-    "Internal Links Raw": "'Titanium Grade 2 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-2-flange/\n'Titanium Grade 7 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-7-flange/\n'Lap Joint Flanges' -> https://steelmanufacturer.in/flanges/lap-joint-flanges/\n'Flanges' -> https://steelmanufacturer.in/flanges/",
+    "Internal Links Raw": "'Titanium Grade 2 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-2-flange/\n'Titanium Grade 7 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-7-flange/\n'Titanium Grade 1 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-1-flange/\n'Lap Joint Flanges' -> https://steelmanufacturer.in/flanges/lap-joint-flanges/",
     "Image": "/Stainless Steel Flanges.webp",
     "Image Alt Texts": "Hero: \"Titanium Grade 12 Flange manufactured by Sakshi Forge Mumbai India\"",
     "Key Features": "Molybdenum-nickel alloying additions; Higher strength than commercially pure titanium; Good crevice corrosion resistance; Economical alternative to Grade 7; Custom sizes, classes and face finishes",
@@ -14128,7 +14130,7 @@
         "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with PMI test reports."
       }
     ],
-    "Internal Links": "'Titanium Grade 2 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-2-flange/\n'Titanium Grade 7 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-7-flange/\n'Lap Joint Flanges' -> https://steelmanufacturer.in/flanges/lap-joint-flanges/\n'Flanges' -> https://steelmanufacturer.in/flanges/"
+    "Internal Links": "'Titanium Grade 2 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-2-flange/\n'Titanium Grade 7 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-7-flange/\n'Titanium Grade 1 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-1-flange/\n'Lap Joint Flanges' -> https://steelmanufacturer.in/flanges/lap-joint-flanges/"
   },
   {
     "S.No": "373",
@@ -14499,7 +14501,7 @@
     "TL;DR": "254 SMO (6Mo) Seamless Pipe (UNS S31254 / ASTM A312 TP254SMO): ~6% Mo super-austenitic pipe with extremely high PREN for seawater desalination and FGD absorbers.",
     "Target Industries": "Offshore & Marine | Desalination | Chemical Processing | Pulp & Paper",
     "Key Specs": "Specification | Value\nGrade | 254 SMO (UNS S31254)\nOD Range | 1/2\" – 20\" NB\nWall Thickness | Sch 5S – Sch 80S\nManufacturing | Hot Finished / Cold Drawn Seamless\nStandards | ASTM A312 Grade TP254SMO\nFinish | Pickled & Annealed",
-    "Internal Links Raw": "'Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/\n'Stainless Steel Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/\n'ERW Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-erw-pipes/",
+    "Internal Links Raw": "'254 SMO (6Mo) Flange' -> https://steelmanufacturer.in/flanges/254-smo-6mo-flange/\n'SS 904L Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/ss-904l-seamless-pipe/\n'Super Duplex S32760 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/super-duplex-s32760-seamless-pipe/\n'Stainless Steel Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/",
     "Image": "/flanges_pipes.webp",
     "Image Alt Texts": "Hero: \"254 SMO (6Mo) Seamless Pipe manufactured by Sakshi Forge Mumbai India\"",
     "Key Features": "~6% molybdenum super-austenitic composition; Nitrogen addition (0.18–0.22%) boosts pitting resistance further; Very high PREN, rivaling many duplex grades; Excellent performance in seawater and chloride-saturated service; Retains full austenitic weldability and toughness; Smooth, seamless bore with no weld seam; Custom OD, wall thickness and length available",
@@ -14564,7 +14566,8 @@
     "Lead Times": "Dispatch date and transit time are confirmed in writing with each quotation, which follows within 30 minutes of a complete enquiry.",
     "CTA Button 1 Text": "Request Price Quote",
     "CTA Button 2 Text": "Download Technical Specs",
-    "Meta Title (<=60 chars)": "254 SMO (6Mo) Seamless Pipe Mumbai | Sakshi Forge"
+    "Meta Title (<=60 chars)": "254 SMO (6Mo) Seamless Pipe Mumbai | Sakshi Forge",
+    "Internal Links": "'254 SMO (6Mo) Flange' -> https://steelmanufacturer.in/flanges/254-smo-6mo-flange/\n'SS 904L Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/ss-904l-seamless-pipe/\n'Super Duplex S32760 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/super-duplex-s32760-seamless-pipe/\n'Stainless Steel Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/"
   },
   {
     "S.No": "378",
@@ -14762,7 +14765,7 @@
     "TL;DR": "Duplex 2304 Seamless Pipe (UNS S32304 / ASTM A790): Economical lean duplex pipe providing double 316L's yield strength for moderate corrosive and structural service.",
     "Target Industries": "Chemical Processing | Pulp & Paper | Marine | Structural Engineering | Tank & Vessel Fabrication",
     "Key Specs": "Specification | Value\nGrade | Duplex 2304 (UNS S32304)\nOD Range | 1/2\" – 20\" NB\nWall Thickness | Sch 10S – Sch 80S\nManufacturing | Hot Finished / Cold Drawn Seamless\nStandards | ASTM A790 Grade S32304\nFinish | Pickled & Annealed",
-    "Internal Links Raw": "'Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/\n'Stainless Steel Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/\n'ERW Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-erw-pipes/",
+    "Internal Links Raw": "'Duplex 2304 Flange' -> https://steelmanufacturer.in/flanges/duplex-2304-flange/\n'Duplex 2304 Fasteners' -> https://steelmanufacturer.in/duplex-2304-fasteners/\n'Lean Duplex 2101 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/lean-duplex-2101-seamless-pipe/\n'Stainless Steel Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/",
     "Image": "/Duplex Pipe Fittings.webp",
     "Image Alt Texts": "Hero: \"Duplex 2304 Seamless Pipe manufactured by Sakshi Forge Mumbai India\"",
     "Key Features": "Dual austenite-ferrite microstructure without deliberate Mo addition; Roughly double the yield strength of 304/316 in the annealed condition; Good general and stress corrosion cracking resistance; Lower nickel/molybdenum content than 2205 for reduced cost; PREN comparable to or exceeding 316L in general service; Smooth, seamless bore with no weld seam; Custom OD, wall thickness and length available",
@@ -14826,7 +14829,8 @@
     "Documents / Certificates (10 - Name | Description)": "EN 10204 Type 3.1 MTC | Official manufacturer test certificate with full heat chemistry and mechanical results; PMI Inspection Report | X-ray fluorescence spectrographic chemical verification report; Hydrostatic Test Record | Where the order or the ASTM standard calls for it, confirmed on the quotation; NDT Examination Report | Certified Eddy Current and Ultrasonic inspection clearance; NACE MR0175 / ISO 15156 Compliance | Certification for sour gas sulfide stress cracking resistance; Heat Treatment Log & Chart | Temperature-time chart recording solution annealing and rapid quench cycle; Ferrite Content Test Report | Certified measurement of austenite-ferrite phase balance; ASTM G48 Pitting Test Report | Laboratory certification of critical pitting temperature (CPT); ISO 9001:2015 Quality Certificate | Mill quality management system compliance documentation",
     "Lead Times": "Dispatch date and transit time are confirmed in writing with each quotation, which follows within 30 minutes of a complete enquiry.",
     "CTA Button 1 Text": "Request Price Quote",
-    "CTA Button 2 Text": "Download Technical Specs"
+    "CTA Button 2 Text": "Download Technical Specs",
+    "Internal Links": "'Duplex 2304 Flange' -> https://steelmanufacturer.in/flanges/duplex-2304-flange/\n'Duplex 2304 Fasteners' -> https://steelmanufacturer.in/duplex-2304-fasteners/\n'Lean Duplex 2101 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/lean-duplex-2101-seamless-pipe/\n'Stainless Steel Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/"
   },
   {
     "S.No": "381",
@@ -14849,7 +14853,7 @@
     "TL;DR": "Lean Duplex 2101 Seamless Pipe (UNS S32101 / ASTM A790): Low-nickel (1.35-1.7%) manganese-nitrogen alloyed duplex pipe offering high strength at low alloy cost.",
     "Target Industries": "Structural Engineering | Water & Wastewater Treatment | Transportation | Tanks & Vessels",
     "Key Specs": "Specification | Value\nGrade | Lean Duplex 2101 (UNS S32101)\nOD Range | 1/2\" – 20\" NB\nWall Thickness | Sch 10S – Sch 80S\nManufacturing | Hot Finished / Cold Drawn Seamless\nStandards | ASTM A790 (UNS S32101)\nFinish | Pickled & Annealed",
-    "Internal Links Raw": "'Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/\n'Stainless Steel Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/\n'ERW Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-erw-pipes/",
+    "Internal Links Raw": "'Lean Duplex 2101 Flange' -> https://steelmanufacturer.in/flanges/lean-duplex-2101-flange/\n'Duplex 2304 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/duplex-2304-seamless-pipe/\n'Duplex 2205 F51/F60 Flange' -> https://steelmanufacturer.in/duplex-2205-f51-f60-flange/\n'Stainless Steel Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/",
     "Image": "/Duplex Pipe Fittings.webp",
     "Image Alt Texts": "Hero: \"Lean Duplex 2101 Seamless Pipe manufactured by Sakshi Forge Mumbai India\"",
     "Key Features": "Very low nickel (~1.35–1.7%), substituted with manganese and nitrogen; High strength versus standard austenitic grades at lower material cost; Good general corrosion resistance, comparable to 304/316 in many services; Reduced exposure to nickel price volatility; Dual austenite-ferrite microstructure; Smooth, seamless bore with no weld seam; Custom OD, wall thickness and length available",
@@ -14914,7 +14918,8 @@
     "Lead Times": "Dispatch date and transit time are confirmed in writing with each quotation, which follows within 30 minutes of a complete enquiry.",
     "CTA Button 1 Text": "Request Price Quote",
     "CTA Button 2 Text": "Download Technical Specs",
-    "Meta Title (<=60 chars)": "Lean Duplex 2101 Seamless Pipe Mumbai | Sakshi Forge"
+    "Meta Title (<=60 chars)": "Lean Duplex 2101 Seamless Pipe Mumbai | Sakshi Forge",
+    "Internal Links": "'Lean Duplex 2101 Flange' -> https://steelmanufacturer.in/flanges/lean-duplex-2101-flange/\n'Duplex 2304 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/duplex-2304-seamless-pipe/\n'Duplex 2205 F51/F60 Flange' -> https://steelmanufacturer.in/duplex-2205-f51-f60-flange/\n'Stainless Steel Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/"
   },
   {
     "S.No": "382",
@@ -15025,7 +15030,7 @@
     "TL;DR": "Super Duplex S32760 Seamless Pipe (UNS S32760 / Zeron 100 / ASTM A790): Tungsten & copper alloyed super duplex pipe (PREN > 40) for subsea manifolds and sour service.",
     "Target Industries": "Offshore Oil & Gas | Desalination | Chemical Processing | Marine",
     "Key Specs": "Specification | Value\nGrade | Super Duplex S32760\nOD Range | 1/2\" – 24\" NB\nWall Thickness | Sch 10S – Sch 80S / XXS\nManufacturing | Hot Finished / Cold Drawn Seamless\nStandards | ASTM A790 Grade S32760\nFinish | Pickled & Annealed",
-    "Internal Links Raw": "'Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/\n'Stainless Steel Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/\n'ERW Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-erw-pipes/",
+    "Internal Links Raw": "'Super Duplex S32760 Flange' -> https://steelmanufacturer.in/flanges/super-duplex-s32760-flange/\n'Super Duplex S32760 Fasteners' -> https://steelmanufacturer.in/super-duplex-s32760-fasteners/\n'Duplex 2507 Pipe' -> https://steelmanufacturer.in/duplex-2507-pipe/\n'Stainless Steel Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/",
     "Image": "/Duplex Pipe Fittings.webp",
     "Image Alt Texts": "Hero: \"Super Duplex S32760 Seamless Pipe manufactured by Sakshi Forge Mumbai India\"",
     "Key Features": "High-alloy super duplex composition with tungsten and copper additions; Excellent pitting resistance (PREN > 40); Tungsten addition enhances resistance in specific aggressive media; Copper addition assists resistance to some reducing acid conditions; Strong resistance to chloride stress corrosion cracking; Smooth, seamless bore with no weld seam; Custom OD, wall thickness and length available",
@@ -15090,7 +15095,8 @@
     "Lead Times": "Dispatch date and transit time are confirmed in writing with each quotation, which follows within 30 minutes of a complete enquiry.",
     "CTA Button 1 Text": "Request Price Quote",
     "CTA Button 2 Text": "Download Technical Specs",
-    "Meta Title (<=60 chars)": "Super Duplex S32760 Seamless Pipe Mumbai | Sakshi Forge"
+    "Meta Title (<=60 chars)": "Super Duplex S32760 Seamless Pipe Mumbai | Sakshi Forge",
+    "Internal Links": "'Super Duplex S32760 Flange' -> https://steelmanufacturer.in/flanges/super-duplex-s32760-flange/\n'Super Duplex S32760 Fasteners' -> https://steelmanufacturer.in/super-duplex-s32760-fasteners/\n'Duplex 2507 Pipe' -> https://steelmanufacturer.in/duplex-2507-pipe/\n'Stainless Steel Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/"
   },
   {
     "S.No": "384",
@@ -15113,7 +15119,7 @@
     "TL;DR": "Hyper Duplex S32707 Seamless Pipe (UNS S32707 / PREN > 49): Top-tier hyper duplex pipe delivering 650+ MPa yield strength and supreme localized corrosion resistance for deepwater subsea lines.",
     "Target Industries": "Subsea Oil & Gas | Offshore Platforms | Desalination | Chemical Processing",
     "Key Specs": "Specification | Value\nGrade | Hyper Duplex S32707\nOD Range | 1/2\" – 20\" NB\nWall Thickness | Sch 10S – Sch 80S / XXS\nManufacturing | Hot Finished / Cold Drawn Seamless\nStandards | ASTM A790 (UNS S32707), mill spec\nFinish | Pickled & Annealed",
-    "Internal Links Raw": "'Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/\n'Stainless Steel Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/\n'ERW Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-erw-pipes/",
+    "Internal Links Raw": "'Hyper Duplex S32707 Flange' -> https://steelmanufacturer.in/flanges/hyper-duplex-s32707-flange/\n'Duplex 2507 F53/F55 Flange' -> https://steelmanufacturer.in/duplex-2507-f53-f55-flange/\n'Super Duplex S32760 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/super-duplex-s32760-seamless-pipe/\n'Stainless Steel Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/",
     "Image": "/Duplex Pipe Fittings.webp",
     "Image Alt Texts": "Hero: \"Hyper Duplex S32707 Seamless Pipe manufactured by Sakshi Forge Mumbai India\"",
     "Key Features": "Extremely high chromium-molybdenum-nitrogen alloying; PREN exceeding 49, among the highest of any duplex grade; Very high yield strength enabling thinner wall sections; Outstanding resistance to pitting and crevice attack; Purpose-engineered for the harshest subsea/sour environments; Smooth, seamless bore with no weld seam; Custom OD, wall thickness and length available",
@@ -15174,7 +15180,8 @@
     "Lead Times": "Dispatch date and transit time are confirmed in writing with each quotation, which follows within 30 minutes of a complete enquiry.",
     "CTA Button 1 Text": "Request Price Quote",
     "CTA Button 2 Text": "Download Technical Specs",
-    "Meta Title (<=60 chars)": "Hyper Duplex S32707 Seamless Pipe Mumbai | Sakshi Forge"
+    "Meta Title (<=60 chars)": "Hyper Duplex S32707 Seamless Pipe Mumbai | Sakshi Forge",
+    "Internal Links": "'Hyper Duplex S32707 Flange' -> https://steelmanufacturer.in/flanges/hyper-duplex-s32707-flange/\n'Duplex 2507 F53/F55 Flange' -> https://steelmanufacturer.in/duplex-2507-f53-f55-flange/\n'Super Duplex S32760 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/super-duplex-s32760-seamless-pipe/\n'Stainless Steel Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/"
   },
   {
     "S.No": "385",
@@ -15281,7 +15288,7 @@
     "TL;DR": "15-5 PH Seamless Pipe (UNS S15500 / XM-12): Delta-ferrite free precipitation-hardening pipe delivering superior transverse toughness and strength for aerospace structural lines.",
     "Target Industries": "Aerospace | Defense | High-Pressure Hydraulic Systems | Nuclear Power",
     "Key Specs": "Specification | Value\nGrade | 15-5 PH (UNS S15500 / XM-12)\nOD Range | 1/2\" – 16\" NB\nWall Thickness | Sch 10S – Sch 160 / Heavy Wall\nManufacturing | Hot Finished / Cold Drawn Seamless\nStandards | ASTM A564 / AMS 5659 (equivalent pipe practice)\nFinish | Solution Annealed (Condition A) or Aged (H900/H1025/H1150)",
-    "Internal Links Raw": "'Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/\n'Stainless Steel Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/\n'ERW Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-erw-pipes/",
+    "Internal Links Raw": "'15-5 PH Flange' -> https://steelmanufacturer.in/flanges/15-5-ph-flange/\n'17 4 PH Stainless Steel Seamless Pipe' -> https://steelmanufacturer.in/17-4-ph-stainless-steel-seamless-pipe/\n'17-4 PH Steel Flange' -> https://steelmanufacturer.in/17-4-ph-steel-flange/\n'Stainless Steel Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/",
     "Image": "/flanges_pipes.webp",
     "Image Alt Texts": "Hero: \"15-5 PH Seamless Pipe manufactured by Sakshi Forge Mumbai India\"",
     "Key Features": "Delta-ferrite free precipitation hardening martensitic structure; Superior transverse toughness and ductility versus 17-4 PH; High mechanical strength tunable via aging heat treatments; Good corrosion resistance comparable to 304; Excellent microstructural uniformity in thick wall sections; Smooth, seamless bore with no weld seam; Custom OD, wall thickness and length available",
@@ -15342,7 +15349,8 @@
     "Lead Times": "Dispatch date and transit time are confirmed in writing with each quotation, which follows within 30 minutes of a complete enquiry.",
     "CTA Button 1 Text": "Request Price Quote",
     "CTA Button 2 Text": "Download Technical Specs",
-    "Meta Description (<=160 chars)": "15-5 PH (UNS S15500 / XM-12 / ASTM A564 equivalent) ferrite-free precipitation hardening seamless pipe manufacturer in Mumbai. Superior transverse toughness."
+    "Meta Description (<=160 chars)": "15-5 PH (UNS S15500 / XM-12 / ASTM A564 equivalent) ferrite-free precipitation hardening seamless pipe manufacturer in Mumbai. Superior transverse toughness.",
+    "Internal Links": "'15-5 PH Flange' -> https://steelmanufacturer.in/flanges/15-5-ph-flange/\n'17 4 PH Stainless Steel Seamless Pipe' -> https://steelmanufacturer.in/17-4-ph-stainless-steel-seamless-pipe/\n'17-4 PH Steel Flange' -> https://steelmanufacturer.in/17-4-ph-steel-flange/\n'Stainless Steel Seamless Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/ss-seamless-pipes/"
   },
   {
     "S.No": "387",

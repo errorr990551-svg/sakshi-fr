@@ -257,7 +257,7 @@ export const FLANGE_GUIDES = {
         h2: 'A Two-Part Joint: Stub End and Loose Flange',
         paragraphs: [
           'A lap joint flange is never welded. It slides over a stub end, a short pipe piece with a flared lap that is butt-welded to the line, and it clamps the lap against the gasket when the bolts are tightened. The flange can turn on the pipe, so bolt holes line up with a pump or vessel nozzle without rotating the pipework.',
-          'Only the stub end is wetted. On a stainless line, specifiers sometimes choose a different material for the backing flange than for the stub end; state the material of each part separately on the enquiry. For costly alloys we worked out both designs in kilograms: see [titanium Grade 2 flanges](/flanges/titanium-grade-2-flange/) and [alloy 28 flanges](/flanges/alloy-28-flange/).',
+          'Only the stub end is wetted. On a stainless line, specifiers sometimes choose a different material for the backing flange than for the stub end; state the material of each part separately on the enquiry. For costly alloys we worked out both designs in kilograms: see [titanium Grade 2 flanges](/flanges/titanium-grade-2-flange/) and [alloy 28 flanges](/flanges/alloy-28-flange/). The softest stub ends are in [titanium Grade 1](/flanges/titanium-grade-1-flange/).',
         ],
       },
       {
@@ -512,7 +512,7 @@ export const FLANGE_GUIDES = {
             h3: 'Match the Flange to the Pipe',
             paragraphs: [
               'A weld between F316L and 304L pipe is possible but leaves the joint only as good as the weaker side. Order the flange in the same grade family as the pipe, and use dual-certified material (for example F316/F316L) when one stock must cover both. Our guide to [PREN and corrosion resistance](/blog/pren-corrosion-resistance-stainless-grades/) shows how the grades rank against pitting.',
-              'Grades beyond these four have their own pages: [316Ti](/316ti-stainless-steel-flange/), [317](/flanges/ss-317-flange/), [347](/347-stainless-steel-flange/), [347H](/347h-stainless-steel-flange/), [904L](/904l-stainless-steel-flange/) and [17-4 PH](/17-4-ph-steel-flange/). Each page says whether ASME B16.5 gives the grade a pressure class.',
+              'Grades beyond these four have their own pages: [316Ti](/316ti-stainless-steel-flange/), [317](/flanges/ss-317-flange/), [347](/347-stainless-steel-flange/), [347H](/347h-stainless-steel-flange/), [904L](/904l-stainless-steel-flange/) and [17-4 PH](/17-4-ph-steel-flange/), and also [304H](/flanges/ss-304h-flange/), [309S](/flanges/ss-309s-flange/), [254 SMO](/flanges/254-smo-6mo-flange/) and [15-5 PH](/flanges/15-5-ph-flange/). Each page says whether ASME B16.5 gives the grade a pressure class. If a drawing says 303, read [why 303 is not a pipe flange steel](/flanges/ss-303-flange/) first.',
             ],
           },
         ],
@@ -666,7 +666,7 @@ export const FLANGE_GUIDES = {
           'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, and every piece gets a PMI check.',
         ],
         paragraphs: [
-          'For seawater duty beyond 2205, see [super duplex 2507 flanges](/duplex-2507-f53-f55-flange/). Where 316L resists the pitting but cracks, compare [duplex 2304 flanges](/flanges/duplex-2304-flange/). Matching [duplex pipe fittings](/duplex-pipe-fittings/) and all [duplex 2205 products](/duplex-2205-products/) are listed separately.',
+          'For seawater duty beyond 2205, see [super duplex 2507 flanges](/duplex-2507-f53-f55-flange/). Where 316L resists the pitting but cracks, compare [duplex 2304 flanges](/flanges/duplex-2304-flange/) and [lean duplex 2101 flanges](/flanges/lean-duplex-2101-flange/). Matching [duplex pipe fittings](/duplex-pipe-fittings/) and all [duplex 2205 products](/duplex-2205-products/) are listed separately.',
         ],
         cta: CTA,
       },
@@ -907,7 +907,7 @@ export const FLANGE_GUIDES = {
           ]
         },
         "bullets": [
-          "Read the first row twice. 904L is far better than 316L there, but 1.2 mm a year is still too much for most flanges. For dirty phosphoric acid look at [254 SMO](/flanges/254-smo-6mo-flange/) or [alloy 28](/flanges/alloy-28-flange/).",
+          "Read the first row twice. 904L is far better than 316L there, but 1.2 mm a year is still too much for most flanges. For sulphuric acid compare [alloy 20](/flanges/alloy-20-flange/) and [alloy 31](/flanges/alloy-31-flange/). For dirty phosphoric acid look at [254 SMO](/flanges/254-smo-6mo-flange/) or [alloy 28](/flanges/alloy-28-flange/).",
           "Cracking: in 25% salt water at 106 °C, 304L and 316L cracked in the Outokumpu tests and 904L did not. In the hardest test, boiling 45% magnesium chloride, 904L was the only grade of eleven that stayed whole. 2205, 2507 and 254 SMO all cracked."
         ]
       },
@@ -1305,7 +1305,7 @@ export const FLANGE_GUIDES = {
       {
         "h2": "F53 or F55: What Is the Difference?",
         "paragraphs": [
-          "They are two super duplex steels of the same strength and the same class table. F53 is 2507 (UNS S32750). F55 is UNS S32760, which adds tungsten and more copper. Follow the grade of your pipe."
+          "They are two super duplex steels of the same strength and the same class table. F53 is 2507 (UNS S32750). F55 is [UNS S32760](/flanges/super-duplex-s32760-flange/), which adds tungsten and more copper. Follow the grade of your pipe."
         ],
         "table": {
           "caption": "F53 and F55 in ASTM A182-24. Pitting index and plate strength from Outokumpu",
@@ -1362,7 +1362,7 @@ export const FLANGE_GUIDES = {
       {
         "h2": "Checks on Arrival and Common Mistakes",
         "bullets": [
-          "Chromium 24–26% on the analyser. 2205 stays at or below 23%.",
+          "Chromium 24–26% on the analyser. 2205 stays at or below 23%. [Hyper duplex S32707](/flanges/hyper-duplex-s32707-flange/) is a third steel, sold as tube and pipe only.",
           "Pitting index of 41 or more, worked out from the certificate: Cr + 3.3 × Mo + 16 × N. For S32760 half the tungsten is added to the molybdenum.",
           "Hardness 32 HRC or less where the order names NACE.",
           "Mistake: ordering \"F53/F55\" on one line. The supplier then decides, and you may get both.",

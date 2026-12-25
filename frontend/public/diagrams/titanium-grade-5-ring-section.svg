@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 294" width="640" height="392" role="img" aria-labelledby="t">
+<title id="t">Sections through one side of NPS 4 weld neck flanges to the same scale. The ring of Class 150 has about 1,470 mm² and stays within the 1,935 mm² limit of ASTM B381. Class 300 with 2,350 mm² and Class 600 with 3,470 mm² are above it.</title>
+<defs><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#cfd5dd"/><line x1="0" y1="0" x2="0" y2="7" stroke="#8e98a7" stroke-width="1.6"/></pattern><pattern id="r" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="7" height="7" fill="#7d8899"/><line x1="0" y1="0" x2="0" y2="7" stroke="#566173" stroke-width="1.6"/></pattern><linearGradient id="c" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#7f8a99"/><stop offset=".35" stop-color="#e6eaef"/><stop offset="1" stop-color="#76818f"/></linearGradient><linearGradient id="v" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7f8a99"/><stop offset=".35" stop-color="#e6eaef"/><stop offset="1" stop-color="#76818f"/></linearGradient><pattern id="y" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffc107"/><line x1="0" y1="0" x2="0" y2="7" stroke="#b98900" stroke-width="1.6"/></pattern></defs>
+<rect width="480" height="294" rx="12" fill="#11141b"/>
+<text x="240" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#f3f4f6">NPS 4 weld neck, one side in section, to scale</text>
+<path d="M22 181.5 L44.3 181.5 L30.2 118 L30.2 114.4 L24.2 109.8 L22 109.8 Z" fill="#39414f" stroke="#eef1f5" stroke-width="1"/>
+<path d="M22 214 L59.4 214 L59.4 211.8 L108.9 211.8 L108.9 181.5 L22 181.5 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<text x="65.4" y="238" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#f3f4f6">Class 150</text>
+<text x="65.4" y="258" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#f3f4f6">1,470 mm²</text>
+<text x="65.4" y="277" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">within</text>
+<path d="M124.9 170.8 L154.6 170.8 L133.1 105.7 L133.1 102.2 L127 97.6 L124.9 97.6 Z" fill="#39414f" stroke="#eef1f5" stroke-width="1"/>
+<path d="M124.9 214 L162.2 214 L162.2 211.8 L228.7 211.8 L228.7 170.8 L124.9 170.8 Z" fill="url(#y)" stroke="#eef1f5" stroke-width="1"/>
+<text x="176.8" y="238" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#f3f4f6">Class 300</text>
+<text x="176.8" y="258" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffc107">2,350 mm²</text>
+<text x="176.8" y="277" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">above</text>
+<path d="M244.7 153.5 L278.5 153.5 L252.9 74.7 L252.9 71.2 L246.9 66.6 L244.7 66.6 Z" fill="#39414f" stroke="#eef1f5" stroke-width="1"/>
+<path d="M244.7 214 L282.1 214 L282.1 205.4 L362.2 205.4 L362.2 153.5 L244.7 153.5 Z" fill="url(#y)" stroke="#eef1f5" stroke-width="1"/>
+<text x="303.5" y="238" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#f3f4f6">Class 600</text>
+<text x="303.5" y="258" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffc107">3,470 mm²</text>
+<text x="303.5" y="277" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">above</text>
+<line x1="266.5" y1="110.6" x2="291" y2="88.9" stroke="#a9b1bd" stroke-width="1"/>
+<text x="293.7" y="90.9" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#a9b1bd">hub</text>
+<text x="303.5" y="188.7" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#11141b">ring</text>
+<rect x="382.2" y="154.2" width="59.8" height="59.8" fill="none" stroke="#ffc107" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="412.1" y="238" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffc107">Limit</text>
+<text x="412.1" y="258" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffc107">1,935 mm²</text>
+</svg>

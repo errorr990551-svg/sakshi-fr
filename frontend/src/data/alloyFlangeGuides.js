@@ -1982,10 +1982,10 @@ export const ALLOY_FLANGE_GUIDES = {
         "table": {
           "caption": "The 6Mo flange grades in ASTM A182-24, in %",
           "compact": true,
-          "head": ["Grade, UNS", "Nickel", "Molybdenum", "Copper"],
+          "head": ["Grade", "Nickel", "Molybdenum", "Copper"],
           "rows": [
             ["F44 (UNS S31254)", "17.5–18.5", "6.0–6.5", "0.5–1.0"],
-            ["F62 (UNS N08367)", "23.5–25.5", "6.0–7.0", "0.75 max"],
+            ["F62 (UNS N08367)", "23.5–25.5", "6.0–7.0", "≤0.75"],
             ["F1925 (UNS N08925)", "24.0–26.0", "6.0–7.0", "0.8–1.5"],
             ["F1925N (UNS N08926)", "24.0–26.0", "6.0–7.0", "0.5–1.5"]
           ]

@@ -663,7 +663,8 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "Why Has a K-500 Flange No Class Rating?",
         "paragraphs": [
-          "ASME B16.5 rates flanges by material group, and N05500 is not in any of its groups. \"Class 600\" on a K-500 flange therefore tells you the thickness and the bolt holes, and nothing about pressure. Your engineer has to calculate the allowed pressure from the strength of the condition you order. Send the design pressure and temperature with the enquiry, so the drawing shows them too."
+          "ASME B16.5 rates flanges by material group, and N05500 is not in any of its groups. \"Class 600\" on a K-500 flange therefore tells you the thickness and the bolt holes, and nothing about pressure. Your engineer has to calculate the allowed pressure from the strength of the condition you order. Send the design pressure and temperature with the enquiry, so the drawing shows them too.",
+          "We read that list in an edition from before 2020. The current one is B16.5-2025, so have your engineer check the edition your contract names."
         ]
       },
       {
@@ -749,7 +750,7 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "How Much Strength Is Left at 500 °C?",
         "paragraphs": [
-          "About 70% of the room-temperature yield strength. ASME B16.5 has no group for 601, so there is no class table to look the pressure up in. Your engineer starts from strength figures like these."
+          "About 70% of the room-temperature yield strength. ASME B16.5 has no group for 601, so there is no class table to look the pressure up in, and your engineer starts from strength figures like these. (We checked a list from before 2020. If your contract names the 2025 edition, have that one checked too.)"
         ],
         "table": {
           "caption": "Typical strength of hot-finished 601 rod, annealed at 1093 °C (2000 °F). Special Metals bulletin, Table 9",
@@ -834,21 +835,22 @@ export const ALLOY_FLANGE_GUIDES = {
         },
         "bullets": [
           "Between 871 and 927 °C the figure drops by about 40%. \"About 900 °C\" is not good enough for an enquiry, so give the metal temperature.",
-          "Alloy 230 is the stronger of the two up to about 650 °C, and they are level near 760 °C. From about 870 °C upwards 617 leads, and at 982 °C it is allowed some 60% more."
+          "Alloy 230 is the stronger of the two up to about 650 °C, and from 704 to 816 °C they are nearly level. From about 870 °C upwards 617 leads, and at 982 °C it is allowed some 60% more."
         ]
       },
       {
         "h2": "Is There a Class 300 Rating for Inconel 617?",
         "paragraphs": [
           "No. ASME B16.5 does not list N06617 in its material groups, so there is no pressure–temperature table to read. A flange can be drilled and sized as Class 300, but its pressure comes from a calculation with the stresses above.",
-          "If your piping class insists on a listed material, two high-temperature nickel alloys are on the list as B564 forgings: 800H (N08810, Group 3.15) and alloy 230 (N06230, Group 3.19)."
+          "If your piping class insists on a listed material, two high-temperature nickel alloys are on the list as B564 forgings: 800H (N08810, Group 3.15) and alloy 230 (N06230, Group 3.19).",
+          "Our list is from an edition before 2020, and ASME's contents pages for 2020 show the same group numbers. B16.5-2025 is newer still, so check the edition your project uses."
         ]
       },
       {
         "h2": "617, 601 or 800HT?",
         "bullets": [
           "Very hot but carrying almost no load, such as a burner or a muffle: [Inconel 601](/flanges/inconel-601-flange/).",
-          "Loaded, up to 982 °C, and the line needs an ASME class: [Incoloy 800HT](/flanges/incoloy-800ht-flange/), certified as 800H too.",
+          "Loaded, and the line needs an ASME class: [Incoloy 800HT](/flanges/incoloy-800ht-flange/), certified as 800H too.",
           "Loaded and close to 982 °C: 617. ASME allows it 5.0 MPa there, about the stress that breaks 800HT after 100,000 hours (5.5 MPa at 980 °C).",
           "In carburising gas: 617 again. After 25 hours at 1093 °C in hydrogen with 2% methane it had gained 10 g/m². Alloy 600 gained 28, 625 gained 37 and 800 gained 53.",
           "Cooler than about 650 °C: probably none of them. Special Metals says 617 is normally used only at high temperatures."
@@ -909,6 +911,7 @@ export const ALLOY_FLANGE_GUIDES = {
       "https://store.astm.org/b0564-25.html",
       "https://standards.iteh.ai/catalog/standards/astm/9974496d-6dd9-4789-914a-8346381f5981/astm-b564-22",
       "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html",
+      "https://www.asme.org/getmedia/5cc627a0-d379-4186-89b4-4f552381a98f/b16-5_pipe-flanges-and-flanged-fittings-2020.pdf",
       "https://www.specialmetals.com/documents/technical-bulletins/incoloy/incoloy-alloy-800h-800ht.pdf"
     ]
   },
@@ -918,7 +921,7 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "Why Should the Certificate Show Two UNS Numbers?",
         "paragraphs": [
-          "Because each number does a different job. N08811 tells your designer that the forging has the higher creep strength of 800HT. N08810, which is 800H, is the number in ASME B16.5 (Group 3.15), and it brings the class table with it. N08811 is not in that list.",
+          "Because each number does a different job. N08811 tells your designer that the forging has the higher creep strength of 800HT. N08810, which is 800H, is the number in ASME B16.5 (Group 3.15), and it brings the class table with it. N08811 is not in the list we checked, which is from an edition before 2020. Newer editions may differ, so look in the one your contract names.",
           "The metal does not change. Special Metals says all 800HT meets the 800H rules and can carry either number or both. The reverse does not hold: 800H becomes N08811 only if it meets the tighter limits. Our [Incoloy 800 page](/flanges/incoloy-800-flange/) shows the chemistry of the three grades side by side."
         ]
       },
@@ -981,7 +984,7 @@ export const ALLOY_FLANGE_GUIDES = {
           "Carbon 0.06–0.10%. Add aluminium and titanium yourself: the sum must be 0.85–1.20%.",
           "Grain size 5 or coarser. ASTM numbers run backwards, so 4 and 3 are coarser and pass, while 6 fails.",
           "Annealing at 1149 °C (2100 °F) or hotter.",
-          "Mistake: a certificate with N08811 alone. The piping engineer then has no B16.5 group to use.",
+          "Mistake: a certificate with N08811 alone. The piping engineer may then have no B16.5 group to use.",
           "Mistake: taking 800H where 800HT was specified. The drawing may rely on stresses that 800H does not have."
         ],
         "cta": {
@@ -1044,7 +1047,7 @@ export const ALLOY_FLANGE_GUIDES = {
         "bullets": [
           "The flange follows an ASME class: take [Incoloy 825](/flanges/incoloy-825-flange/). It is a B564 forging in Group 3.8 of ASME B16.5, so the class table applies.",
           "The part is designed for its own strength, such as a hanger, a tool joint or a valve part: take 925 in the aged condition.",
-          "A 925 flange with B16.5 dimensions is possible, but N09925 is in no B16.5 group. Your engineer has to sign off the rating."
+          "A 925 flange with B16.5 dimensions is possible, but N09925 is in no group of the B16.5 list we checked (from before 2020). Your engineer has to look at the current edition and sign off the rating."
         ]
       },
       {
@@ -1118,7 +1121,7 @@ export const ALLOY_FLANGE_GUIDES = {
           "Pick the route by flange type, and write it on the order. A quotation that says \"ASTM B564 N02201\" needs a question back, because that line does not exist."
         ],
         "bullets": [
-          "Blind flange: cut from plate to ASTM B162 N02201. This is the one form of 201 that ASME B16.5 lists, and it allows plate for blind flanges and for reducing flanges without a hub.",
+          "Blind flange: cut from plate to ASTM B162 N02201. It is the only form of 201 in the ASME B16.5 list we checked, which is from an edition before 2020. The standard allows plate for blind flanges and for reducing flanges without a hub.",
           "Weld neck or slip-on: a forging to ISO 9725 or DIN 17754, the two forging standards Special Metals names for 201. Your engineer approves the rating.",
           "[Lap joint](/flanges/lap-joint-flanges/): a 201 stub end with a loose steel flange behind it. The caustic touches only nickel, and the steel flange has a normal class rating."
         ]
@@ -1143,7 +1146,7 @@ export const ALLOY_FLANGE_GUIDES = {
           "Sulphur. Above 315 °C it makes nickel brittle along the grain boundaries. For hot gas with sulphur, compare [Inconel 600](/flanges/inconel-600-flange/).",
           "Lead, tin and zinc, when the nickel is heated. Clean off marking paint, cutting oil and shop dirt before welding, and do not put galvanised steel flanges on a hot nickel line.",
           "Ammonia solutions stronger than about 1%.",
-          "Dry chlorine is fine up to 540 °C and dry hydrogen chloride up to 510 °C, as continuous limits."
+          "Dry chlorine above 540 °C and dry hydrogen chloride above 510 °C. Below those figures nickel handles both in continuous service."
         ]
       },
       {
@@ -1275,7 +1278,7 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "Solid Alloy 28 Flange, or a Stub End Behind a Steel Flange?",
         "paragraphs": [
-          "For most lines, look at the stub end first. Only the stub touches the acid. At NPS 4, Class 150, that is about 1.6 kg of alloy 28 instead of 6.6 kg in a solid weld neck. The loose [lap joint flange](/flanges/lap-joint-flanges/) behind it can be carbon steel or 304 with a normal ASME B16.5 rating. That matters, because N08028 is in no B16.5 material group."
+          "For most lines, look at the stub end first. Only the stub touches the acid. At NPS 4, Class 150, that is about 1.6 kg of alloy 28 instead of 6.6 kg in a solid weld neck. The loose [lap joint flange](/flanges/lap-joint-flanges/) behind it can be carbon steel or 304 with a normal ASME B16.5 rating. That matters, because the B16.5 list we checked, from an edition before 2020, has no group for N08028."
         ],
         "figure": {
           "src": "/diagrams/stub-end-or-solid-flange.svg",
@@ -1394,7 +1397,7 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "Does the Extra Strength Give a Higher Class?",
         "paragraphs": [
-          "No. ASME B16.5 does not list S32304, so an F68 flange has no class table at all. Your engineer has to set the rating. The way round it is a listed grade on 2304 pipe: [2205 flanges](/duplex-2205-f51-f60-flange/) (F51, Group 2.8), or [316L](/316l-stainless-steel-flange/) where its corrosion resistance is enough.",
+          "No. ASME B16.5 does not list S32304, so an F68 flange has no class table at all. (That is from a list older than the 2020 edition. If your contract names B16.5-2025, have it checked there.) Your engineer has to set the rating. The way round it is a listed grade on 2304 pipe: [2205 flanges](/duplex-2205-f51-f60-flange/) (F51, Group 2.8), or [316L](/316l-stainless-steel-flange/) where its corrosion resistance is enough.",
           "Ask which one your project allows before you send the RFQ. It changes the grade, the quantity and the bolting on the order."
         ]
       },
@@ -1449,7 +1452,8 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "Does ASME B16.5 Cover Titanium Flanges?",
         "paragraphs": [
-          "Only in their shape. You can have a Grade 2 flange with Class 150 thickness and bolt holes. But the material groups of B16.5 hold steels, stainless steels and nickel alloys, and no titanium, so there is no pressure table. Your engineer calculates the rating.",
+          "Up to the 2020 edition, only in their shape. You can have a Grade 2 flange with Class 150 thickness and bolt holes. But the material groups hold steels, stainless steels and nickel alloys, and no titanium, so there is no pressure table. Your engineer calculates the rating.",
+          "The current edition is B16.5-2025. Some suppliers write that it adds titanium Grades 2 and 5. We could not confirm that from the pages ASME publishes, so have your engineer look in the edition your contract names before the rating is fixed.",
           "Two things make that calculation different from steel. Titanium loses strength fast as it warms up (see the table). It is also about half as stiff: 105 GPa against 200 GPa for 317L stainless. A flange with steel dimensions therefore bends more under the same bolt load."
         ]
       },
@@ -1478,7 +1482,7 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "Solid Titanium, or a Titanium Stub End With a Steel Flange?",
         "paragraphs": [
-          "A [lap joint](/flanges/lap-joint-flanges/) set is worth a look for larger sizes. The titanium stub end touches the fluid, and a loose steel flange behind it carries the bolts. The steel flange has an ordinary B16.5 rating, and the set needs only a quarter to a third of the titanium."
+          "A [lap joint](/flanges/lap-joint-flanges/) set is worth a look for larger sizes. The titanium stub end touches the fluid, and a loose steel flange behind it carries the bolts. The steel flange has an ordinary B16.5 rating, and the set needs only about a quarter to a third of the titanium."
         ],
         "table": {
           "caption": "Titanium in one finished piece, in kg. Class 150, Schedule 10S, stub end in the long pattern. Worked out by us from the ASME B16.5 and B16.9 dimensions at 4.51 g/cm³",
@@ -1532,6 +1536,7 @@ export const ALLOY_FLANGE_GUIDES = {
       "https://standards.iteh.ai/catalog/standards/astm/a4e1494c-76aa-4149-b65b-87ad47e46fbf/astm-b381-21",
       "https://www.rolledalloys.com/wp-content/uploads/TiGrade2_DS_USA-1.pdf",
       "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html",
+      "https://www.asme.org/getmedia/5cc627a0-d379-4186-89b4-4f552381a98f/b16-5_pipe-flanges-and-flanged-fittings-2020.pdf",
       "https://www.rolledalloys.com/wp-content/uploads/317L_DS_USA_English.pdf",
       "https://www.wermac.org/flanges/flanges_welding-neck_socket-weld_lap-joint_screwed_blind.html",
       "https://www.wermac.org/flanges/dimensions_welding-neck-flanges_asme-b16-5.html",

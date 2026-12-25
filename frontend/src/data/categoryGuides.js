@@ -334,6 +334,7 @@ export const CATEGORY_GUIDES = {
       'https://store.astm.org/b0564-25.html',
       'https://store.astm.org/b0462-26.html',
       'https://www.wermac.org/flanges/list_material_specifications_astm_asme.html',
+      'https://www.asme.org/getmedia/5cc627a0-d379-4186-89b4-4f552381a98f/b16-5_pipe-flanges-and-flanged-fittings-2020.pdf',
     ],
     sections: [
       {
@@ -407,6 +408,7 @@ export const CATEGORY_GUIDES = {
         bullets: [
           'In a group: order by class, and read the pressure at your design temperature in the table of that group.',
           'In no group: compare a listed grade first, or a stub end in the alloy with a loose steel flange that keeps its own class. Each page above says which of the two fits.',
+          'The groups come from a published list of an edition before 2020, and ASME’s own contents pages for 2020 show the same group numbers. The current edition is B16.5-2025, so check the one your contract names.',
         ],
       },
       {

@@ -512,6 +512,7 @@ export const FLANGE_GUIDES = {
             h3: 'Match the Flange to the Pipe',
             paragraphs: [
               'A weld between F316L and 304L pipe is possible but leaves the joint only as good as the weaker side. Order the flange in the same grade family as the pipe, and use dual-certified material (for example F316/F316L) when one stock must cover both. Our guide to [PREN and corrosion resistance](/blog/pren-corrosion-resistance-stainless-grades/) shows how the grades rank against pitting.',
+              'Grades beyond these four have their own pages: [316Ti](/316ti-stainless-steel-flange/), [317](/flanges/ss-317-flange/), [347](/347-stainless-steel-flange/), [347H](/347h-stainless-steel-flange/), [904L](/904l-stainless-steel-flange/) and [17-4 PH](/17-4-ph-steel-flange/). Each page says whether ASME B16.5 gives the grade a pressure class.',
             ],
           },
         ],
@@ -811,7 +812,7 @@ export const FLANGE_GUIDES = {
         },
         "table": {
           "caption": "One P11 line, three standards. ASTM A335-24, A234-23a and A182-24. All three allow 1.00–1.50% chromium and 0.44–0.65% molybdenum",
-          "head": ["Part", "Order as", "Tensile / yield, min", "Lowest tempering"],
+          "head": ["Part", "Order as", "Tensile / yield, min", "Tempering, min"],
           "rows": [
             ["Pipe", "ASTM A335 P11", "415 / 205 MPa", "650 °C"],
             ["Elbow, tee, reducer", "ASTM A234 WP11 Class 1 or 2", "415 / 205 or 485 / 275 MPa", "620 °C"],
@@ -919,7 +920,7 @@ export const FLANGE_GUIDES = {
         "h2": "Which Pressure Table Does a 904L Flange Use?",
         "paragraphs": [
           "Its own. ASME B16.5 puts N08904 in Group 3.11, away from 316L in Group 2.3. So do not reuse the 316L pressure table when a line changes to 904L.",
-          "One detail to settle first. The list we checked names plate (ASTM A240) and bar (ASTM A479) for this group, and not the forging grade A182 F904L. Ask your engineer to confirm that the project accepts F904L forgings on that table."
+          "One detail to settle first. The list we checked, from an edition before 2020, names plate (ASTM A240) and bar (ASTM A479) for this group, and not the forging grade A182 F904L. Ask your engineer to confirm that the project accepts F904L forgings on that table."
         ]
       },
       {
@@ -970,7 +971,7 @@ export const FLANGE_GUIDES = {
       {
         "h2": "Which Standard Covers a 17-4 PH Flange?",
         "paragraphs": [
-          "ASTM A705, Type 630. The usual flange standard, ASTM A182, does not list 17-4 PH (UNS S17400), and neither does ASME B16.5. So a 17-4 flange can have the dimensions of B16.5, but it has no pressure class of its own. Your engineer sets the rating."
+          "ASTM A705, Type 630. The usual flange standard, ASTM A182, does not list 17-4 PH (UNS S17400), and neither does ASME B16.5. So a 17-4 flange can have the dimensions of B16.5, but it has no pressure class of its own. Your engineer sets the rating. (Our B16.5 list is from before 2020. If your contract names the 2025 edition, check it there.)"
         ],
         "bullets": [
           "Forging: ASTM A705 Type 630.",
@@ -1088,7 +1089,7 @@ export const FLANGE_GUIDES = {
       {
         "h2": "Why Has 316Ti No Class Rating?",
         "paragraphs": [
-          "Because S31635 is not in the ASME B16.5 material list. \"316Ti, Class 300\" gives you the shape of a Class 300 flange and no pressure table. Do not borrow Group 2.2 on your own. Your engineer has to approve it.",
+          "Because S31635 is not in the ASME B16.5 material list we checked, which is from an edition before 2020. \"316Ti, Class 300\" gives you the shape of a Class 300 flange and no pressure table. Do not borrow Group 2.2 on your own. Your engineer has to approve it, or find the grade in the newer edition your contract names.",
           "On a European drawing the flange will have a PN number instead of a Class. The bolt holes differ, so a PN flange does not fit a Class flange. Bolt circles and bolt sizes stand side by side in our [comparison of ASME, EN and JIS flanges](/blog/asme-b16-5-vs-en-1092-1-vs-jis-b2220-flanges/)."
         ]
       },

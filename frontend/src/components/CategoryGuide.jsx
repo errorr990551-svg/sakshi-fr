@@ -238,7 +238,8 @@ const SOURCE_TITLES = {
   'https://www.wermac.org/flanges/dimensions_slip-on-flanges_asme-b16-5.html': 'Slip-on flange dimensions to ASME B16.5 (Wermac)',
   'https://www.wermac.org/flanges/dimensions_welding-neck-flanges_asme-b16-5.html': 'Weld neck flange dimensions to ASME B16.5 (Wermac)',
   'https://www.wermac.org/flanges/flanges_welding-neck_socket-weld_lap-joint_screwed_blind.html': 'Flange types: weld neck, slip-on, socket weld, lap joint, threaded and blind (Wermac)',
-  'https://www.wermac.org/flanges/list_material_specifications_astm_asme.html': 'List of material specifications and groups of ASME B16.5 (Wermac)',
+  'https://www.asme.org/getmedia/5cc627a0-d379-4186-89b4-4f552381a98f/b16-5_pipe-flanges-and-flanged-fittings-2020.pdf': 'ASME B16.5-2020: contents pages (ASME, PDF)',
+  'https://www.wermac.org/flanges/list_material_specifications_astm_asme.html': 'Material specifications and groups of ASME B16.5, from an edition before 2020 (Wermac)',
   'https://www.blog.projectmaterials.com/quick-answers/pipe-fittings/what-is-coupling/': 'What is a coupling? Full vs half coupling (projectmaterials)',
 };
 

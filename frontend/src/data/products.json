@@ -1893,7 +1893,7 @@
     "Internal Links": "'Hastelloy C276 Flange' -> https://steelmanufacturer.in/flanges/hastelloy-c276-flange/\n'Hastelloy C22 Flange' -> https://steelmanufacturer.in/flanges/hastelloy-c22-flange/\n'Hastelloy B3 Flange' -> https://steelmanufacturer.in/flanges/hastelloy-b3-flange/\n'Hastelloy C2000 Flange' -> https://steelmanufacturer.in/flanges/hastelloy-c2000-flange/",
     "CTA": "Request Price & Specs",
     "Product Description": "This page helps you pick the right Hastelloy before you ask for a price. Start with the medium, then take the UNS number, the standard and the pressure group from the table. Sakshi Forge supplies weld neck, slip-on, blind, socket weld and lap joint flanges in these grades, with PMI on every piece and an EN 10204 3.1 certificate.",
-    "Key Features": "Six grades on one page; UNS number and pressure group for each; ASTM B564 or B462, as ordered; PMI on every piece",
+    "Key Features": "Six grades, for acid and for hot gas; UNS number and pressure group for each; ASTM B564 or B462, as ordered; PMI on every piece",
     "Applications": "Hydrochloric acid lines, Chemical reactors and scrubbers, Pharma and fine chemical plants, Bleach and chlorine service",
     "Image": "/hastelloy-weld-neck-slip-on-blind-flanges.webp",
     "FAQs": [
@@ -12382,7 +12382,7 @@
     "CTA": "Request Price & Specs",
     "Product Description": "2304 flanges are sometimes offered as \"F60\", which is the grade of duplex 2205. The two steels differ in molybdenum, in pressure rating and in use. Sakshi Forge supplies duplex 2304 flanges as ASTM A182 F68 with PMI on every piece, so the molybdenum reading proves the grade, and an EN 10204 3.1 certificate traced to the heat number.",
     "Key Features": "ASTM A182 F68 (UNS S32304); More than twice the yield strength of 316L; Good resistance to chloride cracking; PMI on every piece",
-    "Applications": "Pulp and paper lines, Storage tank nozzles, Water treatment plants, Offshore walls and utility lines",
+    "Applications": "Pulp and paper lines, Storage tank nozzles, Water treatment plants, Warm process water with chlorides",
     "Image": "/duplex-2304-f68-weld-neck-flange.webp",
     "FAQs": [
       {
@@ -13425,7 +13425,7 @@
     "FAQs": [
       {
         "q": "What is the difference between Incoloy 825 and 925?",
-        "a": "925 has more titanium (1.9–2.4%), so it can be hardened by ageing. 825 has about the same corrosion resistance, stays soft and is easier to buy as a standard flange."
+        "a": "925 has more titanium (1.9–2.4%), so it can be hardened by ageing. 825 has about the same corrosion resistance, stays soft and has a class table in ASME B16.5."
       },
       {
         "q": "Which ASTM standard covers Incoloy 925 forgings?",
@@ -13921,11 +13921,11 @@
     "Product Name": "Titanium Grade 2 Flange",
     "URL Slug": "flanges/titanium-grade-2-flange",
     "Meta Title (<=60 chars)": "Titanium Grade 2 Flanges Manufacturer Mumbai | B381 F-2",
-    "Meta Description (<=160 chars)": "Titanium Grade 2 flanges to ASTM B381 F-2 / F-2H: why B16.5 gives no rating, strength by temperature, chlorine limits and lap joint sets. Quote in 30 min.",
+    "Meta Description (<=160 chars)": "Titanium Grade 2 flanges to ASTM B381 F-2 / F-2H: how the rating is set, strength by temperature, chlorine limits and lap joint sets. Quote in 30 min, 24×7.",
     "H1 Tag": "Titanium Grade 2 Flange: Rating, F-2 or F-2H and Ordering",
     "Primary Keyword": "Titanium Grade 2 flange manufacturer",
     "Secondary Keywords (3-5)": "titanium grade 2 flanges, UNS R50400 flange, ASTM B381 F-2 flange, titanium gr 2 flange",
-    "Key Specs": "Specification | Value\nProduct | Titanium Grade 2 flange, or stub end with a loose steel flange\nMaterial | ASTM B381 F-2 or F-2H, UNS R50400\nOxygen / iron | 0.25% / 0.30% maximum\nTensile, min | F-2: 345 MPa; F-2H: 400 MPa\nDensity | 4.5 g/cm³\nDimensions | ASME B16.5, as shape only\nPressure rating | Calculated by your engineer; B16.5 has no titanium group\nMaterial certificate | EN 10204 3.1, traced to the heat number\nState in the order | F-2 or F-2H, solid or lap joint set, design data, fluid",
+    "Key Specs": "Specification | Value\nProduct | Titanium Grade 2 flange, or stub end with a loose steel flange\nMaterial | ASTM B381 F-2 or F-2H, UNS R50400\nOxygen / iron | 0.25% / 0.30% maximum\nTensile, min | F-2: 345 MPa; F-2H: 400 MPa\nDensity | 4.5 g/cm³\nDimensions | ASME B16.5, as shape only\nPressure rating | Calculated by your engineer; no titanium group in B16.5 up to 2020\nMaterial certificate | EN 10204 3.1, traced to the heat number\nState in the order | F-2 or F-2H, solid or lap joint set, design data, fluid",
     "Schema Type": "Product",
     "Internal Links": "'Titanium Grade 7 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-7-flange/\n'Titanium Grade 12 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-12-flange/\n'Titanium Grade 5 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-5-flange/\n'Lap Joint Flanges' -> https://steelmanufacturer.in/flanges/lap-joint-flanges/",
     "CTA": "Request Price & Specs",
@@ -13936,7 +13936,7 @@
     "FAQs": [
       {
         "q": "Does ASME B16.5 cover titanium flanges?",
-        "a": "Only as a pattern for dimensions. Its material groups contain no titanium, so there is no pressure and temperature table. The rating has to be calculated."
+        "a": "Up to the 2020 edition, only as a pattern for dimensions. Its material groups contain no titanium, so the rating has to be calculated. If your contract names B16.5-2025, have the new list checked first."
       },
       {
         "q": "What is the difference between Grade 2 and Grade 2H?",
@@ -13959,7 +13959,7 @@
         "a": "When hot, acidic brine can sit under the gasket. Grade 7 holds 0.12–0.25% palladium, which protects it in crevices."
       }
     ],
-    "TL;DR": "Titanium Grade 2 flanges are forged to ASTM B381 as F-2 or F-2H. They can have ASME B16.5 dimensions, but that standard has no titanium group, so an engineer calculates the rating. The metal loses nearly half of its yield strength by 200 °C. For larger sizes compare a titanium stub end with a loose steel flange."
+    "TL;DR": "Titanium Grade 2 flanges are forged to ASTM B381 as F-2 or F-2H. They can have ASME B16.5 dimensions, but up to its 2020 edition that standard has no titanium group, so an engineer calculates the rating. The metal loses nearly half of its yield strength by 200 °C. For larger sizes compare a titanium stub end with a loose steel flange."
   },
   {
     "S.No": "370",

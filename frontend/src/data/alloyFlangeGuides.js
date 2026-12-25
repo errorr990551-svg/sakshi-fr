@@ -1642,12 +1642,12 @@ export const ALLOY_FLANGE_GUIDES = {
         "table": {
           "caption": "F69 next to the two grades it is compared with. ASTM A182-24, in %",
           "compact": true,
-          "head": ["Element", "F69 (2101)", "F304L", "F316L"],
+          "head": ["Element", "F69", "F304L", "F316L"],
           "rows": [
-            ["Chromium", "21.0–22.0", "18.0–20.0", "16.0–18.0"],
-            ["Nickel", "1.35–1.70", "8.0–13.0", "10.0–15.0"],
-            ["Molybdenum", "0.10–0.80", "None", "2.00–3.00"],
-            ["Manganese", "4.0–6.0", "2.0 max", "2.0 max"],
+            ["Chromium", "21–22", "18–20", "16–18"],
+            ["Nickel", "1.35–1.70", "8–13", "10–15"],
+            ["Molybdenum", "0.10–0.80", "None", "2–3"],
+            ["Manganese", "4–6", "2 max", "2 max"],
             ["Nitrogen", "0.20–0.25", "0.10 max", "0.10 max"]
           ]
         }
@@ -1750,12 +1750,13 @@ export const ALLOY_FLANGE_GUIDES = {
         ],
         "table": {
           "caption": "What exists in each steel. ASTM A182-24, Alleima datasheets and the ASME B16.5 group list",
+          "compact": true,
           "head": ["Point", "S32707 (hyper duplex)", "S32750 (2507)"],
           "rows": [
             ["EN number", "1.4658", "1.4410"],
-            ["Tube and pipe", "ASTM A789, A790", "ASTM A789, A790"],
-            ["Forged flange", "No ASTM grade", "ASTM A182 F53"],
-            ["B16.5 group", "None", "2.8"],
+            ["Tube and pipe standard", "ASTM A789, A790", "ASTM A789, A790"],
+            ["Forged flange standard", "None in ASTM", "ASTM A182, grade F53"],
+            ["Group in ASME B16.5", "None", "2.8"],
             ["Pitting index, minimum", "48", "42.5"],
             ["Tube yield, thin wall", "700 MPa", "550 MPa"]
           ]
@@ -1875,7 +1876,7 @@ export const ALLOY_FLANGE_GUIDES = {
           "head": ["Acceptance test", "ZERON 100", "2507"],
           "rows": [
             ["Pitting test", "50 °C, G48 A", "40 °C, A923 C"],
-            ["Charpy impact", "70 J at −50 °C", "No value at −40 °C"],
+            ["Charpy impact test", "70 J at −50 °C", "No value at −40 °C"],
             ["Elongation, min", "25%", "15%"]
           ]
         },
@@ -1981,12 +1982,12 @@ export const ALLOY_FLANGE_GUIDES = {
         "table": {
           "caption": "The 6Mo flange grades in ASTM A182-24, in %",
           "compact": true,
-          "head": ["Grade", "UNS", "Nickel", "Molybdenum", "Copper"],
+          "head": ["Grade, UNS", "Nickel", "Molybdenum", "Copper"],
           "rows": [
-            ["F44", "S31254", "17.5–18.5", "6.0–6.5", "0.50–1.00"],
-            ["F62", "N08367", "23.5–25.5", "6.0–7.0", "0.75 max"],
-            ["F1925", "N08925", "24.0–26.0", "6.0–7.0", "0.80–1.50"],
-            ["F1925N", "N08926", "24.0–26.0", "6.0–7.0", "0.50–1.50"]
+            ["F44 (UNS S31254)", "17.5–18.5", "6.0–6.5", "0.5–1.0"],
+            ["F62 (UNS N08367)", "23.5–25.5", "6.0–7.0", "0.75 max"],
+            ["F1925 (UNS N08925)", "24.0–26.0", "6.0–7.0", "0.8–1.5"],
+            ["F1925N (UNS N08926)", "24.0–26.0", "6.0–7.0", "0.5–1.5"]
           ]
         },
         "bullets": ["254 SMO is the Outokumpu name for S31254, EN 1.4547. AL-6XN is a trade name for N08367.", "An analyser tells F44 from the others by nickel: about 18% against 24–26%."]
@@ -2091,16 +2092,16 @@ export const ALLOY_FLANGE_GUIDES = {
           "No. ASTM A182, the standard for forged stainless flanges, does not allow grades with lead, selenium or other elements added to make them easier to machine (clause 8.2). 303 is that kind of steel: 304 with at least 0.15% sulphur. For a pipe flange order F304 or F304L. Use 303 only for machined parts that hold no pressure."
         ],
         "table": {
-          "caption": "303 next to the two pipe flange grades. ASTM A182-24, Rolled Alloys 303 datasheet and the ASME B16.5 material list",
+          "caption": "303 next to the two pipe flange grades, sulphur, carbon and nickel in %. ASTM A182-24, Rolled Alloys 303 datasheet and the ASME B16.5 material list",
           "compact": true,
           "head": ["Point", "303", "F304", "F304L"],
           "rows": [
-            ["UNS number", "S30300", "S30400", "S30403"],
-            ["Sulphur", "0.15% min", "0.030% max", "0.030% max"],
-            ["Carbon, max", "0.15%", "0.08%", "0.030%"],
-            ["Nickel", "8–10%", "8–11%", "8–13%"],
-            ["ASTM standard", "A582 bar", "A182", "A182"],
-            ["B16.5 group", "None", "2.1", "2.3"]
+            ["UNS", "S30300", "S30400", "S30403"],
+            ["Sulphur", "0.15 min", "0.030 max", "0.030 max"],
+            ["Carbon", "0.15 max", "0.08 max", "0.030 max"],
+            ["Nickel", "8–10", "8–11", "8–13"],
+            ["ASTM", "A582 bar", "A182", "A182"],
+            ["Group in ASME B16.5", "None", "2.1", "2.3"]
           ]
         }
       },
@@ -2191,12 +2192,12 @@ export const ALLOY_FLANGE_GUIDES = {
           "compact": true,
           "head": ["Point", "F304", "F304L", "F304H"],
           "rows": [
-            ["Carbon", "0.08% max", "0.030% max", "0.04–0.10%"],
-            ["Tensile, min MPa", "515", "485", "515"],
-            ["Yield, min MPa", "205", "170", "205"],
-            ["Quench straight from forging", "Allowed", "Allowed", "Not allowed"],
-            ["Grain size test", "No", "No", "Yes"],
-            ["B16.5 group", "2.1", "2.3", "2.1"]
+            ["Carbon, %", "0.08 max", "0.030 max", "0.04–0.10"],
+            ["Tensile strength, min MPa", "515", "485", "515"],
+            ["Yield strength, min MPa", "205", "170", "205"],
+            ["Quench straight from forging allowed", "Yes", "Yes", "No"],
+            ["Grain size test needed", "No", "No", "Yes"],
+            ["Group in ASME B16.5", "2.1", "2.3", "2.1"]
           ]
         }
       },
@@ -2608,7 +2609,7 @@ export const ALLOY_FLANGE_GUIDES = {
           "Molybdenum 15–17% and tungsten 3.0–4.5% on the analyser. C-22 has 12.5–14.5% molybdenum and more chromium.",
           "Iron 4–7%. Carbon 0.010% or less, from the certificate.",
           "Annealing at about 1150–1175 °C and a fast quench on the certificate.",
-          "Mistake: \"C-276\" with no UNS number. Mistake: \"Hastelloy C\" on an old drawing. Ask which grade is meant.",
+          "Mistake: \"C-276\" with no UNS number, or \"Hastelloy C\" copied from an old drawing. Ask which grade is meant.",
           "Mistake: swapping to alloy 625 to save money in a scrubber. Look at the outlet duct in the table first."
         ],
         "cta": {
@@ -2941,6 +2942,7 @@ export const ALLOY_FLANGE_GUIDES = {
         ],
         "table": {
           "caption": "Published temperature figures for alloy 901",
+          "compact": true,
           "head": ["Figure", "Who says it", "What it means"],
           "rows": [
             ["About 600 °C", "Special Metals", "Highest service temperature for discs, shafts, rings and casings"],

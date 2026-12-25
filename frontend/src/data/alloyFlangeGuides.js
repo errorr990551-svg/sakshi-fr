@@ -3561,7 +3561,7 @@ export const ALLOY_FLANGE_GUIDES = {
           "caption": "The square shows 1,935 mm² at the same scale as the flanges."
         },
         "table": {
-          "caption": "Cross section of the flange ring in mm², without the hub. Weld neck, Schedule 40 bore. Worked out by us from the ASME B16.5 dimensions and rounded",
+          "caption": "Cross section of the flange ring in mm², with the raised face and without the hub. Weld neck, Schedule 40 bore. Worked out by us from the ASME B16.5 dimensions and rounded",
           "compact": true,
           "head": ["Size", "Class 150", "Class 300", "Class 600"],
           "rows": [

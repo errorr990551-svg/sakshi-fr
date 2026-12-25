@@ -2908,7 +2908,7 @@ export const ALLOY_FLANGE_GUIDES = {
           "Grain size 5 or a lower number. 6 and higher is too fine.",
           "Carbon 0.05–0.10%, from the certificate.",
           "Annealing temperature: 1149 °C (2100 °F) or more.",
-          "Mistake: ordering 800 for a hot line because 800H was not in stock. An analyser cannot tell them apart.",
+          "Mistake: taking plain 800 for a hot line because 800H was hard to find. An analyser cannot tell them apart.",
           "Mistake: leaving wet acid in a line after years at 540–760 °C. The alloy can then be sensitive to attack along its grains.",
           "Mistake: hot bending at 650–870 °C. Special Metals advises against working in that range."
         ],
@@ -3524,7 +3524,7 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "Is Grade 5 a Normal Material for Pipe Flanges?",
         "paragraphs": [
-          "No. For a pipeline Grade 2 is the usual titanium. Grade 5 (Ti-6Al-4V, UNS R56400) is an alloy for parts where every kilogram counts. Rolled Alloys names turbine discs and rings, aircraft parts, fasteners and chemical process equipment. Order forgings to ASTM B381 F-5. ASME B16.5 has no group for it, so a class number gives you the dimensions and your engineer gives the pressure."
+          "No. For a pipeline Grade 2 is the usual titanium. Grade 5, also written \"titanium Gr 5\" or Ti-6Al-4V (UNS R56400), is an alloy for parts where every kilogram counts. Rolled Alloys names turbine discs and rings, aircraft parts, fasteners and chemical process equipment. Order forgings to ASTM B381 F-5. ASME B16.5 has no group for it, so a class number gives you the dimensions and your engineer gives the pressure."
         ]
       },
       {

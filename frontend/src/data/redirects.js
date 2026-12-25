@@ -78,7 +78,9 @@ const intentMerges = {
   '/seamless-pipes/ss-904l-seamless-pipe/': ['/904l-stainless-steel-seamless-pipe/'],
   '/seamless-pipes/duplex-2205-seamless-pipe/': ['/duplex-2205-steel-pipe/'],
   // 13 Dec 2026: two template pages for the same grade; -1 ranked better (Search Console pos 15.6 vs 59)
-  '/321-stainless-steel-flange-1/': ['/321-stainless-steel-flange-2/']
+  '/321-stainless-steel-flange-1/': ['/321-stainless-steel-flange-2/'],
+  // 25 Dec 2026: the 310S page already compares 310, 310S and 310H; the 310 page had a generic text only
+  '/flanges/ss-310s-flange/': ['/310-stainless-steel-flange/']
 };
 
 export const REDIRECTED_PATHS = { ...CITY_DUPLICATES };

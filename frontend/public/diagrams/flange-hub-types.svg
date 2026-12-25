@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 430" width="640" height="573" role="img" aria-labelledby="t">
+<title id="t">Sections through four NPS 2 Class 150 flanges to the same scale: a weld neck with a hub 63.6 mm long, a slip-on and a socket weld with 25.6 mm, and a flat plate ring without a hub</title>
+<defs><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#cfd5dd"/><line x1="0" y1="0" x2="0" y2="7" stroke="#8e98a7" stroke-width="1.6"/></pattern><pattern id="r" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="7" height="7" fill="#7d8899"/><line x1="0" y1="0" x2="0" y2="7" stroke="#566173" stroke-width="1.6"/></pattern><linearGradient id="c" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#7f8a99"/><stop offset=".35" stop-color="#e6eaef"/><stop offset="1" stop-color="#76818f"/></linearGradient><linearGradient id="v" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7f8a99"/><stop offset=".35" stop-color="#e6eaef"/><stop offset="1" stop-color="#76818f"/></linearGradient><pattern id="y" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffc107"/><line x1="0" y1="0" x2="0" y2="7" stroke="#b98900" stroke-width="1.6"/></pattern></defs>
+<rect width="480" height="430" rx="12" fill="#11141b"/>
+<text x="240" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#f3f4f6">NPS 2, Class 150, in section and to scale</text>
+<path d="M166.6 212 L191 212 L191 209.5 L227 209.5 L227 190.3 L166.6 190.3 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M166.6 190.3 L185.5 190.3 L182.7 187.6 L171.4 142.6 L171.4 135.3 L168.5 133.1 L166.6 133.1 Z" fill="url(#y)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M166.6 131.2 L168.5 131.2 L171.4 129 L171.4 95.9 L166.6 95.9 Z" fill="url(#r)" stroke="#7f8a99" stroke-width="1"/>
+<path d="M166.8 133.4 L168.5 133.1 L173.1 136.1 L174.1 132.1 L173.1 128.2 L168.5 131.2 L166.8 130.9 Z" fill="#ff8c42"/>
+<path d="M197 209.5 L220.6 209.5 L220.6 190.3 L197 190.3 Z" fill="#11141b" stroke="#eef1f5" stroke-width="1"/>
+<path d="M101.4 212 L77 212 L77 209.5 L41 209.5 L41 190.3 L101.4 190.3 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M101.4 190.3 L82.5 190.3 L85.3 187.6 L96.6 142.6 L96.6 135.3 L99.5 133.1 L101.4 133.1 Z" fill="url(#y)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M101.4 131.2 L99.5 131.2 L96.6 129 L96.6 95.9 L101.4 95.9 Z" fill="url(#r)" stroke="#7f8a99" stroke-width="1"/>
+<path d="M101.2 133.4 L99.5 133.1 L94.9 136.1 L93.9 132.1 L94.9 128.2 L99.5 131.2 L101.2 130.9 Z" fill="#ff8c42"/>
+<path d="M71 209.5 L47.4 209.5 L47.4 190.3 L71 190.3 Z" fill="#11141b" stroke="#eef1f5" stroke-width="1"/>
+<line x1="134" y1="220" x2="134" y2="99.7" stroke="#a9b1bd" stroke-width="1" stroke-dasharray="12 4 3 4"/>
+<text x="134" y="65.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ffc107">Weld neck</text>
+<text x="134" y="84.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">long, tapered hub</text>
+<line x1="23" y1="212" x2="77" y2="212" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="23" y1="133.1" x2="92.9" y2="133.1" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="28" y1="133.1" x2="28" y2="212" stroke="#ffc107" stroke-width="1.5"/><path d="M28 133.1 L30.7 139.1 L25.3 139.1 Z" fill="#ffc107"/><path d="M28 212 L25.3 206 L30.7 206 Z" fill="#ffc107"/>
+<text x="22" y="126.1" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffc107">63.6 mm</text>
+<path d="M408.4 212 L427 212 L427 209.5 L463 209.5 L463 188.3 L408.4 188.3 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M408.4 188.3 L420.8 188.3 L418.4 186 L417.1 180.3 L408.4 180.3 Z" fill="url(#y)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M402.6 205.2 L407.4 205.2 L407.4 138.1 L402.6 138.1 Z" fill="url(#r)" stroke="#7f8a99" stroke-width="1"/>
+<path d="M407.4 180.3 L414.8 180.3 L407.4 172.8 Z" fill="#ff8c42"/>
+<path d="M403.1 205.2 L408.4 205.2 L408.4 210.8 Z" fill="#ff8c42"/>
+<path d="M433 209.5 L456.6 209.5 L456.6 188.3 L433 188.3 Z" fill="#11141b" stroke="#eef1f5" stroke-width="1"/>
+<path d="M331.6 212 L313 212 L313 209.5 L277 209.5 L277 188.3 L331.6 188.3 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M331.6 188.3 L319.2 188.3 L321.6 186 L322.9 180.3 L331.6 180.3 Z" fill="url(#y)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M337.4 205.2 L332.6 205.2 L332.6 138.1 L337.4 138.1 Z" fill="url(#r)" stroke="#7f8a99" stroke-width="1"/>
+<path d="M332.6 180.3 L325.2 180.3 L332.6 172.8 Z" fill="#ff8c42"/>
+<path d="M336.9 205.2 L331.6 205.2 L331.6 210.8 Z" fill="#ff8c42"/>
+<path d="M307 209.5 L283.4 209.5 L283.4 188.3 L307 188.3 Z" fill="#11141b" stroke="#eef1f5" stroke-width="1"/>
+<line x1="370" y1="220" x2="370" y2="141.8" stroke="#a9b1bd" stroke-width="1" stroke-dasharray="12 4 3 4"/>
+<text x="370" y="108.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ffc107">Slip-on</text>
+<text x="370" y="127.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">short hub</text>
+<line x1="259" y1="212" x2="313" y2="212" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="259" y1="180.3" x2="314.2" y2="180.3" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="264" y1="180.3" x2="264" y2="212" stroke="#ffc107" stroke-width="1.5"/><path d="M264 180.3 L266.7 186.3 L261.3 186.3 Z" fill="#ffc107"/><path d="M264 212 L261.3 206 L266.7 206 Z" fill="#ffc107"/>
+<text x="258" y="173.3" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffc107">25.6 mm</text>
+<path d="M166.6 380 L191 380 L191 377.5 L227 377.5 L227 356.3 L172.4 356.3 L172.4 370 L166.6 370 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M172.4 356.3 L184.8 356.3 L182.4 354 L181.1 348.3 L172.4 348.3 Z" fill="url(#y)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M166.6 368 L171.4 368 L171.4 306.1 L166.6 306.1 Z" fill="url(#r)" stroke="#7f8a99" stroke-width="1"/>
+<path d="M171.4 348.3 L178.8 348.3 L171.4 340.8 Z" fill="#ff8c42"/>
+<path d="M197 377.5 L220.6 377.5 L220.6 356.3 L197 356.3 Z" fill="#11141b" stroke="#eef1f5" stroke-width="1"/>
+<path d="M101.4 380 L77 380 L77 377.5 L41 377.5 L41 356.3 L95.6 356.3 L95.6 370 L101.4 370 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M95.6 356.3 L83.2 356.3 L85.6 354 L86.9 348.3 L95.6 348.3 Z" fill="url(#y)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M101.4 368 L96.6 368 L96.6 306.1 L101.4 306.1 Z" fill="url(#r)" stroke="#7f8a99" stroke-width="1"/>
+<path d="M96.6 348.3 L89.2 348.3 L96.6 340.8 Z" fill="#ff8c42"/>
+<path d="M71 377.5 L47.4 377.5 L47.4 356.3 L71 356.3 Z" fill="#11141b" stroke="#eef1f5" stroke-width="1"/>
+<line x1="134" y1="388" x2="134" y2="309.8" stroke="#a9b1bd" stroke-width="1" stroke-dasharray="12 4 3 4"/>
+<text x="134" y="276.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ffc107">Socket weld</text>
+<text x="134" y="295.1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">short hub with a step inside</text>
+<line x1="23" y1="380" x2="77" y2="380" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="23" y1="348.3" x2="78.2" y2="348.3" stroke="#a9b1bd" stroke-width="1"/>
+<line x1="28" y1="348.3" x2="28" y2="380" stroke="#ffc107" stroke-width="1.5"/><path d="M28 348.3 L30.7 354.3 L25.3 354.3 Z" fill="#ffc107"/><path d="M28 380 L25.3 374 L30.7 374 Z" fill="#ffc107"/>
+<text x="22" y="341.3" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffc107">25.6 mm</text>
+<path d="M408.4 380 L463 380 L463 356.3 L408.4 356.3 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M402.6 373.2 L407.4 373.2 L407.4 314.2 L402.6 314.2 Z" fill="url(#r)" stroke="#7f8a99" stroke-width="1"/>
+<path d="M407.4 356.3 L414.8 356.3 L407.4 348.9 Z" fill="#ff8c42"/>
+<path d="M403.1 373.2 L408.4 373.2 L408.4 378.8 Z" fill="#ff8c42"/>
+<path d="M433 380 L456.6 380 L456.6 356.3 L433 356.3 Z" fill="#11141b" stroke="#eef1f5" stroke-width="1"/>
+<path d="M331.6 380 L277 380 L277 356.3 L331.6 356.3 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M337.4 373.2 L332.6 373.2 L332.6 314.2 L337.4 314.2 Z" fill="url(#r)" stroke="#7f8a99" stroke-width="1"/>
+<path d="M332.6 356.3 L325.2 356.3 L332.6 348.9 Z" fill="#ff8c42"/>
+<path d="M336.9 373.2 L331.6 373.2 L331.6 378.8 Z" fill="#ff8c42"/>
+<path d="M307 380 L283.4 380 L283.4 356.3 L307 356.3 Z" fill="#11141b" stroke="#eef1f5" stroke-width="1"/>
+<line x1="370" y1="388" x2="370" y2="317.9" stroke="#a9b1bd" stroke-width="1" stroke-dasharray="12 4 3 4"/>
+<text x="370" y="284.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ff8c42">Plate ring</text>
+<text x="370" y="303.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">no hub, no B16.5 rating</text>
+<rect x="24" y="402" width="16" height="12" fill="url(#y)"/>
+<text x="46" y="413" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">Hub</text>
+<rect x="100" y="402" width="16" height="12" fill="url(#h)"/>
+<text x="122" y="413" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">Flange ring</text>
+<rect x="222" y="402" width="16" height="12" fill="url(#r)"/>
+<text x="244" y="413" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">Pipe</text>
+<rect x="300" y="402" width="16" height="12" fill="#ff8c42"/>
+<text x="322" y="413" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">Weld</text>
+</svg>

@@ -11,6 +11,7 @@
 // - A182 chemistry and strength limits: ASTM A182/A182M-24 preview (iTeh), as already cited on /stainless-steel-flange/.
 // - MSS SP-83 union ratings: Wermac dim_thd_unions.html, as already cited on /forged-fittings/union/.
 // - Socket weld Class 3000 = Sch 80 and Class 6000 = Sch 160: as already cited on /blog/asme-b16-11-forged-fittings-guide/.
+// - 304 pipe fittings (2026-12-25): ASTM A403/A403M-22b preview pages (iTeh) and ASME B16.9-2003 (law.resource.org).
 
 const CTA = { label: 'Request a flange quotation', href: '/contact-us/' };
 const CTA_F = { label: 'Request a fitting quotation', href: '/contact-us/' };
@@ -412,5 +413,110 @@ export const GRADE_GUIDES = {
         cta: CTA_F,
       },
     ],
+  },
+  '304-stainless-steel-pipe-fittings': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "How Do You Read the Stamp on a 304 Fitting?",
+        "paragraphs": [
+          "Start with the letters. WP means the fitting follows an ASME standard and can carry pipe pressure. CR means it follows MSS SP-43, a lighter type with no weld examination. The letter after the grade tells you if it was made from seamless or welded pipe."
+        ],
+        "figure": {
+          "src": "/diagrams/304-fitting-stamp.svg",
+          "alt": "Elbow stamped MAKER WP304L-S NPS 4 SCH 10S HEAT 12345, with the meaning of each mark",
+          "width": 640,
+          "height": 520,
+          "caption": "An example of a stamp. The maker's name and the heat number are made up."
+        },
+        "table": {
+          "caption": "Marks on 304 butt weld fittings, from ASTM A403-22b",
+          "head": ["Mark", "Made from", "Weld examination"],
+          "rows": [
+            ["WP304-S", "Seamless", "No weld"],
+            ["WP304-W", "Welded", "X-ray or ultrasonic, with two exceptions for seams made without filler metal"],
+            ["WP304-WX", "Welded", "All welds by X-ray"],
+            ["WP304-WU", "Welded", "All welds by ultrasonic test"],
+            ["CR304", "Either", "None"]
+          ]
+        }
+      },
+      {
+        "h2": "304, 304L or 304H?",
+        "paragraphs": [
+          "Take 304L when the fitting will be welded, and that means nearly every butt weld fitting. Plain 304 may have 0.08% carbon, which can cost it corrosion resistance beside the weld. 304H is for hot lines."
+        ],
+        "table": {
+          "caption": "The three 304 grades in ASTM A403-22b",
+          "head": ["Grade", "UNS", "Carbon", "Use it for"],
+          "rows": [
+            ["WP304", "S30400", "0.08% max", "Lines that match 304 pipe on the drawing"],
+            ["WP304L", "S30403", "0.030% max", "Welded lines at normal temperature"],
+            ["WP304H", "S30409", "0.04–0.10%", "Hot lines designed for the H grade"]
+          ]
+        },
+        "bullets": [
+          "One fitting can be both 304 and 304L if the carbon is 0.030% or less and the strength reaches the 304 minimum. Ask for \"WP304 / WP304L\" and one stock covers both. For the L grade alone see [304L pipe fittings](/304l-stainless-steel-pipe-fittings/)."
+        ]
+      },
+      {
+        "h2": "How Much Pressure Can a 304 Fitting Take?",
+        "paragraphs": [
+          "As much as straight seamless pipe of the same size, wall and material. That is how ASME B16.9 rates butt weld fittings, so there is no separate pressure table. Tell the supplier the schedule of your pipe and the fitting follows it.",
+          "CR304 fittings to MSS SP-43 are different. They are light fittings for thin pipe and low pressure, with ratings of their own. Never mix them into a WP order."
+        ]
+      },
+      {
+        "h2": "Which Standard for Which Fitting?",
+        "paragraphs": [
+          "\"304 pipe fittings\" covers three families. The way the pipe is joined decides which one you need."
+        ],
+        "bullets": [
+          "Butt weld, ASME B16.9: elbows, tees, reducers, caps and stub ends. Ordered by pipe schedule. See [elbows](/buttweld-fittings/buttweld-elbows/).",
+          "Socket weld and threaded, ASME B16.11: small sizes, ordered by Class 3000 or 6000 in [ASTM A182 F304](/forged-fittings/).",
+          "Light-wall butt weld, MSS SP-43: Schedule 5S and 10S lines at low pressure."
+        ]
+      },
+      {
+        "h2": "RFQ for a Full Set of 304 Fittings",
+        "paragraphs": [
+          "Send one table with a line for each size, not a sentence. Here is a line set for a 4-inch water system:"
+        ],
+        "table": {
+          "caption": "Worked example of a bulk enquiry. All parts ASTM A403 WP304 / WP304L-S, ASME B16.9, Schedule 10S",
+          "head": ["Item", "Size", "Quantity"],
+          "rows": [
+            ["90° elbow, long radius", "NPS 4", "120"],
+            ["45° elbow, long radius", "NPS 4", "30"],
+            ["Equal tee", "NPS 4", "40"],
+            ["Reducing tee", "NPS 4 × 2", "25"],
+            ["Concentric reducer", "NPS 4 × 3", "20"],
+            ["Cap", "NPS 4", "15"]
+          ]
+        },
+        "bullets": [
+          "Add once for the whole order: surface (pickled and passivated), end bevel, certificate EN 10204 3.1, and packing by size."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Count the stamps: maker, WP304 or WP304L with its class letter, size, schedule and heat number.",
+          "Look at the bevel. ASME B16.9 gives 37.5° ± 2.5° with a root face of 1.5 ± 1.0 mm.",
+          "Measure the wall at the back of an elbow, where the metal is stretched in forming.",
+          "Run an analyser over a few pieces. Molybdenum near 2% means 316 has slipped into the box.",
+          "Mistake: ordering \"SS 304 fittings\" without a schedule. Sch 10S and Sch 40S have the same outside diameter, so the error shows only at the weld.",
+          "Mistake: using 304 near the sea or with salty water. Compare [316 pipe fittings](/316-stainless-steel-pipe-fittings/)."
+        ],
+        "cta": {
+          "label": "Request a fittings quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://standards.iteh.ai/catalog/standards/astm/8c369558-499b-483a-b4e1-61d32779e7cb/astm-a403-a403m-22b",
+      "https://law.resource.org/pub/us/cfr/ibr/002/asme.b16.9.2003.pdf"
+    ]
   },
 };

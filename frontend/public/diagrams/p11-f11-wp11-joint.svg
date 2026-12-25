@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="640" height="533" role="img" aria-labelledby="t">
+<title id="t">A P11 line seen from the side: a forged flange to ASTM A182 F11 Class 2 is welded to pipe to ASTM A335 P11, which is welded to an elbow to ASTM A234 WP11</title>
+<defs><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#cfd5dd"/><line x1="0" y1="0" x2="0" y2="7" stroke="#8e98a7" stroke-width="1.6"/></pattern><pattern id="r" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="7" height="7" fill="#7d8899"/><line x1="0" y1="0" x2="0" y2="7" stroke="#566173" stroke-width="1.6"/></pattern><linearGradient id="c" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#7f8a99"/><stop offset=".35" stop-color="#e6eaef"/><stop offset="1" stop-color="#76818f"/></linearGradient><linearGradient id="v" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7f8a99"/><stop offset=".35" stop-color="#e6eaef"/><stop offset="1" stop-color="#76818f"/></linearGradient><pattern id="y" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffc107"/><line x1="0" y1="0" x2="0" y2="7" stroke="#b98900" stroke-width="1.6"/></pattern></defs>
+<rect width="480" height="400" rx="12" fill="#11141b"/>
+<text x="240" y="30" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#f3f4f6">One P11 line, three ASTM standards</text>
+<path d="M25 147.4 L28 147.4 L28 260.6 L25 260.6 Z" fill="url(#v)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M28 112.2 L50.9 112.2 L50.9 295.8 L28 295.8 Z" fill="url(#v)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M50.9 151.4 L81.6 162.9 L89.6 162.9 L89.6 245.1 L81.6 245.1 L50.9 256.6 Z" fill="url(#v)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M96.6 162.9 L292 162.9 L292 245.1 L96.6 245.1 Z" fill="url(#v)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M299 204 A109.4 109.4 0 0 0 408.4 94.6" fill="none" stroke="#eef1f5" stroke-width="84.3"/>
+<path d="M299 204 A109.4 109.4 0 0 0 408.4 94.6" fill="none" stroke="#8b96a5" stroke-width="82.3"/>
+<path d="M299 204 A109.4 109.4 0 0 0 408.4 94.6" fill="none" stroke="#b9c2cd" stroke-width="51"/>
+<path d="M299 204 A109.4 109.4 0 0 0 408.4 94.6" fill="none" stroke="#e2e7ec" stroke-width="21.4"/>
+<path d="M89.6 161.9 L93.1 158.9 L96.6 161.9 L96.6 246.1 L93.1 249.1 L89.6 246.1 Z" fill="#ff8c42"/>
+<path d="M292 161.9 L295.5 158.9 L299 161.9 L299 246.1 L295.5 249.1 L292 246.1 Z" fill="#ff8c42"/>
+<text x="74" y="329.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#f3f4f6">Flange</text>
+<text x="74" y="351.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ffc107">A182 F11 Class 2</text>
+<text x="222" y="329.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#f3f4f6">Pipe</text>
+<text x="222" y="351.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ffc107">A335 P11</text>
+<text x="386" y="329.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#f3f4f6">Elbow</text>
+<text x="386" y="351.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#ffc107">A234 WP11</text>
+<text x="222" y="118.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ff8c42">Weld</text>
+<line x1="204" y1="122.9" x2="95.6" y2="155.9" stroke="#ff8c42" stroke-width="1.2"/>
+<line x1="240" y1="122.9" x2="293" y2="155.9" stroke="#ff8c42" stroke-width="1.2"/>
+<text x="240" y="381.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#a9b1bd">The same 1¼% chromium, ½% molybdenum steel in all three</text>
+</svg>

@@ -1382,7 +1382,8 @@ Problems found after installation are expensive to fix.<br />
 
 <ul>
   <li><strong>Group 1.1 (Carbon Steel):</strong> ASTM A105, ASTM A350 Gr. LF2, ASTM A515 Gr. 70.</li>
-  <li><strong>Group 1.9 (Alloy Steel):</strong> ASTM A182 Gr. F11, ASTM A182 Gr. F22 (High temperature steam lines).</li>
+  <li><strong>Group 1.9 (Alloy Steel):</strong> ASTM A182 Gr. F11 Class 2 (high-temperature steam lines).</li>
+  <li><strong>Group 1.10 (Alloy Steel):</strong> ASTM A182 Gr. F22 Class 3 (high-temperature steam lines).</li>
   <li><strong>Group 2.1 (Austenitic SS):</strong> ASTM A182 Gr. F304.</li>
   <li><strong>Group 2.2 (Austenitic SS):</strong> ASTM A182 Gr. F316.</li>
   <li><strong>Group 2.3 (Austenitic SS, low carbon):</strong> ASTM A182 Gr. F304L, F316L, F317L. These are rated lower than the straight grades.</li>

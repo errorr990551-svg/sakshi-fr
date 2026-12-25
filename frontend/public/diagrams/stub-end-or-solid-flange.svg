@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="640" height="480" role="img" aria-labelledby="t">
+<title id="t">Two sections at NPS 4 Class 150: a solid weld neck flange with about 6.6 kg of alloy 28, and an alloy 28 stub end of about 1.6 kg with a loose steel flange behind it</title>
+<defs><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#cfd5dd"/><line x1="0" y1="0" x2="0" y2="7" stroke="#8e98a7" stroke-width="1.6"/></pattern><pattern id="r" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="7" height="7" fill="#7d8899"/><line x1="0" y1="0" x2="0" y2="7" stroke="#566173" stroke-width="1.6"/></pattern><linearGradient id="c" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#7f8a99"/><stop offset=".35" stop-color="#e6eaef"/><stop offset="1" stop-color="#76818f"/></linearGradient><linearGradient id="v" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7f8a99"/><stop offset=".35" stop-color="#e6eaef"/><stop offset="1" stop-color="#76818f"/></linearGradient><pattern id="y" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#ffc107"/><line x1="0" y1="0" x2="0" y2="7" stroke="#b98900" stroke-width="1.6"/></pattern></defs>
+<rect width="480" height="360" rx="12" fill="#11141b"/>
+<text x="240" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#f3f4f6">NPS 4, Class 150, in section and to scale</text>
+<path d="M167.4 258 L188 258 L188 256.3 L218.6 256.3 L218.6 237.9 L181.6 237.9 L178.7 235.3 L170 200.9 L170 195 L168.8 193.7 L167.4 193.7 Z" fill="url(#y)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M167.4 192.1 L170 192.1 L170 118.6 L167.4 118.6 Z" fill="url(#r)" stroke="#7f8a99" stroke-width="1"/>
+<path d="M167.4 193.8 L171 196 L171.7 192.8 L171 189.8 L167.4 191.8 Z" fill="#ff8c42"/>
+<path d="M194 256.3 L210 256.3 L210 237.9 L194 237.9 Z" fill="#11141b" stroke="#eef1f5" stroke-width="1"/>
+<path d="M76.6 258 L56 258 L56 256.3 L25.4 256.3 L25.4 237.9 L62.4 237.9 L65.3 235.3 L74 200.9 L74 195 L75.2 193.7 L76.6 193.7 Z" fill="url(#y)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M76.6 192.1 L74 192.1 L74 118.6 L76.6 118.6 Z" fill="url(#r)" stroke="#7f8a99" stroke-width="1"/>
+<path d="M76.6 193.8 L73 196 L72.3 192.8 L73 189.8 L76.6 191.8 Z" fill="#ff8c42"/>
+<path d="M50 256.3 L34 256.3 L34 237.9 L50 237.9 Z" fill="#11141b" stroke="#eef1f5" stroke-width="1"/>
+<line x1="122" y1="268" x2="122" y2="113.5" stroke="#a9b1bd" stroke-width="1" stroke-dasharray="12 4 3 4"/>
+<path d="M403.4 258 L424 258 L424 255.4 L415.4 255.4 L413.6 255.3 L411.8 254.7 L410.2 253.9 L408.8 252.7 L407.6 251.3 L406.7 249.6 L406.2 247.9 L406 246 L406 130 L403.4 130 Z" fill="url(#y)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M416.5 254.8 L454.6 254.8 L454.6 234.7 L417.6 234.7 L414.7 232.1 L413.9 227 L407.1 227 L407.1 245.4 L409.9 252 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M430 254.8 L446 254.8 L446 234.7 L430 234.7 Z" fill="#11141b" stroke="#eef1f5" stroke-width="1"/>
+<path d="M403.4 128.5 L406 128.5 L406 118.6 L403.4 118.6 Z" fill="url(#r)" stroke="#7f8a99" stroke-width="1"/>
+<path d="M403.4 130.2 L407 132 L407.7 129.1 L407 126.3 L403.4 128.3 Z" fill="#ff8c42"/>
+<path d="M312.6 258 L292 258 L292 255.4 L300.6 255.4 L302.4 255.3 L304.2 254.7 L305.8 253.9 L307.2 252.7 L308.4 251.3 L309.3 249.6 L309.8 247.9 L310 246 L310 130 L312.6 130 Z" fill="url(#y)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M299.5 254.8 L261.4 254.8 L261.4 234.7 L298.4 234.7 L301.3 232.1 L302.1 227 L308.9 227 L308.9 245.4 L306.1 252 Z" fill="url(#h)" stroke="#eef1f5" stroke-width="1"/>
+<path d="M286 254.8 L270 254.8 L270 234.7 L286 234.7 Z" fill="#11141b" stroke="#eef1f5" stroke-width="1"/>
+<path d="M312.6 128.5 L310 128.5 L310 118.6 L312.6 118.6 Z" fill="url(#r)" stroke="#7f8a99" stroke-width="1"/>
+<path d="M312.6 130.2 L309 132 L308.3 129.1 L309 126.3 L312.6 128.3 Z" fill="#ff8c42"/>
+<line x1="358" y1="268" x2="358" y2="113.5" stroke="#a9b1bd" stroke-width="1" stroke-dasharray="12 4 3 4"/>
+<text x="122" y="66" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#f3f4f6">Solid weld neck</text>
+<text x="122" y="87" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">all of it in alloy 28</text>
+<text x="358" y="66" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#f3f4f6">Stub end, loose flange</text>
+<text x="358" y="87" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">steel stays outside the line</text>
+<text x="122" y="292" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#ffc107">about 6.6 kg</text>
+<text x="358" y="292" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#ffc107">about 1.6 kg</text>
+<text x="240" y="315" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">of alloy 28 in one piece</text>
+<rect x="46" y="331" width="16" height="12" fill="url(#y)"/>
+<text x="68" y="342" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">Alloy 28</text>
+<rect x="146" y="331" width="16" height="12" fill="url(#h)"/>
+<text x="168" y="342" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">Steel flange</text>
+<rect x="268" y="331" width="16" height="12" fill="url(#r)"/>
+<text x="290" y="342" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">Pipe</text>
+<rect x="346" y="331" width="16" height="12" fill="#ff8c42"/>
+<text x="368" y="342" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#f3f4f6">Weld</text>
+</svg>

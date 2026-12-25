@@ -6,6 +6,10 @@
 // from the producer datasheets, ASTM preview pages and the Wermac list of ASME B16.5 material groups named in each guide's sources, opened 2026-12-24
 // and 2026-12-25. An alloy that is missing from that list is described as "no class rating". Weights of flanges and stub ends were worked out here from
 // the B16.5 and B16.9 dimensions (method checked against Wermac's weight chart). Metric values are converted from ksi, °F and mpy.
+// Second batch of 2026-12-25 (2101, S32707, S32760, 254 SMO, 303, 304H, 309S, 15-5 PH, C-276, 718, 825, 800H, 901, alloy 20, alloy 31, Monel 400,
+// Nickel 200, titanium Grades 1, 5 and 7): figures come from the producer datasheets, ASTM preview pages and the Wermac list of ASME B16.5 groups named
+// in each guide's sources, all opened on 2026-12-24 or 2026-12-25. Weights, ring cross sections and palladium figures were worked out here from the
+// B16.5 dimensions. Metric values are converted from ksi, °F, ft-lb and mpy.
 
 const CTA = { label: 'Request a flange quotation', href: '/contact-us/' };
 
@@ -1623,6 +1627,2067 @@ export const ALLOY_FLANGE_GUIDES = {
       "https://store.astm.org/standards/b462",
       "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html",
       "https://standards.iteh.ai/catalog/standards/astm/9974496d-6dd9-4789-914a-8346381f5981/astm-b564-22"
+    ]
+  },
+  'flanges/lean-duplex-2101-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "What Do You Write on a 2101 Flange Order?",
+        "paragraphs": [
+          "ASTM A182 F69, UNS S32101. In European orders the same steel is 1.4162. LDX 2101 is an Outokumpu trade name, so do not make it a condition. A quotation that says only \"2101\" leaves the standard open. Ask for F69 on the certificate and on the stamp.",
+          "The recipe is unusual, and that helps you on arrival. Most of the nickel is replaced by manganese and nitrogen:"
+        ],
+        "table": {
+          "caption": "F69 next to the two grades it is compared with. ASTM A182-24, in %",
+          "compact": true,
+          "head": ["Element", "F69 (2101)", "F304L", "F316L"],
+          "rows": [
+            ["Chromium", "21.0–22.0", "18.0–20.0", "16.0–18.0"],
+            ["Nickel", "1.35–1.70", "8.0–13.0", "10.0–15.0"],
+            ["Molybdenum", "0.10–0.80", "None", "2.00–3.00"],
+            ["Manganese", "4.0–6.0", "2.0 max", "2.0 max"],
+            ["Nitrogen", "0.20–0.25", "0.10 max", "0.10 max"]
+          ]
+        }
+      },
+      {
+        "h2": "Can 2101 Replace 304L or 316L?",
+        "paragraphs": [
+          "It can replace 304L in most lines, and 316L only in some. Do not decide by the pitting index. 2101 scores 26 and 316L scores 24, yet Outokumpu, which makes both, puts the real pitting resistance of 2101 between 304L and 316L. The index is a rough guide, and here it points the wrong way.",
+          "Where it clearly wins is strength and chloride cracking:"
+        ],
+        "table": {
+          "caption": "2101 against 316L and 2205. Outokumpu datasheets; yield is the ASTM A240 minimum for plate over 5 mm",
+          "compact": true,
+          "head": ["Test or value", "316L", "2101", "2205"],
+          "rows": [
+            ["Pitting index (PRE)", "24", "26", "35"],
+            ["Yield strength", "170 MPa", "450 MPa", "450 MPa"],
+            ["25% salt water, 106 °C, 1,000 h", "Cracked", "No crack", "No crack"],
+            ["40% calcium chloride, 100 °C, 500 h", "Cracked", "No crack", "No crack"],
+            ["45% magnesium chloride, 155 °C, 24 h", "Cracked", "Cracked", "Cracked"]
+          ]
+        }
+      },
+      {
+        "h2": "Where Does 2101 Do Better Than 316L?",
+        "paragraphs": [
+          "In hot alkaline liquor, for example in a pulp mill. Outokumpu reports from working digesters and liquor heaters that chromium helps there and that molybdenum is harmful in hot alkali. So 2101 and 2304, with little molybdenum, generally do better than both the standard and the higher-alloyed austenitic grades.",
+          "The maker's list of uses fits that picture: storage tanks, water heaters, floodgates and bridges, paper machines, digesters, and flanges and valves. Seawater is not on it. For seawater go to [super duplex 2507](/duplex-2507-f53-f55-flange/). [2205](/duplex-2205-f51-f60-flange/) is the step between the two."
+        ]
+      },
+      {
+        "h2": "What Are the Temperature Limits of 2101?",
+        "paragraphs": [
+          "Take care above 250 °C, and keep it away from 350–500 °C, where duplex steels turn brittle. Inside those limits it stays strong. At 250 °C the minimum yield of 2101 plate is still higher than the 300 MPa of 2205."
+        ],
+        "table": {
+          "caption": "Minimum strength of 2101 plate when hot, EN 10028-7 values from the Outokumpu Forta datasheet",
+          "head": ["Temperature", "Yield, MPa", "Tensile, MPa"],
+          "rows": [
+            ["100 °C", "380", "590"],
+            ["150 °C", "350", "560"],
+            ["200 °C", "330", "540"],
+            ["250 °C", "320", "540"]
+          ]
+        },
+        "bullets": [
+          "In the cold: plate must absorb 40 J at 20 °C and 27 J at −40 °C. For 2205 plate it is 100 J and 40 J. If your line sees frost, ask for an impact test on the forging."
+        ]
+      },
+      {
+        "h2": "Which Pressure Class Does an F69 Flange Have?",
+        "paragraphs": [
+          "None in the list we checked. ASME B16.5 puts F51, F53 and F55 in Group 2.8, but F69 is not there. Our copy of the list is older than the 2020 edition, so ask your engineer to look at the edition in your contract. Without a group, \"Class 150\" gives you the size and the bolt holes, and your engineer sets the pressure.",
+          "If the project needs a listed grade, put an F51 flange on the 2101 pipe. It is in Group 2.8, and Outokumpu names the same filler, 22 9 3 NL, for both steels. If you are still choosing between the lean grades, read [duplex 2304 (F68)](/flanges/duplex-2304-flange/) too."
+        ]
+      },
+      {
+        "h2": "How Is F69 Welded to Pipe?",
+        "paragraphs": [
+          "With a duplex filler, 23 7 NL or 22 9 3 NL, and no preheat. Let the joint cool below 150 °C between passes. After welding with filler no heat treatment is normally needed, but the heat tint has to come off, for example by pickling.",
+          "2101 can also be welded to carbon steel. Outokumpu recommends a duplex filler there and names a 23Cr-13Ni-2Mo filler as the alternative."
+        ]
+      },
+      {
+        "h2": "Bulk RFQ Line for 2101 Flanges",
+        "paragraphs": [
+          "\"100 slip-on flanges, NPS 6, dimensions to ASME B16.5 Class 150, flat face, ASTM A182 F69 (UNS S32101), solution annealed at 1020 °C or higher and water quenched, rating by purchaser, EN 10204 3.1 certificate.\"",
+          "For tank nozzles and water lines, say which flanges sit under water and which stay dry. That decides whether the whole order needs 2101."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Read manganese and nickel with an analyser. About 5% manganese and 1.5% nickel is correct for F69. Goods inwards often takes it for a wrong alloy.",
+          "A magnet holds on it, as on every duplex steel. That separates it from 304L and 316L in one second.",
+          "Mistake: ordering \"duplex flanges\" with no grade. 2101, 2304, 2205 and 2507 are all duplex.",
+          "Mistake: using 2101 because the drawing says 2205 and both look the same. 2205 has at least 2.5% molybdenum.",
+          "Mistake: comparing the price per kilogram only. In a designed flange the higher strength can save weight, but a flange to B16.5 dimensions weighs the same in any duplex."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24",
+      "https://www.outokumpu.com/en/products/product-ranges/forta",
+      "https://www.outokumpu.com/en/products/product-ranges/supra",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/hyper-duplex-s32707-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "Is There a Standard for S32707 Flanges?",
+        "paragraphs": [
+          "Not in ASTM A182, the usual flange standard. S32707 is a tube alloy. Alleima sells it as SAF 2707 HD in seamless tube and names ASTM A789 and A790, both for tube and pipe. The A182-24 grade list has no S32707, so nobody can certify a flange as \"A182 S32707\"."
+        ],
+        "table": {
+          "caption": "What exists in each steel. ASTM A182-24, Alleima datasheets and the ASME B16.5 group list",
+          "head": ["Point", "S32707 (hyper duplex)", "S32750 (2507)"],
+          "rows": [
+            ["EN number", "1.4658", "1.4410"],
+            ["Tube and pipe", "ASTM A789, A790", "ASTM A789, A790"],
+            ["Forged flange", "No ASTM grade", "ASTM A182 F53"],
+            ["B16.5 group", "None", "2.8"],
+            ["Pitting index, minimum", "48", "42.5"],
+            ["Tube yield, thin wall", "700 MPa", "550 MPa"]
+          ]
+        }
+      },
+      {
+        "h2": "What Do You Bolt to S32707 Pipe?",
+        "paragraphs": [
+          "In most cases a [super duplex 2507 flange](/duplex-2507-f53-f55-flange/) in F53. The maker did the same thing in its own test: the S32707 tubes were welded into tube sheets of S32750, which is 2507. F53 has an ASTM grade, a pressure class and a known welding procedure. [Super duplex S32760](/flanges/super-duplex-s32760-flange/), grade F55, is the other ASTM option at this strength.",
+          "It is a trade-off, so get it approved. The flange then resists less than the pipe, and the face under the gasket is the first place to look at. Ask the pipe supplier which filler they accept for the joint between the two steels. The pipe itself is on our page for [S32707 seamless pipe](/seamless-pipes/hyper-duplex-s32707-seamless-pipe/)."
+        ]
+      },
+      {
+        "h2": "What Does Hyper Duplex Resist That 2507 Does Not?",
+        "paragraphs": [
+          "Hot, chlorinated seawater. Alleima ran model heat exchangers for six months at each temperature, with natural seawater at 35 °C, 0.5 ppm of residual chlorine and a flow of 1 m/s:"
+        ],
+        "table": {
+          "caption": "Tubes in chlorinated seawater after six months. Alleima datasheet for SAF 2707 HD",
+          "compact": true,
+          "head": ["Tube", "Wall at 50 °C", "Wall at 70 °C"],
+          "rows": [
+            ["S32707", "No attack", "No attack"],
+            ["2507", "No attack", "Pitted"],
+            ["2205", "Pitted", "Pitted"]
+          ]
+        },
+        "bullets": [
+          "The temperature is that of the tube wall on the water side. The bulk water was much cooler.",
+          "So at a wall temperature of 50 °C this test shows no gain over 2507. These tubes were heated from outside. A flange is not, so its face stays close to the temperature of the water.",
+          "In neutral chloride solutions the maker found no stress corrosion cracking up to 1,000 ppm chloride at 300 °C and 10,000 ppm at 250 °C."
+        ]
+      },
+      {
+        "h2": "How Hot Can S32707 Run?",
+        "paragraphs": [
+          "Up to 250 °C for long periods. Above that the structure changes and the impact strength drops. The strength itself holds up well:"
+        ],
+        "table": {
+          "caption": "Minimum yield strength (Rp0.2) of S32707 tube, from the Alleima datasheet",
+          "compact": true,
+          "head": ["Temperature", "Yield, MPa"],
+          "rows": [
+            ["20 °C", "700"],
+            ["100 °C", "600"],
+            ["150 °C", "560"],
+            ["200 °C", "540"],
+            ["250 °C", "510"]
+          ]
+        },
+        "bullets": [
+          "These values are for thin tube walls. No maker we found publishes them for a thick forging."
+        ]
+      },
+      {
+        "h2": "What If the Project Insists on a Solid S32707 Flange?",
+        "paragraphs": [
+          "Then it is a special forging, and the order has to replace the missing standard. Agree these points in writing before anyone cuts a billet:"
+        ],
+        "bullets": [
+          "The chemistry of S32707, with chromium, molybdenum and nitrogen on the certificate.",
+          "Strength, impact and a corrosion test such as ASTM G48, all taken from the thickest part of the forging and not from a thin test bar.",
+          "Solution annealing and water quenching, with the furnace chart. Thick duplex cools slowly in the middle, and that is where brittle phases form.",
+          "Who calculates the pressure rating, because B16.5 gives none.",
+          "What happens if the test fails. Settle that on the first day."
+        ]
+      },
+      {
+        "h2": "Bulk RFQ for a Hyper Duplex Line",
+        "paragraphs": [
+          "Send two lines, so the two materials cannot be mixed up:",
+          "\"Line 1: 24 weld neck flanges, NPS 4, ASME B16.5 Class 300, raised face, ASTM A182 F53 (UNS S32750), bore to match S32707 pipe, wall ___ mm, ferrite and ASTM A923 results per heat, EN 10204 3.1 certificate.\"",
+          "\"Line 2: gaskets and bolts for the same 12 joints, material to be proposed for chlorinated seawater at ___ °C.\""
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Chromium separates the two steels: about 27% in S32707 and 24–26% in F53.",
+          "Molybdenum is about 4.8% in S32707. F53 allows 3–5%.",
+          "Mistake: \"ASTM A182 S32707\" on a quotation. Ask which edition lists it.",
+          "Mistake: a pitting index of \"over 49\" as a guarantee. The maker's minimum is 48.",
+          "Mistake: paying for hyper duplex pipe and then leaving a tight crevice at every joint. For high chloride service Alleima advises welding the tubes to the tube sheet to avoid that gap."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.alleima.com/en/technical-center/material-datasheets/tube-and-pipe-seamless/saf-2707-hd/",
+      "https://www.alleima.com/en/technical-center/material-datasheets/tube-and-pipe-seamless/saf-2507/",
+      "https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/super-duplex-s32760-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "F55, 1.4501 and Zeron 100: One Steel or Three?",
+        "paragraphs": [
+          "One steel, with different promises. UNS S32760 is grade F55 in ASTM A182 and 1.4501 in EN standards. ZERON 100 is the registered brand of Rolled Alloys for S32760 made to a tighter recipe. So every ZERON 100 flange is F55, but an F55 flange is not ZERON 100 unless the certificate says so."
+        ],
+        "table": {
+          "caption": "What the brand adds to the plain grade. Rolled Alloys comparison sheet, values for plate; 2507 plate for reference",
+          "compact": true,
+          "head": ["Acceptance test", "ZERON 100", "2507"],
+          "rows": [
+            ["Pitting test", "50 °C, G48 A", "40 °C, A923 C"],
+            ["Charpy impact", "70 J at −50 °C", "No value at −40 °C"],
+            ["Elongation, min", "25%", "15%"]
+          ]
+        },
+        "bullets": [
+          "For the pitting index you do not need the brand. ASTM A182-24 already asks for at least 41 in F55, with half the tungsten counted, and at least 41 in F53.",
+          "If your piping class names the brand, write it on the RFQ. If it says F55, you may ask for the same tests by name and leave the brand out."
+        ]
+      },
+      {
+        "h2": "When Is S32760 the Better Choice Over 2507?",
+        "paragraphs": [
+          "In two cases: thick forgings and mineral acids. ASTM A182 lowers the strength of 2507 forgings at two inches and above. S32760 keeps the same minimum in every thickness."
+        ],
+        "table": {
+          "caption": "Minimum tensile / yield of A182 forgings, MPa. Converted from the ksi values in the Rolled Alloys sheet",
+          "compact": true,
+          "head": ["Thickness", "F53 (2507)", "F55 (S32760)"],
+          "rows": [
+            ["Under 2 in (51 mm)", "800 / 550", "750 / 550"],
+            ["2 in and over", "730 / 515", "750 / 550"]
+          ]
+        },
+        "bullets": [
+          "Acids: S32760 contains 0.50–1.00% copper, and copper helps in sulphuric and other mineral acids.",
+          "Seawater: if crevice corrosion starts in a hot spell, the seller says S32760 heals more readily than 2507 once the water is cool again.",
+          "Swapping one for the other in a running project is a separate question. We answer it on the [F53/F55 page](/duplex-2507-f53-f55-flange/)."
+        ]
+      },
+      {
+        "h2": "How Much Strength Is Left in a Thick, Hot Flange?",
+        "paragraphs": [
+          "Less than in a thin one. The published yield values show the difference, and large high-pressure flanges are closer to the right-hand column:"
+        ],
+        "table": {
+          "caption": "Typical yield strength of ZERON 100 (S32760), MPa. Left: forgings, bar and plate to 1.2 in. Right: plate 1.2–2.75 in. Converted from ksi",
+          "compact": true,
+          "head": ["Temperature", "To 30 mm", "30–70 mm"],
+          "rows": [
+            ["20 °C", "552", "552"],
+            ["100 °C", "469", "427"],
+            ["150 °C", "448", "400"],
+            ["200 °C", "427", "379"],
+            ["250 °C", "400", "372"],
+            ["300 °C", "386", "359"]
+          ]
+        },
+        "bullets": [
+          "Stop at 316 °C (600 °F) for long exposure. Above it the toughness falls sharply. Outokumpu is stricter and asks for care from 250 °C.",
+          "The class pressures come from Group 2.8 of ASME B16.5, the same table as 2205 and 2507."
+        ]
+      },
+      {
+        "h2": "Is F55 Accepted in Sour Service?",
+        "paragraphs": [
+          "Yes, up to 232 °C and 0.2 bar of hydrogen sulphide, in the solution annealed condition. That is the limit in ISO 15156-3 as Outokumpu prints it. Duplex 2205 stops at 0.1 bar. If your gas is more sour than that, look at annealed [Incoloy 825](/flanges/incoloy-825-flange/). The same standard sets no single limit for it, though some combinations can still be refused."
+        ]
+      },
+      {
+        "h2": "Where Are S32760 Flanges Used?",
+        "paragraphs": [
+          "Rolled Alloys names subsea manifolds and pipework, reverse osmosis desalination, flue gas desulphurisation and sulphuric acid plants. The alloy was developed for seawater pumps in the North Sea.",
+          "For warm seawater without high pressure, [254 SMO](/flanges/254-smo-6mo-flange/) is the austenitic rival. It has about half the strength but stays tough at −196 °C."
+        ]
+      },
+      {
+        "h2": "RFQ Line for Super Duplex F55 Flanges",
+        "paragraphs": [
+          "\"30 weld neck flanges, NPS 12, ASME B16.5 Class 900, ring joint face, bore for Schedule 100, ASTM A182 F55 (UNS S32760), solution annealed at 1100–1140 °C and water quenched, ASTM G48 Method A at 50 °C on each heat, ferrite count, hardness 28 HRC maximum, EN 10204 3.1 certificate.\"",
+          "Take the hardness and test lines out if your specification does not ask for them. Each one adds a sample and a report to every heat."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Tungsten 0.50–1.00% and copper 0.50–1.00% on the analyser. 2507 has no tungsten limit, and its copper stays at 0.50% or less.",
+          "The quench: water or another liquid, from 1100–1140 °C. F53 may be annealed at a lower temperature, so a copied F53 heat-treatment line on an F55 certificate is a warning sign.",
+          "Mistake: matching the filler to the brand name. Outokumpu lists 25 9 4 NL for S32760, and the welding procedure has to name one filler.",
+          "Mistake: ordering \"super duplex\" bolts and flanges on one line. They come under different standards. See [S32760 fasteners](/super-duplex-s32760-fasteners/)."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.rolledalloys.com/wp-content/uploads/2022/07/ZERON-100-V-S-2507_AC_rolled-alloys.pdf",
+      "https://www.rolledalloys.com/wp-content/uploads/2022/07/ZERON-100_data-sheet-rolled-alloys.pdf",
+      "https://www.rolledalloys.com/products/duplex-stainless/zeron-100/",
+      "https://www.outokumpu.com/en/products/product-ranges/forta",
+      "https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/254-smo-6mo-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "254 SMO, 6Mo or F44: What Do You Order?",
+        "paragraphs": [
+          "ASTM A182 F44, UNS S31254. \"6Mo\" is not one grade. It is a family of steels with about 6% molybdenum, and A182 lists four of them. They are welded and rated differently, so a piping class that says only \"6Mo\" needs one more word."
+        ],
+        "table": {
+          "caption": "The 6Mo flange grades in ASTM A182-24, in %",
+          "compact": true,
+          "head": ["Grade", "UNS", "Nickel", "Molybdenum", "Copper"],
+          "rows": [
+            ["F44", "S31254", "17.5–18.5", "6.0–6.5", "0.50–1.00"],
+            ["F62", "N08367", "23.5–25.5", "6.0–7.0", "0.75 max"],
+            ["F1925", "N08925", "24.0–26.0", "6.0–7.0", "0.80–1.50"],
+            ["F1925N", "N08926", "24.0–26.0", "6.0–7.0", "0.50–1.50"]
+          ]
+        },
+        "bullets": ["254 SMO is the Outokumpu name for S31254, EN 1.4547. AL-6XN is a trade name for N08367.", "An analyser tells F44 from the others by nickel: about 18% against 24–26%."]
+      },
+      {
+        "h2": "Is a 254 SMO Flange Safe in Seawater?",
+        "paragraphs": [
+          "The pipe usually is. The flange face is the weak point, because the gap under a gasket is a crevice. The makers' advice depends on two things: is the water chlorinated, and how warm is it?"
+        ],
+        "table": {
+          "caption": "254 SMO in seawater, from the Outokumpu Ultra and Alleima datasheets",
+          "head": ["Water", "Advice for the joint"],
+          "rows": [
+            ["Natural seawater, no chlorine", "Risk of crevice corrosion considerably lower. No crevice corrosion in long tests at 60 °C"],
+            ["Chlorinated, up to 1 ppm, below 30 °C", "F44 faces can be used"],
+            [
+              "Chlorinated, up to 1 ppm, 30–45 °C",
+              "Pipe and welds still fine. Overlay the sealing face with a Ni-Cr-Mo filler of the 25% Cr, 16% Mo type, or use 654 SMO flanges"
+            ],
+            ["Chlorinated, above about 45 °C", "Outside the maker's range for 254 SMO"]
+          ]
+        },
+        "bullets": [
+          "In a seawater crevice test by the LaQue Center, 6% of the sites on 254 SMO were attacked, against 75% on 316 and none on [C-276](/flanges/hastelloy-c276-flange/)."
+        ]
+      },
+      {
+        "h2": "F44 or Super Duplex: Which Fits Better?",
+        "paragraphs": [
+          "Take [super duplex](/duplex-2507-f53-f55-flange/) for pressure and F44 for a wide temperature range. Both have a pitting index of about 43 and both sit in Group 2.8 of ASME B16.5, so the class pressures are the same."
+        ],
+        "table": {
+          "caption": "F44 against F53. ASTM A182-24, Outokumpu, Alleima and Rolled Alloys datasheets",
+          "head": ["Point", "F44 (254 SMO)", "F53 (2507)"],
+          "rows": [
+            ["Yield, forging, min", "300 MPa", "550 MPa"],
+            ["Upper limit, long service", "371–400 °C", "250 °C"],
+            ["Lower limit", "−196 °C", "Impact test at −40 °C"],
+            ["Magnetic", "No", "Yes"]
+          ]
+        },
+        "bullets": [
+          "The two upper limits for F44: 371 °C (700 °F) in the ASME stress tables, 400 °C in the pressure vessel approvals that Outokumpu lists."
+        ]
+      },
+      {
+        "h2": "What Can Go Wrong at the Weld?",
+        "paragraphs": [
+          "Matching filler. Molybdenum spreads unevenly in the weld metal as it freezes, so a weld in 254 SMO filler would resist chlorides less than the flange. The makers ask for a nickel filler with more molybdenum: ERNiCrMo-3 (625 type) or ERNiCrMo-13 (alloy 59 type).",
+          "Keep the heat input below 1.5 kJ/mm and cool to 100 °C between passes. Keep copper and brass tools away from the bevel. Alleima warns that rubbed-in copper can cause cracks during later welding."
+        ]
+      },
+      {
+        "h2": "What Happens Next to Bronze or Titanium?",
+        "paragraphs": [
+          "Bronze suffers and titanium does not mind. Outokumpu shows that copper alloys joined to 254 SMO in slow seawater corrode faster, and more so when the steel area is large. So isolate the flange that meets a bronze valve or a copper-nickel line. Connected to titanium, 254 SMO is not affected."
+        ]
+      },
+      {
+        "h2": "Does F44 Suit Sour Gas?",
+        "paragraphs": [
+          "Within limits. ISO 15156-3 accepts it solution annealed up to 60 °C with hydrogen sulphide up to 1 bar. If the chlorides stay at or below 5,000 ppm, the temperature limit rises to 171 °C or the hydrogen sulphide limit to 7 bar. Those are Outokumpu's figures, so let your corrosion engineer read the standard for your case."
+        ]
+      },
+      {
+        "h2": "Bulk RFQ Line for 254 SMO Flanges",
+        "paragraphs": [
+          "\"60 weld neck flanges, NPS 8, ASME B16.5 Class 150, raised face, bore for Schedule 10S, ASTM A182 F44 (UNS S31254), solution annealed at 1150 °C or higher and water quenched, seawater service at ___ °C with ___ ppm chlorine, EN 10204 3.1 certificate.\"",
+          "The two blanks matter most. With them we can say whether a plain face is enough or whether you should ask for an overlay. For cooling water packages, order flanges, bolts and gaskets for the same joints together."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Molybdenum 6.0–6.5%, nitrogen 0.18–0.25% and carbon 0.020% or less.",
+          "Tensile 650 MPa and yield 300 MPa, minimum. 316L asks for 485 and 170.",
+          "Mistake: mixing F44 and F62 in one line of a piping class. They need separate approval.",
+          "Mistake: copying the 316L procedure to site, with 316L filler.",
+          "Mistake: choosing 6Mo for wet-process phosphoric acid only by name. Compare the corrosion rates on the [904L page](/904l-stainless-steel-flange/) first."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.outokumpu.com/en/products/product-ranges/ultra",
+      "https://www.alleima.com/en/technical-center/material-datasheets/tube-and-pipe-seamless/alleima-254-smo/",
+      "https://www.rolledalloys.com/wp-content/uploads/2022/07/AL-6XN-V-S-254-SMO_AC_rolled-alloys.pdf",
+      "https://www.alleima.com/en/technical-center/material-datasheets/tube-and-pipe-seamless/saf-2507/",
+      "https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/ss-303-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "Can You Order a 303 Flange for a Pipeline?",
+        "paragraphs": [
+          "No. ASTM A182, the standard for forged stainless flanges, does not allow grades with lead, selenium or other elements added to make them easier to machine (clause 8.2). 303 is that kind of steel: 304 with at least 0.15% sulphur. For a pipe flange order F304 or F304L. Use 303 only for machined parts that hold no pressure."
+        ],
+        "table": {
+          "caption": "303 next to the two pipe flange grades. ASTM A182-24, Rolled Alloys 303 datasheet and the ASME B16.5 material list",
+          "compact": true,
+          "head": ["Point", "303", "F304", "F304L"],
+          "rows": [
+            ["UNS number", "S30300", "S30400", "S30403"],
+            ["Sulphur", "0.15% min", "0.030% max", "0.030% max"],
+            ["Carbon, max", "0.15%", "0.08%", "0.030%"],
+            ["Nickel", "8–10%", "8–11%", "8–13%"],
+            ["ASTM standard", "A582 bar", "A182", "A182"],
+            ["B16.5 group", "None", "2.1", "2.3"]
+          ]
+        }
+      },
+      {
+        "h2": "Why Is Sulphur a Problem in a Flange?",
+        "paragraphs": [
+          "Because a flange is welded, loaded and wetted, and sulphur is bad for all three. Carpenter, which makes 303 bar, says so in its own datasheet:"
+        ],
+        "bullets": [
+          "Welding: not recommended. The sulphur can crack the weld while it is hot. Joined to a steel with less sulphur, the weld can also move off centre.",
+          "Pressure: not recommended for vessels that hold gases or liquids under high pressure.",
+          "Salt: \"restricted\" in sea water, the lowest of its four ratings, and only \"moderate\" in salt spray and in sulphuric, phosphoric and acetic acid."
+        ]
+      },
+      {
+        "h2": "When Is 303 the Right Steel?",
+        "paragraphs": [
+          "When the part is a flange only in shape: a motor adaptor, a bearing plate, a sensor mount or a guard. It is drilled and tapped in many places, it is bolted on, and nobody welds it.",
+          "There 303 earns its place. In automatic lathes it runs at about 70% of the speed of C1212 free-cutting steel, and Carpenter also credits it with non-galling behaviour, so parts come apart again without scoring. The maker names shafts, valve trim and fittings as typical uses."
+        ]
+      },
+      {
+        "h2": "Which Grade Should Replace 303 on Your Drawing?",
+        "paragraphs": ["Start from what the flange has to do:"],
+        "bullets": [
+          "Welded to pipe, clean service: F304L. The low carbon protects the metal beside the weld.",
+          "Bolted or threaded, no welding: F304.",
+          "Salt spray, chlorides or a coastal site: F316L. All four common grades are compared on the [stainless steel flange page](/stainless-steel-flange/).",
+          "Hot above about 540 °C for years: [304H](/flanges/ss-304h-flange/).",
+          "High strength and a hard surface: [17-4 PH](/17-4-ph-steel-flange/), which has its own ordering rules."
+        ]
+      },
+      {
+        "h2": "What If 303 Flanges Are Already on Site?",
+        "paragraphs": [
+          "Do not weld them. Keep them apart, mark them, and let the engineer who owns the line decide. If a 303 part without pressure duty has to be welded, Carpenter points to 312 filler with narrow stringer beads, the least possible heat and little mixing with the 303.",
+          "Watch slow heating as well. Between 427 and 899 °C, or when it cools slowly through that range, 303 can start to corrode along its grains."
+        ]
+      },
+      {
+        "h2": "How Do You Tell 303 From 304?",
+        "paragraphs": [
+          "Only by sulphur. Both are bright and non-magnetic, and their nickel and chromium ranges overlap, so a quick analyser reading of those two proves nothing. Look at the certificate: 0.15% sulphur or more is 303, and 0.030% or less is 304.",
+          "The drill gives a hint too. 303 breaks into short, brittle chips."
+        ]
+      },
+      {
+        "h2": "RFQ Lines That Keep the Two Apart",
+        "paragraphs": [
+          "Put machined parts and pipe flanges on separate lines, so that no 303 piece reaches the welder:",
+          "\"Line 1: 300 machined flanges to drawing ___, from round bar ASTM A582 (UNS S30300), annealed, no welding, not for pressure piping, sulphur on the certificate, EN 10204 3.1.\"",
+          "\"Line 2: 150 slip-on flanges, NPS 2, ASME B16.5 Class 150, raised face, ASTM A182 F304L, EN 10204 3.1.\""
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "\"A182 F303\" on a stamp or a certificate: stop. The standard has no such grade.",
+          "Mark 303 parts with a paint colour as soon as they arrive. On the shelf nobody can see the difference.",
+          "Mistake: a drawing that says \"SS 303/304\". The workshop will take the one that cuts faster.",
+          "Mistake: a class number on a 303 flange. ASME B16.5 lists no pressure for it.",
+          "Mistake: threading 303 into a pressure line because no welding is involved. The advice against high pressure still stands."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24",
+      "https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/303.pdf",
+      "https://www.rolledalloys.com/wp-content/uploads/303_stainless-steel-data-sheet-rolled-alloys.pdf",
+      "https://www.rolledalloys.com/products/stainless-steel/stainless-303/",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/ss-304h-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "304, 304L or 304H: Which Flange Do You Need?",
+        "paragraphs": [
+          "304H, if the metal stays hot for years. 304L, if you weld the line and it stays cool. 304H is 304 with one promise added: at least 0.04% carbon. That carbon keeps hot steel from stretching slowly under load. 304L has 0.030% at most, so it can never pass as 304H."
+        ],
+        "table": {
+          "caption": "Three grades in ASTM A182-24",
+          "compact": true,
+          "head": ["Point", "F304", "F304L", "F304H"],
+          "rows": [
+            ["Carbon", "0.08% max", "0.030% max", "0.04–0.10%"],
+            ["Tensile, min MPa", "515", "485", "515"],
+            ["Yield, min MPa", "205", "170", "205"],
+            ["Quench straight from forging", "Allowed", "Allowed", "Not allowed"],
+            ["Grain size test", "No", "No", "Yes"],
+            ["B16.5 group", "2.1", "2.3", "2.1"]
+          ]
+        }
+      },
+      {
+        "h2": "Can a Dual Certified 304/304L Flange Do the Job?",
+        "paragraphs": [
+          "No. Many flanges are sold as \"304/304L\". Their carbon is 0.030% or less, so they fail the 304H minimum, and the stamp looks almost the same.",
+          "The other pair does work. With 0.04–0.08% carbon, a separate furnace treatment and a grain size test, one forging meets F304 and F304H together. Rolled Alloys sells its plate as 304/304H for this reason. Read the pair of grades on the certificate, not just the first one."
+        ]
+      },
+      {
+        "h2": "How Much Stress Can 304H Carry When Hot?",
+        "paragraphs": [
+          "Almost the full value up to 538 °C, and then it drops fast. From 538 to 649 °C more than half is gone:"
+        ],
+        "table": {
+          "caption": "Highest stress that ASME Section VIII Division 1 allows for 304/304H plate. Rolled Alloys datasheet, converted from ksi",
+          "compact": true,
+          "head": ["Metal temperature", "Stress, MPa"],
+          "rows": [
+            ["93 °C", "138"],
+            ["204 °C", "126"],
+            ["316 °C", "114"],
+            ["427 °C", "105"],
+            ["538 °C", "97"],
+            ["649 °C", "42"],
+            ["760 °C", "16"],
+            ["816 °C", "9.7"]
+          ]
+        },
+        "bullets": [
+          "These are stresses for the designer, not flange pressures. The pressure for each class comes from the Group 2.1 table of ASME B16.5."
+        ]
+      },
+      {
+        "h2": "304H, 321H or 347H: Which Lasts Longest?",
+        "paragraphs": [
+          "347H. The table shows the stress that breaks each steel after 100,000 hours, a little over eleven years. 347H carries about 20% more than 304H at 600 °C. 321H carries less than 304H."
+        ],
+        "table": {
+          "caption": "Stress for rupture after 100,000 hours, mean values in MPa. Outokumpu Therma datasheet; the 347H figures are those of EN 10222-5 for 1.4550",
+          "compact": true,
+          "head": ["Temperature", "304H", "321H", "347H"],
+          "rows": [
+            ["550 °C", "140", "–", "161"],
+            ["600 °C", "89", "65", "107"],
+            ["650 °C", "52", "36", "58"],
+            ["700 °C", "28", "22", "–"],
+            ["750 °C", "15", "14", "–"]
+          ]
+        },
+        "bullets": [
+          "So choose [321](/321-stainless-steel-flange-1/) for its welds, not for more strength. Choose [347H](/347h-stainless-steel-flange/) when you need both."
+        ]
+      },
+      {
+        "h2": "What Happens Beside the Weld?",
+        "paragraphs": [
+          "Chromium carbides form there, because of the same carbon that makes 304H strong. They do not reduce the strength when hot. But when the line is cold and wet, that strip can corrode in oxidising acids, and polythionic acid can crack it.",
+          "So 304H fits hot, dry gas and steam. If the line also sees acid or sulphur compounds during a shutdown, talk to your engineer about 347H or 321.",
+          "Weld with 308 filler, and with 308H where the weld carries the same heat. Most hot service needs no heat treatment after welding."
+        ]
+      },
+      {
+        "h2": "How Hot Is Too Hot for 304H?",
+        "paragraphs": [
+          "Around 800 °C. Light scale starts near 650 °C. Outokumpu gives 800 °C in air as the limit and Rolled Alloys 816 °C. As the stress table shows, very little strength is left long before that. For hotter metal compare [309S](/flanges/ss-309s-flange/) and [Incoloy 800H](/flanges/incoloy-800h-flange/)."
+        ]
+      },
+      {
+        "h2": "RFQ Line for 304H Flanges",
+        "paragraphs": [
+          "\"16 weld neck flanges, NPS 10, ASME B16.5 Class 900, raised face, bore for Schedule 100, ASTM A182 F304 / F304H, dual certified, solution annealed at 1040 °C minimum in a separate furnace treatment and quenched in liquid, grain size reported, EN 10204 3.1 certificate.\"",
+          "On a large order list the hot lines first and mark them. A 304/304L flange that slips into a hot line looks perfect and cannot be found by eye."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Carbon between 0.04 and 0.10%, read from the certificate. A handheld analyser does not show carbon.",
+          "A furnace treatment on the certificate. For F304H the standard does not accept a quench straight from the forging heat.",
+          "The grain size result. Rolled Alloys names ASTM No. 7 or coarser for its 304/304H plate.",
+          "Mistake: \"304H equivalent\" as a remark on a 304 certificate. Ask for the carbon and the grain size instead.",
+          "Mistake: 304H for a cold, welded acid line. There the extra carbon only does harm. Take F304L."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24",
+      "https://www.rolledalloys.com/wp-content/uploads/304-304H_stainless-steel-data-sheet-rolled-alloys.pdf",
+      "https://www.rolledalloys.com/products/stainless-steel/304-304h/",
+      "https://www.outokumpu.com/en/products/product-ranges/therma",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/ss-309s-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "Is There an ASTM A182 F309S?",
+        "paragraphs": [
+          "No. The 2024 edition lists one 309 grade, F309H (UNS S30909), with 0.04–0.10% carbon. 309S (UNS S30908, 0.08% carbon at most) is made as plate, bar and pipe. So you can buy a 309S flange cut from plate or bar, or a forged flange in F309H. With 0.04–0.08% carbon one heat can meet both."
+        ],
+        "table": {
+          "caption": "Three ways to get a 309 flange. ASTM A182, ASME B16.5 material list and Rolled Alloys datasheet",
+          "compact": true,
+          "head": ["Made from", "Order it as", "B16.5 group"],
+          "rows": [
+            ["Plate", "A240 309S", "2.9"],
+            ["Plate", "A240 309H", "2.6"],
+            ["Forging", "A182 F309H", "Not listed"],
+            ["Bar", "A479 309S", "Not listed"]
+          ]
+        },
+        "bullets": [
+          "ASME B16.5 accepts plate only for blind flanges and for reducing flanges without a hub. So a 309S blind has a pressure table, and a forged weld neck in F309H had none in the list we read. That list is from before 2020, so check the current edition."
+        ]
+      },
+      {
+        "h2": "309S or 310S: Is the Extra Nickel Worth It?",
+        "paragraphs": [
+          "Only for scale and carbon, not for strength. Under load the two are nearly the same, and the ASME code gives 309H and 310H identical stresses from 593 to 816 °C."
+        ],
+        "table": {
+          "caption": "309S against 310S. Outokumpu Therma datasheet; more stars are better",
+          "compact": true,
+          "head": ["Point", "309S", "310S"],
+          "rows": [
+            ["Nickel, typical", "12.3%", "19.1%"],
+            ["Limit in air", "1000 °C", "1050 °C"],
+            ["Rupture, 650 °C, 100,000 h", "35 MPa", "33 MPa"],
+            ["Rupture, 700 °C, 100,000 h", "16 MPa", "18 MPa"],
+            ["Structure stays stable", "★★★", "★★"],
+            ["Resists carbon pick-up", "★★", "★★★"]
+          ]
+        },
+        "bullets": [
+          "Choose [310S](/flanges/ss-310s-flange/) for furnaces that run above 1000 °C or in carburising gas. Below that 309S is usually enough."
+        ]
+      },
+      {
+        "h2": "How Much Load Can a Hot 309S Flange Take?",
+        "paragraphs": [
+          "Very little at furnace heat. A flange can survive 1000 °C as metal and still not hold pressure there. Nine tenths of the allowed stress is lost between 593 and 816 °C:"
+        ],
+        "table": {
+          "caption": "ASME Section VIII Division 1 stress for 309H, the same as for 310H. Rolled Alloys, converted from ksi",
+          "compact": true,
+          "head": ["Temperature", "Stress, MPa"],
+          "rows": [
+            ["593 °C", "52.4"],
+            ["649 °C", "27.6"],
+            ["732 °C", "11.7"],
+            ["816 °C", "5.2"]
+          ]
+        },
+        "bullets": [
+          "For a hot joint that has to hold pressure, compare [Incoloy 800H](/flanges/incoloy-800h-flange/). It has a forging standard and a class table.",
+          "Where the metal stays below about 650 °C, [304H](/flanges/ss-304h-flange/) is often enough. It has both as well."
+        ]
+      },
+      {
+        "h2": "Why Do Old 309S Flanges Crack When They Are Cold?",
+        "paragraphs": [
+          "Sigma phase. After a long time between 593 and 871 °C a hard, brittle phase forms in 309S. While the furnace is hot you notice nothing. Cold, the flange has lost much of its ductility and impact strength.",
+          "So plan the shutdown. Do not hammer the joint open and do not drop the flange. Rolled Alloys warns against heavy impact at room temperature once sigma can be expected."
+        ]
+      },
+      {
+        "h2": "Which Furnace Gases Suit 309S?",
+        "bullets": [
+          "Air and flue gas: up to 1038 °C steady, or about 1010 °C when the furnace heats and cools often. That is the Rolled Alloys figure; Outokumpu stops at 1000 °C.",
+          "Sulphur: Outokumpu gives three stars when the gas contains oxygen and one star when it does not. Tell us which one you have.",
+          "Carbon: only moderate. Rolled Alloys does not suggest 309 for strongly carburising gas.",
+          "Typical parts: annealing covers, incinerators, kilns, thermowells and paper mill equipment."
+        ]
+      },
+      {
+        "h2": "RFQ Lines for 309S Flanges",
+        "paragraphs": [
+          "\"12 blind flanges, NPS 8, ASME B16.5 Class 150, flat face, from plate ASTM A240 309S (UNS S30908), solution annealed, for a furnace door at ___ °C, EN 10204 3.1 certificate.\"",
+          "\"8 weld neck flanges, NPS 8, dimensions to ASME B16.5 Class 150, ASTM A182 F309H (UNS S30909), solution annealed at 1040 °C minimum and quenched, rating by purchaser, EN 10204 3.1 certificate.\"",
+          "Weld both with 309 filler. Rolled Alloys names E309-16 electrodes and ER309 wire."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Chromium 22–24% and nickel 12–15% on the analyser. 310S has 24–26% and 19–22%.",
+          "Carbon from the certificate: 0.08% or less for 309S, 0.04% or more for F309H.",
+          "Mistake: accepting \"A182 F309S\" on a certificate. Ask which edition of the standard lists it.",
+          "Mistake: ordering \"F309L\". A182 has no such flange grade. 309L is best known as a welding filler.",
+          "Mistake: reading the 1000 °C scaling limit as a pressure rating."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24",
+      "https://www.rolledalloys.com/wp-content/uploads/309_stainless-steel-data-sheet-rolled-alloys.pdf",
+      "https://www.rolledalloys.com/wp-content/uploads/309_vs_310_Data-Sheet-Rolled-Alloys.pdf",
+      "https://www.outokumpu.com/en/products/product-ranges/therma",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/15-5-ph-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "15-5 or 17-4: When Is 15-5 Worth It?",
+        "paragraphs": [
+          "When the part is loaded across the grain. 15-5 is a refined 17-4. It is remelted, so it contains almost no delta ferrite, and it was designed to be tougher. A flange cut from round bar is a good example: the grain runs along the pipe, and the bolts bend the ring across it."
+        ],
+        "table": {
+          "caption": "15-5 PH next to 17-4 PH. Rolled Alloys datasheets",
+          "compact": true,
+          "head": ["Point", "15-5 PH", "17-4 PH"],
+          "rows": [
+            ["UNS number", "S15500", "S17400"],
+            ["ASTM type", "XM-12", "630"],
+            ["Chromium", "14.0–15.5%", "15.0–17.5%"],
+            ["Nickel", "3.5–5.5%", "3.0–5.0%"],
+            ["Copper", "2.5–4.5%", "3.0–5.0%"],
+            ["Used up to", "316 °C", "316 °C"]
+          ]
+        },
+        "bullets": [
+          "If the flange is small and simply loaded, [17-4 PH](/17-4-ph-steel-flange/) does the same work."
+        ]
+      },
+      {
+        "h2": "Which Standard Covers a 15-5 Flange?",
+        "paragraphs": [
+          "ASTM A705, type XM-12, for a forging. ASTM A564 covers bar and ASTM A693 plate. AMS 5659 and AMS 5862 are the aerospace specifications. ASTM A182 does not list the grade, and the ASME B16.5 list has no pressure class for it.",
+          "So a 15-5 flange is a machined part with flange dimensions, and your engineer gives the pressure. The 17-4 page explains the same rule in more detail."
+        ]
+      },
+      {
+        "h2": "What Strength Does Each Condition Promise?",
+        "paragraphs": ["Here are the minimums, not typical values, so you can write them on the order:"],
+        "table": {
+          "caption": "Minimum strength of 15-5 PH to ASTM A564, as printed by Rolled Alloys and converted from ksi",
+          "compact": true,
+          "head": ["Condition", "Tensile, MPa", "Yield, MPa", "Hardness, HB"],
+          "rows": [
+            ["H900", "1310", "1172", "388"],
+            ["H1025", "1069", "1000", "331"],
+            ["H1075", "1000", "862", "311"],
+            ["H1150", "931", "724", "277"],
+            ["H1150-M", "793", "517", "255"]
+          ]
+        },
+        "bullets": [
+          "Now the detail that causes disputes. For H900 one supplier prints 10% elongation and another prints 6%, with the same strength. Values change with the direction of the test bar. So write on the order whether the bar is taken along the grain or across it."
+        ]
+      },
+      {
+        "h2": "Why Not Simply Order H900, the Strongest?",
+        "paragraphs": [
+          "Because it is the most brittle one. Rolled Alloys calls H900 low in toughness and sensitive to stress corrosion cracking. Four hours of ageing instead of one helps, and costs only about 28 MPa of strength.",
+          "H1025 is the usual middle. It gives up under a fifth of the tensile strength and bends further before it breaks. Go to H1150 when toughness matters more than strength."
+        ]
+      },
+      {
+        "h2": "Where Do Buyers Use 15-5 Flanges?",
+        "paragraphs": [
+          "On equipment more than on pipelines: valve ends, pump covers, actuator plates and test adaptors. Suppliers name aerospace, oil and gas, power generation, chemical plants, paper mills and food machinery for the grade.",
+          "It is stainless, but only moderately so. In sea water or strong chlorides look at [super duplex](/duplex-2507-f53-f55-flange/) first. For similar strength with more corrosion resistance and more heat compare [Inconel 718](/flanges/inconel-718-flange/). Keep 15-5 below about 316 °C (600 °F)."
+        ]
+      },
+      {
+        "h2": "RFQ Line for 15-5 PH Flanges",
+        "paragraphs": [
+          "\"20 blind flanges to drawing ___, ASTM A705 type XM-12 (UNS S15500), condition H1025, aged four hours and air cooled, tensile and impact test bars taken across the grain, hardness on every piece, rating by purchaser, EN 10204 3.1 certificate.\"",
+          "For repeat orders keep the condition and the test direction the same each time. Then you can compare one batch with the next."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Hardness against the table: 331 HB for H1025, 277 HB for H1150.",
+          "The word \"aged\", with temperature and hours. A flange that is only solution treated is not finished.",
+          "The UNS number on the stamp. Chromium of 15.0–15.5% fits 15-5 and 17-4 alike, so an analyser cannot always decide.",
+          "Mistake: \"15-5 / 17-4\" on one order line. Then the supplier decides, not you.",
+          "Mistake: paying for 15-5 and testing only along the grain. Its gain is across the grain.",
+          "Mistake: \"A182 15-5\" or a class number without your engineer's rating."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.rolledalloys.com/wp-content/uploads/15-5_Data-Sheet-rolled-alloys.pdf",
+      "https://www.rolledalloys.com/products/stainless-steel/15-5-ph/",
+      "https://www.upmet.com/sites/default/files/datasheets/15-5ph.pdf",
+      "https://www.atimaterials.com/Products/Pages/ati-15-5.aspx",
+      "https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/hastelloy-c276-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "What Should a C-276 Flange Order Say?",
+        "paragraphs": [
+          "UNS N10276 and one standard, ASTM B564 or ASTM B462. In Europe the number is 2.4819. Hastelloy C-276 and Inconel C-276 are two trade names for the same UNS number, so accept either name on the certificate. What must match is N10276, the standard and the heat number on the flange.",
+          "Both standards are correct. Copy the one in your piping class. The class pressure comes from Group 3.8 of ASME B16.5, and the [Hastelloy overview](/hastelloy-flanges/) shows which other grades share that group."
+        ]
+      },
+      {
+        "h2": "Which Acids Stop C-276?",
+        "paragraphs": [
+          "It is at its best in reducing acids that contain chlorides. It is not the best choice when nitric acid is in the mix. Compare the last row with the others:"
+        ],
+        "table": {
+          "caption": "Corrosion in mm a year, one-week laboratory tests. Special Metals bulletin for alloy C-276",
+          "compact": true,
+          "head": ["Acid", "C-276", "C-22", "625"],
+          "rows": [
+            ["10% sulphuric + 1% hydrochloric, boiling", "1.78", "5.11", "11.68"],
+            ["20% hydrochloric, 100 °C", "3.91", "6.83", "9.78"],
+            ["5% hydrochloric + 2% hydrofluoric, 70 °C", "0.46", "1.02", "2.59"],
+            ["85% phosphoric, boiling", "0.25", "0.33", "Over 4.57"],
+            ["10% nitric + 3% hydrofluoric, boiling", "2.41", "0.61", "0.71"]
+          ]
+        },
+        "bullets": [
+          "\"Best of three\" is not the same as \"good\". In the first two rows even C-276 loses more than 1 mm a year.",
+          "Hydrofluoric acid alone: 0.05 mm a year in 10% acid at 24 °C, but 0.71 mm at 80 °C. For hot HF compare [Monel 400](/flanges/monel-400-flange/)."
+        ]
+      },
+      {
+        "h2": "How Does C-276 Hold Up in a Flue Gas Scrubber?",
+        "paragraphs": [
+          "Almost untouched, where stainless steel was eaten through. Samples hung for six months in real scrubber slurry at 52 °C, pH 5.5 and 5,000 ppm chloride. This is the deepest attack that was found:"
+        ],
+        "table": {
+          "caption": "Deepest pit or crevice after six months in a scrubber, in mm. Special Metals bulletin for alloy C-276",
+          "compact": true,
+          "head": ["Alloy", "Absorber outlet", "Outlet duct"],
+          "rows": [
+            ["316L", "0.89", "0.89"],
+            ["317LM", "0.74", "0.84"],
+            ["Alloy 825", "0.99", "1.27"],
+            ["Alloy 625", "0.28", "0.18"],
+            ["C-276", "Under 0.05", "None"]
+          ]
+        },
+        "bullets": [
+          "In a second scrubber, with 10,000 ppm chloride for three months, 625 lost up to 0.66 mm at the outlet and C-276 nothing."
+        ]
+      },
+      {
+        "h2": "Where Is the Weak Point of the Joint?",
+        "paragraphs": [
+          "Under the gasket. In acid ferric chloride the open surface of C-276 stayed free of pits up to 85 °C. In a tight gap attack began at 50 °C. A gasket face is that gap.",
+          "So for hot, acid chloride water ask your engineer about a flange with a higher crevice temperature. In the same test [C-22](/flanges/hastelloy-c22-flange/) reached 75 °C and [Inconel 686](/flanges/inconel-686-flange/) more than 85 °C. Both use the same class table."
+        ]
+      },
+      {
+        "h2": "Does the Weld Resist as Well as the Flange?",
+        "paragraphs": [
+          "Not always, and hardly any quotation mentions it. Special Metals welded C-276 plate and boiled it for 72 hours in a hot oxidising chloride mix called Green Death. With matching C-276 filler the weld was pitted 6.2 mm deep after TIG welding. The plate beside it had no pits. With 686CPT filler there were no pits at all.",
+          "In a milder test both fillers passed. So ask what the line carries: for most services the matching filler ERNiCrMo-4 is fine, and for hot chlorides with an oxidiser, overmatch."
+        ]
+      },
+      {
+        "h2": "Sour Gas, Heat and Magnets",
+        "bullets": [
+          "Sour gas: the alloy is listed in NACE MR0175, and the maker calls it one of the premier materials for sour natural gas.",
+          "Heat: ASME Section VIII Division 1 allows it up to 677 °C (1250 °F).",
+          "Magnet: C-276 is not magnetic. If a magnet holds, it is the wrong metal."
+        ]
+      },
+      {
+        "h2": "RFQ Line for C-276 Flanges in Quantity",
+        "paragraphs": [
+          "\"50 weld neck flanges, NPS 3, ASME B16.5 Class 300, raised face, bore for Schedule 40S, ASTM B462 UNS N10276, solution annealed and water quenched, PMI on every piece, EN 10204 3.1 certificate. Medium: scrubber liquor, ___ °C, pH ___, ___ ppm chloride.\"",
+          "The three blanks decide the filler and the gasket. For large bores and low pressure ask for stub ends with [lap joint flanges](/flanges/lap-joint-flanges/) on the same sheet, so that you can compare the weight of alloy."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Molybdenum 15–17% and tungsten 3.0–4.5% on the analyser. C-22 has 12.5–14.5% molybdenum and more chromium.",
+          "Iron 4–7%. Carbon 0.010% or less, from the certificate.",
+          "Annealing at about 1150–1175 °C and a fast quench on the certificate.",
+          "Mistake: \"C-276\" with no UNS number. Mistake: \"Hastelloy C\" on an old drawing. Ask which grade is meant.",
+          "Mistake: swapping to alloy 625 to save money in a scrubber. Look at the outlet duct in the table first."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-c-276.pdf",
+      "https://standards.iteh.ai/catalog/standards/astm/9974496d-6dd9-4789-914a-8346381f5981/astm-b564-22",
+      "https://store.astm.org/standards/b462",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/inconel-718-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "Which Standard Do You Write for a 718 Flange?",
+        "paragraphs": [
+          "ASTM B637, UNS N07718, plus the heat-treated condition. B637 is the standard for age-hardening nickel alloy forgings. The usual nickel flange standard, B564, does not cover 718, and the ASME B16.5 list has no pressure group for it. So a class number on a 718 flange gives the dimensions, and your engineer gives the pressure.",
+          "If the drawing asks for a class table, look at [Inconel 625 flanges](/inconel-625-flanges/) first. 625 is in B564 and in Group 3.8."
+        ]
+      },
+      {
+        "h2": "AMS 5663 or the Oilfield Condition?",
+        "paragraphs": [
+          "This is the question that decides the order. Both are \"aged 718\", and they are not the same product. The aerospace version is stronger. The oilfield version is softer on purpose, so that hydrogen sulphide does not crack it."
+        ],
+        "table": {
+          "caption": "Two ways to age 718. Rolled Alloys comparison sheet, minimums converted from ksi and °F",
+          "compact": true,
+          "head": ["Point", "AMS 5663", "API 6A / NACE type"],
+          "rows": [
+            ["Tensile, min", "1276 MPa", "1034 MPa"],
+            ["Yield", "1034 MPa min", "827–1000 MPa"],
+            ["Elongation, min", "12%", "20%"],
+            ["Hardness", "32–40 HRC", "40 HRC max"],
+            ["Solution anneal", "941–1010 °C", "1021–1052 °C"],
+            ["Ageing", "Two steps, 8 h + 8 h", "One step, 6–8 h at 774–802 °C"],
+            ["Ultrasonic test", "Not required", "ASTM A388"]
+          ]
+        },
+        "bullets": [
+          "On this page \"API 6A\" describes a condition of the metal. It does not mean that a flange carries an API monogram."
+        ]
+      },
+      {
+        "h2": "Can Annealed Stock Be Aged to Either Condition Later?",
+        "paragraphs": [
+          "To AMS 5663, yes. Annealed bar to AMS 5662 is tested at the mill to prove that it can reach it. To the oilfield condition, seldom. That version has tighter chemistry, for example carbon of 0.045% at most instead of 0.08%, and its own melting route. Rolled Alloys calls a full conversion rare.",
+          "So settle the condition before anyone buys bar. Changing it later usually means new material."
+        ]
+      },
+      {
+        "h2": "How Strong Is a 718 Flange When Hot?",
+        "paragraphs": ["It keeps about 80% of its tensile strength up to 649 °C. Above that it falls away quickly:"],
+        "table": {
+          "caption": "Average strength of 718 bar, annealed at 982 °C and aged in two steps. Rolled Alloys datasheet, converted from ksi",
+          "compact": true,
+          "head": ["Temperature", "Tensile, MPa", "Yield, MPa"],
+          "rows": [
+            ["21 °C", "1448", "1207"],
+            ["204 °C", "1365", "1124"],
+            ["427 °C", "1317", "1076"],
+            ["538 °C", "1276", "1069"],
+            ["649 °C", "1158", "1027"],
+            ["760 °C", "765", "758"]
+          ]
+        },
+        "bullets": [
+          "Time matters too. After 1,000 hours the breaking stress is 896 MPa at 593 °C, but only 172 MPa at 760 °C.",
+          "In the cold there is no such limit. Special Metals gives −253 °C as the lower end of use."
+        ]
+      },
+      {
+        "h2": "When Is 718 the Wrong Choice?",
+        "bullets": [
+          "The joint only connects two pipes. Then the strength is wasted. Take 625 or [Incoloy 825](/flanges/incoloy-825-flange/) with a class table.",
+          "You need stronger bolts, not a stronger flange. See [Inconel 718 fasteners](/inconel-718-fasteners/).",
+          "The metal runs above about 650 °C for years. Compare [Inconel 617](/flanges/inconel-617-flange/).",
+          "718 fits where the flange is one end of a machine part: a valve body, a test head, a turbine casing or a cryogenic connection."
+        ]
+      },
+      {
+        "h2": "Welding and Final Machining",
+        "paragraphs": [
+          "718 can be welded annealed or aged, with 718 filler (ERNiFeCr-2). Special Metals gets the better properties when the weld is annealed again before ageing.",
+          "Ageing also shrinks the metal by about 0.08%. On a 400 mm flange that is 0.3 mm. So age first and cut the ring groove and the sealing face last."
+        ]
+      },
+      {
+        "h2": "RFQ Line for 718 Flanges",
+        "paragraphs": [
+          "\"12 blind flanges to drawing ___, dimensions to ASME B16.5 NPS 4 Class 1500, ring joint face, ASTM B637 UNS N07718, condition AMS 5663 (or: 827–1000 MPa yield, 40 HRC maximum, NACE MR0175), ultrasonic test, hardness on every piece, rating by purchaser, EN 10204 3.1 certificate with ageing chart.\"",
+          "Cross out one of the two conditions. If both stay on the order, you may get either."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Read the certificate with care. Rolled Alloys points out that a certificate for annealed AMS 5662 bar shows only the hardness of the bar as shipped. All other strength figures on it come from test pieces that were aged.",
+          "So test the hardness of each flange. Under 29 HRC is annealed, 32 HRC and more is aged.",
+          "Niobium 4.75–5.50% on the analyser. 625 has less niobium and far more molybdenum.",
+          "Mistake: the stronger AMS 5663 for a sour well, because the figures look better.",
+          "Mistake: \"718, aged\" as the whole description."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.rolledalloys.com/wp-content/uploads/718vsAMSvsAPI-6A_USA.pdf",
+      "https://www.rolledalloys.com/wp-content/uploads/2022/07/718_nickel-rolled-alloys-data-sheet.pdf",
+      "https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-718.pdf",
+      "https://standards.iteh.ai/catalog/standards/astm/9ba7b77d-4451-4939-bebe-69a3b2d7fd09/astm-b637-23",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/incoloy-825-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "Which Standard and Pressure Class Does 825 Have?",
+        "paragraphs": [
+          "ASTM B564, UNS N08825 (2.4858 in Europe), and Group 3.8 of ASME B16.5. That is a full set: a forging standard, a class table and matching pipe (ASTM B423), plate (B424) and fittings (B366). It shares the group with 625 and C-276, so changing between them does not change the class."
+        ]
+      },
+      {
+        "h2": "825 or 625: What Do You Give Up?",
+        "paragraphs": [
+          "Resistance to chlorides under a gasket. 825 has 2.5–3.5% molybdenum and 625 has 8–10%. In the maker's own test the difference is large:"
+        ],
+        "table": {
+          "caption": "Temperature at which attack starts in acid ferric chloride, ASTM G48 C and D. Special Metals",
+          "compact": true,
+          "head": ["Alloy", "Open surface", "Under a crevice"],
+          "rows": [
+            ["Alloy 825", "30 °C", "5 °C"],
+            ["Alloy 625", "Over 85 °C", "35 °C"],
+            ["C-276", "Over 85 °C", "50 °C"]
+          ]
+        },
+        "bullets": [
+          "The test solution is very harsh, so these are not limits for your line. They show the order.",
+          "In a real flue gas scrubber 825 was eaten through at the outlet, 1.24 mm in three months.",
+          "Choose 825 for sulphuric and phosphoric acid with little chloride. Choose [625](/inconel-625-flanges/) or [C-276](/flanges/hastelloy-c276-flange/) when the chlorides are high and warm."
+        ]
+      },
+      {
+        "h2": "Why Do Gas Fields Use 825?",
+        "paragraphs": [
+          "Because the sour service standard sets no single limit for it. According to Outokumpu, ISO 15156-3 accepts annealed 825 without a restriction on temperature, hydrogen sulphide, chlorides or pH. It adds one warning: some combinations of these may still not be acceptable.",
+          "Cold worked 825 is different. There the limits are 232 °C and 2 bar of hydrogen sulphide. A forged and annealed flange is on the safe side, so the certificate must say \"annealed\"."
+        ]
+      },
+      {
+        "h2": "What Is a Stabilising Anneal, and Who Needs It?",
+        "paragraphs": [
+          "Heating to 930–980 °C, then fast cooling. Titanium in the alloy ties up the carbon at that temperature, and the metal beside the weld keeps its resistance.",
+          "Special Metals says that heavy sections can become sensitive while they cool from forging. If the part will be welded and then sees an aggressive medium, the anneal should be done in any case. Large weld neck flanges are both thick and welded, so write it on the order."
+        ]
+      },
+      {
+        "h2": "How Cold and How Hot Can 825 Go?",
+        "paragraphs": [
+          "It has no cold limit that matters to a pipeline. At high temperature it is not a creep alloy: above about 540 °C phases form that make it less ductile."
+        ],
+        "table": {
+          "caption": "Impact strength of 825 plate, Charpy keyhole test. Special Metals bulletin",
+          "compact": true,
+          "head": ["Temperature", "Along the grain", "Across it"],
+          "rows": [
+            ["Room", "107 J", "113 J"],
+            ["−196 °C", "91 J", "97 J"],
+            ["−253 °C", "92 J", "92 J"]
+          ]
+        },
+        "bullets": [
+          "For hot gas above 540 °C look at [Incoloy 800H](/flanges/incoloy-800h-flange/). The names are close, but the alloys do different jobs."
+        ]
+      },
+      {
+        "h2": "825 or Alloy 20 for Sulphuric Acid?",
+        "paragraphs": [
+          "Special Metals, which has made both, calls their uses in wet corrosion essentially the same. So let the paper decide. 825 has the B564 forging and its class table without questions. For [alloy 20](/flanges/alloy-20-flange/) the forging standard has changed in recent years, and old orders name the wrong one."
+        ]
+      },
+      {
+        "h2": "RFQ Line for 825 Flanges",
+        "paragraphs": [
+          "\"36 weld neck flanges, NPS 8, ASME B16.5 Class 600, ring joint face, bore for Schedule 80, ASTM B564 UNS N08825, stabilising anneal at 930–980 °C after forging, NACE MR0175 / ISO 15156, EN 10204 3.1 certificate.\"",
+          "Add temperature, chlorides and hydrogen sulphide for a sour line. Weld with 625 filler, or with 686CPT filler where the weld needs the highest resistance."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Analyser: nickel 38–46%, chromium 19.5–23.5%, molybdenum 2.5–3.5%, copper 1.5–3.0% and titanium 0.6–1.2%.",
+          "Titanium is the quick test. Alloy 20 has none in its limits, and it has more copper.",
+          "A magnet does not hold. 825 stays non-magnetic even at −196 °C.",
+          "Mistake: \"Incoloy flange\" with no number. 800, 800H, 825 and 925 are four different alloys.",
+          "Mistake: a cold worked bar turned into a flange for a sour line."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.specialmetals.com/documents/technical-bulletins/incoloy/incoloy-alloy-825.pdf",
+      "https://www.outokumpu.com/en/products/product-ranges/ultra",
+      "https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-c-276.pdf",
+      "https://standards.iteh.ai/catalog/standards/astm/9974496d-6dd9-4789-914a-8346381f5981/astm-b564-22",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/incoloy-800h-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "When Does a Flange Have to Be 800H?",
+        "paragraphs": [
+          "When the metal stays above about 593 °C (1100 °F) and carries load. ASTM B564 says that plain 800 is normally used up to that temperature and 800H above it. 800H, UNS N08810, has 0.05–0.10% carbon and a coarse grain, ASTM No. 5 or coarser. Order it to ASTM B564. The class table is Group 3.15 of ASME B16.5.",
+          "The maker, Special Metals, even names flanges in its list of uses: inlet and outlet flanges for cracking tubes in vinyl chloride plants."
+        ]
+      },
+      {
+        "h2": "800H, 310 or 309: Which One Lasts in Your Gas?",
+        "paragraphs": ["In hot air 310 comes close to 800H. In carburising gas and in ammonia it does not:"],
+        "table": {
+          "caption": "Attack on hot metal in three furnaces. Special Metals bulletin for 800H and 800HT",
+          "compact": true,
+          "head": ["Alloy", "Oxidation, mm a year", "Carbon gain, mg/cm²", "Nitrided depth, mm"],
+          "rows": [
+            ["800H", "0.15", "5.3", "0.135"],
+            ["310", "0.23", "18.4", "0.234"],
+            ["309", "2.15", "18.9", "0.244"],
+            ["304", "Burnt through", "–", "1.118"]
+          ]
+        },
+        "bullets": [
+          "Oxidation: three months in a refinery furnace at 870–1150 °C.",
+          "Carbon: 25 hours at 1095 °C in hydrogen with 2% methane.",
+          "Nitriding: three years in an ammonia converter at 540 °C.",
+          "Sulphur is the exception. In hydrogen with 1.5% hydrogen sulphide at 700 °C 800H did no better than [310](/flanges/ss-310s-flange/)."
+        ]
+      },
+      {
+        "h2": "Is the Weld as Strong as the Flange?",
+        "paragraphs": [
+          "Up to about 760 °C, yes. At 870 °C the weld has only half the strength of the flange beside it:"
+        ],
+        "table": {
+          "caption": "Stress for rupture after 10,000 hours, in MPa. Special Metals bulletin",
+          "compact": true,
+          "head": ["Temperature", "800H flange", "Filler 82 weld"],
+          "rows": [
+            ["650 °C", "121", "141"],
+            ["760 °C", "50", "57"],
+            ["870 °C", "24", "12"],
+            ["980 °C", "8.3", "4"]
+          ]
+        },
+        "bullets": [
+          "That is why the maker changes the filler above 790 °C to Filler Metal 617 or Electrode 117. Give the welder the metal temperature."
+        ]
+      },
+      {
+        "h2": "Why Do Some 800H Welds Crack After Start-Up?",
+        "paragraphs": [
+          "Stress left by welding relaxes when the metal first gets hot, and the grain boundaries can crack. Rolled Alloys describes this for N08811 above 538 °C (1000 °F). Its remedy is to heat the finished weld to 899 °C (1650 °F) for about one hour per inch of thickness, at least 30 minutes, and cool it in air.",
+          "Much 800H is sold with both numbers, N08810 and N08811, so ask your engineer whether the step belongs in your procedure. It is easy in the shop and very hard on a hot reactor."
+        ]
+      },
+      {
+        "h2": "Can You Certify 800H as 800HT?",
+        "paragraphs": [
+          "Only if the heat meets the tighter limits. 800HT needs 0.06–0.10% carbon and 0.85–1.20% aluminium plus titanium. 800H may have as little as 0.30%. Our [800HT page](/flanges/incoloy-800ht-flange/) shows when the extra number pays, and the [Incoloy 800 page](/flanges/incoloy-800-flange/) compares the chemistry."
+        ]
+      },
+      {
+        "h2": "RFQ Line for 800H Flanges",
+        "paragraphs": [
+          "\"20 weld neck flanges, NPS 6, ASME B16.5 Class 900, raised face, bore for Schedule 120, ASTM B564 UNS N08810, solution annealed at 1149 °C minimum, grain size per lot, metal temperature ___ °C, gas ___, EN 10204 3.1 certificate.\"",
+          "Name the gas. Reformer gas, ammonia and air ask for different things, as the table shows. Order spare flanges with the first lot, because every new heat needs its own grain size test."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Grain size 5 or a lower number. 6 and higher is too fine.",
+          "Carbon 0.05–0.10%, from the certificate.",
+          "Annealing temperature: 1149 °C (2100 °F) or more.",
+          "Mistake: ordering 800 for a hot line because 800H was not in stock. An analyser cannot tell them apart.",
+          "Mistake: leaving wet acid in a line after years at 540–760 °C. The alloy can then be sensitive to attack along its grains.",
+          "Mistake: hot bending at 650–870 °C. Special Metals advises against working in that range."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.specialmetals.com/documents/technical-bulletins/incoloy/incoloy-alloy-800h-800ht.pdf",
+      "https://www.rolledalloys.com/products/nickel/800h-at/",
+      "https://www.rolledalloys.com/wp-content/uploads/2022/07/800H-AT-data-specs-rolled-alloys.pdf",
+      "https://standards.iteh.ai/catalog/standards/astm/9974496d-6dd9-4789-914a-8346381f5981/astm-b564-22",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/incoloy-901-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "Incoloy 901, Inconel 901 or Nimonic 901?",
+        "paragraphs": [
+          "They are one alloy, UNS N09901 (2.4662 in Europe). Special Metals publishes it as NIMONIC alloy 901, and dealers still sell it as Incoloy 901 or Inconel 901. Do not order by the trade name. Write UNS N09901 and an AMS or ISO number, and the certificate will match whoever melted it."
+        ]
+      },
+      {
+        "h2": "How Hot Can 901 Really Run?",
+        "paragraphs": [
+          "Plan with about 600 °C for a part that has to last. You will find three figures, and they answer three different questions:"
+        ],
+        "table": {
+          "caption": "Published temperature figures for alloy 901",
+          "head": ["Figure", "Who says it", "What it means"],
+          "rows": [
+            ["About 600 °C", "Special Metals", "Highest service temperature for discs, shafts, rings and casings"],
+            ["538–760 °C", "Carpenter", "Range in which the alloy is strong"],
+            ["871 °C", "United Performance Metals", "Oxidation of the surface, not strength"]
+          ]
+        }
+      },
+      {
+        "h2": "Why 600 °C and Not 760 °C?",
+        "paragraphs": [
+          "Because the alloy turns brittle with time. Special Metals kept samples hot and then broke them at room temperature. After 10,000 hours, a little over a year, this is what was left:"
+        ],
+        "table": {
+          "caption": "Impact energy of 901 at room temperature after heating, Charpy V-notch, in J. Special Metals bulletin",
+          "compact": true,
+          "head": ["Heated at", "30 hours", "1,000 hours", "10,000 hours"],
+          "rows": [
+            ["550 °C", "58", "41", "41"],
+            ["600 °C", "44", "38", "15"],
+            ["650 °C", "49", "14", "12"],
+            ["700 °C", "41", "12", "5"],
+            ["750 °C", "50", "5", "5"]
+          ]
+        },
+        "bullets": [
+          "At 550 °C nothing much happens. At 650 °C and above the loss comes within the first 1,000 hours.",
+          "Tested hot, the samples kept more: 22 J at 600 °C after 10,000 hours. So the risk is greatest when the machine is cold, for example when a joint is opened."
+        ]
+      },
+      {
+        "h2": "Is There a Flange Standard for 901?",
+        "paragraphs": [
+          "Not from ASTM or ASME. The maker names AMS 5660 and AMS 5661 for bar and forging stock and ISO 9725 for forgings. ASTM B637-23, the standard for age-hardening nickel forgings, does not list N09901, and the ASME B16.5 list has no group for it.",
+          "So a 901 flange is an engineered part. Your drawing gives the size, and your engineer gives the pressure."
+        ]
+      },
+      {
+        "h2": "901, 718 or a Class-Rated Alloy?",
+        "bullets": [
+          "The drawing or the machine maker names 901: stay with 901, and copy the AMS number.",
+          "A new design up to about 650 °C: ask for [Inconel 718](/flanges/inconel-718-flange/) as well. It has an ASTM forging standard.",
+          "A pipe flange with a class table for hot gas: [Incoloy 800H](/flanges/incoloy-800h-flange/).",
+          "Real load well above 650 °C: compare [Inconel 617](/flanges/inconel-617-flange/).",
+          "901 belongs in turbines: discs, shafts, rings, casings, seals and hot bolting."
+        ]
+      },
+      {
+        "h2": "What Should the Heat Treatment Record Show?",
+        "paragraphs": [
+          "Three steps for forged bar, as Special Metals recommends them. Anything less means the alloy has not reached its strength:"
+        ],
+        "bullets": [
+          "Solution treatment: 3 hours at 1090 °C, water quench.",
+          "First ageing: 4 hours at 775 °C, air cool.",
+          "Second ageing: 24 hours at 705–720 °C, air cool.",
+          "Machining: United Performance Metals suggests rough machining in the annealed state and finishing after the heat treatment."
+        ]
+      },
+      {
+        "h2": "RFQ Line for 901 Flanges",
+        "paragraphs": [
+          "\"8 flanges to drawing ___, forged alloy 901 (UNS N09901) to ISO 9725, solution treated and double aged, chemistry to AMS 5660, hardness and one tensile test per heat treatment lot, impact test at room temperature, rating by purchaser, EN 10204 3.1 certificate with furnace charts.\"",
+          "Say if the parts are spares, and send a photo of the old stamp if you have one. It often shows the AMS number that the drawing has lost."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Analyser: nickel about 43%, chromium 12.5%, molybdenum 6% and titanium 2.9%. 718 has far more chromium and has niobium.",
+          "A magnet should not hold. 901 is non-magnetic.",
+          "Mistake: \"ASTM B637 901\" on a quotation.",
+          "Mistake: taking the oxidation figure as a design temperature.",
+          "Mistake: a class number on the drawing without a calculated pressure."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.specialmetals.com/documents/technical-bulletins/nimonic-alloy-901.pdf",
+      "https://www.upmet.com/sites/default/files/datasheets/901.pdf",
+      "https://www.carpentertechnology.com/alloy-finder/901",
+      "https://standards.iteh.ai/catalog/standards/astm/9ba7b77d-4451-4939-bebe-69a3b2d7fd09/astm-b637-23",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/alloy-20-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "ASTM B462 or A182 F20: Which One Do You Write?",
+        "paragraphs": [
+          "Write ASTM A182 F20, UNS N08020 (2.4660 in Europe). Many old orders say ASTM B462. The 2018 edition of B462 listed this alloy and the current one does not. A182 still has it as grade F20, with at least 550 MPa tensile and 240 MPa yield.",
+          "One point is left for your engineer. The ASME B16.5 list we checked is older than the 2020 edition. It puts alloy 20 in Group 3.1 and pairs it with B462. So ask before you order: \"Do you accept A182 F20 forgings on the Group 3.1 table?\" That answer is easy now and hard at the final inspection."
+        ]
+      },
+      {
+        "h2": "How Hot and How Strong Can the Sulphuric Acid Be?",
+        "paragraphs": [
+          "Up to about 60 °C alloy 20 is at ease at every strength that was tested. At 85 °C it already loses 0.18 to 0.46 mm a year."
+        ],
+        "table": {
+          "caption": "Corrosion of alloy 20 in clean sulphuric acid, mm a year, one-week tests. Special Metals bulletin",
+          "compact": true,
+          "head": ["Acid", "20%", "70%", "90%"],
+          "rows": [
+            ["50 °C", "–", "0.05", "–"],
+            ["60 °C", "0", "0.08", "0.10"],
+            ["75 °C", "–", "0.13", "–"],
+            ["85 °C", "0.46", "0.18", "0.38"],
+            ["95 °C", "–", "–", "0.69"],
+            ["Boiling", "0.43", "–", "–"]
+          ]
+        },
+        "bullets": [
+          "A dash means that the maker shows no test for that point. Do not guess between two values when the temperature is high. Ask for a coupon test."
+        ]
+      },
+      {
+        "h2": "What Changes When the Acid Contains Chlorides?",
+        "paragraphs": [
+          "Then alloy 20 is no longer the obvious choice. Rolled Alloys, which sells it, writes that it may not be the best option for sulphuric acid with raised chlorides, because it has little molybdenum. The pitting index shows the gap: 28 for alloy 20, 36 for 904L and 45 for a 6% molybdenum grade."
+        ],
+        "bullets": [
+          "Look at [254 SMO](/flanges/254-smo-6mo-flange/) or [alloy 31](/flanges/alloy-31-flange/) for that service.",
+          "Rolled Alloys also sells Zeron 100, a [super duplex S32760](/flanges/super-duplex-s32760-flange/), and says that it beats alloy 20 in sulphuric acid at most strengths. Treat that as a good reason for a test, not as proof for your line.",
+          "Cracking is another matter. With 33% nickel alloy 20 is practically immune to chloride stress cracking, so it is often chosen where 316L has cracked."
+        ]
+      },
+      {
+        "h2": "Alloy 20, 825 or 904L?",
+        "bullets": [
+          "Clean sulphuric acid, pickling lines, or a plant that already runs on alloy 20: stay with alloy 20.",
+          "The same acid, but the project wants an ASTM B564 forging and a class table without discussion: [Incoloy 825](/flanges/incoloy-825-flange/). Special Metals puts both alloys in the same uses.",
+          "Mild acid, where 316L is only just too weak: [904L](/904l-stainless-steel-flange/). It has 25% nickel instead of 33%."
+        ]
+      },
+      {
+        "h2": "Does Alloy 20 Need Heat Treatment After Welding?",
+        "paragraphs": [
+          "Normally not. The carbon is low, and niobium (at least eight times the carbon) ties up what is left. So the metal beside the weld keeps its resistance as welded. For the weld itself Special Metals recommends filler 625, 622 or 686CPT."
+        ]
+      },
+      {
+        "h2": "Why Do Two Datasheets Show Different Design Stresses?",
+        "paragraphs": [
+          "We found this while checking. Two sheets from the same seller print the ASME stress for alloy 20 at 260 °C (500 °F). One says 18.2 ksi (125 MPa), the other 22.1 ksi (152 MPa). That is a gap of 21%.",
+          "So do not size a flange from a datasheet, ours included. Let your engineer read the value in the ASME code itself, for the edition and the type of part."
+        ]
+      },
+      {
+        "h2": "RFQ Line for Alloy 20 Flanges",
+        "paragraphs": [
+          "\"60 slip-on flanges, NPS 2, ASME B16.5 Class 150, raised face, ASTM A182 F20 (UNS N08020), annealed at 925–1010 °C, niobium and copper on the certificate, EN 10204 3.1. Medium: 70% sulphuric acid at 50 °C, chlorides ___ ppm.\"",
+          "If the piping class still says B462, write \"B462 or A182 F20\" and tell us. Order [alloy 20 fasteners](/alloy-20-fasteners/) on the same sheet if the outside gets wet with acid too."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Analyser: copper 3.0–4.0%, nickel 32–38%, chromium 19–21% and molybdenum 2–3%, with some niobium.",
+          "Furnace chart: A182 asks for 925–1010 °C for F20. That is below the 1040 °C minimum of F304 and F316, so a chart copied from a stainless lot is wrong.",
+          "Mistake: matching the flange to a cast valve by name. Cast grade CN7M has its own class table, Group 3.17. The flange is in Group 3.1.",
+          "Mistake: choosing alloy 20 because the sheet says \"acid\". It was made for sulphuric acid. For hydrochloric acid start with [Hastelloy C-276](/flanges/hastelloy-c276-flange/)."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.specialmetals.com/documents/technical-bulletins/incoloy/incoloy-alloy-020.pdf",
+      "https://www.rolledalloys.com/wp-content/uploads/2022/07/Alloy-20_data-shee-specifications-rolled-alloys-1.pdf",
+      "https://www.rolledalloys.com/wp-content/uploads/2022/07/ALLOY-20-V-S-AL-6XN-904L_rolled-alloys.pdf",
+      "https://www.rolledalloys.com/wp-content/uploads/2022/07/ZERON-100-V-S-ALLOY-20_rolled-alloys.pdf",
+      "https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24",
+      "https://store.astm.org/b0462-18e01.html",
+      "https://store.astm.org/standards/b462",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/alloy-31-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "Which Standard Covers an Alloy 31 Flange?",
+        "paragraphs": [
+          "ASTM B564 or ASTM B462, UNS N08031 (1.4562 in Europe). Both standards for nickel alloy forgings list it, and ASME B16.5 has a class table for it, Group 3.13. B564 asks for at least 650 MPa tensile, 276 MPa yield and 40% elongation. (Our copy of the B16.5 list is older than the 2020 edition, so have the group checked for the edition in your contract.)",
+          "That is more than its close relative can offer. [Alloy 28](/flanges/alloy-28-flange/) has neither a flange standard nor a class table."
+        ]
+      },
+      {
+        "h2": "What Does Alloy 31 Add to 904L?",
+        "paragraphs": [
+          "More of everything that stops pits: 27% chromium instead of 21%, and 6.5% molybdenum instead of 4.5%. In the standard ferric chloride test it stays free of pits up to 85 °C, and 904L up to 45 °C."
+        ],
+        "table": {
+          "caption": "Pitting index and pitting temperature, ASTM G48 method A. ATI datasheet for ATI 31",
+          "compact": true,
+          "head": ["Alloy", "Pitting index", "Pits start at"],
+          "rows": [
+            ["316", "24", "15 °C"],
+            ["317", "30", "25 °C"],
+            ["904L", "36", "45 °C"],
+            ["AL-6XN (6% Mo)", "45", "75 °C"],
+            ["Alloy 31", "53", "85 °C"]
+          ]
+        },
+        "bullets": [
+          "Compare index numbers only inside one table. ATI counts nitrogen 30 times and Outokumpu counts it 16 times. The same steel can therefore carry two different numbers."
+        ]
+      },
+      {
+        "h2": "How Does It Do in Boiling Acids?",
+        "paragraphs": ["It comes closer to a nickel alloy than most buyers expect, but it is not untouched:"],
+        "table": {
+          "caption": "Boiling acids, loss in mm a year. ATI tests for alloy 31 (ten days), Special Metals tests for C-276 (seven or eight days)",
+          "compact": true,
+          "head": ["Boiling acid", "Alloy 31", "C-276"],
+          "rows": [
+            ["10% sulphuric", "0.73", "0.51"],
+            ["1% hydrochloric", "0.24", "0.17"],
+            ["65% nitric", "0.27", "Not tested"]
+          ]
+        },
+        "bullets": [
+          "Two laboratories made these tests, so read them as an indication and not as a race.",
+          "The first two acids attack in a reducing way, and nitric acid oxidises. An alloy that takes all three is worth a look where the acid changes from batch to batch."
+        ]
+      },
+      {
+        "h2": "Alloy 31 or Hastelloy C-276?",
+        "bullets": [
+          "Alloy 31: flue gas cleaning, process water with chlorides, and acids that change between reducing and oxidising. ATI names chemical plants, oil and gas production and scrubbers at power plants and on ships.",
+          "[C-276](/flanges/hastelloy-c276-flange/): hydrochloric acid, and sulphuric acid that contains chlorides.",
+          "Alloy 31 has a little over half the nickel of C-276. When both would last, ask for both on one quotation and let the difference decide."
+        ]
+      },
+      {
+        "h2": "How Much Strength Does It Keep When Hot?",
+        "paragraphs": [
+          "At 204 °C it may carry about two thirds of its cold design stress. Above that it falls slowly:"
+        ],
+        "table": {
+          "caption": "Maximum allowable stress for alloy 31, ASME Section VIII Division 1. As printed in the ATI datasheet",
+          "compact": true,
+          "head": ["Temperature", "Stress, MPa", "Share"],
+          "rows": [
+            ["38 °C", "184", "100%"],
+            ["93 °C", "152", "83%"],
+            ["149 °C", "137", "74%"],
+            ["204 °C", "126", "68%"],
+            ["316 °C", "113", "61%"],
+            ["427 °C", "105", "57%"]
+          ]
+        },
+        "bullets": [
+          "For a standard flange use the class table of Group 3.13. These figures are for special flanges that your engineer calculates."
+        ]
+      },
+      {
+        "h2": "Which Filler Goes Into the Weld?",
+        "paragraphs": [
+          "Matching filler exists. Where the weld must resist as well as the flange, ATI suggests a stronger one, alloy 59, and says that scrubber builders often do this. See also [alloy 59 flanges](/flanges/alloy-59-flange/).",
+          "ATI lists plate up to 12.7 mm thick as standard. A Class 150 flange of NPS 2 is already 17.5 mm thick. So plan forgings for [blind flanges](/flanges/blind-flanges/) too, and not plate."
+        ]
+      },
+      {
+        "h2": "RFQ Line for Alloy 31 Flanges",
+        "paragraphs": [
+          "\"30 weld neck flanges, NPS 4, and 10 blind flanges, NPS 4, ASME B16.5 Class 150, raised face, bore for Schedule 40S, ASTM B564 UNS N08031, solution annealed at 1149–1177 °C and quenched, PMI on every piece, EN 10204 3.1 certificate. Medium: ___, ___ °C, chlorides ___ ppm.\"",
+          "Put pipe, fittings and flanges in one enquiry. One missing elbow can hold up a whole line."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Analyser: chromium 26–28%, nickel 30–32%, molybdenum 6.0–7.0% and copper 1.0–1.4%.",
+          "Molybdenum is the one to read twice. Alloy 28 has the same chromium and nickel, but only about 3.5% molybdenum.",
+          "The European numbers differ by one digit: alloy 31 is 1.4562 and alloy 28 is 1.4563. Write the UNS number next to it.",
+          "Nitrogen 0.15–0.25% and carbon 0.015% or less, from the certificate.",
+          "Mistake: putting it in the pressure table of 904L. The groups are 3.13 and 3.11."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/superaustenitic/ATI%2031%20Data%20Sheet.pdf",
+      "https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-c-276.pdf",
+      "https://standards.iteh.ai/catalog/standards/astm/9974496d-6dd9-4789-914a-8346381f5981/astm-b564-22",
+      "https://store.astm.org/standards/b462",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html",
+      "https://www.wermac.org/flanges/dimensions_welding-neck-flanges_asme-b16-5.html"
+    ]
+  },
+  'flanges/monel-400-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "What Should a Monel 400 Flange Order Say?",
+        "paragraphs": [
+          "ASTM B564, UNS N04400 (2.4360 in Europe). The class table is Group 3.4 of ASME B16.5. Monel is a trade name of Special Metals, and other mills sell the same metal as alloy 400. So order by the UNS number, and do not accept R-405 in its place. That is the free-machining version, and B564 does not list it."
+        ]
+      },
+      {
+        "h2": "Is Monel 400 Magnetic?",
+        "paragraphs": [
+          "Sometimes, and both answers are normal. The alloy changes from magnetic to non-magnetic somewhere between 21 and 49 °C, depending on the heat. So one flange can hold a magnet while the next one does not. The same flange can even pull on a cold morning and let go in the sun.",
+          "That makes the magnet test useless for sorting Monel. If your parts must be non-magnetic, Special Metals says to look at another Monel alloy. [K-500](/flanges/monel-k500-flange/) is virtually non-magnetic."
+        ]
+      },
+      {
+        "h2": "Why Is It the First Choice for Hydrofluoric Acid?",
+        "paragraphs": [
+          "Because it is the one alloy on the maker's chart that stays below 0.51 mm a year at every HF strength, right up to the boiling point. C-276, 625, 825 and 316L all reach that rate at lower temperatures. Many forms of sulphuric and hydrochloric acid are fine too, as long as the conditions are reducing. Tell your engineer if air, oxygen or an oxidising salt gets into the acid.",
+          "One step belongs on the order. The maker strongly recommends a stress relief of one hour at 538–649 °C with slow cooling, as a precaution against stress cracking in certain environments. Ask your process licensor if your HF service is one of them, and if the welds need it as well."
+        ]
+      },
+      {
+        "h2": "Is Monel 400 Good for Seawater?",
+        "paragraphs": [
+          "For water that flows, very good. For water that stands still, be careful: the maker reports pits and crevice attack in stagnant seawater. Its C-276 bulletin even lists Monel 400 among the metals that are attacked in seawater crevices. A gasket is a crevice."
+        ],
+        "bullets": [
+          "Pump discharge, cooling water that runs day and night: Monel 400 fits.",
+          "Fire water, ballast and standby lines that stay full: compare [254 SMO](/flanges/254-smo-6mo-flange/) or [super duplex](/duplex-2507-f53-f55-flange/)."
+        ]
+      },
+      {
+        "h2": "Does It Stay Tough in the Cold?",
+        "paragraphs": [
+          "Yes. It gets stronger as it cools and still stretches before it breaks. The maker found no brittle fracture in impact tests, even in liquid helium."
+        ],
+        "table": {
+          "caption": "Monel 400 at low temperature. Special Metals bulletin, converted from ksi and °F",
+          "compact": true,
+          "head": ["Condition", "Tensile, MPa", "Yield, MPa", "Stretch"],
+          "rows": [
+            ["Forged, 21 °C", "634", "462", "31%"],
+            ["Forged, −183 °C", "884", "631", "44.5%"],
+            ["Forged, −253 °C", "979", "665", "38.5%"],
+            ["Annealed, 21 °C", "542", "216", "51.5%"],
+            ["Annealed, −183 °C", "795", "341", "49.5%"]
+          ]
+        },
+        "bullets": [
+          "At the hot end ASME Section VIII Division 1 stops at 482 °C. In air the maker calls it useful up to 538 °C."
+        ]
+      },
+      {
+        "h2": "Can You Weld a Monel Flange to Steel Pipe?",
+        "paragraphs": [
+          "Yes, with nickel-copper consumables. Special Metals butt-welded 32 mm Monel 400 to steel with Electrode 190. The joint broke in the weld at 538 MPa. Annealed Monel 400 plate itself has 483–586 MPa, so the joint is as strong as the flange.",
+          "For Monel to Monel the filler wire is Filler Metal 60 (ERNiCu-7). Heat treatment does not harden this alloy. Only cold work does."
+        ]
+      },
+      {
+        "h2": "RFQ Line for Monel 400 Flanges",
+        "paragraphs": [
+          "\"40 weld neck flanges, NPS 3, ASME B16.5 Class 300, raised face, bore for Schedule 40, ASTM B564 UNS N04400, annealed, stress relief 1 hour at 538–649 °C (HF service), NACE MR0175 if the line is sour, EN 10204 3.1.\"",
+          "Add the studs. [Monel 400 fasteners](/monel-400-fasteners/) match the flange, and [K-500 studs](/monel-k500-fasteners/) are the stronger choice."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Analyser: nickel 63% or more, copper 28–34% and iron 2.5% at most. Titanium means K-500.",
+          "Weigh one piece. At 8.8 g/cm³ it is about 10% heavier than the same flange in 316L.",
+          "Mistake: rejecting a lot because the magnet holds.",
+          "Mistake: \"Monel flange\" with no number. 400, R-405 and K-500 are all Monel.",
+          "Mistake: welding over cutting oil or marking paint. Clean the metal first."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.specialmetals.com/documents/technical-bulletins/monel-alloy-400.pdf",
+      "https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-c-276.pdf",
+      "https://standards.iteh.ai/catalog/standards/astm/9974496d-6dd9-4789-914a-8346381f5981/astm-b564-22",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/nickel-200-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "When Is Nickel 200 the Right Flange?",
+        "paragraphs": [
+          "For caustic soda, and for products that must stay clean, as long as the metal stays at or below 315 °C. Order it to ASTM B564, UNS N02200 (2.4060 or 2.4066 in Europe). The class table is Group 3.2 of ASME B16.5. Above 315 °C the answer is [Nickel 201](/flanges/nickel-201-flange/), and that page explains why."
+        ]
+      },
+      {
+        "h2": "How Slowly Does Caustic Soda Attack It?",
+        "paragraphs": ["Very slowly. Even at 75% strength and 205 °C the loss was 0.02 mm a year:"],
+        "table": {
+          "caption": "Nickel 200 in caustic soda, mm a year. Laboratory and plant tests published by Special Metals",
+          "compact": true,
+          "head": ["Caustic soda", "Temperature", "Loss"],
+          "rows": [
+            ["4%", "Room", "0.001"],
+            ["14%, evaporator", "90 °C", "0.0005"],
+            ["50%, storage tank", "55–75 °C", "0.0005"],
+            ["50%", "130 °C", "0.028"],
+            ["50%", "150 °C", "0.010"],
+            ["75%", "120 °C", "0.025"],
+            ["75%", "205 °C", "0.02"]
+          ]
+        },
+        "bullets": [
+          "The longer tests often show less loss than the short ones, because a black oxide film grows on the metal and protects it.",
+          "Chlorates and some sulphur compounds in the caustic speed the attack up. Give both figures with the enquiry."
+        ]
+      },
+      {
+        "h2": "Can Nickel 200 Take Bleach, Salt and Acids?",
+        "paragraphs": ["Salt yes, bleach only when it is weak, acids only without air."],
+        "bullets": [
+          "Salt: no stress cracking in any chloride salt. That is its great advantage over 304L and 316L.",
+          "Bleach: 0.02 mm a year at 500 ppm chlorine and 25 °C. The maker sets 500 ppm as the limit for continuous contact, and about 3 g/l if the line is rinsed afterwards.",
+          "Ferric, cupric and mercuric chloride: very corrosive. Keep nickel out.",
+          "Acetic acid with air in it: 1 mm a year at 5% strength and 10 mm at 85%, at room temperature.",
+          "Ammonia water above 1%: can attack fast. Dry ammonia does no harm.",
+          "Seawater: excellent when it flows, local attack when it stands still."
+        ]
+      },
+      {
+        "h2": "Why Do Food, Fibre and Phenol Plants Use It?",
+        "paragraphs": [
+          "For the product, not for the pipe. Special Metals names foods, synthetic fibres and caustic as cases where nickel keeps the product pure. Phenol is often stored and shipped in nickel-clad tanks, because the nickel keeps it clean and stops discoloration.",
+          "If that is your reason, look at the gasket and the bolts too. A steel bolt or a loose flange that drips into the open joint can spoil what the nickel has protected."
+        ]
+      },
+      {
+        "h2": "Is Nickel 200 Magnetic?",
+        "paragraphs": [
+          "Yes, up to 360 °C. So a magnet cannot tell a nickel flange from a painted steel one. Use an analyser. It shows 99% nickel, or it shows iron."
+        ]
+      },
+      {
+        "h2": "How Strong Is a Nickel Flange?",
+        "paragraphs": [
+          "Not very. ASTM B564 asks for 380 MPa tensile and only 105 MPa yield. For F304L the yield minimum is 170 MPa. Nickel 200 has its own pressure table for that reason, Group 3.2. Do not carry a class over from a stainless line without a check.",
+          "Two habits help: a soft gasket that seals at low bolt load, and a torque that is set for nickel. If you need more strength, compare [Inconel 600](/flanges/inconel-600-flange/)."
+        ]
+      },
+      {
+        "h2": "RFQ Line for Nickel 200 Flanges",
+        "paragraphs": [
+          "\"40 weld neck flanges, NPS 3, ASME B16.5 Class 150, raised face, bore for Schedule 40, ASTM B564 UNS N02200, annealed, nickel 99.0% minimum, EN 10204 3.1 certificate. Medium: 50% caustic soda, 90 °C, chlorates ___ ppm.\"",
+          "For sizes above NPS 6 ask for a second price: nickel stub ends with [lap joint flanges](/flanges/lap-joint-flanges/) in steel. Only the stub then needs to be nickel."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Nickel 99.0% or more, iron 0.40% or less, copper 0.25% or less.",
+          "Carbon up to 0.15% is correct for 200. If you need 0.02%, you need 201.",
+          "Joint to steel: Nickel Filler Metal 61 or Electrode 141. Put it in the welding procedure before the flanges arrive.",
+          "Mistake: writing ASTM B160 for a forged flange. B160 is the standard for rod and bar.",
+          "Mistake: \"pure nickel\" with no UNS number.",
+          "Mistake: a grinding disc that was used on steel. The iron stays in the soft surface and rusts."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://www.specialmetals.com/documents/technical-bulletins/nickel-200.pdf",
+      "https://standards.iteh.ai/catalog/standards/astm/9974496d-6dd9-4789-914a-8346381f5981/astm-b564-22",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/titanium-grade-1-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "Who Needs a Titanium Grade 1 Flange?",
+        "paragraphs": [
+          "Very few lines need a solid one. Grade 1 is the softest pure titanium, with half the yield strength of Grade 2, and it is not more corrosion resistant. Its strong point is that it can be formed. So it belongs in stub ends, flared laps and linings, with a stronger metal behind it.",
+          "If your drawing does ask for a solid flange, order it to ASTM B381 F-1, UNS R50250, and let your engineer check the thickness. For most pipe flanges [titanium Grade 2](/flanges/titanium-grade-2-flange/) is the better start."
+        ]
+      },
+      {
+        "h2": "What Does Half the Yield Strength Mean?",
+        "paragraphs": [
+          "A Grade 1 flange starts to bend for good at about half the load. ASME B16.5 will not warn you. The list we checked, from an edition before 2020, has no titanium in it at all:"
+        ],
+        "table": {
+          "caption": "Minimum strength of titanium forgings, ASTM B381-21",
+          "compact": true,
+          "head": ["Grade", "Tensile, MPa", "Yield, MPa", "Stretch"],
+          "rows": [
+            ["F-1", "240", "138", "24%"],
+            ["F-2", "345", "275", "20%"],
+            ["F-12", "483", "345", "18%"],
+            ["F-5", "895", "828", "10%"]
+          ]
+        },
+        "bullets": [
+          "[Grade 12](/flanges/titanium-grade-12-flange/) and [Grade 5](/flanges/titanium-grade-5-flange/) are in the table for scale. They are different metals with other uses."
+        ]
+      },
+      {
+        "h2": "Where Is the Softness an Advantage?",
+        "bullets": [
+          "Stub ends and laps: ATI ranks Grades 1, 11 and 17 as the easiest titanium to form. That is what a lap needs when it is turned over.",
+          "Linings: thin Grade 1 sheet over a steel flange face, where only the wetted side has to be titanium.",
+          "The other side of softness: a gasket face in Grade 1 takes scratches easily. Keep the covers on until the joint is made."
+        ]
+      },
+      {
+        "h2": "Does Grade 1 Resist Salt Water Better Than Grade 2?",
+        "paragraphs": [
+          "No. ATI gives one limit for Grades 1 to 4: no crevice corrosion below 80 °C, at any pH. Above that the answer is palladium. Grade 11 is Grade 1 with 0.12–0.25% palladium, and it holds up to 250 °C if the pH stays above 1. The stronger version with palladium is [Grade 7](/flanges/titanium-grade-7-flange/).",
+          "There is one small plus. Soft titanium suffers less from hydrogen. ATI says that hydrogen is usually picked up above 80 °C, when the titanium touches an active metal or the pH is below 3 or above 12."
+        ]
+      },
+      {
+        "h2": "Can One Certificate Cover Grade 1 and Grade 2?",
+        "paragraphs": [
+          "Sometimes. The chemical limits of Grade 1 are the tighter ones: oxygen 0.18% and iron 0.20%, against 0.25% and 0.30% for Grade 2. So every Grade 1 heat passes the Grade 2 chemistry. Strength decides: the heat must also reach 345 MPa tensile and 275 MPa yield.",
+          "Ask the mill before it starts. A dual certificate lets you use one stock for laps and for solid flanges."
+        ]
+      },
+      {
+        "h2": "RFQ Line for Grade 1 Stub End Sets",
+        "paragraphs": [
+          "\"200 sets, NPS 3, Class 150: stub end in titanium Grade 1 to ASTM B363, Schedule 10S, long pattern to ASME B16.9, gasket face machined, with lap joint flange to ASME B16.5, ASTM A105, painted. EN 10204 3.1 certificate for both parts.\"",
+          "The loose steel flange carries the bolts and has a normal class rating. See [lap joint flanges](/flanges/lap-joint-flanges/) for the fit between the two parts."
+        ]
+      },
+      {
+        "h2": "Welding a Titanium Stub End",
+        "paragraphs": [
+          "TIG with pure argon, also behind the torch: ATI recommends a trailing shield. The metal must be free of oil and grease. It needs no preheating and no heat treatment afterwards. Titanium also sticks to other metals more easily than stainless steel does, so do not let a steel clamp slide over the lap."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Oxygen 0.18% and iron 0.20% at most, from the certificate.",
+          "A handheld analyser cannot separate Grade 1 from Grade 2. Both read as titanium, and the difference is oxygen. Match the heat numbers instead.",
+          "Mistake: writing \"F1\" without B381. ASTM A182 F1 is a carbon-molybdenum steel.",
+          "Mistake: taking the bolt load or the thickness from a Grade 2 calculation.",
+          "Mistake: \"pure titanium\" as the whole material line. Grades 1 to 4 are all pure titanium."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://standards.iteh.ai/catalog/standards/astm/a4e1494c-76aa-4149-b65b-87ad47e46fbf/astm-b381-21",
+      "https://www.atimaterials.com/Products/Documents/datasheets/titanium/alloyed/ati_corrosion_resistant_titanium%20_alloys_tds_en5.pdf",
+      "https://www.rolledalloys.com/articles/titanium-grades-and-relative-properties/",
+      "https://store.astm.org/standards/b363",
+      "https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/titanium-grade-5-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "Is Grade 5 a Normal Material for Pipe Flanges?",
+        "paragraphs": [
+          "No. For a pipeline Grade 2 is the usual titanium. Grade 5 (Ti-6Al-4V, UNS R56400) is an alloy for parts where every kilogram counts. Rolled Alloys names turbine discs and rings, aircraft parts, fasteners and chemical process equipment. Order forgings to ASTM B381 F-5. ASME B16.5 has no group for it, so a class number gives you the dimensions and your engineer gives the pressure."
+        ]
+      },
+      {
+        "h2": "How Strong Is It for Its Weight?",
+        "paragraphs": [
+          "Divide the yield strength by the density and Grade 5 leads every other flange metal on this list:"
+        ],
+        "table": {
+          "caption": "Minimum yield strength against weight. Worked out by us from ASTM and AMS minimums and the makers' densities",
+          "compact": true,
+          "head": ["Metal", "Yield, MPa", "Density", "Ratio"],
+          "rows": [
+            ["Titanium Grade 5", "828", "4.43", "187"],
+            ["Inconel 718, aged", "1034", "8.19", "126"],
+            ["Super duplex F55", "550", "7.8", "71"],
+            ["Titanium Grade 2", "275", "4.51", "61"],
+            ["F316L", "170", "8.0", "21"]
+          ]
+        },
+        "bullets": [
+          "Density is in g/cm³. The ratio only compares strength with weight. It says nothing about corrosion or stiffness: titanium is about half as stiff as steel."
+        ]
+      },
+      {
+        "h2": "Does ASTM B381 Guarantee This Strength for Every Size?",
+        "paragraphs": [
+          "No, and that is easy to miss. The strength table of B381 applies to forgings with a cross section of up to 1,935 mm² (3 square inches). Above that, the figures have to be agreed between buyer and maker. Many flanges are above it:"
+        ],
+        "table": {
+          "caption": "Cross section of the flange ring in mm², weld neck, Schedule 40 bore. Worked out by us from the ASME B16.5 dimensions",
+          "compact": true,
+          "head": ["Size", "Class 150", "Class 300", "Class 600"],
+          "rows": [
+            ["NPS 2", "853", "1,164", "1,429"],
+            ["NPS 4", "1,526", "2,429", "3,843"],
+            ["NPS 6", "1,606", "3,037", "5,456"],
+            ["NPS 8", "2,035", "3,661", "6,736"]
+          ]
+        },
+        "bullets": [
+          "In Class 150 the limit is passed at NPS 8, and in Classes 300 and 600 at NPS 4. The rough forging is larger still.",
+          "So write the strength you need into the order, and say where the test piece comes from: the thickest part of the flange."
+        ]
+      },
+      {
+        "h2": "Annealed, or Solution Treated and Aged?",
+        "paragraphs": [
+          "Annealed. The B381 figures are for annealed forgings, and the gain from ageing is small: typical bar goes from 951–1069 MPa to 1034–1186 MPa tensile. Rolled Alloys adds that sections over 25 mm may not reach the full properties, because the alloy does not harden deep enough. In Class 300 the ring of an NPS 4 flange is already 32 mm thick."
+        ]
+      },
+      {
+        "h2": "Which Fluids Attack or Crack Grade 5?",
+        "bullets": [
+          "Attack, sometimes quickly: hydrofluoric, hydrochloric, sulphuric and phosphoric acid.",
+          "Cracking: methanol, and red fuming nitric acid. In hot chlorides Grade 5 can crack too, although Rolled Alloys places it among the better titanium alloys.",
+          "Hydrogen: strong titanium alloys are more sensitive to it than Grades 1 and 2. Take care above 80 °C where the flange touches an active metal or is under cathodic protection.",
+          "For acids and brine in a plant compare [Grade 2](/flanges/titanium-grade-2-flange/) and [Grade 7](/flanges/titanium-grade-7-flange/) first."
+        ]
+      },
+      {
+        "h2": "How Hot Can It Run, and What About Grade 23?",
+        "paragraphs": [
+          "Grade 5 keeps high strength up to 316 °C and is used up to 399 °C. For more heat you need a nickel alloy such as [Inconel 718](/flanges/inconel-718-flange/).",
+          "Grade 23 is the same alloy with less oxygen (0.13% instead of 0.20%) and a little less strength: 828 MPa tensile and 759 MPa yield. Rolled Alloys names medical implants as its main use. For a flange take it only if the drawing asks for it."
+        ]
+      },
+      {
+        "h2": "RFQ Line for Grade 5 Flanges",
+        "paragraphs": [
+          "\"10 blind flanges to drawing ___, dimensions to ASME B16.5 NPS 4 Class 600, ASTM B381 F-5 (UNS R56400), annealed, 895 MPa tensile and 828 MPa yield minimum in the full section, tested from the thickest part, ultrasonic test, rating by purchaser, EN 10204 3.1 certificate.\"",
+          "Bolts are part of the same calculation. [Grade 5 fasteners](/titanium-grade-5-fasteners/) save weight, but they stretch more than steel bolts under the same load."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Analyser: aluminium 5.5–6.75% and vanadium 3.5–4.5%. Pure titanium has neither.",
+          "Oxygen 0.20% and iron 0.40% at most, from the certificate.",
+          "Mistake: writing \"F5\" without B381. ASTM A182 F5 is a steel with 5% chromium, and that is what you may get.",
+          "Mistake: silver-plated bolts in a marine joint. Rolled Alloys warns that silver bonds with chlorine there.",
+          "Mistake: a methanol test or flush through Grade 5 parts."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://standards.iteh.ai/catalog/standards/astm/a4e1494c-76aa-4149-b65b-87ad47e46fbf/astm-b381-21",
+      "https://www.rolledalloys.com/wp-content/uploads/6AL4V_Data-sheet.pdf",
+      "https://www.rolledalloys.com/articles/titanium-grades-and-relative-properties/",
+      "https://www.atimaterials.com/Products/Documents/datasheets/titanium/alloyed/ati_corrosion_resistant_titanium%20_alloys_tds_en5.pdf",
+      "https://www.rolledalloys.com/wp-content/uploads/718vsAMSvsAPI-6A_USA.pdf",
+      "https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24",
+      "https://www.wermac.org/flanges/dimensions_welding-neck-flanges_asme-b16-5.html",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
+    ]
+  },
+  'flanges/titanium-grade-7-flange': {
+    "updated": "2026-12-25",
+    "sections": [
+      {
+        "h2": "When Do You Need Grade 7 and Not Grade 2?",
+        "paragraphs": [
+          "When hot salt water or acid brine sits under the gasket. Pure titanium is normally safe there below 80 °C. Titanium with palladium is normally safe up to 250 °C, as long as the pH stays above 1. The strength is the same, so Grade 7 buys corrosion resistance and nothing else.",
+          "Order it to ASTM B381 F-7, UNS R52400. Like all titanium it has no pressure group in the ASME B16.5 list we checked, so the rating comes from your engineer."
+        ]
+      },
+      {
+        "h2": "Grade 7, 11, 16 or 17?",
+        "paragraphs": [
+          "Four grades hold palladium, and ATI gives all four the same temperature limit. They differ in strength and in the amount of palladium:"
+        ],
+        "table": {
+          "caption": "Titanium with palladium against Grade 2. ASTM B381-21 minimums, crevice limits from ATI",
+          "compact": true,
+          "head": ["Grade", "Palladium", "Yield, MPa", "Crevice limit"],
+          "rows": [
+            ["F-2", "None", "275", "80 °C, any pH"],
+            ["F-7", "0.12–0.25%", "275", "250 °C, pH > 1"],
+            ["F-16", "0.04–0.08%", "275", "250 °C, pH > 1"],
+            ["F-11", "0.12–0.25%", "138", "250 °C, pH > 1"],
+            ["F-17", "0.04–0.08%", "138", "250 °C, pH > 1"]
+          ]
+        },
+        "bullets": [
+          "Grade 16 has the strength of Grade 7 with about a third of the palladium. If your specification allows it, ask for both on one quotation.",
+          "[Grade 12](/flanges/titanium-grade-12-flange/) goes another way, with nickel and molybdenum instead of palladium."
+        ]
+      },
+      {
+        "h2": "How Much Palladium Is in One Flange?",
+        "paragraphs": [
+          "Only a few grams, but it is a precious metal. The design changes that figure more than the grade does:"
+        ],
+        "table": {
+          "caption": "Palladium in one finished piece, Class 150, Schedule 10S. Worked out by us from the weights and the ASTM limits",
+          "compact": true,
+          "head": ["Piece", "NPS 4", "NPS 8"],
+          "rows": [
+            ["Solid weld neck, Grade 7", "4.5–9.3 g", "10.9–22.8 g"],
+            ["Stub end, Grade 7", "1.1–2.3 g", "3.3–6.9 g"],
+            ["Stub end, Grade 16", "0.4–0.7 g", "1.1–2.2 g"]
+          ]
+        },
+        "bullets": [
+          "A stub end with a steel [lap joint flange](/flanges/lap-joint-flanges/) puts the palladium only where the brine is."
+        ]
+      },
+      {
+        "h2": "Does the Whole Line Have to Be Grade 7?",
+        "paragraphs": [
+          "Ask your engineer. Crevice corrosion needs a tight gap, and in a pipeline the gaps are at the gaskets, the threads and under deposits. A plain pipe wall has none. So a line can have [Grade 2](/flanges/titanium-grade-2-flange/) pipe with Grade 7 flanges or stub ends, if the welding procedure covers the mix.",
+          "The weld is part of the answer. Welded with plain Grade 2 filler, it holds less palladium than the flange. State the filler on the order."
+        ]
+      },
+      {
+        "h2": "Does Grade 7 Resist Reducing Acids?",
+        "paragraphs": [
+          "Better than Grade 2, says Rolled Alloys, but do not read that as a free pass. ATI still rules titanium out for fluorides, strong reducing acids, very strong caustic and dry chlorine, and for pure oxygen, where it can burn. Send the acid, its strength and the highest temperature with the enquiry. If the acid is new to your plant, run a coupon test first."
+        ]
+      },
+      {
+        "h2": "RFQ Line for Grade 7 Flanges",
+        "paragraphs": [
+          "\"24 weld neck flanges, NPS 4, dimensions to ASME B16.5 Class 150, raised face, bore for Schedule 10S, ASTM B381 F-7 / F-7H (UNS R52400), annealed, palladium on the certificate, design ___ bar at ___ °C, rating by purchaser, EN 10204 3.1. Medium: brine, ___ °C, pH ___.\"",
+          "F-7H is the same metal with 400 MPa guaranteed tensile strength instead of 345. Asking for both on one certificate gives your engineer the higher figure."
+        ]
+      },
+      {
+        "h2": "Checks on Arrival and Common Mistakes",
+        "bullets": [
+          "Palladium 0.12–0.25% on the certificate, for every heat. It is the only thing you are paying extra for.",
+          "Mark Grade 7 pieces as soon as they arrive. They look and weigh the same as Grade 2, and nobody can sort them by eye later.",
+          "Ask for palladium in the PMI report. \"Titanium\" alone proves nothing.",
+          "Mistake: buying Grade 7 because it sounds stronger.",
+          "Mistake: \"F7\" or \"Gr. 7\" without ASTM B381. In ASTM A193 and A194, B7 and 7 are steel bolts and nuts."
+        ],
+        "cta": {
+          "label": "Request a flange quotation",
+          "href": "/contact-us/"
+        }
+      }
+    ],
+    "sources": [
+      "https://standards.iteh.ai/catalog/standards/astm/a4e1494c-76aa-4149-b65b-87ad47e46fbf/astm-b381-21",
+      "https://www.atimaterials.com/Products/Documents/datasheets/titanium/alloyed/ati_corrosion_resistant_titanium%20_alloys_tds_en5.pdf",
+      "https://www.rolledalloys.com/articles/titanium-grades-and-relative-properties/",
+      "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"
     ]
   },
 };

@@ -165,7 +165,7 @@ export const PIPE_GUIDES = {
           'Chlorides, such as brine, seawater spray or chloride cleaning agents: 304 has no molybdenum, so move to [316](/316-stainless-steel-pipe/) or 316L.',
         ],
         subsections: [{ h3: 'Dual certification', paragraphs: [
-          'Pipe that satisfies the limits of both TP304 and TP304L is often certified with both grade names. If your specification asks for dual certification, write TP304/304L on the enquiry.',
+          'Pipe that satisfies the limits of both TP304 and TP304L is often certified with both grade names. If your specification asks for dual certification, write TP304/304L on the enquiry. The [304 pipe fittings](/304-stainless-steel-pipe-fittings/) for the same line can be ordered as WP304/WP304L.',
         ] }],
         cta: CTA,
       },

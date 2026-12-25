@@ -663,7 +663,7 @@ export const FASTENER_GUIDES = {
         },
         bullets: [
           'The hot-finished range excludes hexagons over 2-1/8 in and angles.',
-          'Where cold-drawn 400 is not strong enough, [Monel K-500 fasteners](/monel-k500-fasteners/), the age-hardenable nickel-copper alloy, are the usual step up.',
+          'Where cold-drawn 400 is not strong enough, [Monel K-500 fasteners](/monel-k500-fasteners/), the age-hardenable nickel-copper alloy, are the usual step up. The flange itself is another question: see [Monel K-500 flanges](/flanges/monel-k500-flange/).',
         ],
       },
       {
@@ -744,7 +744,7 @@ export const FASTENER_GUIDES = {
         ],
         bullets: [
           'ISO 3506-1 notes that all duplex grades show better stress-corrosion cracking resistance than the austenitic grades A1 to A5.',
-          'Which one when: 2205 for chloride service where 316 is at risk of stress-corrosion cracking; [lean duplex 2304](/duplex-2304-fasteners/) where 316L-level corrosion resistance is enough; [super duplex S32760](/super-duplex-s32760-fasteners/) where PREN above 40 is specified. Flanges: [duplex 2205 flanges](/duplex-2205-f51-f60-flange/).',
+          'Which one when: 2205 for chloride service where 316 is at risk of stress-corrosion cracking; [lean duplex 2304](/duplex-2304-fasteners/) where 316L-level corrosion resistance is enough; [super duplex S32760](/super-duplex-s32760-fasteners/) where PREN above 40 is specified. Flanges: [duplex 2205 flanges](/duplex-2205-f51-f60-flange/) and [duplex 2304 flanges](/flanges/duplex-2304-flange/).',
         ],
       },
       {
@@ -890,7 +890,7 @@ export const FASTENER_GUIDES = {
           'Rolled Alloys advises avoiding prolonged exposure above 572 °F (300 °C), because it causes a substantial reduction in toughness. That is lower than the 600 °F (316 °C) ASME limit ATI gives for duplex 2205, so check the design temperature against the super duplex figure.',
         ],
         bullets: [
-          'Which one when: S32760 where PREN above 40 is specified, such as aggressive chloride service; [duplex 2205](/duplex-2205-fasteners/) (typical PREN about 35 to 36, per ATI) where that margin is not needed; [super duplex 2507 fasteners](/super-duplex-2507-fasteners/) where the specification names S32750; [Inconel 625](/inconel-625-fasteners/) where the joint runs hot. Matching flanges: [S32760 flanges](/flanges/super-duplex-s32760-flange/).',
+          'Which one when: S32760 where PREN above 40 is specified, such as aggressive chloride service; [duplex 2205](/duplex-2205-fasteners/) (typical PREN about 35 to 36, per ATI) where that margin is not needed; [super duplex 2507 fasteners](/super-duplex-2507-fasteners/) where the specification names S32750; [Inconel 625](/inconel-625-fasteners/) where the joint runs hot. Matching flanges: [S32760 flanges](/flanges/super-duplex-s32760-flange/) and [F53 / F55 flanges](/duplex-2507-f53-f55-flange/).',
         ],
       },
       {
@@ -1016,7 +1016,7 @@ export const FASTENER_GUIDES = {
         ],
         bullets: [
           'Which one when: match the bolting to the equipment alloy, so an 825 vessel or [825 flange](/flanges/incoloy-825-flange/) gets 825 studs; step up to [Hastelloy C276](/hastelloy-c276-fasteners/) where pitting is the main risk, since C-276 carries 15.0–17.0% molybdenum against 2.5–3.5% in 825.',
-          'For seawater bolting, compare [Inconel 625 fasteners](/inconel-625-fasteners/).',
+          'For seawater bolting, compare [Inconel 625 fasteners](/inconel-625-fasteners/). For forged parts in the age-hardened version of 825, see [Incoloy 925 flanges](/flanges/incoloy-925-flange/).',
         ],
       },
       {

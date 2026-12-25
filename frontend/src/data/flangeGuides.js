@@ -16,7 +16,7 @@ export const FLANGE_GUIDES = {
       {
         h2: 'Why a Weld Neck Flange Has a Tapered Hub',
         paragraphs: [
-          'A weld neck flange is joined to the pipe by a full-penetration butt weld at the end of a long tapered hub. The taper carries bending and thermal stress gradually from the flange ring into the pipe wall, which is why this type is the usual choice for high pressure, high or cycling temperature and lines that see vibration.',
+          'A weld neck flange is joined to the pipe by a full-penetration butt weld at the end of a long tapered hub. The taper carries bending and thermal stress gradually from the flange ring into the pipe wall, which is why this type is the usual choice for high pressure, high or cycling temperature and lines that see vibration. Hub lengths for NPS 1 to 8 are in the table on the [flanges with hub](/stainless-steel-flanges-with-hub/) page.',
           'Because the joint is a butt weld, it can be examined by radiography or ultrasonic testing like any other pipe weld. A slip-on or socket-weld flange is attached with fillet welds, which are checked on the surface only.',
         ],
       },
@@ -66,7 +66,7 @@ export const FLANGE_GUIDES = {
         h2: 'How a Slip-On Flange Is Fitted',
         paragraphs: [
           'A slip-on flange slides over the outside of the pipe and is held by two fillet welds: one around the back of the hub and one inside the bore. The pipe end is stopped short of the flange face so that the inner weld stays clear of the gasket seating surface.',
-          'Sliding the flange along the pipe makes final alignment easy, and the flange needs no hub taper, so it is lighter and quicker to fit than a [weld neck flange](/flanges/weld-neck-flanges/). The trade-off is that two fillet welds are less able to resist fatigue than one butt weld, and they can only be inspected on the surface.',
+          'Sliding the flange along the pipe makes final alignment easy, and the flange needs no hub taper, so it is lighter and quicker to fit than a [weld neck flange](/flanges/weld-neck-flanges/). The trade-off is that two fillet welds are less able to resist fatigue than one butt weld, and they can only be inspected on the surface. The hub is also short: 33.6 mm through the hub at NPS 4 Class 150, against 76.6 mm for a weld neck ([hub lengths compared](/stainless-steel-flanges-with-hub/)).',
         ],
       },
       {
@@ -117,7 +117,7 @@ export const FLANGE_GUIDES = {
       {
         h2: 'Forged or Plate: Material Forms ASME B16.5 Allows',
         paragraphs: [
-          'ASME B16.5 limits flanges to cast or forged material, with one exception: blind flanges, and certain reducing flanges, may also be made from plate. The two routes use different ASTM material specifications, so the specification on the order decides which one is supplied.',
+          'ASME B16.5 limits flanges to cast or forged material, with one exception: blind flanges, and certain reducing flanges, may also be made from plate. The two routes use different ASTM material specifications, so the specification on the order decides which one is supplied. For [Nickel 201](/flanges/nickel-201-flange/) and [Inconel 601](/flanges/inconel-601-flange/) plate is often the simpler way to a blind, because ASTM B564 lists neither of them as a forging.',
         ],
         table: {
           caption: 'Stainless blind flange material forms and their ASTM specifications',
@@ -257,7 +257,7 @@ export const FLANGE_GUIDES = {
         h2: 'A Two-Part Joint: Stub End and Loose Flange',
         paragraphs: [
           'A lap joint flange is never welded. It slides over a stub end, a short pipe piece with a flared lap that is butt-welded to the line, and it clamps the lap against the gasket when the bolts are tightened. The flange can turn on the pipe, so bolt holes line up with a pump or vessel nozzle without rotating the pipework.',
-          'Only the stub end is wetted. On a stainless line, specifiers sometimes choose a different material for the backing flange than for the stub end; state the material of each part separately on the enquiry.',
+          'Only the stub end is wetted. On a stainless line, specifiers sometimes choose a different material for the backing flange than for the stub end; state the material of each part separately on the enquiry. For costly alloys we worked out both designs in kilograms: see [titanium Grade 2 flanges](/flanges/titanium-grade-2-flange/) and [alloy 28 flanges](/flanges/alloy-28-flange/).',
         ],
       },
       {
@@ -607,7 +607,7 @@ export const FLANGE_GUIDES = {
           'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with chemistry from a NABL-accredited laboratory.',
         ],
         paragraphs: [
-          'For chloride, high-temperature and nickel alloy service, see [duplex 2205 flanges](/duplex-2205-f51-f60-flange/), [SS 310S flanges](/flanges/ss-310s-flange/) and [Inconel 625 flanges](/inconel-625-flanges/). Every type and material is listed on the [flanges](/flanges/) page.',
+          'For chlorides see [duplex 2205 flanges](/duplex-2205-f51-f60-flange/); for sulphuric acid [904L flanges](/904l-stainless-steel-flange/); for lines that stay hot [347](/347-stainless-steel-flange/), [347H](/347h-stainless-steel-flange/) or [310S flanges](/flanges/ss-310s-flange/); and for nickel alloy service [Inconel 625 flanges](/inconel-625-flanges/). Every type and material is listed on the [flanges](/flanges/) page.',
         ],
         cta: CTA,
       },
@@ -665,7 +665,7 @@ export const FLANGE_GUIDES = {
           'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, and every piece gets a PMI check.',
         ],
         paragraphs: [
-          'For seawater duty beyond 2205, see [super duplex 2507 flanges](/duplex-2507-f53-f55-flange/). Matching [duplex pipe fittings](/duplex-pipe-fittings/) and all [duplex 2205 products](/duplex-2205-products/) are listed separately.',
+          'For seawater duty beyond 2205, see [super duplex 2507 flanges](/duplex-2507-f53-f55-flange/). Where 316L resists the pitting but cracks, compare [duplex 2304 flanges](/flanges/duplex-2304-flange/). Matching [duplex pipe fittings](/duplex-pipe-fittings/) and all [duplex 2205 products](/duplex-2205-products/) are listed separately.',
         ],
         cta: CTA,
       },

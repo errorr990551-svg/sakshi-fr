@@ -328,11 +328,12 @@ export const CATEGORY_GUIDES = {
   // /flanges/ hub, written 8 Dec 2026 for "flanges manufacturers in mumbai" and "flange manufacturer near me";
   // forged-flange section added 9 Dec 2026 for "forged flanges manufacturer in mumbai / in india".
   flanges: {
-    updated: '2026-12-09',
+    updated: '2026-12-25',
     sources: [
       'https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24',
       'https://store.astm.org/b0564-25.html',
       'https://store.astm.org/b0462-26.html',
+      'https://www.wermac.org/flanges/list_material_specifications_astm_asme.html',
     ],
     sections: [
       {
@@ -376,7 +377,43 @@ export const CATEGORY_GUIDES = {
         },
       },
       {
+        h2: 'Which Special Flange Alloys Have a Pressure Class?',
+        paragraphs: [
+          'A class such as 150 or 300 stands for a pressure only when ASME B16.5 lists the alloy. The standard sorts its alloys into material groups, and each group has its own pressure table. For an alloy in no group it gives the shape only, and your engineer sets the pressure. Check this before you copy a class from an old steel line.',
+        ],
+        table: {
+          caption: 'Special flange alloys: forging standard and ASME B16.5 material group',
+          head: ['Flange', 'Forging standard and grade', 'B16.5 group'],
+          rows: [
+            ['[P11 pipe flanges](/p11-flanges/)', 'ASTM A182 F11 Class 2', '1.9'],
+            ['[SS 317 and 317L](/flanges/ss-317-flange/)', 'ASTM A182 F317, F317L', '2.2 and 2.3'],
+            ['[SS 347](/347-stainless-steel-flange/)', 'ASTM A182 F347', '2.5'],
+            ['[SS 347H](/347h-stainless-steel-flange/)', 'ASTM A182 F347H', '2.5'],
+            ['[904L](/904l-stainless-steel-flange/)', 'ASTM A182 F904L', '3.11, for bar and plate'],
+            ['[Nickel 201](/flanges/nickel-201-flange/)', 'ISO 9725; not in ASTM B564', '3.3, for plate'],
+            ['[Hastelloy B, C and X](/hastelloy-flanges/)', 'ASTM B564 or B462 (B and C grades)', '3.7, 3.8 and 3.9'],
+            ['[Incoloy 800HT](/flanges/incoloy-800ht-flange/)', 'ASTM B564 N08811', '3.15, as N08810'],
+            ['[316Ti](/316ti-stainless-steel-flange/)', 'ASTM A182 F316Ti', 'None'],
+            ['[17-4 PH](/17-4-ph-steel-flange/)', 'ASTM A705 Type 630', 'None'],
+            ['[Duplex 2304](/flanges/duplex-2304-flange/)', 'ASTM A182 F68', 'None'],
+            ['[Monel K-500](/flanges/monel-k500-flange/)', 'ASTM B865', 'None'],
+            ['[Inconel 601](/flanges/inconel-601-flange/)', 'ISO 9725; not in ASTM B564', 'None'],
+            ['[Inconel 617](/flanges/inconel-617-flange/)', 'ASTM B564 N06617', 'None'],
+            ['[Incoloy 925](/flanges/incoloy-925-flange/)', 'ASTM B637 N09925', 'None'],
+            ['[Alloy 28](/flanges/alloy-28-flange/)', 'No ASTM forging standard', 'None'],
+            ['[Titanium Grade 2](/flanges/titanium-grade-2-flange/)', 'ASTM B381 F-2', 'None'],
+          ],
+        },
+        bullets: [
+          'In a group: order by class, and read the pressure at your design temperature in the table of that group.',
+          'In no group: compare a listed grade first, or a stub end in the alloy with a loose steel flange that keeps its own class. Each page above says which of the two fits.',
+        ],
+      },
+      {
         h2: 'Flange Types',
+        paragraphs: [
+          'Every type below except the blind has a hub, the raised collar around the bore. The [flanges with hub](/stainless-steel-flanges-with-hub/) page gives the hub lengths in mm, so you can check a drawing or a delivery.',
+        ],
         bullets: [
           '[Weld neck](/flanges/weld-neck-flanges/): butt-welded through a tapered hub, for high pressure and cycling temperature.',
           '[Slip-on](/flanges/slip-on-flanges/): slides over the pipe and is fillet-welded inside and out, for lower-pressure lines.',

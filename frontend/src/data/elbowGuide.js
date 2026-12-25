@@ -51,7 +51,7 @@ export const ELBOW_GUIDE = {
         'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, and every piece gets a PMI check.',
       ],
       paragraphs: [
-        'Related: [forged 90° elbows](/forged-fittings/90-degree-elbow/), [electropolished 90° elbows](/electropolished-pipe-fittings/electropolished-90-degree-elbow/), [stainless steel tees](/stainless-steel-tee/), all [buttweld fittings](/buttweld-fittings/), and wall thicknesses on the [pipe schedule chart](/pipe-schedule-chart/).',
+        'Related: [forged 90° elbows](/forged-fittings/90-degree-elbow/), [electropolished 90° elbows](/electropolished-pipe-fittings/electropolished-90-degree-elbow/), [stainless steel tees](/stainless-steel-tee/), [304 pipe fittings](/304-stainless-steel-pipe-fittings/), all [buttweld fittings](/buttweld-fittings/), and wall thicknesses on the [pipe schedule chart](/pipe-schedule-chart/).',
       ],
       cta: {
         label: 'Request an elbow quotation',

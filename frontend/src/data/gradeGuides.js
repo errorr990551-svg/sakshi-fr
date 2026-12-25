@@ -92,7 +92,7 @@ export const GRADE_GUIDES = {
           'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with a PMI check on every piece.',
         ],
         paragraphs: [
-          'Matching pipe: [316 stainless steel pipe](/316-stainless-steel-pipe/). Dimensions and the B16.5 background: [ASME B16.5 flange dimensions and pressure ratings](/blog/asme-b16-5-flange-dimensions-pressure-ratings/).',
+          'For 3 to 4% molybdenum in the same pressure group, see [SS 317 flanges](/flanges/ss-317-flange/). Matching pipe: [316 stainless steel pipe](/316-stainless-steel-pipe/). Dimensions and the B16.5 background: [ASME B16.5 flange dimensions and pressure ratings](/blog/asme-b16-5-flange-dimensions-pressure-ratings/).',
         ],
         cta: CTA,
       },
@@ -175,7 +175,7 @@ export const GRADE_GUIDES = {
           'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with a PMI check on every piece.',
         ],
         paragraphs: [
-          'Comparing with F316 at the same class: [316 flange ratings](/316-stainless-steel-flange/). Matching pipe: [316L stainless steel pipe](/316l-stainless-steel-pipe/). Flange sizes in mm: [flange dimension chart](/flange-dimension-chart/).',
+          'If the drawing names 1.4571 or 316Ti, read [316Ti flanges](/316ti-stainless-steel-flange/) first: ASME B16.5 does not list that grade. Comparing with F316 at the same class: [316 flange ratings](/316-stainless-steel-flange/). Matching pipe: [316L stainless steel pipe](/316l-stainless-steel-pipe/). Flange sizes in mm: [flange dimension chart](/flange-dimension-chart/).',
         ],
         cta: CTA,
       },
@@ -299,7 +299,7 @@ export const GRADE_GUIDES = {
           'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with a PMI check on every piece.',
         ],
         paragraphs: [
-          'Matching pipe: [304 pipe](/304-stainless-steel-pipe/) and [304L pipe](/304l-stainless-steel-pipe/). All fitting types: [stainless forged fittings](/stainless-steel-forged-fittings/).',
+          'Butt weld elbows, tees and reducers in 304: [304 stainless steel pipe fittings](/304-stainless-steel-pipe-fittings/). Matching pipe: [304 pipe](/304-stainless-steel-pipe/) and [304L pipe](/304l-stainless-steel-pipe/). All fitting types: [stainless forged fittings](/stainless-steel-forged-fittings/).',
         ],
         cta: CTA_F,
       },

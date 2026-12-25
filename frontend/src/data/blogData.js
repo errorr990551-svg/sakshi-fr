@@ -1382,12 +1382,15 @@ Problems found after installation are expensive to fix.<br />
 
 <ul>
   <li><strong>Group 1.1 (Carbon Steel):</strong> ASTM A105, ASTM A350 Gr. LF2, ASTM A515 Gr. 70.</li>
-  <li><strong>Group 1.9 (Alloy Steel):</strong> ASTM A182 Gr. F11 Class 2 (high-temperature steam lines).</li>
+  <li><strong>Group 1.9 (Alloy Steel):</strong> ASTM A182 Gr. F11 Class 2 (high-temperature steam lines), the flange for <a href="/p11-flanges/">P11 pipe</a>.</li>
   <li><strong>Group 1.10 (Alloy Steel):</strong> ASTM A182 Gr. F22 Class 3 (high-temperature steam lines).</li>
   <li><strong>Group 2.1 (Austenitic SS):</strong> ASTM A182 Gr. F304.</li>
   <li><strong>Group 2.2 (Austenitic SS):</strong> ASTM A182 Gr. F316.</li>
-  <li><strong>Group 2.3 (Austenitic SS, low carbon):</strong> ASTM A182 Gr. F304L, F316L, F317L. These are rated lower than the straight grades.</li>
-  <li><strong>Group 2.8 (Duplex SS):</strong> ASTM A182 Gr. F51 (UNS S31803), F53 (UNS S32750 Super Duplex).</li>
+  <li><strong>Group 2.3 (Austenitic SS, low carbon):</strong> ASTM A182 Gr. F304L, F316L, <a href="/flanges/ss-317-flange/">F317L</a>. These are rated lower than the straight grades.</li>
+  <li><strong>Group 2.5 (Stabilised SS):</strong> ASTM A182 Gr. <a href="/347-stainless-steel-flange/">F347</a> and <a href="/347h-stainless-steel-flange/">F347H</a>.</li>
+  <li><strong>Group 2.8 (Duplex SS):</strong> ASTM A182 Gr. F51 (UNS S31803), <a href="/duplex-2507-f53-f55-flange/">F53</a> (UNS S32750 Super Duplex).</li>
+  <li><strong>Groups 3.7 and 3.8 (Nickel alloys):</strong> the B and the C grades of <a href="/hastelloy-flanges/">Hastelloy</a>.</li>
+  <li><strong>Group 3.11 (High-nickel SS):</strong> <a href="/904l-stainless-steel-flange/">904L</a> (UNS N08904).</li>
 </ul>
 
 <h2>3. ASME B16.5 Class 150 Flange Dimension Reference Table (NPS 1 to NPS 8)</h2>

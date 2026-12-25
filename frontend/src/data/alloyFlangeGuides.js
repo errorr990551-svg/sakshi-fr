@@ -564,7 +564,7 @@ export const ALLOY_FLANGE_GUIDES = {
           'Quantity per size. Each lot comes with an EN 10204 3.1 certificate traced to the heat number, with chemistry from a NABL-accredited laboratory.',
         ],
         paragraphs: [
-          'Compare [Inconel 601 flanges](/flanges/inconel-601-flange/), [Inconel 625 flanges](/flanges/inconel-625-flange/), [Inconel 690 flanges](/flanges/inconel-690-flange/) and [Incoloy 800 flanges](/flanges/incoloy-800-flange/). Flange types start at [weld neck flanges](/flanges/weld-neck-flanges/), and bolts and nuts in the same alloy are on the [Inconel 600 fasteners](/inconel-600-fasteners/) page.',
+          'Compare [Inconel 601 flanges](/flanges/inconel-601-flange/), [Inconel 617 flanges](/flanges/inconel-617-flange/), [Inconel 625 flanges](/flanges/inconel-625-flange/), [Inconel 690 flanges](/flanges/inconel-690-flange/) and [Incoloy 800 flanges](/flanges/incoloy-800-flange/). Flange types start at [weld neck flanges](/flanges/weld-neck-flanges/), and bolts and nuts in the same alloy are on the [Inconel 600 fasteners](/inconel-600-fasteners/) page.',
         ],
         cta: CTA,
       },

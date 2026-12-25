@@ -1342,7 +1342,7 @@ export const FLANGE_GUIDES = {
           "Heat: above 250 °C for long periods 2507 loses toughness. Between 350 and 500 °C it becomes brittle.",
           "Sour gas: ISO 15156 accepts solution annealed 2507 up to 232 °C and 0.20 bar of hydrogen sulphide.",
           "Sour refining: NACE MR0103 sets a hardness limit of 32 HRC.",
-          "Below the sea with cathodic protection: hydrogen can crack it under high stress. Alleima points to DNV-RP-F112, which asks for a fine structure with less than 30 µm between the austenite islands. Ask for that measurement on subsea forgings."
+          "Below the sea with cathodic protection: hydrogen can crack it under high stress. Alleima points to DNV-RP-F112, which recommends a fine structure with less than 30 µm between the austenite islands. Ask for that measurement on subsea forgings."
         ]
       },
       {

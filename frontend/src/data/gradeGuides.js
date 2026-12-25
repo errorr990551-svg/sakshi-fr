@@ -424,7 +424,7 @@ export const GRADE_GUIDES = {
         ],
         "figure": {
           "src": "/diagrams/304-fitting-stamp.svg",
-          "alt": "Elbow stamped MAKER WP304L-S NPS 4 SCH 10S HEAT 12345, with the meaning of each mark",
+          "alt": "Equal tee stamped MAKER WP304L-S NPS 4 SCH 10S HEAT 12345, with the meaning of each mark",
           "width": 640,
           "height": 520,
           "caption": "An example of a stamp. The maker's name and the heat number are made up."

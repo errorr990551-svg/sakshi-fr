@@ -1724,7 +1724,7 @@ export const ALLOY_FLANGE_GUIDES = {
           "Read manganese and nickel with an analyser. About 5% manganese and 1.5% nickel is correct for F69. Goods inwards often takes it for a wrong alloy.",
           "A magnet holds on it, as on every duplex steel. That separates it from 304L and 316L in one second.",
           "Mistake: ordering \"duplex flanges\" with no grade. 2101, 2304, 2205 and 2507 are all duplex.",
-          "Mistake: using 2101 because the drawing says 2205 and both look the same. 2205 has at least 2.5% molybdenum.",
+          "Mistake: sending 2101 where the drawing says 2205. They look the same, but 2205 has at least 2.5% molybdenum.",
           "Mistake: comparing the price per kilogram only. In a designed flange the higher strength can save weight, but a flange to B16.5 dimensions weighs the same in any duplex."
         ],
         "cta": {
@@ -2016,7 +2016,7 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "F44 or Super Duplex: Which Fits Better?",
         "paragraphs": [
-          "Take [super duplex](/duplex-2507-f53-f55-flange/) for pressure and F44 for a wide temperature range. Both have a pitting index of about 43 and both sit in Group 2.8 of ASME B16.5, so the class pressures are the same."
+          "Take [super duplex](/duplex-2507-f53-f55-flange/) for strength and F44 for a wide temperature range. Both have a pitting index of about 43 and both sit in Group 2.8 of ASME B16.5, so the class pressures are the same."
         ],
         "table": {
           "caption": "F44 against F53. ASTM A182-24, Outokumpu, Alleima and Rolled Alloys datasheets",
@@ -2520,7 +2520,7 @@ export const ALLOY_FLANGE_GUIDES = {
         "h2": "What Should a C-276 Flange Order Say?",
         "paragraphs": [
           "UNS N10276 and one standard, ASTM B564 or ASTM B462. In Europe the number is 2.4819. Hastelloy C-276 and Inconel C-276 are two trade names for the same UNS number, so accept either name on the certificate. What must match is N10276, the standard and the heat number on the flange.",
-          "Both standards are correct. Copy the one in your piping class. The class pressure comes from Group 3.8 of ASME B16.5, and the [Hastelloy overview](/hastelloy-flanges/) shows which other grades share that group."
+          "Both standards are correct. Copy the one in your piping class. If it leaves the choice open, take B462, because the B16.5 list we checked names that one. The class pressure comes from Group 3.8 of ASME B16.5, and the [Hastelloy overview](/hastelloy-flanges/) shows which other grades share that group."
         ]
       },
       {
@@ -2570,7 +2570,7 @@ export const ALLOY_FLANGE_GUIDES = {
         "h2": "Where Is the Weak Point of the Joint?",
         "paragraphs": [
           "Under the gasket. In acid ferric chloride the open surface of C-276 stayed free of pits up to 85 °C. In a tight gap attack began at 50 °C. A gasket face is that gap.",
-          "So for hot, acid chloride water ask your engineer about a flange with a higher crevice temperature. In the same test [C-22](/flanges/hastelloy-c22-flange/) reached 75 °C and [Inconel 686](/flanges/inconel-686-flange/) more than 85 °C. Both use the same class table."
+          "So for hot, acid chloride water ask your engineer about a flange with a higher crevice temperature. In the same test [C-22](/flanges/hastelloy-c22-flange/) reached 75 °C and [Inconel 686](/flanges/inconel-686-flange/) more than 85 °C. C-22 uses the same class table. 686 is not in the B16.5 list we checked, so your engineer sets its pressure."
         ],
         "figure": {
           "src": "/diagrams/c276-gasket-crevice.svg",
@@ -2778,7 +2778,7 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "How Cold and How Hot Can 825 Go?",
         "paragraphs": [
-          "It has no cold limit that matters to a pipeline. At high temperature it is not a creep alloy: above about 540 °C phases form that make it less ductile."
+          "Cold is no problem: the maker tested it down to −253 °C and it stayed tough. At high temperature it is not a creep alloy: above about 540 °C phases form that make it less ductile."
         ],
         "table": {
           "caption": "Impact strength of 825 plate, Charpy keyhole test. Special Metals bulletin",
@@ -2991,7 +2991,7 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "What Should the Heat Treatment Record Show?",
         "paragraphs": [
-          "Three steps for forged bar, as Special Metals recommends them. Anything less means the alloy has not reached its strength:"
+          "Three steps for forged bar, as Special Metals recommends them. Without the two ageing steps the alloy stays soft:"
         ],
         "bullets": [
           "Solution treatment: 3 hours at 1090 °C, water quench.",
@@ -3592,7 +3592,7 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "How Hot Can It Run, and What About Grade 23?",
         "paragraphs": [
-          "Grade 5 keeps high strength up to 316 °C and is used up to 399 °C. For more heat you need a nickel alloy such as [Inconel 718](/flanges/inconel-718-flange/).",
+          "Grade 5 keeps high strength up to 316 °C and is used up to 399 °C. For more heat you need a nickel alloy such as [Inconel 718](/flanges/inconel-718-flange/) or, for turbine rings, [alloy 901](/flanges/incoloy-901-flange/).",
           "Grade 23 is the same alloy with less oxygen (0.13% instead of 0.20%) and a little less strength: 828 MPa tensile and 759 MPa yield. Rolled Alloys names medical implants as its main use. For a flange take it only if the drawing asks for it."
         ]
       },

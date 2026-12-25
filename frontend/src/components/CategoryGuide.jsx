@@ -126,6 +126,8 @@ const SOURCE_TITLES = {
   'https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/superaustenitic/ati_904l_tds_en_v1.pdf': 'ATI 904L technical data sheet (ATI)',
   'https://www.rolledalloys.ca/wp-content/uploads/904L_Datasheet_rolled-alloyso.pdf': '904L data sheet (Rolled Alloys)',
   'https://pods.okstate.edu/fact-sheets/FAPC-127pod.pdf': 'FAPC-127: Sanitary piping, standards and finishes (Oklahoma State University)',
+  'https://bonneyforge.com/products/forged-fittings/unions.php': 'Forged steel unions to MSS SP-83: threaded and socket weld, Class 3000 and 6000 (Bonney Forge)',
+  'https://www.wermac.org/fittings/dim_thd_unions.html': 'Union dimensions to MSS SP-83, Class 3000 threaded, with pressure-temperature ratings (Wermac)',
   // Fastener guide sources, opened 2026-12-15
   'https://standards.iteh.ai/catalog/standards/astm/cf1a947c-75b5-40c2-adfe-67e407e916cf/astm-a193-a193m-24': 'ASTM A193/A193M-24: Alloy-steel and stainless steel bolting for high-temperature or high-pressure service, Tables 1 and 2 (iTeh preview)',
   'https://store.astm.org/a0194_a0194m-24.html': 'ASTM A194/A194M-24: Nuts for high-pressure or high-temperature service (ASTM)',

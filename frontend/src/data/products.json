@@ -7028,31 +7028,31 @@
     "H1 Tag": "Forged Equal Tee Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "equal tee manufacturer India",
     "Secondary Keywords (3-5)": "equal tee supplier, forged equal tee, ASME B16.11 equal tee",
-    "Key Specs": "Specification | Value\nProduct | Equal Tee\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nEnds | Female NPT to ASME B1.20.1, or as stated on your drawing\nClass | 2000, 3000 or 6000: name it in your RFQ\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Branch lines of the same size as the run",
+    "Key Specs": "Specification | Value\nProduct | Equal tee, forged, three outlets of one size\nMaterial | ASTM A182 F316L, F316, F304L or F304; other grades quoted to your RFQ\nDimension table | ASME B16.11 Table 6.1-3, which covers threaded tees, elbows and crosses\nOutlets | Female NPT to ASME B1.20.1 unless your drawing says otherwise\nClass | 2000, 3000 or 6000 for threaded ends, as your line class sets\nHeat traceability | Heat number on every lot certificate, type 3.1 to EN 10204\nTypical use | Branching at full run size",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'90° Elbow' -> https://steelmanufacturer.in/forged-fittings/90-degree-elbow/\n'Socket Weld Fittings' -> https://steelmanufacturer.in/forged-fittings/socket-weld-fittings/\n'Threaded Forged Fittings' -> https://steelmanufacturer.in/forged-fittings/threaded-fittings/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A forged equal tee has three outlets of the same size: two on the run and one branch at 90°. Sakshi Forge, Mumbai, supplies threaded equal tees to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives centre-to-end A, band outside diameter D and minimum wall G for Class 2000, 3000 and 6000, so you can check run length and clearance on your layout. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "Use the table to set out run length and side clearance before the tee is ordered. We supply threaded equal tees forged in ASTM A182 F316L, F316, F304L or F304, and quote other grades when your RFQ names them. An EN 10204 3.1 certificate travels with each lot and names its heat.",
     "Image": "/equaltee.webp",
     "FAQs": [
       {
-        "q": "How long is a 1 inch Class 3000 threaded equal tee?",
-        "a": "The centre-to-end A is 44 mm, so the run is 88 mm end to end, as published by Wermac from ASME B16.11. Confirm against the edition named on your order."
+        "q": "How long is a 1 inch Class 3000 equal tee across the run?",
+        "a": "88 mm across the run, which is twice the 44 mm centre-to-outlet figure in Wermac's ASME B16.11 table. Confirm it in the B16.11 edition your order names."
       },
       {
-        "q": "Does the class change the thread of a tee?",
-        "a": "No. The minimum thread length is the same for Class 2000, 3000 and 6000. A higher class adds metal around the thread, so the tee is longer and has a thicker wall."
+        "q": "Does a higher class change the thread in a tee?",
+        "a": "No. B16.11 keeps the same least thread length for Class 2000, 3000 and 6000; a higher class only puts more metal round the thread, so the tee gets longer and its wall thicker."
       },
       {
-        "q": "Should I use an equal tee with a bushing or a reducing tee?",
-        "a": "Where the branch is smaller than the run, a reducing tee avoids the extra joint that a bushing in the branch adds."
+        "q": "Equal tee plus bushing, or a reducing tee?",
+        "a": "When the branch must be smaller than the run, a reducing tee does it in one fitting. Screwing a bushing into the equal tee's side outlet adds one more threaded joint."
       },
       {
-        "q": "Which grades of equal tee do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
+        "q": "Which grades do you offer for threaded equal tees?",
+        "a": "F316L, F316, F304L and F304, forged to ASTM A182; for other grades, send an RFQ. Each lot of tees comes with an EN 10204 3.1 certificate stating its heat."
       }
     ],
-    "TL;DR": "Threaded equal tees to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with a centre-to-end table by class. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "An equal tee joins three pipes of one size, two on the run and one at 90°. Made threaded to ASME B16.11, it grows in length, end band and wall with the class, 2000, 3000 or 6000, while the thread stays the same; the table below gives all three classes in mm."
   },
   {
     "S.No": "212",
@@ -7622,35 +7622,41 @@
     "Product Name": "Hex Union",
     "URL Slug": "forged-fittings/hex-union",
     "Meta Title (<=60 chars)": "Hex Union Manufacturer in Mumbai | MSS SP-83 Forged",
-    "Meta Description (<=160 chars)": "Hex union to MSS SP-83 with wrench flats on the nut, in 304/304L/316/316L, Mumbai. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Hex Union – Hexagonal Body Detachable Joint",
+    "Meta Description (<=160 chars)": "Hex union: a three-piece union with a hexagonal body, so a spanner can tighten it in a tight space. SP-83 standards, NPT sizes by TPI and OD, RFQ. F316L.",
+    "H1 Tag": "Hex Union: Three-Piece Union With a Hexagonal Body for a Spanner",
     "Primary Keyword": "hex union manufacturer India",
-    "Secondary Keywords (3-5)": "hex union supplier, forged hex union, ASME B16.11 hex union",
-    "Target Industries": "Oil & Gas | Instrumentation | Power | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/8\" – 2\" NB | Pressure Class: 3000 / 6000 LBS | End Connection: Threaded (NPT/BSPT) or Socket Weld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-83",
+    "Secondary Keywords (3-5)": "hex union supplier, forged hex union, MSS SP-83 hex union",
+    "Key Specs": "Specification | Value\nProduct | Hex union, forged, three pieces\nMaterial | ASTM A182 F304, F304L, F316, F316L; other grades: ask in your RFQ\nBody | Hexagonal outside, for a spanner where space is tight\nSeat | Ground, metal to metal\nDesign, inspection and testing | MSS SP-83, as listed by Bonney Forge for forged unions\nEnds | Female NPT cut to ASME B1.20.1, or socket weld to ASME B16.11\nMarking | MSS SP-25\nHeat certificate | EN 10204 3.1, issued lot by lot\nClass | State it on the order: SP-83 unions are Class 3000 or 6000",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Socket Weld Fittings' -> https://steelmanufacturer.in/forged-fittings/socket-weld-fittings/\n'Reducing Union' -> https://steelmanufacturer.in/forged-fittings/reducing-union/\n'Threaded Forged Fittings' -> https://steelmanufacturer.in/forged-fittings/threaded-fittings/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Hex Unions are a compact union variant with a hexagonal outer body, allowing wrench tightening in confined spaces while retaining full detachable-joint functionality.",
-    "Key Features": "Hexagonal body for easy wrenching ; Compact three-piece detachable design ; Threaded or socket weld end options ; Ground-joint metal-to-metal seal ; Custom material grades and sizes",
-    "Applications": "Compact Serviceable Joints | Instrumentation Piping",
-    "Standards": "ASME B16.11, MSS SP-83",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "The hexagon is the only thing that sets it apart from other three-piece unions: it gives the spanner a grip in a cramped spot, and the joint keeps every function of a union. We supply hex unions forged to ASTM A182 in F304, F304L, F316 or F316L, and quote other grades named in your RFQ. Every lot comes with an EN 10204 3.1 certificate stating its heat number.",
+    "Key Features": "Hexagonal outer body for a spanner in confined spaces; Three pieces: a nut and an end for each pipe; Ground, metal-to-metal seat; Ends threaded (female NPT) or socket welded",
+    "Applications": "Joints in tight spaces that must open for service, Equipment taken out of a line for maintenance, Threaded and socket weld lines",
     "Image": "/hexunion.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Hex Union?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, size 1/8\"–2\" NB, pressure class 3000–6000 LBS, per ASME B16.11 and MSS SP-83."
+        "q": "What is a hex union?",
+        "a": "A union in three pieces (a nut and an end for each pipe) with a hexagonal outer body, so a spanner can tighten it in a confined space. The ends seat metal to metal on ground faces, and the joint comes apart with neither pipe rotated."
       },
       {
-        "q": "What advantage does a Hex Union offer over a round-body Union?",
-        "a": "Its hexagonal body gives a firm wrench grip in tight installation spaces during tightening."
+        "q": "Which classes are forged unions made in?",
+        "a": "Bonney Forge lists Class 3000 and 6000 for its threaded and socket weld unions to MSS SP-83, and Class 3000 only for lug nut unions. Put the class on the order."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Hex Union?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "Which standards go on a hex union order?",
+        "a": "MSS SP-83 for design, inspection and testing; NPT ends cut to ASME B1.20.1 or sockets to ASME B16.11; marking to MSS SP-25. That is the list Bonney Forge gives for forged unions."
+      },
+      {
+        "q": "Where are the pressure ratings for a union?",
+        "a": "The Class 3000 stainless union ratings that Wermac publishes from MSS SP-83 are tabled on our union page, by grade and temperature. Compare your design point with it before choosing a grade."
+      },
+      {
+        "q": "Can I get hex unions in F316L?",
+        "a": "Yes. Hex unions are supplied in F316L, F316, F304L and F304 to ASTM A182, and in other grades when your RFQ names one. Each lot goes out with an EN 10204 3.1 certificate stating its heat."
       }
-    ]
+    ],
+    "TL;DR": "Hex unions are three-piece unions with a hexagonal outer body, which a spanner can grip where space is short. The two ends meet on a ground, metal-to-metal seat, and the joint opens with neither pipe turned. Bonney Forge lists MSS SP-83 for the design and testing of forged unions."
   },
   {
     "S.No": "226",
@@ -7658,71 +7664,77 @@
     "Product Name": "Reducing Union",
     "URL Slug": "forged-fittings/reducing-union",
     "Meta Title (<=60 chars)": "Reducing Union Manufacturer in Mumbai | Forged, Two Sizes",
-    "Meta Description (<=160 chars)": "Reducing union that joins two sizes and still opens for service, in 304/304L/316/316L. Other grades: ask in your RFQ. Quote in 30 min, 24×7.",
-    "H1 Tag": "Reducing Union – Detachable Joint with Size Transition",
+    "Meta Description (<=160 chars)": "Reducing union: one detachable joint between two pipe sizes. Pairs of NPT ends by TPI and OD, compared with a bushing or reducing coupling; RFQ. F316L.",
+    "H1 Tag": "Reducing Union: One Detachable Joint Between Two Pipe Sizes",
     "Primary Keyword": "reducing union manufacturer India",
-    "Secondary Keywords (3-5)": "reducing union supplier, forged reducing union, ASME B16.11 reducing union",
-    "Target Industries": "Oil & Gas | Chemical Processing | Power | Marine | Engineering",
-    "Key Specs": "Grade: SS 304/316, CS A105, Alloy Steel (as specified) | Size Range: 1/4\" x 1/8\" – 4\" x 2\" NB | Pressure Class: 3000 / 6000 LBS | End Connection: Threaded (NPT/BSPT) or Socket Weld | Finish: Black / Bright / Galvanized | Standards: ASME B16.11, MSS SP-83",
+    "Secondary Keywords (3-5)": "reducing union supplier, forged reducing union, stainless steel reducing union",
+    "Key Specs": "Specification | Value\nProduct | Reducing union, forged\nEnds | Two sizes: female NPT to ASME B1.20.1, or socket weld\nDimensions | From the drawing: the SP-83 table Wermac publishes is for equal ends\nClass | Stated on the drawing and on your order\nMaterial | ASTM A182 F304, F304L, F316, F316L; other grades: ask in your RFQ\nSeat | Ground, metal to metal\nLot paperwork | Type 3.1 certificate to EN 10204, heat stated",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Union' -> https://steelmanufacturer.in/forged-fittings/union/\n'Hex Union' -> https://steelmanufacturer.in/forged-fittings/hex-union/\n'Hex Bushing' -> https://steelmanufacturer.in/forged-fittings/hex-bushing/\n'Reducing Coupling' -> https://steelmanufacturer.in/forged-fittings/reducing-coupling/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Reducing Unions combine the function of a union with a size transition, joining two different pipe sizes in a detachable, serviceable connection.",
-    "Key Features": "Detachable joint with size reduction ; Threaded or socket weld end options ; Ground-joint metal-to-metal seal ; No pipe rotation needed for disassembly ; Custom material grades and sizes",
-    "Applications": "Serviceable Size-Transition Joints | Equipment Tie-ins",
-    "Standards": "ASME B16.11, MSS SP-83",
-    "Available Grades": "SS 304/316, CS A105, Alloy Steel (as specified)",
+    "Product Description": "One fitting makes the union and the size change: the two ends take different pipes and meet on a ground, metal-to-metal seat. We supply reducing unions forged in F316L, F316, F304L or F304 to ASTM A182, and other grades when your RFQ asks for them. The heat of each lot appears on its EN 10204 3.1 certificate.",
+    "Key Features": "Two pipe sizes in one detachable joint; Ground, metal-to-metal seat; Opened without rotating either pipe; Threaded or socket weld ends, one size at each end",
+    "Applications": "Equipment with a connection smaller than the line, A size change at a joint that must open for service",
     "Image": "/reducingunion.webp",
     "FAQs": [
       {
-        "q": "What are the specifications of the Reducing Union?",
-        "a": "Available in SS 304/316, CS A105 and alloy steel, sizes from 1/4\"x1/8\" to 4\"x2\" NB, pressure class 3000–6000 LBS, per ASME B16.11 and MSS SP-83."
+        "q": "What is a reducing union?",
+        "a": "A union whose two ends take different pipe sizes. It makes the size change and gives a joint that opens for service in one fitting, and neither pipe is turned to take it apart."
       },
       {
-        "q": "When is a Reducing Union preferred over a Reducing Coupling?",
-        "a": "When the joint needs to be disconnected for maintenance while still transitioning between two pipe sizes."
+        "q": "Does the MSS SP-83 union table cover reducing unions?",
+        "a": "The SP-83 threaded union table that Wermac publishes lists one size per row, for unions with equal ends. For a reducing union, take the dimensions and class from the drawing and put them on the order."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for the Reducing Union?",
-        "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with inspection reports."
+        "q": "How is a reducing union size written?",
+        "a": "Large end first, then the small end, with the end type of each: for example 1 × 3/4, female NPT both ends."
+      },
+      {
+        "q": "Can 1/2 and 3/4 NPT ends be told apart by counting threads?",
+        "a": "No. Both sizes have the same count, 14 per inch, so measure the pipe OD instead: 21.34 mm at 1/2 and 26.67 mm at 3/4, from the Engineering ToolBox NPT table converted to mm."
+      },
+      {
+        "q": "Which grades do you supply reducing unions in?",
+        "a": "Forged F316L, F316, F304L and F304 to ASTM A182, and other grades on request; an EN 10204 3.1 certificate gives the heat of each lot of reducing unions."
       }
-    ]
+    ],
+    "TL;DR": "A reducing union joins two pipe sizes in a joint that opens again for service, with no pipe rotated to take it apart. The MSS SP-83 union table that Wermac publishes gives one size per row, so for a reducing union the dimensions and class are taken from the drawing."
   },
   {
     "S.No": "227",
     "Category": "Forged Fittings",
     "Product Name": "Pipe Cap",
     "URL Slug": "forged-fittings/pipe-cap",
-    "Meta Title (<=60 chars)": "Forged Pipe Cap Manufacturer in Mumbai | ASME B16.11 SW & NPT",
+    "Meta Title (<=60 chars)": "Forged Pipe Cap Manufacturer in Mumbai | ASME B16.11 SW, NPT",
     "Meta Description (<=160 chars)": "Forged stainless pipe caps to ASME B16.11, threaded and socket weld, Class 3000/6000, F304L and F316L. Dimension tables in mm. Quote in 30 minutes.",
     "H1 Tag": "Forged Pipe Cap Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "pipe cap manufacturer India",
     "Secondary Keywords (3-5)": "pipe cap supplier, forged pipe cap, ASME B16.11 pipe cap",
-    "Key Specs": "Specification | Value\nProduct | Pipe Cap\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11\nEnds | Female NPT to ASME B1.20.1 or socket weld, as stated on your RFQ\nClass | 3000 or 6000: name it in your RFQ\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Closing pipe ends, dead ends and lines to be extended later",
+    "Key Specs": "Specification | Value\nProduct | Pipe cap, forged\nMaterial | Forged ASTM A182 F316L, F316, F304L or F304; others quoted on request\nDimension tables | ASME B16.11: threaded caps in Table 6.1-5, socket weld caps in Table 6.1-2\nEnd | Female NPT (ASME B1.20.1) or a socket for fillet welding\nClass | Either 3000 or 6000, to suit your line class\nCertificates | One per lot, type 3.1 to EN 10204, heat recorded\nTypical use | Dead ends, line ends and stubs left for a later extension",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Round Head Plug' -> https://steelmanufacturer.in/forged-fittings/round-head-plug/\n'Hex Plug' -> https://steelmanufacturer.in/forged-fittings/hex-plug/\n'Socket Weld Fittings' -> https://steelmanufacturer.in/forged-fittings/socket-weld-fittings/\n'Threaded Forged Fittings' -> https://steelmanufacturer.in/forged-fittings/threaded-fittings/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A forged pipe cap closes a pipe end from the outside: it screws onto a male-threaded pipe or takes the pipe into a socket for a fillet weld. Sakshi Forge, Mumbai, supplies pipe caps to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The tables below give length, diameter and end wall for threaded caps and socket depth, length and diameter for socket weld caps, in Class 3000 and 6000. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "Choose the threaded cap where the line may be extended, and the socket weld cap where the end stays closed and space is short. Our forged caps come in ASTM A182 F316L, F316, F304L or F304; a grade outside these four is quoted if the RFQ asks for it. Each lot ships with an EN 10204 3.1 certificate that records its heat.",
     "Image": "/pipecap.webp",
     "FAQs": [
       {
-        "q": "What is the difference between a pipe cap and a plug?",
-        "a": "A cap closes a pipe end from the outside. A plug screws into a female thread in a fitting and closes it from the inside."
+        "q": "Cap or plug: which closes what?",
+        "a": "A cap fits over a pipe end and closes it from the outside. A plug goes into a female thread in a fitting and closes it from within."
       },
       {
-        "q": "How long is a 1 inch Class 3000 pipe cap?",
-        "a": "41 mm for a threaded cap and 26 mm for a socket weld cap, as published by Wermac from ASME B16.11. Confirm against the edition named on your order."
+        "q": "What length is a 1 inch Class 3000 pipe cap, threaded and socket weld?",
+        "a": "Threaded, 41 mm; socket weld, 26 mm. Both are Wermac's ASME B16.11 figures, to be confirmed in the edition your order cites."
       },
       {
-        "q": "Should I choose a threaded or a socket weld cap?",
-        "a": "A threaded cap can be removed, which suits a line that will be extended later. A socket weld cap is permanent and shorter at the same size."
+        "q": "When should a cap be threaded rather than welded?",
+        "a": "When the line may be extended later, since a threaded cap can be taken off. A socket weld cap is permanent, but shorter at the same size."
       },
       {
-        "q": "Which grades of pipe cap do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Name other grades in your RFQ."
+        "q": "Which grades are pipe caps available in?",
+        "a": "ASTM A182 F316L, F316, F304L and F304; other grades can be quoted. Each lot of caps has an EN 10204 3.1 certificate that records its heat."
       }
     ],
-    "TL;DR": "Threaded and socket weld pipe caps to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with dimension tables. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "Screwed on or socket welded, a pipe cap shuts a pipe end from the outside. ASME B16.11 gives caps in Classes 3000 and 6000. The two tables below list threaded cap length, diameter and end wall, and socket weld cap depth, length and diameter, in mm."
   },
   {
     "S.No": "228",
@@ -7818,31 +7830,31 @@
     "H1 Tag": "Round Head Plug Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "round head plug manufacturer India",
     "Secondary Keywords (3-5)": "round head plug supplier, forged round head plug, ASME B16.11 round head plug",
-    "Key Specs": "Specification | Value\nProduct | Round Head Plug\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11\nThread | Male NPT to ASME B1.20.1, or as stated on your drawing\nHead | Plain round head, about pipe OD in diameter\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Closures meant to stay in place; compare with hex and square heads below",
+    "Key Specs": "Specification | Value\nProduct | Round head plug, forged\nMaterial | ASTM A182 forgings in F316L, F316, F304L or F304; other grades if your RFQ asks\nDimension table | Table 6.1-6 of ASME B16.11, for plugs and bushings\nThread | Male NPT to ASME B1.20.1 unless your drawing calls for another\nHead | Plain and round, roughly the pipe OD across\nHeat record | Shown on the EN 10204 3.1 lot certificate\nTypical use | Closures that stay put; hex and square heads compared below",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Threaded Forged Fittings' -> https://steelmanufacturer.in/forged-fittings/threaded-fittings/\n'Buttweld Pipe Caps' -> https://steelmanufacturer.in/buttweld-fittings/buttweld-caps/\n'Hex Plug' -> https://steelmanufacturer.in/forged-fittings/hex-plug/\n'Hex Bushing' -> https://steelmanufacturer.in/forged-fittings/hex-bushing/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A round head plug is the ASME B16.11 threaded plug with a plain round head and no wrench flats, often called a bull plug. It is not a countersunk or flush plug. Sakshi Forge, Mumbai, supplies round, hex and square head plugs in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below sets the head size of all three types side by side so you can pick the right one for the space and tool you have. Each lot carries an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "A round head plug is the threaded B16.11 plug whose head is plain and round, with no flats; it is not a countersunk or flush plug. We supply round, hex and square head plugs forged in ASTM A182 F316L, F316, F304L or F304, and other grades can be quoted from your RFQ. The heat is named on the EN 10204 3.1 certificate that each lot of plugs carries.",
     "Image": "/roundheadplug.webp",
     "FAQs": [
       {
-        "q": "What is the difference between hex, square and round head plugs?",
-        "a": "All three are ASME B16.11 plugs with a male NPT thread. A hex head takes a standard spanner or socket, a square head is compact and takes a square socket or pipe wrench, and a round head has no flats and is often called a bull plug."
+        "q": "How do hex, square and round head plugs differ?",
+        "a": "All three are ASME B16.11 plugs with a male NPT thread; the head is what changes. A hex head takes an ordinary spanner, a square head is compact and is turned with a square drive or a pipe wrench, and a round head has no flats and is often called a bull plug."
       },
       {
-        "q": "Is a round head plug a countersunk plug?",
-        "a": "No. The ASME B16.11 round head plug has a solid round head that stands out from the fitting. A countersunk plug is a different, flush type turned with a hex key."
+        "q": "Round head plug or countersunk plug: are they the same?",
+        "a": "No. A round head plug to B16.11 has a solid head standing proud of the fitting; a countersunk plug sits flush and is turned with a hex key."
       },
       {
-        "q": "Which plug head is the smallest?",
-        "a": "The square head. At NPS 1, the published minimum width across flats is 21 mm for a square head, against 35 mm across flats for a hex head and a 33 mm round head."
+        "q": "Which head type is the most compact?",
+        "a": "The square head. At NPS 1 its least width across flats is 21 mm, while the hex head is 35 mm across flats and the round head 33 mm in diameter."
       },
       {
-        "q": "Do the head types have different thread lengths?",
-        "a": "For hex and square heads, the published minimum thread length is the same at each size in the table, for example 19 mm at NPS 1."
+        "q": "Do hex and square head plugs have the same thread length?",
+        "a": "Yes. At each size in the table the published least thread length is equal for both: 19 mm at NPS 1."
       }
     ],
-    "TL;DR": "Round, hex and square head plugs to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, compared by head size. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "Round, hex and square head plugs to ASME B16.11 share one male NPT thread and differ in the head. This page sets their head sizes side by side so you can choose by tool and space; the round head, often called a bull plug, is the one without flats."
   },
   {
     "S.No": "231",
@@ -7942,27 +7954,31 @@
     "H1 Tag": "Hex Bushing Manufacturer & Supplier in Mumbai - Sakshi Forge",
     "Primary Keyword": "hex bushing manufacturer India",
     "Secondary Keywords (3-5)": "hex bushing supplier, forged hex bushing, ASME B16.11 hex bushing",
-    "Key Specs": "Specification | Value\nProduct | Hex Head Bushing\nGrades / Materials | ASTM A182 F304, F304L, F316, F316L (other grades: ask in your RFQ)\nStandard | ASME B16.11 (threaded)\nThread | Male NPT outside, female NPT inside, to ASME B1.20.1\nClass | As stated on your drawing\nHead | Hexagon\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Fitting gauges, small valves and smaller pipe to larger outlets",
+    "Key Specs": "Specification | Value\nProduct | Hex head bushing, forged\nMaterial | Forged ASTM A182 F316L, F316, F304L or F304; any other grade quoted against your RFQ\nDimension table | Table 6.1-6 in ASME B16.11, covering bushings as well as plugs\nThreads | Male NPT outside, female NPT in the bore, both to ASME B1.20.1\nHead | Hexagon, spanner size F across flats\nClass | From your drawing or line class\nPaperwork | Inspection certificate 3.1 under EN 10204, lot by lot, heat identified\nTypical use | A gauge, small valve or smaller pipe in a bigger threaded port",
     "Schema Type": "Product",
-    "Internal Links": "Forged Fittings | Weldolet | Sockolet",
+    "Internal Links": "'Socket Weld Fittings' -> https://steelmanufacturer.in/forged-fittings/socket-weld-fittings/\n'Reducing Coupling' -> https://steelmanufacturer.in/forged-fittings/reducing-coupling/\n'Hex Plug' -> https://steelmanufacturer.in/forged-fittings/hex-plug/\n'Threaded Forged Fittings' -> https://steelmanufacturer.in/forged-fittings/threaded-fittings/",
     "CTA": "Request Price & Specs",
-    "Product Description": "A hex bushing screws into a female outlet by its hexagon head and reduces it to a smaller female thread. Sakshi Forge, Mumbai, supplies them in ASTM A182 F304, F304L, F316 and F316L; ask for other grades in your RFQ. The table below gives minimum thread length, hex height and across-flats size in millimetres, with the caution on one-size reductions. Each lot comes with an EN 10204 3.1 certificate traced to heat number. Call +91 82913 66340 for a quotation within 30 minutes.",
+    "Product Description": "Most of the bushing sits inside the port it reduces, so only the hexagon stands proud of that fitting. The bushings we supply are forged in ASTM A182 stainless, F316L, F316, F304L or F304, and other grades are quoted when your RFQ names them. Each lot is sent with its own 3.1 inspection certificate under EN 10204, which identifies the heat. Read the one-size caution below before you order a reduction of a single step.",
     "Image": "/hexbushing.webp",
     "FAQs": [
       {
-        "q": "What are the dimensions of a 1 inch hex bushing?",
-        "a": "Minimum thread length 19 mm, minimum hex height 6 mm and nominal 35 mm across flats, as published by Wermac from ASME B16.11."
+        "q": "What size is a 1 inch hex bushing across the flats?",
+        "a": "35 mm nominal. Its hexagon is no lower than 6 mm and its male thread no shorter than 19 mm, by Wermac's ASME B16.11 table; confirm them in the B16.11 edition that your order cites."
       },
       {
-        "q": "Can a one-size hex bushing be used anywhere?",
-        "a": "The Wermac bushing page cautions that hex head bushings of one-size reduction should not be used where they might be subject to harmful loads and forces other than internal pressures."
+        "q": "Is a hex bushing safe for a one-size reduction?",
+        "a": "Not where the joint carries more than pressure. Wermac's bushing page advises against one-size hex head bushings wherever harmful loads and forces act on them as well as internal pressure. Use a reducing coupling or a bigger reduction there."
       },
       {
-        "q": "Which grades do you supply?",
-        "a": "ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. Ask for other grades in your RFQ."
+        "q": "Which stainless grades can I order hex bushings in?",
+        "a": "Four ASTM A182 grades: F316L, F316, F304L and F304. The heat of every lot is on its EN 10204 3.1 certificate, and other grades are quoted if your RFQ lists them."
+      },
+      {
+        "q": "Which size comes first when ordering a hex bushing?",
+        "a": "Male end first, then the female end, for example 1 × 1/2: the 1 inch male thread goes into the existing outlet and the 1/2 inch female thread takes the new part."
       }
     ],
-    "TL;DR": "Forged hex head bushings to ASME B16.11 in ASTM A182 F304/F304L/F316/F316L, with a dimension table in mm. Quote within 30 minutes: +91 82913 66340."
+    "TL;DR": "Screwed into a large female outlet by a spanner on its hexagon, a hex bushing leaves a smaller female thread for the next part. ASME B16.11 sets the shortest thread E, the lowest hex C and the flats F, tabled here from NPS 1/2 to 4."
   },
   {
     "S.No": "234",

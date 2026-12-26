@@ -32,7 +32,7 @@ async function runPrerender() {
     process.exit(1);
   }
   
-  const { render } = await import('./dist/server/main-ssr.js');
+  const { render, productCategoryCrumb } = await import('./dist/server/main-ssr.js');
   const { odishaCityData } = await import('./src/data/odishaCityData.js');
   const { maharashtraCityData } = await import('./src/data/maharashtraCityData.js');
   const { karnatakaCityData } = await import('./src/data/karnatakaCityData.js');
@@ -494,14 +494,12 @@ async function runPrerender() {
     }
 
     if (route.type === 'product') {
-      const catSlug = route.slug.split('/')[0] || 'products';
-      const parentCat = categories.find(c => c['Category Slug'] === catSlug);
-      const catName = parentCat ? parentCat['Category Name'] : (route.data['Category'] || 'Products');
+      const categoryCrumb = productCategoryCrumb(route.data);
       const breadcrumbs = {
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": `${BASE_URL}/` },
-          { "@type": "ListItem", "position": 2, "name": catName, "item": `${BASE_URL}/${catSlug}/` },
+          { "@type": "ListItem", "position": 2, "name": categoryCrumb.name, "item": `${BASE_URL}${categoryCrumb.url}` },
           { "@type": "ListItem", "position": 3, "name": route.data['Product Name'], "item": route.url }
         ]
       };
@@ -650,6 +648,13 @@ async function runPrerender() {
     const pageNode = schemasGraph.find((n) => n['@type'] === 'CollectionPage');
     if (pageNode) pageNode.dateModified = dateModified;
     else schemasGraph.push({ "@type": "WebPage", "@id": pageUrl, "url": pageUrl, "name": pageTitle, "isPartOf": { "@id": `${BASE_URL}/#website` }, "dateModified": dateModified });
+
+    // Google rejects a breadcrumb with a nameless step, and JSON.stringify drops an undefined name silently
+    const crumbs = schemasGraph.filter((n) => n['@type'] === 'BreadcrumbList').flatMap((n) => n.itemListElement);
+    if (crumbs.some((step) => !step.name || !step.item)) {
+      console.error(`Breadcrumb step without a name or address on ${routePath}:`, crumbs);
+      process.exit(1);
+    }
 
     const schemaBlockHtml = `<script type="application/ld+json" class="sakshi-seo-schema">\n${JSON.stringify({
       "@context": "https://schema.org",

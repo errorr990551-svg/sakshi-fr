@@ -1,6 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { ChevronRight, ShieldCheck, FlaskConical, Clock, MessageSquare, ArrowRight, HelpCircle, ChevronDown, ChevronUp, Package } from 'lucide-react';
-import categoriesData from '../data/categories.json';
+import { productCategoryCrumb } from '../utils/categories';
 import { handleLinkClick, withSlash } from '../utils/router';
 import { parseKeySpecs } from '../utils/schemaHelpers';
 import DetailedProductPage from './DetailedProductPage';
@@ -30,17 +30,7 @@ export default function ProductPage({ product, guide = null, relatedProducts = [
     return list;
   }, [product]);
 
-  // Find category object to get category slug
-  const parentCategory = useMemo(() => {
-    const slugPrefix = (product['URL Slug'] || '').split('/')[0];
-    if (slugPrefix) {
-      const match = categoriesData.find(c => c['Category Slug'] === slugPrefix);
-      if (match) return match;
-    }
-    return categoriesData.find(
-      (c) => c['Parent Category']?.toLowerCase() === product['Category']?.toLowerCase()
-    );
-  }, [product]);
+  const categoryCrumb = productCategoryCrumb(product);
 
 
   // Dynamic FAQ Q&As
@@ -85,17 +75,13 @@ export default function ProductPage({ product, guide = null, relatedProducts = [
           >
             <a href="/" onClick={(e) => handleLinkClick(e, '/')} style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Home</a>
             <ChevronRight size={14} />
-            {parentCategory ? (
-              <a 
-                href={`/${parentCategory['Category Slug']}/`} 
-                onClick={(e) => handleLinkClick(e, `/${parentCategory['Category Slug']}/`)}
-                style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}
-              >
-                {parentCategory['Parent Category']}
-              </a>
-            ) : (
-              <span>{product['Category']}</span>
-            )}
+            <a 
+              href={categoryCrumb.url} 
+              onClick={(e) => handleLinkClick(e, categoryCrumb.url)}
+              style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}
+            >
+              {categoryCrumb.name}
+            </a>
             <ChevronRight size={14} />
             <span style={{ color: 'var(--primary-yellow)' }}>{product['Product Name']}</span>
           </div>

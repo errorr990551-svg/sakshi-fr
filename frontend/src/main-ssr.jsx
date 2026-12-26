@@ -4,6 +4,8 @@ import App from './App.jsx';
 import { resolveRoute } from './routes.js';
 import { loadPage, PAGE_COMPONENTS } from './pages.js';
 
+export { productCategoryCrumb } from './utils/categories.js';
+
 // Renders a URL and returns the HTML with the route it was rendered from; the prerender
 // embeds that route in the page so the browser hydrates with identical props.
 export async function render(url, route = resolveRoute(url)) {

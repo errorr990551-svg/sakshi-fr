@@ -30,7 +30,8 @@ export const getParentCategoryName = (p) => {
   if (cat.includes('seamless') || slug.includes('seamless') || name.includes('seamless')) {
     return 'Seamless Pipes';
   }
-  if (cat.includes('round bar') || slug.includes('round-bar') || name.includes('round bar') || name.includes('bright bar')) {
+  // Angles follow ASTM A276 (bars and shapes), like the round bars
+  if (cat.includes('round bar') || slug.includes('round-bar') || name.includes('round bar') || name.includes('bright bar') || cat.includes('angle')) {
     return 'Round Bars';
   }
   if (cat.includes('flange') || slug.includes('flange') || name.includes('flange')) {
@@ -48,10 +49,14 @@ export const getParentCategoryName = (p) => {
     }
     return 'Electropolished Pipes';
   }
-  if (name.includes('elbow') || name.includes('tee') || name.includes('reducer') || name.includes('cap') || name.includes('stub end') || name.includes('bend') || name.includes('cross') || cat === 'ss fittings' || slug.includes('elbow') || slug.includes('bend') || slug.includes('fitting')) {
+  if (cat.includes('forged')) {
+    return 'Forged Fittings';
+  }
+  // "tee" as a whole word: every steel product has the letters "tee" in its name
+  if (name.includes('elbow') || /\btees?\b/.test(name) || name.includes('reducer') || name.includes('cap') || name.includes('stub end') || name.includes('bend') || name.includes('cross') || cat === 'ss fittings' || slug.includes('elbow') || slug.includes('bend') || slug.includes('fitting')) {
     return 'Buttweld Pipe Fittings';
   }
-  if (cat.includes('forged') || name.includes('socket weld') || name.includes('threaded') || slug.includes('socket-weld') || slug.includes('threaded')) {
+  if (name.includes('socket weld') || name.includes('threaded') || slug.includes('socket-weld') || slug.includes('threaded')) {
     return 'Forged Fittings';
   }
   if (cat.includes('pipe') || cat.includes('tube') || slug.includes('pipe') || slug.includes('tube') || name.includes('pipe') || name.includes('tube')) {
@@ -62,4 +67,17 @@ export const getParentCategoryName = (p) => {
   }
 
   return 'Other';
+};
+
+// The breadcrumb step between Home and a product, used on the page and in its BreadcrumbList:
+// the category page that lists the product. An old category label ("SS Flanges") stays the link text.
+export const productCategoryCrumb = (p) => {
+  const prefix = (p['URL Slug'] || '').split('/')[0];
+  const label = (p['Category'] || '').trim();
+  const bySlug = categoriesData.find((c) => c['Category Slug'] === prefix);
+  const category = bySlug || categoriesData.find((c) => c['Parent Category'] === getParentCategoryName(p));
+  if (!category) return { name: label || 'Products', url: '/products/' };
+  const name = category['Parent Category'];
+  const keepLabel = !bySlug && label && label.toLowerCase() !== name.toLowerCase();
+  return { name: keepLabel ? label : name, url: `/${category['Category Slug']}/` };
 };

@@ -643,7 +643,7 @@ export const FLANGE_GUIDES = {
       {
         h2: 'Why Duplex Instead of 316L',
         paragraphs: [
-          'Pitting resistance is compared with PREN = %Cr + 3.3 × %Mo + 16 × %N. Duplex 2205 comes out at about 35 and 316L at about 25, so duplex holds out longer against pitting and crevice corrosion in warm, salty water.',
+          'Pitting resistance is compared with PREN = %Cr + 3.3 × %Mo + 16 × %N. Duplex 2205 comes out at about 35 and 316L at about 24, so duplex holds out longer against pitting and crevice corrosion in warm, salty water.',
           'Its roughly equal mix of austenite and ferrite also resists chloride stress corrosion cracking, which attacks 304L and 316L in hot chloride service. The ferrite adds strength: a minimum yield of 450 MPa against 170 MPa for F316L.',
         ],
       },

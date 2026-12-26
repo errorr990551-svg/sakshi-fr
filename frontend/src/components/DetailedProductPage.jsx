@@ -6,7 +6,7 @@ import {
 } from 'lucide-react';
 import { handleLinkClick } from '../utils/router';
 import { parseKeySpecs } from '../utils/schemaHelpers';
-import categoriesData from '../data/categories.json';
+import { productCategoryCrumb } from '../utils/categories';
 import { responsiveImg } from '../utils/imgSize';
 
 import BuyerSpecCard from './BuyerSpecCard';
@@ -15,17 +15,7 @@ export default function DetailedProductPage({ product, onEnquireClick }) {
   const [activeTab, setActiveTab] = useState('overview');
   const [openFaq, setOpenFaq] = useState(0);
 
-  // Parse parent category slug for breadcrumbs
-  const parentCategory = useMemo(() => {
-    const slugPrefix = (product['URL Slug'] || '').split('/')[0];
-    if (slugPrefix) {
-      const match = categoriesData.find(c => c['Category Slug'] === slugPrefix);
-      if (match) return match;
-    }
-    return categoriesData.find(
-      (c) => c['Parent Category']?.toLowerCase() === product['Category']?.toLowerCase()
-    );
-  }, [product]);
+  const categoryCrumb = productCategoryCrumb(product);
 
   // Parse lists
   const parseSemicolonList = (str) => {
@@ -123,13 +113,9 @@ export default function DetailedProductPage({ product, onEnquireClick }) {
           <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '0.5rem', color: 'var(--text-secondary)', fontSize: '0.85rem' }}>
             <a href="/" onClick={(e) => handleLinkClick(e, '/')} style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>Home</a>
             <ChevronRight size={14} />
-            {parentCategory ? (
-              <a href={`/${parentCategory['Category Slug']}/`} onClick={(e) => handleLinkClick(e, `/${parentCategory['Category Slug']}/`)} style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>
-                {parentCategory['Parent Category']}
-              </a>
-            ) : (
-              <span>{product['Category']}</span>
-            )}
+            <a href={categoryCrumb.url} onClick={(e) => handleLinkClick(e, categoryCrumb.url)} style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>
+              {categoryCrumb.name}
+            </a>
             <ChevronRight size={14} />
             <span style={{ color: 'var(--primary-yellow)' }}>{product['Product Name']}</span>
           </div>

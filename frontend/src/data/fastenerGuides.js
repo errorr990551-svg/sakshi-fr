@@ -373,7 +373,7 @@ export const FASTENER_GUIDES = {
         ],
         bullets: [
           'Which one when: 625 for seawater, brine and chloride-bearing process joints; 718 for highly loaded joints up to 1300 °F (704 °C); [Inconel 600](/inconel-600-fasteners/) for high-temperature oxidizing service at low load.',
-          'For strong acids, compare [Hastelloy C276 fasteners](/hastelloy-c276-fasteners/). For the matching flanges, see [Inconel 625 flanges](/flanges/inconel-625-flange/).',
+          'For strong acids, compare [Hastelloy C276 fasteners](/hastelloy-c276-fasteners/). For the matching flanges, see [Inconel 625 flanges](/inconel-625-flanges/).',
         ],
       },
       {

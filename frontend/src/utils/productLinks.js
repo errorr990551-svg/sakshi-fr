@@ -1,5 +1,4 @@
-import productsData from '../data/products.json';
-import { isRedirectedPath } from '../data/redirects.js';
+import { listedProducts as productsData } from './listedProducts.js';
 import categoriesData from '../data/categories.json';
 
 // The fields the related-products cards render
@@ -13,7 +12,7 @@ const card = (p) => ({
 
 // Products/categories a (non-detailed) product page links to, parsed from its Internal Links field
 export function relatedProductsFor(product) {
-  return findRelated(product).filter((p) => !isRedirectedPath(`/${p['URL Slug']}`)).map(card);
+  return findRelated(product).map(card);
 }
 
 function findRelated(product) {

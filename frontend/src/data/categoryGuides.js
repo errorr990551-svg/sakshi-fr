@@ -328,7 +328,7 @@ export const CATEGORY_GUIDES = {
   // /flanges/ hub, written 8 Dec 2026 for "flanges manufacturers in mumbai" and "flange manufacturer near me";
   // forged-flange section added 9 Dec 2026 for "forged flanges manufacturer in mumbai / in india".
   flanges: {
-    updated: '2026-12-25',
+    updated: '2026-12-26',
     sources: [
       'https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24',
       'https://store.astm.org/b0564-25.html',
@@ -395,7 +395,7 @@ export const CATEGORY_GUIDES = {
             ['[2205](/duplex-2205-f51-f60-flange/)', 'ASTM A182 F51 or F60', '2.8, as F51'],
             ['[2507](/duplex-2507-f53-f55-flange/)', 'ASTM A182 F53', '2.8'],
             ['[S32760](/flanges/super-duplex-s32760-flange/)', 'ASTM A182 F55', '2.8'],
-            ['[309S](/flanges/ss-309s-flange/)', 'ASTM A240 plate; F309S is not in A182', '2.9, for plate'],
+            ['[309 and 309S](/flanges/ss-309s-flange/)', 'ASTM A240 309S plate; A182 lists only F309H', '2.9, for plate'],
             ['[904L](/904l-stainless-steel-flange/)', 'ASTM A182 F904L', '3.11, for bar and plate'],
             ['[316Ti](/316ti-stainless-steel-flange/)', 'ASTM A182 F316Ti', 'None'],
             ['[Duplex 2304](/flanges/duplex-2304-flange/)', 'ASTM A182 F68', 'None'],
@@ -423,6 +423,7 @@ export const CATEGORY_GUIDES = {
             ['[Monel 400](/flanges/monel-400-flange/)', 'ASTM B564 N04400', '3.4'],
             ['[Hastelloy C-276](/flanges/hastelloy-c276-flange/)', 'ASTM B564 or B462 N10276', '3.8'],
             ['[Other Hastelloy grades](/hastelloy-flanges/)', 'ASTM B564 or B462 (B and C grades)', '3.7, 3.8 and 3.9'],
+            ['[Inconel 625](/inconel-625-flanges/)', 'ASTM B564 N06625', '3.8'],
             ['[Incoloy 825](/flanges/incoloy-825-flange/)', 'ASTM B564 N08825', '3.8'],
             ['[Alloy 31](/flanges/alloy-31-flange/)', 'ASTM B564 or B462 N08031', '3.13'],
             ['[Incoloy 800H](/flanges/incoloy-800h-flange/)', 'ASTM B564 N08810', '3.15'],

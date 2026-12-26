@@ -1,8 +1,4 @@
-import allProducts from '../data/products.json';
-import { isRedirectedPath } from '../data/redirects.js';
-
-// Products merged into another page (src/data/redirects.js) are never listed or linked
-const productsData = allProducts.filter((p) => !isRedirectedPath(`/${p['URL Slug']}`));
+import { listedProducts as productsData } from './listedProducts.js';
 import { getParentCategoryName } from './categories';
 
 // The fields the category page's product cards render

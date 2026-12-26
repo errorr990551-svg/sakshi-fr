@@ -1696,7 +1696,7 @@
     "Target Industries": "Pharmaceutical | Food & Dairy | Chemical | Water Treatment",
     "Key Specs": "Specification | Value\nProduct | Stainless steel pipe flange\nGrade | ASTM A182 F316L (UNS S31603)\nDimensions | ASME B16.5\nTypes | Weld neck, slip-on, blind, socket weld, threaded, lap joint\nPressure class | Name it in your RFQ; check it against the B16.5 rating for your design temperature\nFacing | Raised face (RF), flat face (FF) or ring type joint (RTJ)\nSizes | Confirmed in writing on the quotation for each size\nCertification | EN 10204 3.1 certificate traced to heat number; PMI check on every piece\nSupply condition | Dispatch and transit confirmed in writing on the quotation",
     "Schema Type": "Product",
-    "Internal Links": "'316 Stainless Steel Flange' -> https://steelmanufacturer.in/316-stainless-steel-flange/\n'316Ti Stainless Steel Flange' -> https://steelmanufacturer.in/316ti-stainless-steel-flange/\n'SS 317L Flange' -> https://steelmanufacturer.in/flanges/ss-317l-flange/\n'316L Stainless Steel Pipe' -> https://steelmanufacturer.in/316l-stainless-steel-pipe/",
+    "Internal Links": "'316 Stainless Steel Flange' -> https://steelmanufacturer.in/316-stainless-steel-flange/\n'316Ti Stainless Steel Flange' -> https://steelmanufacturer.in/316ti-stainless-steel-flange/\n'SS 317 / 317L Flange' -> https://steelmanufacturer.in/flanges/ss-317-flange/\n'316L Stainless Steel Pipe' -> https://steelmanufacturer.in/316l-stainless-steel-pipe/",
     "CTA": "Get a Quote",
     "Product Description": "Sakshi Forge, Mumbai, supplies ASTM A182 F316L flanges to ASME B16.5 dimensions. F316L holds carbon to 0.030% for welded joints and is rated under B16.5 Group 2.3, lower than F316. Send the type, size, class, facing and design temperature, including cleaning cycles: sizes and delivery are confirmed in writing on the quotation.",
     "Key Features": "Forged to ASTM A182 F316L, dimensions to ASME B16.5; Carbon 0.030% max for welded flanges; B16.5 Group 2.3 rating; RF, FF or RTJ facing; EN 10204 3.1 certificate traced to heat number; PMI check on every piece; Quotation within 30 minutes, 24×7",
@@ -1820,7 +1820,7 @@
       },
       {
         "q": "When should I choose duplex 2205 over 316L flanges?",
-        "a": "When chlorides, temperature or stress would pit or crack 316L, as in seawater, brine or chloride-bearing process water, and where the higher strength allows a lighter design. Duplex 2205 has a PREN of about 35, against about 25 for 316L."
+        "a": "When chlorides, temperature or stress would pit or crack 316L, as in seawater, brine or chloride-bearing process water, and where the higher strength allows a lighter design. Duplex 2205 has a PREN of about 35, against about 24 for 316L."
       },
       {
         "q": "What is the maximum service temperature of a duplex 2205 flange?",
@@ -4506,7 +4506,7 @@
     "Target Industries": "Offshore | Marine | Chemical Processing | Desalination",
     "Key Specs": "Specification | Value\nMaterial | Inconel 625, UNS N06625 (W.Nr. 2.4856)\nBar specification | ASTM B446 / ASME SB446\nCondition | Annealed; solution-treated where creep governs above 1200 °F\nProducts | Bolts, stud bolts, nuts, washers\nCertification | EN 10204 3.1 certificate traced to heat number; chemistry from a NABL-accredited laboratory",
     "Schema Type": "Product",
-    "Internal Links": "'Inconel 718 Fasteners' -> https://steelmanufacturer.in/inconel-718-fasteners/\n'Inconel 600 Fasteners' -> https://steelmanufacturer.in/inconel-600-fasteners/\n'Inconel 625 Flanges' -> https://steelmanufacturer.in/flanges/inconel-625-flange/\n'Hastelloy C276 Fasteners' -> https://steelmanufacturer.in/hastelloy-c276-fasteners/",
+    "Internal Links": "'Inconel 718 Fasteners' -> https://steelmanufacturer.in/inconel-718-fasteners/\n'Inconel 600 Fasteners' -> https://steelmanufacturer.in/inconel-600-fasteners/\n'Inconel 625 Flanges' -> https://steelmanufacturer.in/inconel-625-flanges/\n'Hastelloy C276 Fasteners' -> https://steelmanufacturer.in/hastelloy-c276-fasteners/",
     "CTA": "Request Quote",
     "Product Description": "Sakshi Forge, Mumbai, supplies Inconel 625 bolts, stud bolts, nuts and washers. Alloy 625 carries 20–23% chromium, 8–10% molybdenum and 3.15–4.15% niobium plus tantalum, and Special Metals lists fasteners among its applications. The bar condition you order sets the strength, and above 1200 °F it also sets creep performance.",
     "Key Features": "UNS N06625, W.Nr. 2.4856; Pitting, crevice and chloride stress-corrosion cracking resistance in seawater (Special Metals); No age hardening needed; Bar to ASTM B446, forgings to B564; EN 10204 3.1 certificate traced to heat number",
@@ -12063,29 +12063,29 @@
   {
     "S.No": "328",
     "Category": "Flanges",
-    "Product Name": "SS 309S Flange",
+    "Product Name": "SS 309 / 309S Flange",
     "URL Slug": "flanges/ss-309s-flange",
-    "Meta Title (<=60 chars)": "SS 309S Flanges Manufacturer Mumbai | 309S, A182 F309H",
-    "Meta Description (<=160 chars)": "SS 309S (UNS S30908) flanges: why ASTM A182 lists F309H and not F309S, 309S vs 310S, load at furnace heat and sigma phase. Quote in 30 min, 24×7.",
-    "H1 Tag": "SS 309S Flange: Standard, Furnace Limits and 309S vs 310S",
-    "Primary Keyword": "SS 309S flange manufacturer",
-    "Secondary Keywords (3-5)": "UNS S30908 flange, 309S stainless steel flange, ASTM A182 F309H flange, 1.4833 flange",
-    "Key Specs": "Specification | Value\nProduct | SS 309S and 309H flanges\nMaterial | UNS S30908 (309S) or S30909 (309H), EN 1.4833\nBlind flange from plate | ASTM A240 309S or 309H\nForged flange | ASTM A182 F309H\nDimensions | ASME B16.5\nPressure rating | Plate: Group 2.9 (309S) or 2.6 (309H). Forging: ask your engineer\nLimit in air | 1000 °C (Outokumpu), 1038 °C steady (Rolled Alloys)\nMaterial certificate | EN 10204 3.1, traced to the heat number\nState in the order | Metal temperature, furnace gas, load on the flange",
+    "Meta Title (<=60 chars)": "SS 309 / 309S Flanges Manufacturer Mumbai | A182 F309H",
+    "Meta Description (<=160 chars)": "SS 309 and 309S flanges: how they differ, why ASTM A182 lists only F309H, 309S vs 310S, load at furnace heat and sigma phase. Quote in 30 min, 24×7.",
+    "H1 Tag": "SS 309 and 309S Flange: Standard, Furnace Limits, 309S vs 310S",
+    "Primary Keyword": "SS 309 flange manufacturer",
+    "Secondary Keywords (3-5)": "SS 309S flange, 309 stainless steel flange, UNS S30908 flange, ASTM A182 F309H flange, 1.4833 flange",
+    "Key Specs": "Specification | Value\nProduct | SS 309 flanges, supplied as 309S or 309H\nMaterial | UNS S30908 (309S) or S30909 (309H), EN 1.4833\nBlind flange from plate | ASTM A240 309S or 309H\nForged flange | ASTM A182 F309H\nDimensions | ASME B16.5\nPressure rating | Plate: Group 2.9 (309S) or 2.6 (309H). Forging: ask your engineer\nLimit in air | 1000 °C (Outokumpu), 1038 °C steady (Rolled Alloys)\nMaterial certificate | EN 10204 3.1, traced to the heat number\nState in the order | Metal temperature, furnace gas, load on the flange",
     "Schema Type": "Product",
     "Internal Links": "'SS 310S Flange' -> https://steelmanufacturer.in/flanges/ss-310s-flange/\n'SS 304H Flange' -> https://steelmanufacturer.in/flanges/ss-304h-flange/\n'Incoloy 800H Flange' -> https://steelmanufacturer.in/flanges/incoloy-800h-flange/\n'Inconel 601 Flange' -> https://steelmanufacturer.in/flanges/inconel-601-flange/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Furnace buyers often ask for \"309S, Class 150\" and get three different answers. The table below shows which standard belongs to a forging, a plate and a bar. Sakshi Forge supplies 309S and 309H flanges in the form your drawing needs. The EN 10204 3.1 certificate names the grade that was really melted.",
+    "Product Description": "Furnace buyers often ask for \"SS 309\" or \"309S, Class 150\" and get three different answers. The table below shows which standard belongs to a forging, a plate and a bar. Sakshi Forge supplies 309S and 309H flanges in the form your drawing needs. The EN 10204 3.1 certificate names the grade that was really melted.",
     "Key Features": "Resists scaling in air up to about 1000 °C; More stable structure than 310S; Three stars for oxidising sulphur gases in the maker's rating; Available from plate, bar or forging",
     "Applications": "Furnace doors and covers, Annealing boxes, Kilns and incinerators, Thermowell connections, Paper mill equipment",
     "Image": "/ss-309s-plate-blind-flanges.webp",
     "FAQs": [
       {
-        "q": "Is ASTM A182 F309S a valid grade?",
-        "a": "Not in the 2024 edition, which lists F309H as the only 309 grade. If a quotation says F309S, ask which edition it means."
+        "q": "Is ASTM A182 F309 or F309S a valid grade?",
+        "a": "Not in the 2024 edition, which lists F309H as the only 309 grade. If a quotation says F309 or F309S, ask which edition it means."
       },
       {
-        "q": "What is the difference between 309S and 309H?",
-        "a": "Carbon. 309S has 0.08% at most and 309H has 0.04–0.10%. A heat with 0.04–0.08% can meet both."
+        "q": "What is the difference between SS 309, 309S and 309H?",
+        "a": "Carbon. Plain 309 may have up to 0.20%, 309S 0.08% at most and 309H 0.04–0.10%. A heat with 0.04–0.08% can meet both 309S and 309H."
       },
       {
         "q": "Can 309S flanges be used at 1000 °C?",
@@ -12104,7 +12104,7 @@
         "a": "EN 1.4833. Outokumpu sells it as Therma 309S/4833 and names valves and flanges among its uses."
       }
     ],
-    "TL;DR": "309S is a stainless steel with about 22% chromium and 12% nickel for furnaces up to about 1000 °C. ASTM A182 has no F309S: a forged flange is ordered as F309H, and a 309S blind flange is cut from ASTM A240 plate. The surface survives the heat, but very little strength is left above 800 °C."
+    "TL;DR": "SS 309 and 309S are stainless steels with about 22% chromium and 12% nickel, for furnaces up to about 1000 °C. 309S has less carbon. ASTM A182 lists neither F309 nor F309S, so a forged flange is ordered as F309H and a 309S blind flange is cut from ASTM A240 plate. The surface survives the heat, but little strength is left above 800 °C."
   },
   {
     "S.No": "329",
@@ -12205,7 +12205,7 @@
   {
     "S.No": "331",
     "Category": "Flanges",
-    "Product Name": "SS 317 Flange",
+    "Product Name": "SS 317 / 317L Flange",
     "URL Slug": "flanges/ss-317-flange",
     "Meta Title (<=60 chars)": "SS 317 / 317L Flanges Manufacturer Mumbai | A182 F317",
     "Meta Description (<=160 chars)": "SS 317 and 317L flanges to ASTM A182: limits next to 316L, ASME B16.5 Group 2.2 or 2.3, when 317L is not enough, and a bulk RFQ line. Quote in 30 min.",
@@ -12214,7 +12214,7 @@
     "Secondary Keywords (3-5)": "317L flange, ASTM A182 F317L flange, UNS S31703 flange, 317 stainless steel flanges",
     "Key Specs": "Specification | Value\nProduct | SS 317 and 317L pipe flange\nMaterial | ASTM A182 F317 (S31700), F317L (S31703)\nMolybdenum | 3.0–4.0%\nDimensions | ASME B16.5\nPressure group | F317: Group 2.2; F317L: Group 2.3\nPitting index of 317L | 28, against 24 for 316L\nMaterial certificate | EN 10204 3.1, traced to the heat number\nPMI | On every piece\nState in the order | 317, 317L or both; size; class; facing",
     "Schema Type": "Product",
-    "Internal Links": "'SS 316L Flange' -> https://steelmanufacturer.in/316l-stainless-steel-flange/\n'904L Flange' -> https://steelmanufacturer.in/904l-stainless-steel-flange/\n'Duplex 2205 Flange' -> https://steelmanufacturer.in/duplex-2205-f51-f60-flange/\n'SS 317L Flange' -> https://steelmanufacturer.in/flanges/ss-317l-flange/",
+    "Internal Links": "'SS 316L Flange' -> https://steelmanufacturer.in/316l-stainless-steel-flange/\n'904L Flange' -> https://steelmanufacturer.in/904l-stainless-steel-flange/\n'Duplex 2205 Flange' -> https://steelmanufacturer.in/duplex-2205-f51-f60-flange/\n'254 SMO (6Mo) Flange' -> https://steelmanufacturer.in/flanges/254-smo-6mo-flange/",
     "CTA": "Request Price & Specs",
     "Product Description": "A 317 or 317L flange usually comes up when 316L has not lasted. This page shows how big that step really is, which pressure table goes with which grade, and when to jump further to 904L or duplex 2205. Sakshi Forge supplies both grades to ASTM A182 and ASME B16.5, with PMI on every piece and an EN 10204 3.1 certificate.",
     "Key Features": "3–4% molybdenum; F317 and F317L, or both on one certificate; Same class table as 316L in the L grade; PMI on every piece",
@@ -12228,6 +12228,10 @@
       {
         "q": "Is 317 the same as 317L?",
         "a": "No. 317 may have up to 0.08% carbon and is stronger. 317L is held to 0.030% carbon for welding. One forging can meet both if its strength is high enough."
+      },
+      {
+        "q": "Does 317L resist corrosion better than 317?",
+        "a": "Not in the metal itself: the chromium and molybdenum limits are the same. The gain is beside the weld, where carbon of 0.030% or less leaves very little chromium carbide to form."
       },
       {
         "q": "Which pressure table applies to F317L?",
@@ -12849,7 +12853,7 @@
     "TL;DR": "Inconel 600 flanges (UNS N06600, W.Nr. 2.4816) to ASTM B564 and ASME B16.5 for chloride-bearing and high-temperature lines, with an EN 10204 3.1 certificate traced to heat number. Written quote within 30 minutes of a complete enquiry: +91 82913 66340.",
     "Target Industries": "Chemical Processing | Pulp & Paper | Heat Treatment | Power Generation",
     "Key Specs": "Specification | Value\nProduct | Inconel 600 pipe flange\nMaterial | UNS N06600 (W.Nr. 2.4816)\nForging specification | ASTM B564 UNS N06600\nCondition | Annealed; not precipitation hardenable (Special Metals)\nDimensions | ASME B16.5\nTypes | Weld neck, slip-on, blind, socket weld\nSize and pressure class | Name them in your RFQ\nFacing | RF, FF or RTJ: name it in your RFQ\nCertification | EN 10204 3.1 certificate traced to heat number; chemistry from a NABL-accredited laboratory",
-    "Internal Links Raw": "'Inconel 601 Flange' -> https://steelmanufacturer.in/flanges/inconel-601-flange/\n'Inconel 690 Flange' -> https://steelmanufacturer.in/flanges/inconel-690-flange/\n'Inconel 625 Flange' -> https://steelmanufacturer.in/flanges/inconel-625-flange/\n'Flanges' -> https://steelmanufacturer.in/flanges/",
+    "Internal Links Raw": "'Inconel 601 Flange' -> https://steelmanufacturer.in/flanges/inconel-601-flange/\n'Inconel 690 Flange' -> https://steelmanufacturer.in/flanges/inconel-690-flange/\n'Inconel 625 Flange' -> https://steelmanufacturer.in/inconel-625-flanges/\n'Flanges' -> https://steelmanufacturer.in/flanges/",
     "Image": "/Stainless Steel Flanges.webp",
     "Image Alt Texts": "Hero: \"Inconel 600 Flange manufactured by Sakshi Forge Mumbai India\"",
     "Key Features": "At least 72% nickel, 14–17% chromium; Virtually immune to chloride-ion stress-corrosion cracking (Special Metals); Resists sulfur compounds and high-temperature oxidation; ASTM B564 forging; EN 10204 3.1 certificate traced to heat number; Chemistry from a NABL-accredited laboratory",
@@ -12882,7 +12886,7 @@
         "a": "Special Metals reports alloy 600 in service from cryogenic temperatures to above 1,095 °C (2,000 °F). That describes the alloy's resistance to heat, not a pressure rating: the allowable pressure at your design temperature comes from the ASME B16.5 table for the class and material, and it falls as the temperature rises."
       }
     ],
-    "Internal Links": "'Inconel 601 Flange' -> https://steelmanufacturer.in/flanges/inconel-601-flange/\n'Inconel 690 Flange' -> https://steelmanufacturer.in/flanges/inconel-690-flange/\n'Inconel 625 Flange' -> https://steelmanufacturer.in/flanges/inconel-625-flange/\n'Flanges' -> https://steelmanufacturer.in/flanges/"
+    "Internal Links": "'Inconel 601 Flange' -> https://steelmanufacturer.in/flanges/inconel-601-flange/\n'Inconel 690 Flange' -> https://steelmanufacturer.in/flanges/inconel-690-flange/\n'Inconel 625 Flange' -> https://steelmanufacturer.in/inconel-625-flanges/\n'Flanges' -> https://steelmanufacturer.in/flanges/"
   },
   {
     "S.No": "346",
@@ -12942,7 +12946,7 @@
     "Secondary Keywords (3-5)": "inconel 617 flanges, UNS N06617 flange, ASTM B564 N06617, alloy 617 flange",
     "Key Specs": "Specification | Value\nProduct | Inconel 617 pipe flange\nMaterial | UNS N06617, W.Nr. 2.4663a\nForging standard | ASTM B564 / ASME SB-564\nMinimum strength in B564 | 655 MPa tensile, 241 MPa yield\nASME Section VIII, Division 1 | Up to 982 °C (1800 °F)\nSolution annealing | 1175 °C (2150 °F), rapid cooling\nDimensions | ASME B16.5, as shape only\nPressure rating | Calculated by your engineer; N06617 is in no B16.5 group\nMaterial certificate | EN 10204 3.1, traced to the heat number\nState in the order | Size, design temperature and pressure, solution annealed",
     "Schema Type": "Product",
-    "Internal Links": "'Inconel 601 Flange' -> https://steelmanufacturer.in/flanges/inconel-601-flange/\n'Incoloy 800HT Flange' -> https://steelmanufacturer.in/flanges/incoloy-800ht-flange/\n'Inconel 625 Flange' -> https://steelmanufacturer.in/flanges/inconel-625-flange/\n'Hastelloy X Flange' -> https://steelmanufacturer.in/flanges/hastelloy-x-flange/",
+    "Internal Links": "'Inconel 601 Flange' -> https://steelmanufacturer.in/flanges/inconel-601-flange/\n'Incoloy 800HT Flange' -> https://steelmanufacturer.in/flanges/incoloy-800ht-flange/\n'Inconel 625 Flange' -> https://steelmanufacturer.in/inconel-625-flanges/\n'Hastelloy X Flange' -> https://steelmanufacturer.in/flanges/hastelloy-x-flange/",
     "CTA": "Request Price & Specs",
     "Product Description": "Buyers come to 617 when 800H or 800HT runs out of strength. The question is always the same: how much stress is allowed at my temperature? The table below answers it from 538 to 982 °C. Sakshi Forge supplies Inconel 617 flanges forged to ASTM B564, solution annealed, with an EN 10204 3.1 certificate traced to the heat number.",
     "Key Features": "Holds load above 800 °C; Takes up little carbon from hot gas; Cobalt and molybdenum for creep strength; Forged to ASTM B564",
@@ -12993,7 +12997,7 @@
     "Secondary Keywords (3-5)": "UNS N06625 flange, ASTM B564 Inconel 625 flange, nickel superalloy flange India",
     "Secondary Keywords": "UNS N06625 flange, ASTM B564 Inconel 625 flange, nickel superalloy flange India",
     "Long-tail Keywords": "what is Inconel 625 flange; why Inconel 625 widely used; UNS N06625 flange pressure rating",
-    "Product Description": "Inconel 625 (UNS N06625) is one of the most widely used nickel superalloys, offering exceptional strength without heat treatment, outstanding resistance to a broad range of corrosive environments, and excellent fatigue and thermal-cycling resistance.",
+    "Product Description": "Inconel 625 flanges forged to ASTM B564 (UNS N06625) and made to ASME B16.5, with an EN 10204 3.1 certificate and a PMI check on every piece.",
     "TL;DR": "Inconel 625 Flange (UNS N06625 / ASTM B564): High-strength nickel superalloy flange offering broad-spectrum corrosion and fatigue resistance. Sizes 1/2\" to 24\" NB, Class 150-2500.",
     "Target Industries": "Oil & Gas | Aerospace | Chemical Processing | Marine & Subsea",
     "Key Specs": "Specification | Value\nProduct | Inconel 625 Flange\nStandard | ASME B16.5\nUNS No | N06625\nSize Range | 1/2\" – 24\" NB\nPressure Class | 150 / 300 / 600 / 900 / 1500 / 2500 LBS\nFlange Types | Weld Neck, Slip-On, Blind, Socket Weld\nFace Type | RF / RTJ\nBase Spec | ASTM B564",
@@ -13018,7 +13022,8 @@
         "a": "Yes, MTC as per EN 10204 3.1 is provided with every dispatch along with PMI test reports."
       }
     ],
-    "Internal Links": "'Incoloy 825 Flange' -> https://steelmanufacturer.in/flanges/incoloy-825-flange/\n'Inconel 617 Flange' -> https://steelmanufacturer.in/flanges/inconel-617-flange/\n'Hastelloy C276 Flange' -> https://steelmanufacturer.in/flanges/hastelloy-c276-flange/\n'Flanges' -> https://steelmanufacturer.in/flanges/"
+    "Internal Links": "'Incoloy 825 Flange' -> https://steelmanufacturer.in/flanges/incoloy-825-flange/\n'Inconel 617 Flange' -> https://steelmanufacturer.in/flanges/inconel-617-flange/\n'Hastelloy C276 Flange' -> https://steelmanufacturer.in/flanges/hastelloy-c276-flange/\n'Flanges' -> https://steelmanufacturer.in/flanges/",
+    "Meta Description (<=160 chars)": "Inconel 625 flanges to ASTM B564 (UNS N06625, 2.4856) from Mumbai: Grade 1 or 2, B16.5 Group 3.8, 3.1 certificate, PMI on every piece. Quote in 30 min."
   },
   {
     "S.No": "349",
@@ -13041,7 +13046,7 @@
     "TL;DR": "Inconel 686 flanges (UNS N06686, W.Nr. 2.4606) to ASTM B564 or B462 and ASME B16.5 for severe chemical and pollution-control service, with an EN 10204 3.1 certificate traced to heat number. Quote within 30 minutes: +91 82913 66340.",
     "Target Industries": "Chemical Processing | Pollution Control | Pulp & Paper | Waste Management | Oil & Gas",
     "Key Specs": "Specification | Value\nProduct | Inconel 686 pipe flange\nMaterial | UNS N06686 (W.Nr. 2.4606)\nForging specification | ASTM B564 or ASTM B462 UNS N06686\nCode status | ASME VIII Div. 1 Code Case 2198 (to 800 °F); VdTÜV approval to 400 °C\nDimensions | ASME B16.5\nTypes | Weld neck, slip-on, blind, socket weld\nSize and pressure class | Name them in your RFQ\nFacing | RF, FF or RTJ: name it in your RFQ\nCertification | EN 10204 3.1 certificate traced to heat number; PMI check on every piece",
-    "Internal Links Raw": "'Flanges' -> https://steelmanufacturer.in/flanges/\n'Weld Neck Flanges' -> https://steelmanufacturer.in/flanges/weld-neck-flanges/\n'Slip On Flanges' -> https://steelmanufacturer.in/flanges/slip-on-flanges/\n'Blind Flanges' -> https://steelmanufacturer.in/flanges/blind-flanges/\n'Inconel 625 Flange' -> https://steelmanufacturer.in/flanges/inconel-625-flange/\n'Hastelloy C276 Flange' -> https://steelmanufacturer.in/flanges/hastelloy-c276-flange/\n'Hastelloy C22 Flange' -> https://steelmanufacturer.in/flanges/hastelloy-c22-flange/\n'Alloy 59 Flange' -> https://steelmanufacturer.in/flanges/alloy-59-flange/",
+    "Internal Links Raw": "'Flanges' -> https://steelmanufacturer.in/flanges/\n'Weld Neck Flanges' -> https://steelmanufacturer.in/flanges/weld-neck-flanges/\n'Slip On Flanges' -> https://steelmanufacturer.in/flanges/slip-on-flanges/\n'Blind Flanges' -> https://steelmanufacturer.in/flanges/blind-flanges/\n'Inconel 625 Flange' -> https://steelmanufacturer.in/inconel-625-flanges/\n'Hastelloy C276 Flange' -> https://steelmanufacturer.in/flanges/hastelloy-c276-flange/\n'Hastelloy C22 Flange' -> https://steelmanufacturer.in/flanges/hastelloy-c22-flange/\n'Alloy 59 Flange' -> https://steelmanufacturer.in/flanges/alloy-59-flange/",
     "Image": "/Stainless Steel Flanges.webp",
     "Image Alt Texts": "Hero: \"Inconel 686 Flange manufactured by Sakshi Forge Mumbai India\"",
     "Key Features": "Ni-Cr-Mo-W alloy with typical Cr + Mo + W of 40.7%; ASME Section VIII Div. 1 Code Case 2198; VdTÜV approval to 400 °C; Approved under NACE MR0175 (Special Metals); EN 10204 3.1 certificate traced to heat number; PMI check on every piece",

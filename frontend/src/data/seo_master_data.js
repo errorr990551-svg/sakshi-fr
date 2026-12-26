@@ -93,19 +93,21 @@ export const gradePages = {
   'inconel-625-flanges': {
     slug: 'inconel-625-flanges',
     title: 'Inconel 625 Flanges Supplier in Mumbai | ASTM B564 N06625',
-    h1: 'Inconel 625 Flanges Supplier in Mumbai (ASTM B564, UNS N06625)',
-    gradeCode: 'Inconel 625 (UNS N06625 / 2.4856)',
+    h1: 'Inconel 625 Flanges Manufacturer & Supplier in Mumbai (ASTM B564, UNS N06625)',
+    crumbs: [{ name: 'Flanges', url: '/flanges/' }, { name: 'Inconel 625 Flanges', url: '/inconel-625-flanges/' }],
+    gradeCode: 'Inconel 625 / UNS N06625 / 2.4856',
     category: 'Nickel-Chromium-Molybdenum Alloy',
     desc: 'Sakshi Forge, Mumbai, supplies Inconel 625 flanges forged to ASTM B564 (UNS N06625, W.Nr. 2.4856) and made to ASME B16.5 dimensions, with an EN 10204 3.1 certificate traced to heat number and a PMI check on every piece. Send your list and we quote within 30 minutes.',
-    chemistryTable: [
-      {
-        grade: 'Inconel 625 (N06625)',
-        c: '0.10 max',
-        cr: '20.0–23.0',
-        ni: '58.0 min',
-        mo: '8.0–10.0',
-        other: 'Nb+Ta 3.15–4.15, Fe 5.0 max, Ti 0.40 max, Al 0.40 max',
-      },
+    // one alloy: one element per row fits a phone, the six-column grade table does not
+    elements: [
+      ['Nickel (Ni)', '58.0 min'],
+      ['Chromium (Cr)', '20.0–23.0'],
+      ['Molybdenum (Mo)', '8.0–10.0'],
+      ['Niobium + tantalum', '3.15–4.15'],
+      ['Iron (Fe)', '5.0 max'],
+      ['Titanium (Ti)', '0.40 max'],
+      ['Aluminium (Al)', '0.40 max'],
+      ['Carbon (C)', '0.10 max'],
     ],
     applications: [
       {
@@ -136,7 +138,11 @@ export const gradePages = {
       },
       {
         q: 'What is the difference between Grade 1 and Grade 2 Inconel 625?',
-        a: 'Grade 1 is annealed and is the usual choice for service up to about 593 °C (1,100 °F). Grade 2 is solution annealed and is used above that, where creep and rupture strength matter. State the grade on your order.',
+        a: 'Grade 1 is annealed and is the usual choice for service up to about 593 °C (1,100 °F). Grade 2 is solution annealed and is used above that, where creep and rupture strength matter. If the order names no grade, ASTM B564 gives you Grade 1.',
+      },
+      {
+        q: 'Which ASME B16.5 pressure group does UNS N06625 belong to?',
+        a: 'Group 3.8, both as an ASTM B564 forging and as ASTM B443 plate. Hastelloy C-276 and Incoloy 825 share that group. The pressure itself depends on the class and the design temperature.',
       },
       {
         q: 'Is Inconel 625 the same as alloy 625 or 2.4856?',
@@ -148,34 +154,62 @@ export const gradePages = {
       },
     ],
     guide: {
-      updated: '2026-12-08',
-      sources: ['https://store.astm.org/b0564-25.html'],
+      updated: '2026-12-26',
+      sources: [
+        'https://store.astm.org/b0564-25.html',
+        'https://standards.iteh.ai/catalog/standards/astm/9974496d-6dd9-4789-914a-8346381f5981/astm-b564-22',
+        'https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-625.pdf',
+        'https://www.wermac.org/flanges/list_material_specifications_astm_asme.html',
+      ],
       sections: [
+        {
+          h2: 'What Is the Pressure Rating of an Inconel 625 Flange?',
+          paragraphs: [
+            'It follows from the class, the design temperature and the material group. ASME B16.5 puts alloy 625 in Group 3.8, both the forging (ASTM B564) and the plate used for blind flanges (ASTM B443). So read your class in the Group 3.8 table, never in a stainless steel one.',
+            '[Hastelloy C-276](/flanges/hastelloy-c276-flange/) and [Incoloy 825](/flanges/incoloy-825-flange/) are in the same group. If a line changes from one of them to 625, the class can stay. We read the group in a published list from an edition before 2020, so confirm it in the edition your contract names.',
+          ],
+        },
         {
           h2: 'Grade 1 or Grade 2: Choosing the Condition',
           paragraphs: [
-            'ASTM B564 supplies alloy 625 forgings in two heat-treatment conditions. The choice depends on the design temperature, so state it on the order.',
+            'ASTM B564 supplies alloy 625 forgings in two heat-treatment conditions. If the order names neither, you get Grade 1. So write the grade on the order when the line runs hot.',
           ],
           table: {
-            caption: 'Inconel 625 (UNS N06625) flange conditions under ASTM B564',
-            head: ['Condition', 'Heat treatment', 'Use it for'],
+            caption: 'Inconel 625 (UNS N06625) flange grades. Normal use: ASTM B564. Last column: the highest temperature with an allowable stress in ASME Section VIII Division 1, from the Special Metals datasheet',
+            compact: true,
+            head: ['Grade', 'Normal use', 'ASME stress up to'],
             rows: [
-              ['Grade 1', 'Annealed', 'Service up to about 593 °C (1,100 °F), including most corrosion duty'],
-              ['Grade 2', 'Solution annealed', 'Service above about 593 °C, where creep and rupture strength matter'],
+              ['Grade 1, annealed', 'Up to 593 °C', '649 °C'],
+              ['Grade 2, solution annealed', 'Above 593 °C', '871 °C'],
             ],
           },
+          bullets: [
+            'Grade 1 covers most corrosion duty. Grade 2 is for hot lines, where creep and rupture strength matter.',
+            'The last column comes from the pressure vessel code. For a flange, also check at which temperature the Group 3.8 table of B16.5 ends.',
+            'Long service at heat changes the metal. After 2,000 hours at 649 °C, Special Metals measured a yield strength of 872 MPa on annealed bar instead of 479 MPa, and an elongation of 30% instead of 54%. Expect an old hot flange to be harder and less ductile than a new one.',
+          ],
         },
         {
           h2: 'Why 625 Instead of Stainless or Duplex',
           paragraphs: [
-            'Alloy 625 is nickel-based, with about 21.5% chromium, 9% molybdenum and 3.6% niobium. Its PREN works out at about 51, against about 35 for duplex 2205 and about 25 for 316L, so it holds out in chloride service that pits those grades.',
+            'Alloy 625 is nickel-based, with about 21.5% chromium, 9% molybdenum and 3.6% niobium. Its PREN works out at about 51, against about 35 for [duplex 2205](/duplex-2205-f51-f60-flange/) and about 24 for 316L, so it holds out in chloride service that pits those grades.',
             'The high nickel content resists chloride stress corrosion cracking, and the molybdenum and niobium strengthen the alloy without an age-hardening treatment. Use 625 where stainless steel or duplex has failed or will not last.',
+          ],
+        },
+        {
+          h2: '625 or Another Nickel Alloy: Which One When?',
+          bullets: [
+            'Take 625 where chlorides pit stainless steel or duplex, or where the line is hot as well as corrosive.',
+            'Take [Incoloy 825](/flanges/incoloy-825-flange/) for sulphuric or phosphoric acid with little chloride. It has about a third of the molybdenum of 625.',
+            'Take [Hastelloy C-276](/flanges/hastelloy-c276-flange/) for hot acid that also carries chlorides, such as scrubber liquor. In the scrubber tests on that page 625 lost metal at the outlet and C-276 almost none. The [Hastelloy overview](/hastelloy-flanges/) compares the other grades.',
+            'Take [Inconel 718](/flanges/inconel-718-flange/) only if the part itself must be much stronger. The B16.5 list we read has no group for it.',
+            'Compare [Inconel 617](/flanges/inconel-617-flange/) for furnace heat above the limits in the table. It has no B16.5 group either.',
           ],
         },
         {
           h2: 'Practical Points Before You Order',
           bullets: [
-            'Mating parts: pair the flanges with 625 pipe to ASTM B444 and fittings to ASTM B366, so the joint is not the weak point.',
+            'Mating parts: pair the flanges with 625 pipe to ASTM B444 and fittings to ASTM B366, so the joint is not the weak point. Studs and nuts in the same alloy are on the [Inconel 625 fasteners](/inconel-625-fasteners/) page.',
             'Welding: weld with a matching nickel alloy filler such as ERNiCrMo-3 (AWS A5.14).',
             'Trade names: write UNS N06625 on the order; Inconel, alloy 625 and 2.4856 all mean the same alloy.',
             'Extra tests: if your specification asks for a corrosion test, an ultrasonic test or third-party inspection, name it in the RFQ so the quotation covers it.',
@@ -183,14 +217,24 @@ export const gradePages = {
         },
         {
           h2: 'What to Send for an Inconel 625 Flange Quotation',
+          paragraphs: [
+            'Copy this line and change the figures: "24 weld neck flanges, NPS 4, ASME B16.5 Class 300, raised face, bore for Schedule 40S, ASTM B564 UNS N06625 Grade 1, EN 10204 3.1 certificate." It answers these points:',
+          ],
           bullets: [
-            'Type and NPS; class (150 to 2500) and facing (RF, FF or RTJ).',
+            'Type and NPS; class (150 to 2500) and facing (RF, FF or RTJ). The [flanges page](/flanges/) explains every type.',
             'Bore or pipe schedule for weld neck and socket weld flanges.',
             'Condition: Grade 1 (annealed) or Grade 2 (solution annealed).',
             'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, and every piece gets a PMI check.',
           ],
-          paragraphs: [
-            'Related: [Inconel 625 fasteners](/inconel-625-fasteners/), [Hastelloy flanges](/hastelloy-flanges/), [duplex 2205 flanges](/duplex-2205-f51-f60-flange/) and every type and material on the [flanges](/flanges/) page.',
+        },
+        {
+          h2: 'Checks on Arrival and Common Mistakes',
+          bullets: [
+            'Read molybdenum (8.0–10.0%) and niobium (3.15–4.15%, with tantalum) on the analyser. C-276 has 15–17% molybdenum, and 718 has 4.75–5.50% niobium.',
+            'The certificate must name UNS N06625, ASTM B564 and the grade. An analyser cannot tell Grade 1 from Grade 2, because only the heat treatment differs.',
+            'Mistake: "Inconel flange" with no number. 600, 601, 617, 625 and 718 are five different alloys.',
+            'Mistake: no grade on the order for a line above 593 °C.',
+            'Mistake: taking the pressure from a 316L table because the class number is the same.',
           ],
           cta: {
             label: 'Request an Inconel 625 flange quotation',

@@ -80,7 +80,12 @@ const intentMerges = {
   // 13 Dec 2026: two template pages for the same grade; -1 ranked better (Search Console pos 15.6 vs 59)
   '/321-stainless-steel-flange-1/': ['/321-stainless-steel-flange-2/'],
   // 25 Dec 2026: the 310S page already compares 310, 310S and 310H; the 310 page had a generic text only
-  '/flanges/ss-310s-flange/': ['/310-stainless-steel-flange/']
+  '/flanges/ss-310s-flange/': ['/310-stainless-steel-flange/'],
+  // 26 Dec 2026: three template pages whose grade already had a full page, which now covers both names:
+  // Inconel 625 (the survivor is a grade page), 317 with 317L, and 309 with 309S
+  '/inconel-625-flanges/': ['/flanges/inconel-625-flange/'],
+  '/flanges/ss-317-flange/': ['/flanges/ss-317l-flange/'],
+  '/flanges/ss-309s-flange/': ['/flanges/ss-309-flange/']
 };
 
 export const REDIRECTED_PATHS = { ...CITY_DUPLICATES };

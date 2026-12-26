@@ -6,11 +6,11 @@ import CategoryGuide from './CategoryGuide';
 export default function GradePage({ gradeData, onEnquireClick }) {
   if (!gradeData) return null;
 
-  const { title, h1, gradeCode, category, desc, chemistryTable, mechanicalTable, applications, faqs, slug, guide } = gradeData;
+  const { title, h1, gradeCode, category, desc, chemistryTable, elements, mechanicalTable, applications, faqs, slug, guide, crumbs } = gradeData;
 
   return (
     <div style={{ backgroundColor: 'var(--bg-dark-900)', color: 'var(--text-primary)', paddingBottom: '5rem', paddingTop: '5.5rem' }}>
-      <Breadcrumbs items={[
+      <Breadcrumbs items={crumbs || [
         { name: 'Grade Catalog', url: '/products/' },
         { name: title, url: `/${slug}/` }
       ]} />
@@ -53,6 +53,26 @@ export default function GradePage({ gradeData, onEnquireClick }) {
             Chemical Composition & Material Specifications ({gradeCode})
           </h2>
 
+          {elements ? (
+            <div style={{ overflowX: 'auto', maxWidth: '560px', margin: '0 auto 3rem' }}>
+              <table style={{ width: '100%', borderCollapse: 'collapse', backgroundColor: 'var(--bg-dark-800)', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
+                <thead>
+                  <tr style={{ backgroundColor: 'rgba(255,180,0,0.1)', borderBottom: '1px solid var(--border-color)', color: 'var(--primary-yellow)' }}>
+                    <th style={{ padding: '0.75rem 1rem', textAlign: 'left' }}>Element</th>
+                    <th style={{ padding: '0.75rem 1rem', textAlign: 'left' }}>Limit, %</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {elements.map(([element, limit]) => (
+                    <tr key={element} style={{ borderBottom: '1px solid var(--border-color)', fontSize: '0.925rem' }}>
+                      <td style={{ padding: '0.75rem 1rem', fontWeight: '700' }}>{element}</td>
+                      <td style={{ padding: '0.75rem 1rem' }}>{limit}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          ) : (
           <div style={{ overflowX: 'auto', marginBottom: '3rem' }}>
             <table style={{ width: '100%', borderCollapse: 'collapse', backgroundColor: 'var(--bg-dark-800)', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
               <thead>
@@ -79,6 +99,7 @@ export default function GradePage({ gradeData, onEnquireClick }) {
               </tbody>
             </table>
           </div>
+          )}
 
           {/* Mechanical Properties */}
           {mechanicalTable && (

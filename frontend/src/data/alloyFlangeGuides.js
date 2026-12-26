@@ -352,7 +352,7 @@ export const ALLOY_FLANGE_GUIDES = {
           'Quantity per size. Each lot includes a 3.1 certificate traced to heat number, with PMI on every piece.',
         ],
         paragraphs: [
-          'Other heat-resisting choices: [Inconel 600 flanges](/flanges/inconel-600-flange/), [Inconel 625 flanges](/flanges/inconel-625-flange/) and [SS 310S flanges](/flanges/ss-310s-flange/). For acid service, start with [Hastelloy C-276 flanges](/flanges/hastelloy-c276-flange/).',
+          'Other heat-resisting choices: [Inconel 600 flanges](/flanges/inconel-600-flange/), [Inconel 625 flanges](/inconel-625-flanges/) and [SS 310S flanges](/flanges/ss-310s-flange/). For acid service, start with [Hastelloy C-276 flanges](/flanges/hastelloy-c276-flange/).',
         ],
         cta: CTA,
       },
@@ -478,7 +478,7 @@ export const ALLOY_FLANGE_GUIDES = {
           'Quantity per size. Every piece gets PMI, and the lot comes with an EN 10204 3.1 certificate traced to heat number.',
         ],
         paragraphs: [
-          'Compare [Inconel 625 flanges](/flanges/inconel-625-flange/), [Hastelloy C-276 flanges](/flanges/hastelloy-c276-flange/), [Hastelloy C-22 flanges](/flanges/hastelloy-c22-flange/) and [alloy 59 flanges](/flanges/alloy-59-flange/). Flange types start at [weld neck flanges](/flanges/weld-neck-flanges/).',
+          'Compare [Inconel 625 flanges](/inconel-625-flanges/), [Hastelloy C-276 flanges](/flanges/hastelloy-c276-flange/), [Hastelloy C-22 flanges](/flanges/hastelloy-c22-flange/) and [alloy 59 flanges](/flanges/alloy-59-flange/). Flange types start at [weld neck flanges](/flanges/weld-neck-flanges/).',
         ],
         cta: CTA,
       },
@@ -568,7 +568,7 @@ export const ALLOY_FLANGE_GUIDES = {
           'Quantity per size. Each lot comes with an EN 10204 3.1 certificate traced to the heat number, with chemistry from a NABL-accredited laboratory.',
         ],
         paragraphs: [
-          'Compare [Inconel 601 flanges](/flanges/inconel-601-flange/), [Inconel 617 flanges](/flanges/inconel-617-flange/), [Inconel 625 flanges](/flanges/inconel-625-flange/), [Inconel 690 flanges](/flanges/inconel-690-flange/) and [Incoloy 800 flanges](/flanges/incoloy-800-flange/). Flange types start at [weld neck flanges](/flanges/weld-neck-flanges/), and bolts and nuts in the same alloy are on the [Inconel 600 fasteners](/inconel-600-fasteners/) page.',
+          'Compare [Inconel 601 flanges](/flanges/inconel-601-flange/), [Inconel 617 flanges](/flanges/inconel-617-flange/), [Inconel 625 flanges](/inconel-625-flanges/), [Inconel 690 flanges](/flanges/inconel-690-flange/) and [Incoloy 800 flanges](/flanges/incoloy-800-flange/). Flange types start at [weld neck flanges](/flanges/weld-neck-flanges/), and bolts and nuts in the same alloy are on the [Inconel 600 fasteners](/inconel-600-fasteners/) page.',
         ],
         cta: CTA,
       },
@@ -902,7 +902,7 @@ export const ALLOY_FLANGE_GUIDES = {
         "bullets": [
           "Check that the heat treatment is a solution anneal at about 1175 °C (2150 °F), cooled in water or fast air. That gives the coarse grain that creep strength needs.",
           "Weld with Filler Metal 617 or Electrode 117. Their composition matches the flange, and the weld is about as strong.",
-          "Mistake: ordering 617 because a line is corrosive. For cool, wet service compare [Inconel 625](/flanges/inconel-625-flange/), which has a B16.5 group.",
+          "Mistake: ordering 617 because a line is corrosive. For cool, wet service compare [Inconel 625](/inconel-625-flanges/), which has a B16.5 group.",
           "Mistake: a drawing with a class but no metal temperature. Nobody can check the flange without it."
         ],
         "cta": {
@@ -1188,7 +1188,7 @@ export const ALLOY_FLANGE_GUIDES = {
     ]
   },
   'flanges/ss-317-flange': {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "sections": [
       {
         "h2": "317 or 317L: Which One Is on Your Drawing?",
@@ -1234,6 +1234,12 @@ export const ALLOY_FLANGE_GUIDES = {
         ]
       },
       {
+        "h2": "Do 317L Flanges Have Their Own Dimensions?",
+        "paragraphs": [
+          "No. ASME B16.5 sets the dimensions by size, class and type, not by grade. So a 317L flange bolts to a 316L flange of the same size and class. The Class 150 figures are in the [flange dimension chart](/flange-dimension-chart/), and the [flange weight chart](/flange-weight-chart/) helps you plan the freight."
+        ]
+      },
+      {
         "h2": "How Should a Bulk Order Be Split?",
         "paragraphs": [
           "By grade first, then by size. A182 asks for one tension test per heat on austenitic grades, so a hundred flanges from two heats need two test results. Ask the supplier how many heats the order will use, and get the list with the packing slip.",
@@ -1247,7 +1253,7 @@ export const ALLOY_FLANGE_GUIDES = {
           "316 ends at 3.0% molybdenum and 317 starts there. On a borderline reading look at chromium too: 16–18% in 316, 18–20% in 317.",
           "Carbon needs the certificate. XRF cannot see it.",
           "Mistake: taking the 317 class table for an L-grade flange.",
-          "Mistake: choosing 317L for seawater. Its pitting index of 28 is far below the 43 of super duplex 2507."
+          "Mistake: choosing 317L for seawater. Its pitting index of 28 is far below the 43 of [super duplex 2507](/duplex-2507-f53-f55-flange/) and [254 SMO](/flanges/254-smo-6mo-flange/)."
         ],
         "cta": {
           "label": "Request a flange quotation",
@@ -2305,10 +2311,10 @@ export const ALLOY_FLANGE_GUIDES = {
     ]
   },
   'flanges/ss-309s-flange': {
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "sections": [
       {
-        "h2": "Is There an ASTM A182 F309S?",
+        "h2": "Is There an ASTM A182 F309 or F309S?",
         "paragraphs": [
           "No. The 2024 edition lists one 309 grade, F309H (UNS S30909), with 0.04–0.10% carbon. 309S (UNS S30908, 0.08% carbon at most) is made as plate, bar and pipe. So you can buy a 309S flange cut from plate or bar, or a forged flange in F309H. With 0.04–0.08% carbon one heat can meet both."
         ],
@@ -2325,6 +2331,27 @@ export const ALLOY_FLANGE_GUIDES = {
         },
         "bullets": [
           "ASME B16.5 accepts plate only for blind flanges and for reducing flanges without a hub. So a 309S blind has a pressure table, and a forged weld neck in F309H had none in the list we read. That list is from before 2020, so check the current edition."
+        ]
+      },
+      {
+        "h2": "Is SS 309 the Same as 309S?",
+        "paragraphs": [
+          "Nearly. Chromium (22–24%) and nickel (12–15%) are the same. The carbon is not: plain 309 may have up to 0.20%, 309S 0.08% at most.",
+          "If you order \"SS 309\", expect 309S or 309H. The Rolled Alloys datasheet is headed \"309 Stainless Steel\", and the two UNS numbers on it are those of 309S and 309H."
+        ],
+        "table": {
+          "caption": "Plain 309, 309S and 309H. Limits from ASTM A403, ASTM A182 and the Rolled Alloys datasheet",
+          "compact": true,
+          "head": ["Name", "UNS", "Carbon", "Example"],
+          "rows": [
+            ["309", "S30900", "0.20% max", "A403 WP309 fitting"],
+            ["309S", "S30908", "0.08% max", "A240 309S plate"],
+            ["309H", "S30909", "0.04–0.10%", "A182 F309H flange"]
+          ]
+        },
+        "bullets": [
+          "If the drawing says only \"SS 309\", let your engineer approve 309S plate or an F309H forging in writing before you order.",
+          "Check the fittings too. The ASTM A403 list we read (2022) has WP309 with up to 0.20% carbon, and no WP309S. If the whole line must stay at 0.08%, write that limit on the fitting order."
         ]
       },
       {
@@ -2399,7 +2426,7 @@ export const ALLOY_FLANGE_GUIDES = {
         "bullets": [
           "Chromium 22–24% and nickel 12–15% on the analyser. 310S has 24–26% and 19–22%.",
           "Carbon from the certificate: 0.08% or less for 309S, 0.04% or more for F309H.",
-          "Mistake: accepting \"A182 F309S\" on a certificate. Ask which edition of the standard lists it.",
+          "Mistake: accepting \"A182 F309\" or \"A182 F309S\" on a certificate. Ask which edition of the standard lists it.",
           "Mistake: ordering \"F309L\". A182 has no such flange grade. 309L is best known as a welding filler.",
           "Mistake: reading the 1000 °C scaling limit as a pressure rating."
         ],
@@ -2412,6 +2439,7 @@ export const ALLOY_FLANGE_GUIDES = {
     "sources": [
       "https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24",
       "https://www.rolledalloys.com/wp-content/uploads/309_stainless-steel-data-sheet-rolled-alloys.pdf",
+      "https://standards.iteh.ai/catalog/standards/astm/8c369558-499b-483a-b4e1-61d32779e7cb/astm-a403-a403m-22b",
       "https://www.rolledalloys.com/wp-content/uploads/309_vs_310_Data-Sheet-Rolled-Alloys.pdf",
       "https://www.outokumpu.com/en/products/product-ranges/therma",
       "https://www.wermac.org/flanges/list_material_specifications_astm_asme.html"

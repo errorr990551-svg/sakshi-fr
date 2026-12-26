@@ -47,7 +47,7 @@ export const gradePages = {
       { title: 'Marine & Offshore Piping', desc: 'Seawater handling, ballast systems, and coastal refinery piping.' }
     ],
     faqs: [
-      { q: 'Why is SS 316L required for pharmaceutical electropolished tubes?', a: 'The 2-3% Molybdenum addition provides pitting resistance equivalence (PREN >= 25) essential for CIP/SIP steam sterilization.' }
+      { q: 'Why is SS 316L required for pharmaceutical electropolished tubes?', a: 'Its 2–3% molybdenum resists chloride pitting better than 304L (pitting index, PREN, about 24). That matters where lines are cleaned and sterilized in place (CIP/SIP).' }
     ]
   },
   'duplex-2205-products': {

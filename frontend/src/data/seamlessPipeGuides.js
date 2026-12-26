@@ -14,6 +14,8 @@ const ATI347 = 'https://www.atimaterials.com/Products/Documents/datasheets/stain
 const ULTRA = 'https://www.outokumpu.com/en/products/product-ranges/ultra';
 const FORTA = 'https://www.outokumpu.com/en/products/product-ranges/forta';
 const ANSI = 'https://www.alleima.com/en/products/tube-pipe/tubular-products/ansiasme-pipe/';
+const A511 = 'https://standards.iteh.ai/catalog/standards/astm/b23dc572-1de9-4ff9-a616-64642a20d1bd/astm-a511-a511m-21a';
+const SUPRA = 'https://www.outokumpu.com/en/products/product-ranges/supra';
 const B36 = 'https://www.engineeringtoolbox.com/asme-steel-pipes-sizes-d_42.html';
 
 export const SEAMLESS_PIPE_GUIDES = {
@@ -141,7 +143,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
       },
       {
-        h2: 'Checks on Arrival and Common Mistakes',
+        h2: 'Checks on Arrival and Common Mistakes With SS 321 Pipe',
         bullets: [
           'The analyser must show titanium. 304 and 321 look the same, and 304 has none added.',
           'For TP321H, read the carbon (at least 0.04%) and the anneal temperature on the certificate. Pipe ordered to A376 must also show a grain size of No. 7 or coarser.',
@@ -258,7 +260,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
       },
       {
-        h2: 'Checks on Arrival and Common Mistakes',
+        h2: 'Checks on Arrival and Common Mistakes With SS 347 Pipe',
         bullets: [
           'Compare niobium with carbon on the certificate. With 0.05% carbon there must be at least 0.50% niobium.',
           'Let the analyser confirm niobium on each length. By eye, 347 cannot be told from 304.',
@@ -365,7 +367,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
       },
       {
-        h2: 'Checks on Arrival and Common Mistakes',
+        h2: 'Checks on Arrival and Common Mistakes With SS 347H Pipe',
         bullets: [
           'Read the carbon first. Under 0.04% the pipe is TP347, whatever the stamp says.',
           'Look for the anneal temperature and the grain size. Without them nobody can prove the H.',
@@ -489,7 +491,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
       },
       {
-        h2: 'Checks on Arrival and Common Mistakes',
+        h2: 'Checks on Arrival and Common Mistakes With 904L Pipe',
         bullets: [
           'The analyser must show nickel 23 to 28%, molybdenum 4 to 5% and copper 1 to 2%. Nickel near 18% with 6% molybdenum is 254 SMO.',
           'On the certificate: carbon 0.020% or less and an anneal at 1100 °C or hotter.',
@@ -608,7 +610,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
       },
       {
-        h2: 'Checks on Arrival and Common Mistakes',
+        h2: 'Checks on Arrival and Common Mistakes With 254 SMO Pipe',
         bullets: [
           'Analyser: molybdenum 6.0 to 6.5% with nickel near 18%. Nickel near 25% means one of the other 6Mo steels.',
           'Certificate: nitrogen 0.18 to 0.25%, carbon 0.020% or less, anneal at 1150 °C or hotter.',
@@ -724,7 +726,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
       },
       {
-        h2: 'Checks on Arrival and Common Mistakes',
+        h2: 'Checks on Arrival and Common Mistakes With 253 MA Pipe',
         bullets: [
           'Cerium must be on the certificate, 0.03 to 0.08%. Without it the steel is not S30815.',
           'The analyser should show chromium 20 to 22% and nickel 10 to 12%. 310S has 24 to 26% and 19 to 22%.',
@@ -844,7 +846,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
       },
       {
-        h2: 'Checks on Arrival and Common Mistakes',
+        h2: 'Checks on Arrival and Common Mistakes With 2205 Pipe',
         bullets: [
           'A magnet holds on 2205. On 316L it does not.',
           'Analyser: chromium 22 to 23%, molybdenum 3.0 to 3.5%. Chromium near 25% means super duplex.',
@@ -976,7 +978,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
       },
       {
-        h2: 'Checks on Arrival and Common Mistakes',
+        h2: 'Checks on Arrival and Common Mistakes With 2304 Pipe',
         bullets: [
           'Analyser: chromium 21.5 to 24.5%, molybdenum not above 0.60%. Molybdenum near 3% is 2205, manganese of 4 to 6% is 2101.',
           'The anneal on the certificate must lie between 925 and 1050 °C.',
@@ -1077,7 +1079,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
       },
       {
-        h2: 'Checks on Arrival and Common Mistakes',
+        h2: 'Checks on Arrival and Common Mistakes With 2101 Pipe',
         bullets: [
           'Manganese of 4 to 6% is the fingerprint. 2304, 2205 and 2507 stay at 2.5% or less.',
           'Nickel 1.35 to 1.70%. A reading near 4% is 2304.',
@@ -1200,7 +1202,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
       },
       {
-        h2: 'Checks on Arrival and Common Mistakes',
+        h2: 'Checks on Arrival and Common Mistakes With 2507 Pipe',
         bullets: [
           'Analyser: chromium 24 to 26%, copper not above 0.50% and no tungsten. With tungsten it is S32760.',
           'Work out the pitting index from the certificate. It must reach 41.',
@@ -1317,7 +1319,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
       },
       {
-        h2: 'Checks on Arrival and Common Mistakes',
+        h2: 'Checks on Arrival and Common Mistakes With S32760 Pipe',
         bullets: [
           'The analyser must show copper and tungsten, both 0.50 to 1.00%. Without tungsten the pipe is 2507.',
           'Hardness not above 310 HBW or 32 HRC.',
@@ -1413,7 +1415,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
       },
       {
-        h2: 'Checks on Arrival and Common Mistakes',
+        h2: 'Checks on Arrival and Common Mistakes With S32707',
         bullets: [
           'Analyser: chromium 26 to 29%, against 24 to 26% in 2507. Cobalt of 0.5 to 2.0% confirms it.',
           'The maker\'s minimum pitting index is 48. ASTM sets 41 for 2507.',
@@ -1426,5 +1428,346 @@ export const SEAMLESS_PIPE_GUIDES = {
     ],
     faqs: [],
     sources: [A790, AL('saf-2707-hd'), AL('saf-2507')],
+  },
+
+  'seamless-pipes/17-4-ph-seamless-pipe': {
+    updated: U,
+    sections: [
+      {
+        h2: 'Is There a Pipe Standard for 17-4 PH?',
+        paragraphs: [
+          'No. ASTM A312 and A790, the usual standards for stainless pipe, do not list 17-4 PH (UNS S17400). The grade tables of ASTM A511 for mechanical tubing do not name it either. So a 17-4 "pipe" is bought as tube or as a machined part, and the order has to say which:',
+        ],
+        table: {
+          caption: 'What to write for each form of 17-4 PH tube',
+          head: ['Form', 'Write', 'Good for'],
+          rows: [
+            ['Seamless tube', 'AMS 5643', 'Longer pieces with an even wall'],
+            ['Tube bored from bar', 'ASTM A564 Type 630', 'Short parts with a thick wall'],
+            ['Forged ring or sleeve', 'ASTM A705 Type 630', 'Large diameter, short length'],
+          ],
+        },
+        bullets: [
+          'NPS and Sch 80S only describe a size here. They promise no pressure.',
+          'A quotation for "17-4 pipe to ASTM A312" names a line that the standard does not have.',
+        ],
+      },
+      {
+        h2: 'How Much Steel Is Lost When a Tube Is Bored From Bar?',
+        paragraphs: [
+          'More than half. The core becomes chips, but you still pay for it in the bar:',
+        ],
+        table: {
+          caption: 'Tubes bored from round bar, per metre, at 7.82 g/cm³. The bar sizes are examples',
+          head: ['Finished tube', 'Bar', 'Tube weight', 'Chips'],
+          rows: [
+            ['33.4 × 6.35 mm', '38 mm, 8.9 kg', '4.2 kg', '52%'],
+            ['60.3 × 8.74 mm', '65 mm, 25.9 kg', '11.1 kg', '57%'],
+            ['88.9 × 11.13 mm', '95 mm, 55.4 kg', '21.3 kg', '62%'],
+            ['114.3 × 13.49 mm', '120 mm, 88.4 kg', '33.4 kg', '62%'],
+          ],
+        },
+        bullets: [
+          'So for many equal pieces ask for both, seamless tube and bored bar, and compare the price per finished piece.',
+          'The deeper the bore, the harder it is to keep it in the centre. Fix the thinnest wall that you accept.',
+        ],
+      },
+      {
+        h2: 'How Much Does the Bore Shrink in Ageing?',
+        paragraphs: [
+          'A little, and always in the same direction. The heat treatment that hardens 17-4 makes the whole part smaller:',
+        ],
+        table: {
+          caption: 'Shrinkage from condition A, worked out from the Carpenter datasheet for Custom 630 (17-4)',
+          compact: true,
+          head: ['Before ageing', 'H900', 'H1150'],
+          rows: [
+            ['Bore 50 mm', '0.02–0.03 mm', '0.05–0.06 mm'],
+            ['Bore 100 mm', '0.04–0.06 mm', '0.09–0.12 mm'],
+            ['Length 1 m', '0.4–0.6 mm', '0.9–1.2 mm'],
+            ['Length 3 m', '1.2–1.8 mm', '2.7–3.6 mm'],
+          ],
+        },
+        bullets: [
+          'Finish a close-fitting bore after ageing, or give the workshop this allowance.',
+          'The sheet says nothing about bending. Check the straightness again after the furnace.',
+        ],
+      },
+      {
+        h2: 'Why Does 32 °C Matter in an Indian Workshop?',
+        paragraphs: [
+          'Because 17-4 has to cool below 32 °C after the solution anneal, before it is aged. Only then has the whole wall changed to the structure that can be hardened. On a hot day the shop floor is warmer than that, and the part never gets there by itself.',
+          'Bar in condition A normally has this step behind it, because the mill does it. The point comes back when a workshop repeats the solution anneal, for example after hot forming. Then ask how the part was cooled, and have the lowest temperature written next to the ageing step.',
+        ],
+      },
+      {
+        h2: 'What May Flow Through a 17-4 Tube?',
+        table: {
+          caption: 'Carpenter\'s rating for Custom 630 (17-4). It serves to compare steels, and the maker recommends a test for the real medium',
+          head: ['Rating', 'Medium'],
+          rows: [
+            ['Excellent', 'Humid air'],
+            ['Good', 'Nitric acid, salt spray'],
+            ['Moderate', 'Acetic acid, caustic soda'],
+            ['Restricted', 'Sea water, sulphuric and phosphoric acid, sour oil and gas'],
+          ],
+        },
+        bullets: [
+          'For sea water take [super duplex 2507 pipe](/seamless-pipes/super-duplex-2507-seamless-pipe/). It is an ASTM pipe grade and still has 550 MPa of yield strength.',
+          'For sulphuric acid compare [904L pipe](/seamless-pipes/ss-904l-seamless-pipe/).',
+        ],
+      },
+      {
+        h2: 'Is 17-4 Tough Enough in the Cold?',
+        paragraphs: [
+          'In H1150, yes, down to about −40 °C. In the hard conditions it turns brittle much earlier:',
+        ],
+        table: {
+          caption: 'Typical impact energy (Charpy V) in joules. 25 mm round bar tested lengthwise, Carpenter datasheet',
+          compact: true,
+          head: ['Temperature', 'H925', 'H1025', 'H1150'],
+          rows: [
+            ['24 °C', '41', '102', '129'],
+            ['−12 °C', '22', '79', '126'],
+            ['−40 °C', '12', '54', '103'],
+            ['−79 °C', '7', '20', '65'],
+          ],
+        },
+        bullets: [
+          'These bars were good ones. As a typical value for H1150 the same sheet gives 75 J. Write your own minimum and the test temperature in the order.',
+          'What each condition means for strength and hardness is on our [17-4 flange page](/17-4-ph-steel-flange/).',
+        ],
+      },
+      {
+        h2: 'Bulk RFQ Line for 17-4 PH Tube',
+        paragraphs: [
+          '"17-4 PH, UNS S17400, seamless tube to AMS 5643, alternative bored from bar to ASTM A564 Type 630, 88.9 mm outside diameter × 11.13 mm wall, 20 pieces of 2,000 mm, condition H1150, bore finished after ageing, straightness ___ mm per metre, hardness on every piece, ultrasonic test, EN 10204 3.1 certificate with ageing temperature and hours."',
+          'These 20 pieces weigh about 850 kg. Say what the tube does and at which pressure, so that the right form can be offered with the price. If the bar is enough, see [17-4 PH round bar](/round-bars/17-4ph-round-bar/).',
+        ],
+      },
+      {
+        h2: 'Checks on Arrival and Common Mistakes With 17-4 PH Tube',
+        bullets: [
+          'Hardness at both ends and in the middle. H1025 is about 38 HRC, H1150 about 33 HRC.',
+          'Copper of 3 to 5% on the analyser. It is what hardens the steel.',
+          'The wall at four points on each end, above all on bored tube.',
+          'Mistake: planning a long welded line in 17-4. Each weld needs heat treatment afterwards to regain the strength.',
+          'Mistake: cutting it with a torch or plasma. Rolled Alloys advises cold cutting with a saw, water jet or shear.',
+          'Mistake: changing from 316L to 17-4 because of pits. Its corrosion resistance is close to 304.',
+        ],
+        cta: CTA('17-4 PH tube'),
+      },
+    ],
+    faqs: [],
+    sources: ['https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/Custom%20630%20(17-4%20PH).pdf', 'https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/precipitationhardening/ati_17-4_tds_en_v1.pdf', 'https://www.rolledalloys.com/articles/17-4-ph-vs-15-5-ph-vs-13-8-ph-stainless-steel/', A511, A312, A790],
+  },
+
+  'seamless-pipes/15-5-ph-seamless-pipe': {
+    updated: U,
+    sections: [
+      {
+        h2: 'What Do You Ask For When You Need 15-5 PH Pipe?',
+        paragraphs: [
+          'Ask for hollow bar. ASTM A312 and A790 do not list 15-5 PH (UNS S15500), and the aerospace specification AMS 5659 names bars, wire, forgings, rings and extrusions, but no tube. Hollow bar is a thick round tube that is meant to be machined. Carpenter lists it among the forms of 15-5.',
+        ],
+        bullets: [
+          'Material: UNS S15500, properties to ASTM A564 Type XM-12.',
+          'Size: the smallest outside diameter and the largest bore that still allow your finished size. ASTM A511 specifies hollow bar in this way.',
+          'Straightness: A511 allows hollow bar to be up to 2 mm out in one metre. Say so if you need less.',
+          'If hollow bar cannot be offered in your size, solid bar is bored instead.',
+        ],
+      },
+      {
+        h2: 'How Much Weight Does Hollow Bar Save?',
+        paragraphs: [
+          'For a finished tube of 110 mm outside and 65 mm inside you buy 58 kg per metre in place of 81 kg:',
+        ],
+        table: {
+          caption: 'Steel needed per metre for a finished 110 × 65 mm tube, at 7.81 g/cm³',
+          head: ['Start from', 'Weight', 'Lost as chips'],
+          rows: [
+            ['Solid bar, 115 mm', '81.1 kg', '40%'],
+            ['Hollow bar, 114.3 mm outside, 60 mm bore', '58.1 kg', '17%'],
+            ['Finished tube', '48.3 kg', 'None'],
+          ],
+        },
+      },
+      {
+        h2: 'Why Does a Pressure Tube Need Toughness Across the Grain?',
+        paragraphs: [
+          'Because inside pressure pulls the wall around the circle, and in a closed tube this pull is twice as large as the pull along it. In bar and tube the grain runs along the length. So the hardest work is done across the grain, and there 15-5 was made to be better than 17-4.',
+        ],
+        table: {
+          caption: 'Typical values for 15-5 PH at room temperature. Impact energy (Charpy V) along and across the grain, Carpenter datasheet',
+          head: ['Condition', 'Yield', 'Along', 'Across'],
+          rows: [
+            ['H900', '1276 MPa', '20 J', '10 J'],
+            ['H925', '1207 MPa', '34 J', '23 J'],
+            ['H1025', '1138 MPa', '48 J', '37 J'],
+            ['H1075', '1035 MPa', '54 J', '41 J'],
+            ['H1100', '931 MPa', '61 J', '41 J'],
+            ['H1150-M', '584 MPa', '138 J', '136 J'],
+          ],
+        },
+        bullets: [
+          'Yield and tensile strength are the same in both directions. Only toughness and stretch change.',
+          'H900 keeps only half of its toughness across the grain. That makes it a poor choice under pressure.',
+          'H1150 is missing because the sheet prints two values for it that do not fit together. Along the grain it reaches 68 J.',
+        ],
+      },
+      {
+        h2: 'Why Does a Stronger Tube Still Bend?',
+        paragraphs: [
+          'Because stiffness has nothing to do with the strength. 15-5 in H900 has a modulus of about 197 GPa, and soft 316L has 200 GPa. Take a 60.3 mm tube: with half the wall, 2.77 in place of 5.54 mm, it bends 1.7 times as far under the same load, however hard it is.',
+        ],
+        bullets: [
+          'For hollow shafts, rods and masts calculate the bending first and the strength second.',
+          'With heat the tube gets softer to bend: about 95% of the stiffness is left at 204 °C and 91% at 316 °C.',
+        ],
+      },
+      {
+        h2: 'Does 15-5 Resist Cracking Better Than 17-4?',
+        paragraphs: [
+          'In Carpenter\'s tests, yes. It was substantially better in boiling magnesium chloride and slightly better in an acid salt solution with hydrogen sulphide. The condition counts just as much: good resistance starts at H1025.',
+        ],
+        bullets: [
+          'It is still no steel for sea water, sulphuric or phosphoric acid. The maker rates it "restricted" there.',
+          'In humid air it is rated excellent, in salt spray good.',
+        ],
+      },
+      {
+        h2: '15-5, 17-4 or 13-8: Which One for a Tube?',
+        bullets: [
+          '[17-4 PH](/seamless-pipes/17-4-ph-seamless-pipe/) for sleeves, bushings and hollow shafts. It is the easiest to get as tube, because AMS 5643 covers tubing.',
+          '15-5 PH for thick-walled parts under inside pressure or with side loads.',
+          '[13-8 Mo](/seamless-pipes/13-8-mo-seamless-pipe/) when H1025 of 15-5 is not strong enough.',
+          'None of them for a plain pipeline. Take [duplex 2205](/seamless-pipes/duplex-2205-seamless-pipe/) or 316L, which are real pipe grades.',
+        ],
+      },
+      {
+        h2: 'RFQ Line for 15-5 PH Hollow Bar',
+        paragraphs: [
+          '"15-5 PH, UNS S15500, hollow bar, properties to ASTM A564 Type XM-12, outside diameter 114.3 mm minimum, bore 60 mm maximum, for machining to 110 × 65 mm, 12 pieces of 1,500 mm, condition H1025, impact test across the grain, ultrasonic test, hardness on every piece, EN 10204 3.1 certificate."',
+          'These 12 pieces weigh about 1.0 tonne before machining. For discs and rings with bolt holes see [15-5 PH flanges](/flanges/15-5-ph-flange/).',
+        ],
+      },
+      {
+        h2: 'Checks on Arrival and Common Mistakes With 15-5 PH',
+        bullets: [
+          'Wall thickness at four points on each end. If the bore is off centre, one side becomes too thin after machining.',
+          'Hardness of about 38 HRC for H1025 and 33 HRC for H1150.',
+          'The certificate must say S15500 or XM-12. "PH stainless" is not a grade.',
+          'Mistake: ordering the finished bore as the bore of the hollow bar. Nothing is left to machine.',
+          'Mistake: a tensile bar along the tube as the only test of a pressure part.',
+          'Mistake: a thinner wall because 15-5 is strong, without a look at the bending.',
+        ],
+        cta: CTA('15-5 PH hollow bar'),
+      },
+    ],
+    faqs: [],
+    sources: ['https://www.carpentertechnology.com/hubfs/20231212--CT_15Cr-5Ni_Datasheet_F.pdf', A511, 'https://saemobilus.sae.org/standards/ams5659g-steel-bars-wire-forgings-rings-extrusions-corrosion-resistant-15cr-45ni-030-cb-ta-35cu-consumable-electrode-melted-solution-heat-treated-precipitation-hardenable', SUPRA, A312, A790],
+  },
+
+  'seamless-pipes/13-8-mo-seamless-pipe': {
+    updated: U,
+    sections: [
+      {
+        h2: 'Can You Buy 13-8 Mo as Seamless Pipe?',
+        paragraphs: [
+          'Hardly. ASTM A312 and A790 do not list 13-8 Mo (UNS S13800). Carpenter offers bar, forged bar, plate, strip and wire, but no tube, and AMS 5629 names bars, wire, forgings, rings and extrusions. So plan with a tube that is bored from bar.',
+        ],
+        bullets: [
+          'Write the bar specification: AMS 5629 or ASTM A564, UNS S13800.',
+          'Give the finished outside diameter, bore and length. A schedule number does not help here.',
+          'For a large series ask for an extrusion as well. AMS 5629 covers it.',
+        ],
+      },
+      {
+        h2: 'What Strength Can You Order?',
+        paragraphs: [
+          'From 620 to 1,415 MPa of yield strength, in one and the same steel. The condition decides:',
+        ],
+        table: {
+          caption: 'Minimum values for 13-8 Mo up to 300 mm diameter, as Carpenter prints them from the AMS specification. Hardness from the same sheet',
+          compact: true,
+          head: ['Condition', 'Yield', 'Tensile', 'Hardness'],
+          rows: [
+            ['H950', '1415 MPa', '1515 MPa', '430 HBW'],
+            ['H1000', '1310 MPa', '1415 MPa', '400 HBW'],
+            ['H1025', '1205 MPa', '1275 MPa', 'Not given'],
+            ['H1050', '1140 MPa', '1205 MPa', '372 HBW'],
+            ['H1100', '931 MPa', '1035 MPa', '313 HBW'],
+            ['H1150', '620 MPa', '931 MPa', '283 HBW'],
+          ],
+        },
+        bullets: [
+          'The number is the ageing temperature in °F. All conditions are held for four hours.',
+        ],
+      },
+      {
+        h2: 'Is It Weaker Across the Grain?',
+        paragraphs: [
+          'No, and that is the best reason to make a pressure tube from it. Yield strength, tensile strength and elongation have the same minimum along and across the bar. Only the reduction of area is lower across the grain: 35 in place of 45% in H950, and equal from H1100 on.',
+          'The melting makes the difference. 13-8 Mo is melted in vacuum and then remelted in vacuum (VIM-VAR). That keeps gas and inclusions low. Ask for both steps on the certificate.',
+        ],
+      },
+      {
+        h2: 'Why Can a Tube Shrink by 3 mm per Metre?',
+        paragraphs: [
+          'Because 13-8 Mo contracts far more in H1150 than the other two hardenable steels:',
+        ],
+        table: {
+          caption: 'Shrinkage in ageing, in mm per metre of length. Carpenter datasheets',
+          head: ['Steel', 'Hardest condition', 'H1150'],
+          rows: [
+            ['17-4 PH', '0.4–0.6 (H900)', '0.9–1.2'],
+            ['15-5 PH', '0.4–0.6 (H900)', '0.8–1.0'],
+            ['13-8 Mo', '0.4–0.6 (H950)', 'Up to 3.0'],
+          ],
+        },
+        bullets: [
+          'A tube of 1.5 m can end up 4.5 mm shorter in H1150, and a 100 mm bore 0.3 mm smaller.',
+          'So fix the condition before the first cut, and finish the bore after ageing.',
+        ],
+      },
+      {
+        h2: 'Why Must It Cool Below 16 °C?',
+        paragraphs: [
+          'Because the steel is only ready for ageing when its structure has changed completely. After the solution anneal at 927 °C this change starts near 121 °C and is practically finished at 16 °C. In most of India a workshop is warmer than that for most of the year, so the part needs a cold room or chilled water.',
+          'For annealed bar the mill should already have done this. It matters again when the part is welded. For the best properties the maker recommends a new solution anneal and ageing after welding, and then the 16 °C count once more.',
+        ],
+      },
+      {
+        h2: 'When Is 13-8 Worth It Over 15-5 or 17-4?',
+        bullets: [
+          'When you need more than 1,000 MPa of guaranteed yield strength and toughness as well. [15-5 PH](/seamless-pipes/15-5-ph-seamless-pipe/) gives 1,000 MPa in H1025. For more it has to go towards H900, where it is brittle.',
+          'When the wall is loaded from the side or from inside.',
+          'Not because of corrosion. It comes close to 304 in most media, like [17-4 PH](/seamless-pipes/17-4-ph-seamless-pipe/).',
+          'Typical parts: aircraft and nuclear components, jet engine parts, valves, gears, fasteners and injection moulds.',
+          'For corrosive media under pressure compare [super duplex 2507 pipe](/seamless-pipes/super-duplex-2507-seamless-pipe/) first.',
+        ],
+      },
+      {
+        h2: 'RFQ Line for 13-8 Mo Tube',
+        paragraphs: [
+          '"13-8 Mo, UNS S13800, VIM-VAR, bar to AMS 5629, bored and machined to 60.3 mm outside and 38.2 mm inside diameter, 30 pieces of 800 mm, condition H1000, finish machining after ageing, ultrasonic test, hardness on every piece, EN 10204 3.1 certificate."',
+          'The finished pieces weigh about 320 kg. The 65 mm bar for them weighs about 620 kg, so half of the steel becomes chips. A larger bore does not change that, because the bar stays the same. Only a smaller outside diameter saves steel.',
+        ],
+      },
+      {
+        h2: 'Checks on Arrival and Common Mistakes With 13-8 Mo',
+        bullets: [
+          'Analyser: molybdenum 2.0 to 2.5% and nickel 7.5 to 8.5%. 17-4 and 15-5 have less nickel and contain copper.',
+          'Hardness of 400 HBW or more for H1000.',
+          'VIM-VAR on the certificate, not only "vacuum melted".',
+          'Mistake: asking for "13-8 pipe, Sch 80S, 6 m". We found no maker that lists it.',
+          'Mistake: bending it in a hard condition. For strong cold forming the maker recommends H1150 or H1150-M.',
+          'Mistake: machining to the final size first and ageing to H1150 afterwards.',
+        ],
+        cta: CTA('13-8 Mo tube'),
+      },
+    ],
+    faqs: [],
+    sources: ['https://www.carpentertechnology.com/hubfs/Data%20Sheets/13-8Mo_Datasheet.pdf', 'https://www.rolledalloys.com/wp-content/uploads/13-8_stainless-steel-data-sheet-rolled-alloys.pdf', 'https://saemobilus.sae.org/standards/ams5629j-steel-corrosion-resistant-bars-wire-forgings-rings-extrusions-13cr-80ni-22mo-11al-vacuum-induction-plus-consumable-electrode-melted-solution-heat-treated-precipitation-hardenable', 'https://www.carpentertechnology.com/hubfs/7407324/Material%20Saftey%20Data%20Sheets/Custom%20630%20(17-4%20PH).pdf', 'https://www.carpentertechnology.com/hubfs/20231212--CT_15Cr-5Ni_Datasheet_F.pdf', 'https://www.rolledalloys.com/wp-content/uploads/15-5_Data-Sheet-rolled-alloys.pdf', A312],
   },
 };

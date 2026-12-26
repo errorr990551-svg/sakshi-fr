@@ -3,7 +3,6 @@ import { ChevronRight, ShieldCheck, FlaskConical, Clock, MessageSquare, ArrowRig
 import { productCategoryCrumb } from '../utils/categories';
 import { handleLinkClick, withSlash } from '../utils/router';
 import { parseKeySpecs } from '../utils/schemaHelpers';
-import DetailedProductPage from './DetailedProductPage';
 import { responsiveImg } from '../utils/imgSize';
 import CategoryGuide from './CategoryGuide';
 import BuyerSpecCard from './BuyerSpecCard';
@@ -11,11 +10,6 @@ import BuyerSpecCard from './BuyerSpecCard';
 // `guide` is this product's entry in src/data/fittingGuides.js, attached in routes.js so the page
 // carries only its own guide text
 export default function ProductPage({ product, guide = null, relatedProducts = [], onEnquireClick }) {
-  const isDetailed = !!product['What Is This Product? (150-200 words)'];
-
-  if (isDetailed) {
-    return <DetailedProductPage product={product} onEnquireClick={onEnquireClick} />;
-  }
   const [openFaq, setOpenFaq] = useState(0);
 
   // Parse Key Specs

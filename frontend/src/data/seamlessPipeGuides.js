@@ -256,7 +256,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         h2: 'Bulk RFQ Line for SS 347 Seamless Pipe',
         paragraphs: [
           '"ASTM A312 TP347, seamless, NPS 8 Sch 80S (12.70 mm), 180 m in 6 m cut lengths (30 pieces), solution annealed and pickled, bevelled ends, EN 10204 3.1 certificate showing C and Nb, hydrostatic test pressure stated, PMI on every length."',
-          'This lot weighs about 11.8 tonnes. Matching [347 flanges](/347-stainless-steel-flange/) and [347 fittings](/347-stainless-steel-pipe-fittings/) can go in the same enquiry, so that the whole line has one certificate set.',
+          'This lot weighs about 11.7 tonnes. Matching [347 flanges](/347-stainless-steel-flange/) and [347 fittings](/347-stainless-steel-pipe-fittings/) can go in the same enquiry, so that the whole line has one certificate set.',
         ],
       },
       {

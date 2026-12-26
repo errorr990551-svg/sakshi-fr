@@ -73,3 +73,24 @@ test('forged-fitting standard follows the fitting named', () => {
     assert.doesNotMatch(JSON.stringify([c.spec, c.po, c.checks, c.rfqItem]), /B16\.11/, n);
   }
 });
+
+test('steel pipe pages get the pipe card, not the fittings card', () => {
+  const card = (name, cat = 'Seamless Pipes') => buildBuyerSpec({ Category: cat, 'Product Name': name });
+  for (const n of ['321 Stainless Steel Seamless Pipe', '347H Stainless Steel Pipe', '310S Stainless Steel Pipe']) {
+    assert.equal(card(n).spec, 'ASTM A312', n);
+    assert.match(card(n).po, /ASTM A312, TP3\d\d[HS]?, .*NPS 2 Sch 10S/, n);
+  }
+  assert.equal(card('Duplex Steel Pipes (UNS S31803/S32205)').spec, 'ASTM A790');
+  assert.equal(card('Super Duplex Steel Pipes').spec, 'ASTM A790');
+  assert.equal(card('Carbon Steel Seamless Pipe').spec, 'ASTM A106');
+  assert.equal(card('S179 Seamless Tubes').spec, 'ASTM A179');
+  assert.equal(card('Stainless Steel Bright Seamless Tubes').spec, 'ASTM A269 / A213');
+  assert.match(card('SS 904L Seamless Pipe').po, /ASTM A312, UNS N08904/);
+  assert.match(card('Hyper Duplex S32707 Seamless Pipe').po, /ASTM A790, UNS S32707/);
+  assert.match(card('Duplex 2205 Seamless Pipe').po, /ASTM A790, UNS S32205, seamless/);
+  const ph = card('17 4 PH Stainless Steel Seamless Pipe');
+  assert.match(ph.po, /hollow bar or bored bar to ASTM A564 Type 630/);
+  assert.equal(ph.calc.fields[0][0], 'od');
+  // real fittings keep their card
+  for (const n of ['Stainless Steel Tee', 'SS 304 Elbows', 'Stub End', 'Cross Fittings', 'Pipe Caps', 'Concentric Reducer']) assert.equal(card(n, 'Pipe Fittings').form, 'buttweld', n);
+});

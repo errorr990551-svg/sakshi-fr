@@ -10,20 +10,21 @@ export const GRADES = [
   { key: '316', re: /\b316\b/i, name: '316', uns: 'S31600', en: '1.4401', d: 7.98, fam: 'aus', pren: 24, b165: '2.2', note: 'about 2–3% molybdenum gives better chloride pitting resistance than 304' },
   { key: '304l', re: /304\s?l\b|304\/304l/i, name: '304L', uns: 'S30403', en: '1.4307', d: 7.93, fam: 'aus', L: true, pren: 19, b165: '2.3', note: 'low-carbon 304: carbon 0.030% max for parts that are welded and not re-annealed' },
   { key: '304', re: /\b304\b/i, name: '304', uns: 'S30400', en: '1.4301', d: 7.93, fam: 'aus', pren: 19, b165: '2.1', note: 'the general-purpose 18Cr-8Ni grade; no molybdenum' },
-  { key: '347h', re: /347\s?h/i, name: '347H', uns: 'S34709', en: '1.4961', d: 7.96, fam: 'aus', pren: 18, b165: '2.5', note: 'niobium-stabilised with controlled higher carbon for creep strength at high temperature' },
+  { key: '347h', re: /347\s?h/i, name: '347H', uns: 'S34709', en: '1.4912', d: 7.96, fam: 'aus', pren: 18, b165: '2.5', note: 'niobium-stabilised with controlled higher carbon for creep strength at high temperature' },
   { key: '347', re: /\b347\b/i, name: '347', uns: 'S34700', en: '1.4550', d: 7.96, fam: 'aus', pren: 18, b165: '2.5', note: 'niobium-stabilised against sensitisation in the 425–815 °C range' },
   { key: '321', re: /\b321\b/i, name: '321', uns: 'S32100', en: '1.4541', d: 7.92, fam: 'aus', pren: 18, b165: '2.4', note: 'titanium-stabilised 18-8 for welded parts in intermittent high-temperature service' },
   { key: '310s', re: /310\s?s/i, name: '310S', uns: 'S31008', en: '1.4845', d: 7.98, fam: 'aus', pren: 25, note: '25Cr-20Ni heat-resisting grade; the S version has lower carbon' },
   { key: '310', re: /\b310\b/i, name: '310', uns: 'S31000', d: 7.98, fam: 'aus', pren: 25, note: '25Cr-20Ni heat-resisting grade for oxidising atmospheres' },
-  { key: '904l', re: /904\s?l/i, name: '904L', uns: 'N08904', en: '1.4539', d: 7.95, fam: 'aus', pren: 35, note: 'high-alloy austenitic with copper, for sulphuric acid and high-chloride duty' },
+  { key: '904l', re: /904\s?l/i, name: '904L', uns: 'N08904', en: '1.4539', d: 8.0, fam: 'aus', pren: 34, note: 'high-alloy austenitic with copper, for sulphuric acid and high-chloride duty' },
   { key: '254smo', re: /254\s?smo|6mo/i, name: '254 SMO (6Mo)', uns: 'S31254', en: '1.4547', d: 8.0, fam: 'aus', pren: 43, note: 'a 6% molybdenum austenitic used for seawater and bleach-plant duty' },
   { key: '253ma', re: /253\s?ma/i, name: '253 MA', uns: 'S30815', en: '1.4835', d: 7.8, fam: 'aus', note: 'heat-resisting grade with cerium additions for scaling resistance' },
   { key: '303', re: /\b303\b/i, name: '303', uns: 'S30300', en: '1.4305', d: 7.93, fam: 'aus', note: 'free-machining 18-8 with added sulphur; weaker corrosion resistance and poor weldability' },
   { key: '302', re: /\b302\b/i, name: '302', uns: 'S30200', d: 7.93, fam: 'aus', note: 'higher-carbon 18-8 used mainly in spring and strip tempers' },
-  { key: '2507', re: /2507|s32750/i, name: 'Super duplex 2507', uns: 'S32750', en: '1.4410', d: 7.8, fam: 'duplex', pren: 42, note: 'about 25% Cr, 4% Mo with nitrogen; a PREN of 40 or more is the usual super-duplex requirement' },
-  { key: 's32760', re: /s32760/i, name: 'Super duplex S32760', uns: 'S32760', en: '1.4501', d: 7.8, fam: 'duplex', pren: 41, note: 'super duplex with copper and tungsten additions' },
+  { key: '2507', re: /2507|s32750/i, name: 'Super duplex 2507', uns: 'S32750', en: '1.4410', d: 7.8, fam: 'duplex', pren: 43, note: 'about 25% Cr, 4% Mo with nitrogen; a PREN of 40 or more is the usual super-duplex requirement' },
+  { key: 's32760', re: /s32760/i, name: 'Super duplex S32760', uns: 'S32760', en: '1.4501', d: 7.8, fam: 'duplex', pren: 42, note: 'super duplex with copper and tungsten additions' },
+  { key: 's32707', re: /s32707|\b2707\b/i, name: 'Hyper duplex S32707', uns: 'S32707', en: '1.4658', d: 7.8, fam: 'duplex', pren: 48, note: 'about 27% Cr, 6.5% Ni, 5% Mo with nitrogen; made mainly as heat-exchanger tube' },
   { key: '2304', re: /2304/i, name: 'Duplex 2304', uns: 'S32304', en: '1.4362', d: 7.8, fam: 'duplex', pren: 26, note: 'a lean duplex with little molybdenum' },
-  { key: '2101', re: /2101/i, name: 'Lean duplex 2101', uns: 'S32101', en: '1.4162', d: 7.8, fam: 'duplex', pren: 26, note: 'a lean duplex with manganese replacing much of the nickel' },
+  { key: '2101', re: /2101/i, name: 'Lean duplex 2101', uns: 'S32101', en: '1.4162', d: 7.7, fam: 'duplex', pren: 26, note: 'a lean duplex with manganese replacing much of the nickel' },
   { key: '2205', re: /2205|2250|s31803/i, name: 'Duplex 2205', uns: 'S32205 / S31803', en: '1.4462', d: 7.8, fam: 'duplex', pren: 35, note: 'about 22% Cr, 3% Mo; S32205 is the tighter, higher-nitrogen version of S31803' },
   { key: '17-4', re: /17[\s-]?4\s?ph/i, name: '17-4 PH', uns: 'S17400', en: '1.4542', d: 7.78, fam: 'ph', note: 'martensitic precipitation-hardening grade; strength depends on the heat-treat condition (H900 to H1150)' },
   { key: '15-5', re: /15[\s-]?5\s?ph/i, name: '15-5 PH', uns: 'S15500', en: '1.4545', d: 7.78, fam: 'ph', note: 'precipitation-hardening grade with better transverse toughness than 17-4 PH' },
@@ -68,7 +69,8 @@ export function detectForm(cat, name) {
   if (/flange/.test(s)) return 'flange';
   if (/dairy|sms|tri-clover|clamp/.test(s)) return 'dairy';
   if (/forg|socket weld fitting|threaded forged/.test(s)) return 'forged';
-  if (/fitting|elbow|tee|reducer|cap|stub end|bend|cross/.test(s)) return 'buttweld';
+  // whole words: "tee" also sits inside "steel", so steel pipe pages used to get the fittings card
+  if (/fitting|\b(?:elbow|tee|reducer|cap|stub end|bend|cross)(?:e?s)?\b/.test(s)) return 'buttweld';
   if (/tube/.test(s)) return 'tube';
   if (/pipe/.test(s)) return 'pipe';
   return null;
@@ -91,7 +93,7 @@ function weightCalc(form, g, cs, name = '') {
   const d = cs ? 7.85 : g ? g.d : 7.93;
   const label = cs ? (/hardox/i.test(name) ? 'steel plate' : 'carbon steel') : g ? g.name : '304/304L';
   const note = `Density ${d} g/cm³ (${label}); a budget figure, not an invoice weight.`;
-  const tube = /s179/i.test(name) ? [19.05, 2.11] : [12.7, 1.24];
+  const tube = /s179/i.test(name) ? [19.05, 2.11] : g?.fam === 'ph' ? [60, 10] : [12.7, 1.24];
   const pipeOut = ({ od, t }) => { od = num(od); t = num(t); if (!od || !t || t >= od / 2) return null; const k = pipeKgM(od, t, d); return [[r2(k), 'kg per metre'], [r1(k * 6), 'kg per 6 m length']]; };
   const sheetT = /hardox/i.test(name) ? 10 : /decorative|gold|linen|ripple|blue/i.test(name) ? 1 : 1.2;
   const F = {
@@ -129,7 +131,8 @@ function fastenerCalc(g, generic) {
 }
 
 const alloyB = (g, what) => g && (g.fam === 'ni' || g.fam === 'ti') ? `the ASTM B ${what} specification for ${g.name}` : '';
-const tp = (g) => /^\d{3}[A-Za-z]*$/.test(g.name) ? 'TP' + g.name : 'UNS ' + g.uns;
+// ASTM A312 names N08904 by its UNS number only: there is no "TP904L"
+const tp = (g) => /^\d{3}[A-Za-z]*$/.test(g.name) && g.key !== '904l' ? 'TP' + g.name : 'UNS ' + g.uns.split(' / ')[0];
 export function flangeMat(g) {
   if (!g) return 'ASTM A182 grade __';
   if (g.fam === 'aus') return /^\d{3}[A-Za-z]*$/.test(g.name) ? 'ASTM A182 F' + g.name : 'ASTM A182, UNS ' + g.uns;
@@ -146,13 +149,16 @@ const fittingMat = (g) => !g ? 'ASTM A403 WP316L-S' : g.fam === 'aus' ? (/^\d{3}
 const forgedStd = (n) => /olet|outlet/i.test(n) ? 'MSS SP-97' : /union/i.test(n) ? 'MSS SP-83' : /swage|bull plug/i.test(n) ? 'MSS SP-95'
   : /nipple|adapter|return bend|lateral|\bring\b/i.test(n) ? '' : 'ASME B16.11';
 
+// No ASTM pipe standard lists the PH grades: pipe shapes are bought as hollow bar or bored bar to a bar specification.
+const PH_BAR = { '17-4': 'ASTM A564 Type 630 (bar) or AMS 5643', '15-5': 'ASTM A564 Type XM-12 (bar) or AMS 5659', '13-8': 'ASTM A564 (bar) or AMS 5629' };
+
 const SPEC = {
   bar: (g) => g?.fam === 'duplex' ? 'ASTM A276 / A479' : g?.fam === 'ph' ? 'ASTM A564' : g?.fam === 'ni' || g?.fam === 'ti' ? 'the ASTM B bar specification for this alloy' : 'ASTM A276 (general) or A479 (pressure parts)',
-  pipe: (g) => g?.fam === 'duplex' ? 'ASTM A790' : g?.fam === 'ph' ? 'the purchaser\'s specification (PH grades are not A312 grades)' : 'ASTM A312',
+  pipe: (g, n = '') => /carbon/i.test(n) ? 'ASTM A106' : g?.fam === 'duplex' || /duplex/i.test(n) ? 'ASTM A790' : g?.fam === 'ph' ? PH_BAR[g.key] : 'ASTM A312',
   sheet: (g) => alloyB(g, 'plate/sheet') || (g?.fam === 'ph' ? 'ASTM A693' : 'ASTM A240'), coil: (g) => alloyB(g, 'strip/coil') || (g?.fam === 'ph' ? 'ASTM A693' : 'ASTM A240'), shim: () => 'ASTM A240 / A666', angle: () => 'ASTM A276',
   flange: (g) => g?.fam === 'ni' ? 'ASME B16.5 / ASTM B564' : 'ASME B16.5 / ASTM A182', forged: (g, n) => [forgedStd(n), 'ASTM A182'].filter(Boolean).join(' / '),
   buttweld: (g) => g?.fam === 'duplex' ? 'ASME B16.9 / ASTM A815' : 'ASME B16.9 / ASTM A403',
-  dairy: () => 'ASME BPE or the drawing standard', fastener: (g) => g && g.fam !== 'aus' ? 'ISO 4014/4017 or ASME B18.2.1 dimensions; material to the alloy\'s own specification' : 'ISO 3506-1 / ASTM F593', stud: () => 'ASTM A193 / A194', tube: () => 'ASTM A269 / A213',
+  dairy: () => 'ASME BPE or the drawing standard', fastener: (g) => g && g.fam !== 'aus' ? 'ISO 4014/4017 or ASME B18.2.1 dimensions; material to the alloy\'s own specification' : 'ISO 3506-1 / ASTM F593', stud: () => 'ASTM A193 / A194', tube: (g, n = '') => /s179/i.test(n) ? 'ASTM A179' : 'ASTM A269 / A213',
 };
 
 export function poLine(p, form, g) {
@@ -161,7 +167,11 @@ export function poLine(p, form, g) {
   const cert = 'EN 10204 3.1 certificate';
   switch (form) {
     case 'bar': return `${n}: ${SPEC.bar(g)}, ${gn}, Ø 25 mm, tolerance h9 (bright) or h11, 3 m random lengths, solution annealed, ${cert}, qty __ kg.`;
-    case 'pipe': return /carbon/i.test(n) ? `${n}: ASTM A106 Gr. B, seamless, NPS 2 Sch 40, 6 m random lengths, plain ends, ${cert}, qty __ m.` : `${n}: ${SPEC.pipe(g)}, ${g && g.fam === 'aus' ? tp(g) : gn}, ${/seamless/i.test(n) ? 'seamless' : /erw|welded/i.test(n) ? 'welded' : 'seamless or welded (state which)'}, NPS 2 Sch 10S, 6 m random lengths, plain ends, pickled, ${cert}, qty __ m.`;
+    case 'pipe': {
+      if (/carbon/i.test(n)) return `${n}: ASTM A106 Gr. B, seamless, NPS 2 Sch 40, 6 m random lengths, plain ends, ${cert}, qty __ m.`;
+      if (g?.fam === 'ph') return `${n}: UNS ${g.uns}, hollow bar or bored bar to ${SPEC.pipe(g, n)}, OD __ × wall __ mm, length __ mm, condition __ (for example H1025), ${cert}, qty __ pcs.`;
+      return `${n}: ${SPEC.pipe(g, n)}, ${g && /aus|duplex/.test(g.fam) ? tp(g) : gn}, ${/seamless/i.test(n) ? 'seamless' : /erw|welded/i.test(n) ? 'welded' : 'seamless or welded (state which)'}, NPS 2 Sch 10S, 6 m random lengths, plain ends, pickled, ${cert}, qty __ m.`;
+    }
     case 'tube': return /s179/i.test(n) ? `${n}: ASTM A179, seamless cold-drawn, 19.05 mm OD × 2.11 mm wall, 6 m lengths, ${cert}, qty __ pcs.` : `${n}: ${SPEC.tube()}, ${gn}, 12.7 mm OD × 1.24 mm wall, bright annealed, 6 m lengths, ${cert}, qty __ m.`;
     case 'sheet': return /hardox/i.test(n) ? `${n}: 10 mm × 2000 × 6000 mm, the brand's own data sheet and inspection certificate, qty __ plates.` : /decorative|gold|linen|ripple|blue/i.test(n) ? `${n}: ${gn}, 1.0 mm × 1219 × 2438 mm (4 × 8 ft), colour/pattern __, PVC film on the face side, qty __ sheets.` : `${n}: ${SPEC.sheet(g)}, ${gn}, 1.2 mm × 1250 × 2500 mm, 2B finish, PVC film one side, ${cert}, qty __ sheets.`;
     case 'coil': return `${n}: ${SPEC.coil(g)}, ${gn}, 1.5 mm × 1250 mm, 2B finish, mill or slit edge (state which), coil ID 508 or 610 mm, max coil weight __ t, ${cert}.`;
@@ -191,7 +201,7 @@ export function poLine(p, form, g) {
 
 export const CHECKS = {
   bar: ['Diameter and tolerance class (h9, h11) measured at both ends and the middle.', 'Bright bars: surface free of scale and pits; black bars: decide before ordering whether peeling or turning allowance is needed.', 'Ultrasonic test report, if the order asked for one, names the standard and acceptance class.'],
-  pipe: ['Marking on each length shows the specification, grade, size or schedule, heat number and whether it is seamless or welded.', 'Wall thickness checked at the ends: A312 allows 12.5% under nominal wall.', 'Ends cut square and deburred, or bevelled if the order says so.'],
+  pipe: ['Marking on each length shows the specification, grade, size or schedule, heat number and whether it is seamless or welded.', 'Wall thickness checked at the ends: ASTM A312 and A790 pipe may be up to 12.5% under the nominal wall.', 'Ends cut square and deburred, or bevelled if the order says so.'],
   tube: ['OD and wall checked against the tolerance table of the tube specification named on the order.', 'Tubes ordered as minimum wall are checked against minimum, not average, wall.', 'Bright annealed tubes: bore is clean and free of discolouration.'],
   sheet: ['Thickness measured away from the edges, where rolled thickness is most even.', 'Finish (2B, BA, No. 4, coloured) matches the sample or the finish code on the order.', 'Protective film is on the face side and sheets are not scratched at the corners.'],
   coil: ['Thickness checked at several points across the width.', 'Edge condition (mill or slit) and coil ID as ordered.', 'Coil weight on the tag matches the weighbridge figure.'],
@@ -222,7 +232,7 @@ export function buildBuyerSpec(p) {
   const checks = form === 'forged' && !/B16\.11/.test(spec) ? CHECKS.forged.map((c) => c.replace('ASME B16.11', 'the standard or drawing named on the order')) : CHECKS[form];
   let calc = null;
   // no grade named and not a generic page: no density can be assumed
-  if ((g || generic || cs) && ['bar', 'pipe', 'tube', 'sheet', 'shim', 'coil', 'angle'].includes(form)) calc = weightCalc(form, g, cs, name);
+  if ((g || generic || cs) && ['bar', 'pipe', 'tube', 'sheet', 'shim', 'coil', 'angle'].includes(form)) calc = weightCalc(form === 'pipe' && g?.fam === 'ph' ? 'tube' : form, g, cs, name); // PH grades: OD × wall, not NPS
   if (form === 'fastener') calc = fastenerCalc(g, generic && /stainless/i.test(name));
   return {
     form,

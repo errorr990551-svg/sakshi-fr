@@ -562,7 +562,7 @@ export const STANDARD_GUIDES = {
   },
 
   '/testing-inspection/': {
-    updated: '2026-11-15',
+    updated: '2026-12-26',
     sections: [
       {
         h2: "What Is Checked on Electropolished Pipe and Tube, and When",
@@ -600,7 +600,31 @@ export const STANDARD_GUIDES = {
           "Leak tightness: A270, A269 and A312 each require a hydrostatic test or a non-destructive electric test on every tube or pipe. The method used is reported on the certificate.",
           "Mechanical tests: tension, flattening, flare, flange or reverse-flattening tests as the product standard requires for seamless or welded product.",
           "Intergranular corrosion: ASTM A262 Practice E is a supplementary test, not a default; list it in the enquiry if your specification calls for it.",
-          "Extra owner tests such as ferrite measurement, borescope inspection of the bore or surface chemistry analysis of the passive film are project-specific. Put them in the enquiry and the quotation will state what can be provided."
+          "Surface chemistry analysis of the passive film and other owner tests are project-specific. Put them in the enquiry and the quotation will state what can be provided."
+        ]
+      },
+      {
+        id: "extra-checks",
+        h2: "Which Extra Checks Can You Add to an Electropolished Pipe Order?",
+        paragraphs: [
+          "Four checks can be added when they are written into the order: inspection by your own agency before dispatch, a borescope report of the bore, a passivation test record, and a corrosion test by an outside laboratory. They are not part of a normal delivery. Each one answers a single question, so choose by the risk on your line.",
+          "For duplex pipe, ferrite measurement and the ASTM A923 test are covered on the [duplex electropolished pipe page](/electropolished-pipes/duplex-electropolished-pipe/)."
+        ],
+        table: {
+          caption: "Extra checks on request: what to order, and what the report cannot tell you",
+          head: ["Check", "Write in the order", "What it does not show"],
+          rows: [
+            ["Third-party inspection", "Agency (for example SGS, Bureau Veritas or TÜV), stage, and the checks to be witnessed", "Anything you did not list"],
+            ["Borescope report", "ASTM A1015, number of lengths, part of the bore to be scanned, defects to reject, recording yes or no", "The Ra value, and the lengths that were not scanned"],
+            ["Passivation record", "ASTM A967 and the test method, for example water immersion, high humidity, salt spray or copper sulfate", "How the pipe will behave in your fluid"],
+            ["Corrosion test", "ASTM A262, the practice letter (for example E) and the number of samples", "Pitting, stress corrosion cracking, or the quality of the polish"]
+          ]
+        },
+        bullets: [
+          "Worried about pits, scratches or a poor weld bead inside: order the borescope report.",
+          "Worried about rust spots from iron on the surface: order the passivation record.",
+          "Worried about corrosion beside the welds: order ASTM A262 Practice E on the heat you will weld.",
+          "An owner or insurer wants an independent signature: name the agency, or agree an [EN 10204 3.2 certificate](/en-10204-31-mtc/) before the order."
         ]
       },
       {
@@ -620,6 +644,10 @@ export const STANDARD_GUIDES = {
         ],
         cta: { label: "Request an inspected EP pipe quotation", href: "/contact-us/" }
       }
+    ],
+    sources: [
+      "https://standards.iteh.ai/catalog/standards/astm/d829640d-22a6-4cfe-9e69-bf772f5ffae0/astm-a1015-01",
+      "https://store.astm.org/standards/a262"
     ],
     faqs: [
       { q: "Is every length of electropolished pipe PMI tested?", a: "Yes. We PMI every length and record the result against its heat number, so 304L and 316L cannot be mixed unnoticed." },
@@ -823,7 +851,7 @@ export const STANDARD_GUIDES = {
   },
 
   '/resources/': {
-    updated: '2026-11-27',
+    updated: '2026-12-26',
     sections: [
       {
         h2: "Tools for Each Step From Specification to Purchase Order",
@@ -839,7 +867,8 @@ export const STANDARD_GUIDES = {
             ["Reading sizes", "What OD and wall does 2 in Sch 10S or 2 in BPE tube have?", "[EP pipe size chart](/resources/ep-pipe-size-chart/)"],
             ["Estimating weight", "How many kilograms per metre for freight and supports?", "[Pipe weight calculator](/resources/ss-pipe-weight-calculator/)"],
             ["Checking documents", "What must the 3.1 certificate show?", "[EN 10204 3.1 explained](/en-10204-31-mtc/)"],
-            ["Writing the enquiry", "What does a complete line list contain?", "[Product and spec sheet](/resources/download-ep-pipe-catalogue/)"]
+            ["Writing the enquiry", "What does a complete line list contain?", "[Product and spec sheet](/resources/download-ep-pipe-catalogue/)"],
+            ["Planning a bulk order", "MOQ, rate contracts, samples, tests, packing, export: what should I ask?", "[50 bulk buyer questions answered](/resources/electropolished-pipe-faq/)"]
           ]
         }
       },

@@ -6,10 +6,12 @@
 
 import { INDUSTRY_GUIDES } from './industryGuides.js';
 import { STANDARD_GUIDES } from './standardGuides.js';
+import { EP_BUYER_FAQ } from './epBuyerFaq.js';
 
 export const SPEC_GUIDES = {
   ...INDUSTRY_GUIDES,
   ...STANDARD_GUIDES,
+  ...EP_BUYER_FAQ,
   '/electropolished-tubes/': {
     updated: '2026-11-27',
     sections: [
@@ -171,7 +173,7 @@ export const SPEC_GUIDES = {
   },
 
   '/ss-316l-electropolished-pipes/': {
-    updated: '2026-11-03',
+    updated: '2026-12-26',
     sections: [
       {
         h2: 'SS 316L Electropolished Pipe: The Default Grade for Pharma and Chloride Service',
@@ -233,8 +235,10 @@ export const SPEC_GUIDES = {
           'Grade designation required on the certificate: 316L, 316/316L dual, or EN 1.4404 / 1.4435.',
           'Sulphur range if the material will be orbitally welded (ASME BPE: 0.005–0.017%).',
           'Tube OD and wall or pipe NPS and schedule; finish designation (SF4 is typical for pharma). For tube, see [316L electropolished tubes](/ss-316l-electropolished-tubes/).',
+          'Length and polished surface: single pieces up to 12 m, on the bore, the outside or both. The pipe is made and electropolished in our own works.',
           'Ferrite or Mo minimum limits if the owner specifies them.',
-          'Certificates: EN 10204 3.1 traced to heat number, PMI per length, measured Ra report per electropolished lot.'
+          'Certificates: EN 10204 3.1 traced to heat number, PMI per length, measured Ra report per electropolished lot.',
+          'For project quantities, the rate, MOQ and sample questions are answered in the [bulk buyer FAQ](/resources/electropolished-pipe-faq/#price).'
         ],
         cta: { label: 'Request a 316L EP pipe quotation', href: '/contact-us/' }
       }
@@ -454,7 +458,7 @@ export const SPEC_GUIDES = {
   },
 
   '/ss-304l-electropolished-pipes/': {
-    updated: '2026-11-03',
+    updated: '2026-12-26',
     sections: [
       {
         h2: 'SS 304L Electropolished Pipe: Where the Lower-Cost Grade Is the Right Grade',
@@ -519,8 +523,10 @@ export const SPEC_GUIDES = {
           'Grade on certificate: 304L, 304/304L dual, or EN 1.4307 if a European equivalent is specified.',
           'The services the line will carry, so chloride exposure can be checked before you commit to 304L.',
           'Tube OD and wall or pipe NPS and schedule, and the internal finish designation.',
+          'Cut lengths: 304L pipe from our own works can be electropolished inside and outside in single pieces up to 12 m.',
           'Marking requirements for grade segregation if the plant uses both 304L and 316L.',
-          'EN 10204 3.1 certificate traced to heat number, PMI per length and a measured Ra report per electropolished lot.'
+          'EN 10204 3.1 certificate traced to heat number, PMI per length and a measured Ra report per electropolished lot.',
+          'Delivery place and packing: what to state is listed in the [EP pipe FAQ](/resources/electropolished-pipe-faq/#delivery).'
         ],
         cta: { label: 'Request a 304L EP pipe quotation', href: '/contact-us/' }
       }
@@ -686,7 +692,7 @@ export const SPEC_GUIDES = {
   },
 
   '/internal-electropolished-pipes/': {
-    updated: '2026-11-03',
+    updated: '2026-12-26',
     sections: [
       {
         h2: 'Internally Electropolished Pipe: Paying for the Surface That Touches the Product',
@@ -707,7 +713,8 @@ export const SPEC_GUIDES = {
           {
             h3: 'Uniformity Along a Long Length',
             paragraphs: [
-              'In long tubes, the finish depends on cathode centring and electrolyte flow along the whole length. Poor centring gives uneven removal around the circumference; poor flow gives a different finish at the ends from the middle. Good practice uses centred cathodes and controlled flow and inspects the bore along its length, not just at the ends.'
+              'In long tubes, the finish depends on cathode centring and electrolyte flow along the whole length. Poor centring gives uneven removal around the circumference; poor flow gives a different finish at the ends from the middle. Good practice uses centred cathodes and controlled flow and inspects the bore along its length, not just at the ends.',
+              'In our own works the bore of a single pipe can be electropolished up to 12 m long. For lengths near that limit, ask for a reading from the middle of a cut sample as well as from the ends.'
             ]
           },
           {
@@ -726,6 +733,7 @@ export const SPEC_GUIDES = {
           'Visible exposed runs where appearance is part of the audit impression.'
         ],
         paragraphs: [
+          'Order a polished or electropolished outside in the three cases below. Both surfaces are treated in our own works, so one order can carry bore-only lengths for plant areas and fully electropolished lengths for the cleanroom.',
           'For a full comparison of finishing routes see our article on [passivation and electropolishing](/blog/passivation-after-electropolishing/).'
         ]
       },
@@ -734,7 +742,7 @@ export const SPEC_GUIDES = {
         bullets: [
           'ID finish designation or Ra limit, and the OD condition required (mill, bright-annealed, polished or electropolished).',
           'Tube OD, wall and length; long lengths should be stated so the process can be planned.',
-          'Where Ra will be measured and whether borescope inspection is required.',
+          'Where Ra will be measured, and on how many lengths you want a borescope report. It is made on request: see [extra checks](/testing-inspection/#extra-checks).',
           'Grade, standard and certificates: EN 10204 3.1, PMI per length and measured Ra report.'
         ],
         cta: { label: 'Request an ID electropolished pipe quotation', href: '/contact-us/' }
@@ -744,6 +752,7 @@ export const SPEC_GUIDES = {
       { q: 'What is internally electropolished pipe?', a: 'Pipe or tube whose bore is electropolished by drawing a cathode through it with electrolyte flowing inside, while the outside is left bright-annealed or mill finished. It puts the cost of finishing where the product touches the steel.' },
       { q: 'Is ID-only electropolishing cheaper than full electropolishing?', a: 'Usually, because only one surface is processed and the OD needs no polishing. The saving depends on size and length; ask for both options on the same quotation if you are unsure.' },
       { q: 'How is the inside finish checked on long tubes?', a: 'Ra is measured with a profilometer where the stylus can reach, usually near the ends or on a sample section, and the bore is inspected along its length with a borescope. Agree the inspection plan before ordering.' },
+      { q: 'What is the longest pipe you can electropolish on the inside?', a: '12 metres in a single piece. State the length in the enquiry, because the cathode set-up is planned around it.' },
       { q: 'When should the OD be polished too?', a: 'In cleanrooms, aseptic areas and food wash-down zones, where the outside of the line is cleaned and inspected, and on exposed runs where appearance matters.' }
     ]
   },

@@ -317,7 +317,8 @@ function matchRoute(currentPath) {
     // Content-brief fields (word targets, link plans, writer notes) are not page content and must not be published
     // eslint-disable-next-line no-unused-vars
     const { priority, phase, word_count, schema_types, internal_links_out, notes, cta, image_alt, ...pageData } = epPage;
-    return { type: 'ep-spec', data: guide ? { ...pageData, guide, faqs: guide.faqs.map((f) => ({ question: f.q, answer: f.a })) } : pageData };
+    // `questions`: a guide whose sections are the questions themselves lists them for the FAQ schema only
+    return { type: 'ep-spec', data: guide ? { ...pageData, guide, faqs: (guide.questions || guide.faqs).map((f) => ({ question: f.q, answer: f.a })) } : pageData };
   }
 
   return { type: '404', data: null };

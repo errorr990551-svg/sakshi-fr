@@ -7,7 +7,7 @@ import { ADDRESS_LINE, PHONE } from './business.js';
 
 export const CATEGORY_GUIDES = {
   'electropolished-pipes': {
-    updated: '2026-12-14',
+    updated: '2026-12-26',
     sections: [
       {
         h2: 'Electropolished Stainless Steel Pipes: Metallurgy and Process Overview',
@@ -166,6 +166,21 @@ export const CATEGORY_GUIDES = {
           'Finish: SF1 or SF4, written as a maximum Ra.',
           'Quantity in metres and delivery city, plus matching [EP fittings](/electropolished-pipe-fittings/) if needed.',
         ],
+      },
+      {
+        h2: 'Bulk, Project and Repeat Orders of Electropolished Pipes',
+        paragraphs: [
+          'On a large order the questions move from finish to planning. We make the pipe and electropolish it in our own works in the Mumbai area, so steel, polish and certificate stay with one supplier. We can handle 5,000 to 10,000 m in a single order, and the dispatch dates come in writing with the quotation.',
+          'Points such as MOQ, drawings, packing and service life are answered one by one in [50 questions bulk buyers ask about electropolished pipe](/resources/electropolished-pipe-faq/).'
+        ],
+        bullets: [
+          'Lengths: up to 12 m in one piece with the full bore electropolished, which saves site welds on long runs.',
+          'Surfaces: bore, outside or both, each with its own maximum Ra.',
+          'Rates: lower per metre on large orders, agreed for the year in a rate contract, and quoted separately for distributors. See [what decides the price](/blog/ep-pipe-price-india/).',
+          'Sample: available before you commit to the bulk lot.',
+          'Checks on request: your own inspector before dispatch, a borescope report, a passivation record to ASTM A967 or a corrosion test by an outside laboratory. See [what to write for each check](/testing-inspection/#extra-checks).',
+          'Export: electropolished pipe from our works has already gone abroad. Send the destination and the delivery term.'
+        ]
       },
       {
         h2: 'Why Buyers Choose SteelManufacturer.in for Electropolished Pipes',

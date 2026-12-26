@@ -388,7 +388,7 @@ export const blogPosts = [
     keyTakeaways: ["EP pipe pricing in India depends on steel grade (304 vs 316L), OD dimensions, wall thickness, inside vs outside EP coverage, Ra smoothness limits, and documentation.", "Steel raw material costs track global nickel and scrap prices, making valid quote windows time-sensitive.", "Tight Ra finishes (e.g. Ra ≤ 0.38 µm) require multi-stage mechanical pre-buffing before electropolishing, adding processing steps.", "Always compare quotes on an identical line-by-line specification; the cheapest quote often excludes internal finishing, MTC 3.1, or passivation certificates."],
     content: `
 <h2>1. Why There Is No Single "EP Pipe Price"</h2>
-<p>Buyers searching for EP pipe price in India usually want a number per kg or per metre. The honest answer is that there is no single number, because "EP pipe" covers a wide range of products.</p>
+<p>Buyers searching for EP pipe price in India usually want a number per kg or per metre. The honest answer is that there is no single number, because "EP pipe" covers many different products.</p>
 <p>A 25 mm OD, 1.65 mm wall, 304L pipe electropolished outside only is a very different product from a 100 mm OD, 3 mm wall, 316L seamless pipe electropolished inside and outside with a certified Ra of 0.5 µm and full traceability. Both are called EP pipes. Their prices can differ several times over.</p>
 <p>Prices also move with the market. Stainless steel rates follow nickel and scrap prices, so a quote that was right last month may not be right today. Always treat a price as valid only for a stated period, and be cautious with generic price lists found online that don't state the spec.</p>
 
@@ -441,11 +441,43 @@ export const blogPosts = [
 <p>A supplier who quotes without these may be cheaper, but you carry the risk. If an auditor or customer asks for proof, you may have nothing to show. For pharma, food export and regulated work, documentation is part of the product, not an optional extra.</p>
 
 <h2>6. Cost Driver 5: Quantity, Packing and Delivery</h2>
-<p>Order size changes the unit price. Larger lots spread setup, bath loading and inspection costs over more metres, and give you better pricing on the raw material. Very small orders are priced higher per piece.</p>
+<p>Order size changes the unit price. Larger lots spread setup, bath loading and inspection costs over more metres, and the raw material costs less per metre as well. Very small orders are priced higher per piece.</p>
 <p>Packing is also part of the price. Good EP pipe supply uses end caps, clean wrapping and protection from contact with carbon steel, because contamination or scratching in transit can damage the finish. Premium packing adds a little to the quote but protects what you paid for.</p>
 <p>Finally, check delivery terms: ex-works vs delivered, freight, insurance and GST. Two quotes can look different only because one includes delivery to your site and the other doesn't.</p>
 
-<h2>7. How to Compare Quotes Fairly</h2>
+<h2 id="thousand-metres">7. What Is in 1,000 Metres of EP Tube?</h2>
+<p>The steel is bought by weight, but the polish is paid for by surface. Two offers for "1,000 metres" can therefore describe very different amounts of work. The table shows both sides for tube in ASME BPE sizes, calculated from OD and wall for 304L (7.93 g/cm³). For 316L, add about 1 percent to the weight.</p>
+<div class="table-responsive">
+  <table class="tech-table tight">
+    <thead><tr><th scope="col">Tube OD, in × wall, mm</th><th scope="col">Weight of 1,000 m, kg</th><th scope="col">Bore, m²</th><th scope="col">Bore m² per 100 kg</th></tr></thead>
+    <tbody>
+      <tr><td>1/4 × 0.89</td><td>121</td><td>14.4</td><td>11.9</td></tr>
+      <tr><td>3/8 × 0.89</td><td>191</td><td>24.3</td><td>12.7</td></tr>
+      <tr><td>1/2 × 1.65</td><td>454</td><td>29.5</td><td>6.5</td></tr>
+      <tr><td>3/4 × 1.65</td><td>715</td><td>49.5</td><td>6.9</td></tr>
+      <tr><td>1 × 1.65</td><td>976</td><td>69.4</td><td>7.1</td></tr>
+      <tr><td>1 1/2 × 1.65</td><td>1,498</td><td>109.3</td><td>7.3</td></tr>
+      <tr><td>2 × 1.65</td><td>2,020</td><td>149.2</td><td>7.4</td></tr>
+      <tr><td>2 1/2 × 1.65</td><td>2,542</td><td>189.1</td><td>7.4</td></tr>
+      <tr><td>3 × 1.65</td><td>3,064</td><td>229.0</td><td>7.5</td></tr>
+      <tr><td>4 × 2.11</td><td>5,230</td><td>305.9</td><td>5.8</td></tr>
+      <tr><td>6 × 2.77</td><td>10,326</td><td>461.4</td><td>4.5</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Look at the last column before you compare offers per kilogram. One hundred kilograms of 3/8 in tube carry 12.7 m² of bore; the same weight of 6 in tube carries 4.5 m². So a per-kg rate from one size tells you little about another.</p>
+<p>One thousand metres is 167 lengths of 6 m or 84 lengths of 12 m. If the outside is electropolished as well, the polished area more than doubles: 1 in tube has 79.8 m² outside in addition to the 69.4 m² of bore.</p>
+
+<h2>8. Buying in Bulk: Large Orders, Rate Contracts and Distributor Prices</h2>
+<p>Three arrangements suit three kinds of buyer. Each starts with the same list: grade, size, finish and metres.</p>
+<ul>
+  <li><strong>One large order:</strong> The rate per metre goes down, because one set-up serves many lengths. State the full quantity even if you want it in stages.</li>
+  <li><strong>Yearly rate contract:</strong> For plants and contractors who reorder the same sizes. The rate is agreed for the year. The contract should say how it follows the nickel price and how each call-off is placed.</li>
+  <li><strong>Distributor price:</strong> Resellers are quoted separately. Say that you buy for resale and list the sizes you move each month.</li>
+</ul>
+<p>For a project, send the whole BOQ and ask for one rate per line. The <a href="/procurement-tools/">RFQ list builder</a> puts a list into a form you can copy or download. MOQ, samples, packing and the other buying questions are answered in our <a href="/resources/electropolished-pipe-faq/#price">electropolished pipe FAQ for bulk buyers</a>.</p>
+
+<h2>9. How to Compare Quotes Fairly</h2>
 <p>Before you compare numbers, make sure the quotes describe the same product. Build a simple comparison sheet with these lines:</p>
 <ul class="blog-spec-list">
   <li>Grade and specific standard (e.g. 316L, ASTM A270)</li>
@@ -475,7 +507,11 @@ export const blogPosts = [
       },
       {
         q: "Can I get a sample before a bulk order?",
-        a: "Many manufacturers will supply a short sample length or a trial lot. Inspect the finish, check the Ra and review the documents before scaling up."
+        a: "Yes, we supply a sample before a bulk order. Ask for the grade, size and finish of the bulk lot, inspect the bore, check the Ra and review the documents before you scale up."
+      },
+      {
+        q: "Do you offer a yearly rate contract for EP pipe?",
+        a: "Yes, for repeat demand. Send the grades, sizes, expected metres and delivery places. The contract should also say how the rate follows the nickel price."
       }
     ]
   },
@@ -648,6 +684,23 @@ export const blogPosts = [
   <li>Vague answers about who does the electropolishing</li>
 </ul>
 <p>One red flag doesn't mean walk away, but several together mean you should look elsewhere.</p>
+
+<h2>8. How We Answer This Checklist</h2>
+<p>A checklist is only fair if its author answers it too. These are our answers, with a way to test each one.</p>
+<div class="table-responsive">
+  <table class="tech-table tight">
+    <thead><tr><th scope="col">Point</th><th scope="col">Our answer</th><th scope="col">How to test it</th></tr></thead>
+    <tbody>
+      <tr><td>1. In-house electropolishing</td><td>Yes. Pipe making and electropolishing, bore and outside, in our own works in the Mumbai area. Longest single piece: 12 m</td><td>Let your own inspector check the lot before dispatch</td></tr>
+      <tr><td>3. Range</td><td>304, 304L, 316, 316L; seamless and welded; pipe 1/2 in to 12 in NB, tube 1/4 in to 6 in OD</td><td>Compare your line list with the <a href="/resources/ep-pipe-size-chart/">size chart</a></td></tr>
+      <tr><td>4. Traceability</td><td>Heat number on every length and on the EN 10204 3.1 certificate</td><td>Match pipe and paper at receiving</td></tr>
+      <tr><td>5. Ra measurement</td><td>Stylus profilometer, reported for each electropolished lot</td><td>Measure the sample yourself</td></tr>
+      <tr><td>6. Testing</td><td>PMI on every length. On request: third-party inspection, borescope report, ASTM A967 passivation record</td><td>Write <a href="/testing-inspection/#extra-checks">each check into the order</a></td></tr>
+      <tr><td>9. Packing</td><td>PVC end caps, polyethylene sleeves, wooden boxes</td><td>Check caps and sleeves before you sign</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Points 2, 7, 8 and 10 are better judged in a conversation than in a table. Call +91 82913 66340 and put them to us directly.</p>
 `,
     faqs: [
       {
@@ -1349,7 +1402,7 @@ Problems found after installation are expensive to fix.<br />
       },
       {
         q: "What EN 10204 certification is provided with electropolished pipes?",
-        a: "Sakshi Forge provides complete EN 10204 3.1 Mill Test Certificates (MTC) detailing heat codes, chemical composition, mechanical tensile values, Ra roughness reports, and passivation test records."
+        a: "Every lot has an EN 10204 3.1 mill test certificate with heat number, chemical composition and mechanical values. A PMI record and an Ra report come with it. A passivation test record to ASTM A967 is added when you order it."
       }
     ]
   },

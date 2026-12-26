@@ -3767,6 +3767,29 @@
     ]
   },
   {
+    "id": "SF-110",
+    "priority": "P1",
+    "phase": 3.0,
+    "page_type": "Resource/faq",
+    "url": "/resources/electropolished-pipe-faq/",
+    "h1": "Electropolished Pipe FAQ: 50 Questions Bulk Buyers Ask",
+    "title": "Electropolished Pipe FAQ: 50 Bulk Buyer Questions Answered",
+    "meta": "Price, MOQ, sizes, Ra finish, 12 m lengths, certificates, samples, delivery and export: 50 questions bulk buyers ask about electropolished pipe, answered.",
+    "primary_kw": "electropolished pipe faq",
+    "secondary_kws": [],
+    "word_count": 3500,
+    "schema_types": [
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "parent": "/resources/",
+    "internal_links_out": "/electropolished-pipes/, /blog/ep-pipe-price-india/, /testing-inspection/",
+    "cta": "Request a bulk EP pipe quotation",
+    "image_alt": "",
+    "notes": "Answers live in src/data/epBuyerFaq.js.",
+    "faqs": []
+  },
+  {
     "id": "SF-087",
     "priority": "P2",
     "phase": 1.0,

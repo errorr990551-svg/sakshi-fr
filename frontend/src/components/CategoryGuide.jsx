@@ -1,16 +1,16 @@
 import { handleLinkClick, withSlash } from '../utils/router';
 
-// Renders "[anchor](/path/)" markup inside guide text as internal links.
+// Renders "[anchor](/path/)" markup inside guide text as internal links; "[anchor](#id)" jumps within the page.
 function RichText({ text }) {
   const parts = [];
-  const re = /\[([^\]]+)\]\((\/[^)]*)\)/g;
+  const re = /\[([^\]]+)\]\(([/#][^)]*)\)/g;
   let last = 0;
   let m;
   while ((m = re.exec(text))) {
     if (m.index > last) parts.push(text.slice(last, m.index));
     const href = m[2];
     parts.push(
-      <a key={m.index} href={withSlash(href)} onClick={(e) => handleLinkClick(e, href)} style={{ color: 'var(--primary-yellow)' }}>{m[1]}</a>
+      <a key={m.index} href={withSlash(href)} onClick={href[0] === '#' ? undefined : (e) => handleLinkClick(e, href)} style={{ color: 'var(--primary-yellow)' }}>{m[1]}</a>
     );
     last = re.lastIndex;
   }
@@ -278,6 +278,12 @@ const SOURCE_TITLES = {
   'https://www.upmet.com/sites/default/files/datasheets/15-5ph.pdf': 'Alloy 15-5 PH data sheet (United Performance Metals)',
   'https://www.upmet.com/sites/default/files/datasheets/901.pdf': 'Alloy 901 data sheet (United Performance Metals)',
   'https://www.blog.projectmaterials.com/quick-answers/pipe-fittings/what-is-coupling/': 'What is a coupling? Full vs half coupling (projectmaterials)',
+  // Sources of the EP buyer FAQ and the extra checks on the testing page, opened 2026-12-26
+  'https://www.alleima.com/en/technical-center/corrosion-tables/': 'Corrosion tables: laboratory ratings of steels by fluid, concentration and temperature (Alleima)',
+  'https://www.alleima.com/en/technical-center/material-datasheets/tube-and-pipe-seamless/alleima-3r60/': 'Alleima 3R60 (316L) datasheet: seamless tube and pipe (Alleima)',
+  'https://standards.iteh.ai/catalog/standards/astm/d829640d-22a6-4cfe-9e69-bf772f5ffae0/astm-a1015-01': 'ASTM A1015: Videoborescoping of tubular products for sanitary applications (iTeh preview)',
+  'https://store.astm.org/a0380_a0380m-17.html': 'ASTM A380/A380M: Cleaning, descaling and passivation of stainless steel parts, equipment and systems (ASTM)',
+  'https://store.astm.org/standards/a262': 'ASTM A262: Detecting susceptibility to intergranular attack in austenitic stainless steels (ASTM)',
 };
 
 function references(guide) {
@@ -296,11 +302,11 @@ export default function CategoryGuide({ guide }) {
       <div className="container" style={{ maxWidth: '900px' }}>
         {guide.sections.map((s) => (
           <div key={s.h2} style={{ marginBottom: '2.5rem' }}>
-            <h2 style={{ fontSize: '1.7rem', marginBottom: '1rem', color: 'var(--text-primary)' }}>{s.h2}</h2>
+            <h2 id={s.id} style={{ fontSize: '1.7rem', marginBottom: '1rem', color: 'var(--text-primary)', scrollMarginTop: s.id && '4rem' }}>{s.h2}</h2>
             <Block block={s} />
             {s.subsections?.map((sub) => (
               <div key={sub.h3}>
-                <h3 style={{ fontSize: '1.2rem', margin: '1.5rem 0 0.75rem', color: 'var(--text-primary)' }}>{sub.h3}</h3>
+                <h3 id={sub.id} style={{ fontSize: '1.2rem', margin: '1.5rem 0 0.75rem', color: 'var(--text-primary)', scrollMarginTop: sub.id && '4rem' }}>{sub.h3}</h3>
                 <Block block={sub} />
               </div>
             ))}

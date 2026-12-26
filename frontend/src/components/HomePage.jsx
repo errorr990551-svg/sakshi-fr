@@ -32,7 +32,7 @@ export default function HomePage({ onEnquireClick }) {
     },
     {
       q: "What surface finish do your electropolished pipes provide?",
-      a: "Internal roughness is guaranteed at Ra ≤0.4 µm (and down to Ra ≤0.2 µm on request), electropolished inside and out. Every dispatch includes calibrated surface profilometer reports."
+      a: "Electropolished pipe is supplied to ASME BPE SF4, a maximum Ra of 0.38 µm (15 µin), on the bore, the outside or both. A lower limit is quoted against your written specification. Each electropolished lot ships with its measured Ra values."
     },
     {
       q: "What sizes do you manufacture?",
@@ -44,7 +44,7 @@ export default function HomePage({ onEnquireClick }) {
     },
     {
       q: "Do you perform electropolishing in-house?",
-      a: "Yes. Pickling, passivation and electropolishing are part of our process, and every electropolished lot ships with a measured Ra report."
+      a: "Yes. We make the pipe and electropolish it, bore and outside, in our own works in the Mumbai area; pickling and passivation are part of the process. One length can be up to 12 m, and every electropolished lot ships with a measured Ra report."
     },
     {
       q: "Which documents accompany an order?",
@@ -59,12 +59,16 @@ export default function HomePage({ onEnquireClick }) {
       a: "MOQ depends on specific diameter and alloy grade. We actively quote and deliver both full project shipments and smaller maintenance lots."
     },
     {
+      q: "Can you handle large project orders?",
+      a: "Yes. A single order of 5,000 to 10,000 m of electropolished pipe can be handled. Large orders get a lower rate per metre, repeat buyers can agree a yearly rate contract, and a sample can be supplied before the bulk lot."
+    },
+    {
       q: "Can I receive a sample test certificate prior to ordering?",
       a: "Yes. Click 'Request a Sample Test Certificate' on this page or submit an RFQ, and our QA desk will share representative certified documentation."
     },
     {
       q: "Can you quote for delivery outside India?",
-      a: "Yes. Send the destination and the delivery term you need with your enquiry, and we will quote for that term. Dispatch and transit are confirmed in writing with each quotation."
+      a: "Yes. Our electropolished pipe has already been exported. Send the destination and the delivery term you need with your enquiry, and we will quote for that term. Dispatch and transit are confirmed in writing with each quotation."
     },
     {
       q: "How fast can I get a formal quote?",
@@ -603,8 +607,9 @@ export default function HomePage({ onEnquireClick }) {
                     {[
                       { p: 'Grades', d: 'SS 304, 304L, 316, 316L, Duplex 2205 (UNS S31803), Super Duplex (UNS S32750 / S32760)' },
                       { p: 'Type', d: 'Seamless and Welded (TIG / Laser)' },
-                      { p: 'Finish', d: 'Electropolished internally & externally to mirror finish' },
-                      { p: 'Surface Roughness', d: 'Internal Ra ≤0.4 µm (Ra ≤0.2 µm on request)' },
+                      { p: 'Finish', d: 'Electropolished on the bore, the outside or both' },
+                      { p: 'Surface Roughness', d: 'ASME BPE SF4: Ra 0.38 µm (15 µin) maximum. Lower limits quoted against your specification' },
+                      { p: 'Length', d: 'Cut to your list, up to 12 m in one piece' },
                       { p: 'Standards', d: 'ASTM A269, ASTM A270 (austenitic), ASTM A790 (duplex), ASME BPE' },
                       { p: 'Size Range', d: 'SS 304/316L: ½" to 12" NB · Duplex: ½" to 8" NB' },
                       { p: 'Wall Thickness', d: 'Schedule 5S, 10S, 40S, 80S and custom wall dimensions' },
@@ -661,7 +666,7 @@ export default function HomePage({ onEnquireClick }) {
                 desc: "Ultra-pure water (UPW) distribution, high-purity microelectronics gas manifolds, and cleanroom supply lines.",
                 bg: "/semiconductor.webp",
                 icon: <Cpu size={26} />,
-                pills: ["UPW LINES", "HIGH PURITY GAS", "RA ≤ 0.2 µM"]
+                pills: ["UPW LINES", "HIGH PURITY GAS", "RA TO OWNER SPEC"]
               },
               {
                 title: "🧪 Chemical & Water Purification",
@@ -1199,6 +1204,11 @@ export default function HomePage({ onEnquireClick }) {
               </div>
             ))}
           </div>
+          <p style={{ textAlign: 'center', marginTop: '2rem' }}>
+            <a href="/resources/electropolished-pipe-faq/" onClick={(e) => handleLinkClick(e, '/resources/electropolished-pipe-faq/')} className="btn btn-outline">
+              All 50 Bulk Buyer Questions on EP Pipe
+            </a>
+          </p>
         </div>
       </section>
 

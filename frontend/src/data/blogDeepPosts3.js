@@ -165,7 +165,7 @@ ${sources([
 <li>Do you polish the bore, the outside, or both, and which one is in this price?</li>
 <li>Can I see a cut sample of the same size, with Ra readings from the middle as well as the ends?</li>
 </ul>
-<p>If the answers are weak, compare with finished <a href="/electropolished-pipes/">electropolished pipes from a manufacturer</a> before you book transport.</p>
+<p>If the answers are weak, compare with finished <a href="/electropolished-pipes/">electropolished pipes from a manufacturer</a> before you book transport. For ready pipe our answer to the first question is 12 m in one piece, and to the second: bore, outside or both, whichever your order names.</p>
 
 <h2>How do the costs compare?</h2>
 <p>Buyers who search for electropolishing stainless steel pipe cost often compare one rate per metre with another. The real comparison has more lines in it.</p>
@@ -908,6 +908,7 @@ ${cta('Need long lengths with an even bore finish?', 'Send OD, wall, length and 
 <li>How is the bore rinsed and dried, and when are the caps fitted?</li>
 <li>Do you inspect with a borescope, and on how many lengths?</li>
 </ol>
+<p><strong>Our own answers in short:</strong> the longest single piece we electropolish on the inside is 12 m, and a borescope report is made when the order asks for it and says on how many lengths. Put the other three questions to us in the enquiry, for your size.</p>
 <p><strong>Sample RFQ line:</strong> "ASTM A270 TP316L welded tube, 50.80 mm OD x 1.65 mm wall x 6 m. Bore electropolished over the full length to Ra 0.38 µm maximum. Ra measured at both ends of each sampled length and at mid-length on one cut sample per lot. Bore rinsed, dried and capped. EN 10204 3.1 certificate and Ra report."</p>
 <p>For the basic science and how electropolishing compares with other finishes, start with our <a href="/blog/electropolishing-stainless-steel-pipes-guide/">guide to electropolishing stainless steel pipes</a>.</p>
 

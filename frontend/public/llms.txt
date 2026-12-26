@@ -5,6 +5,9 @@
 > 304, 304L, 316 and 316L (904L supplied electropolished), to ASTM A270, A269, A249 and A312,
 > with ASME BPE surface finishes SF1 and SF4. Every order ships with an EN 10204 3.1 certificate
 > traced to the heat number, PMI on every length and an internal Ra report for each EP lot.
+> The pipe is made and electropolished, bore and outside, in our own works in the Mumbai area,
+> up to 12 m in one piece. On request: sample before a bulk order, third-party inspection,
+> borescope report, passivation record to ASTM A967, corrosion test report. Export orders accepted.
 > ISO 9001:2015; NABL-accredited laboratory testing. Quotation within 30 minutes; dispatch and
 > transit are confirmed in writing with each quotation.
 
@@ -18,6 +21,7 @@
 - [ASTM A312 EP Pipes](https://steelmanufacturer.in/astm-a312-electropolished-pipes/)
 - [ASME BPE EP Tubes](https://steelmanufacturer.in/asme-bpe-electropolished-tubes/)
 - [Ultra High Purity EP Tubes](https://steelmanufacturer.in/ultra-high-purity-ep-tubes/)
+- [Electropolished Pipe FAQ: 50 Bulk Buyer Questions](https://steelmanufacturer.in/resources/electropolished-pipe-faq/): price, MOQ, sizes, Ra, 12 m lengths, certificates, tests, samples, delivery, export
 - [Industries served](https://steelmanufacturer.in/industries/): pharma, dairy, food, beverage, biotech and more
 - [EP pipe suppliers by Indian city](https://steelmanufacturer.in/market-area/)
 

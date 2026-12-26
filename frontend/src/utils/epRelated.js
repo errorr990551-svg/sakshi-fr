@@ -23,7 +23,7 @@ const SPEC_GROUPS = [
   ['Electropolished pipes and tubes', ['Product (Money)', 'Category Hub']],
   ['Standards and documents', ['Standard', 'Trust/Conversion']],
   ['By industry', ['Industry']],
-  ['Charts, tools and comparisons', ['Resource/chart', 'Resource/tool', 'Resource/comparison']],
+  ['Charts, tools and buyer questions', ['Resource/chart', 'Resource/tool', 'Resource/comparison', 'Resource/faq']],
 ];
 function hubGroups() {
   const spec = SPEC_GROUPS.map(([heading, types]) => ({

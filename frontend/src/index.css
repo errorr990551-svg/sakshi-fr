@@ -2791,6 +2791,12 @@ nav {
   line-height: 1.55;
 }
 
+/* Three or four short columns that fit a phone without scrolling */
+.tech-table.tight { font-size: 0.85rem; }
+.tech-table.tight th, .tech-table.tight td { padding: 0.6rem 0.45rem; }
+.tech-table.tight th { white-space: normal; letter-spacing: 0; text-transform: none; vertical-align: bottom; }
+.tech-table.tight td { vertical-align: top; }
+
 .tech-table tbody tr:last-child td {
   border-bottom: none;
 }

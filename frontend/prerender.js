@@ -524,7 +524,7 @@ async function runPrerender() {
     const epData = route.type === 'ep-spec' ? (route.data || rendered.route?.data) : null;
     if (epData) {
       const parentPath = epData.parent || "/";
-      const parentName = parentPath === "/" ? "Home" : parentPath.replace(/^\/|\/$/g, "").replace(/-/g, " ");
+      const parentName = parentPath === "/" ? "Home" : parentPath.replace(/^\/|\/$/g, "").replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
 
       const breadcrumbList = {
         "@type": "BreadcrumbList",

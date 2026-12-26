@@ -39,8 +39,17 @@ Do this in order, and show me the gap list before you write:
    Confirmed real by the owner on 24 Dec 2026, keep as published and add no new ones: the two buyer
    quotes and four project highlights on /clients/, the ASNT Level II title on /team/, and the NDT
    Level III author of the hydrostatic testing post.
+   Confirmed by the owner on 26 Dec 2026 for electropolished pipe: the pipe itself is made in our own
+   works, not only electropolished there; bore and outside can both be electropolished in-house;
+   longest single length for bore electropolishing 12 m; one order of 5,000 to 10,000 m can be handled;
+   already exported (never name a country, customer or date); lower rate per metre on large orders;
+   yearly rate contract; separate price for distributors; a sample before a bulk order. On request, and
+   only when it is on the order: third-party inspection before dispatch, borescope report, passivation
+   to ASTM A967 with a test record, corrosion test report (such as ASTM A262) from an outside lab.
+   Give no percentages, slabs, sample price or time for any of these.
    **Never write:** prices, MOQ, stock, lead or transit times, customer names, ratings, reviews,
-   certificates we do not hold, "best price", SF5/SF6, UHP claims, borescope, our own hydro test.
+   certificates we do not hold, "best price", SF5/SF6, UHP claims, our own hydro test. Borescope only
+   as "on request" (see above), never as a standard document.
    If you need a fact about us that is not on this list, ask me first.
 8. **SEO.**
    - Title 65 characters or less, query words first. Meta description 70–160 characters.

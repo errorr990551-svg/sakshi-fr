@@ -6,7 +6,7 @@ const U = '2026-11-28';
 
 export const HUB_GUIDES = {
   'stainless-steel-pipes': {
-    updated: U,
+    updated: '2026-12-27',
     sections: [
       {
         h2: 'Pipe or Tube: Start With How the Size Is Named',
@@ -30,7 +30,8 @@ export const HUB_GUIDES = {
       {
         h2: 'Which ASTM Standard Fits the Service',
         paragraphs: [
-          'The product standard decides how the pipe or tube is made, tested and certified, so it belongs on every line of the purchase order next to the grade. Sakshi Forge supplies stainless pipe and tube in 304, 304L, 316 and 316L to the four standards below.'
+          'The product standard decides how the pipe or tube is made, tested and certified, so it belongs on every line of the purchase order next to the grade. Sakshi Forge supplies stainless pipe and tube in 304, 304L, 316 and 316L to the four standards below.',
+          'Some lines need more than these grades because of heat, acid, chlorides or load. For them the [seamless pipe page](/seamless-pipes/) has a table from service to special alloy, from SS 321 to super duplex.'
         ],
         table: {
           caption: 'Four common ASTM product standards for austenitic stainless pipe and tube',
@@ -76,7 +77,7 @@ export const HUB_GUIDES = {
   },
 
   'seamless-pipes': {
-    updated: U,
+    updated: '2026-12-27', // chooser for the special alloy pages added
     sections: [
       {
         h2: 'Seamless or Welded: How to Decide',
@@ -95,6 +96,35 @@ export const HUB_GUIDES = {
             ['Inside surface', 'No weld bead', 'Weld bead, which hygienic lines finish or remove']
           ]
         }
+      },
+      {
+        h2: 'Which Special Alloy Seamless Pipe Fits Your Service?',
+        paragraphs: [
+          '304L and 316L cover most lines. Change the grade only when one thing goes clearly beyond them: heat, acid, chlorides or load. Find your case in the table and open the page of the grade. There you get the order line, weights per metre, checks on arrival and the usual mistakes.'
+        ],
+        table: {
+          caption: 'Special alloy seamless pipe by service. The limits and their sources are on the grade pages',
+          compact: true,
+          head: ['Your service', 'Pipe', 'Standard'],
+          rows: [
+            ['Welded line that stays hot, up to about 800 °C', '[SS 321](/seamless-pipes/ss-321-seamless-pipe/) or [SS 347](/seamless-pipes/ss-347-seamless-pipe/)', 'ASTM A312'],
+            ['Pressure line with creep, above about 550 °C', '[SS 347H](/seamless-pipes/ss-347h-seamless-pipe/)', 'ASTM A312'],
+            ['Furnace gas up to about 1150 °C, little load', '[253 MA](/seamless-pipes/253-ma-seamless-pipe/)', 'ASTM A312'],
+            ['Sulphuric acid or hot organic acids', '[SS 904L](/seamless-pipes/ss-904l-seamless-pipe/)', 'ASTM A312'],
+            ['Seawater at moderate pressure', '[254 SMO](/seamless-pipes/254-smo-6mo-seamless-pipe/)', 'ASTM A312'],
+            ['Seawater or brine at high pressure', '[2507](/seamless-pipes/super-duplex-2507-seamless-pipe/) or [S32760](/seamless-pipes/super-duplex-s32760-seamless-pipe/)', 'ASTM A790'],
+            ['Chlorides, and 316L is too weak or cracks', '[Duplex 2205](/seamless-pipes/duplex-2205-seamless-pipe/)', 'ASTM A790'],
+            ['Hot water with little chloride, where 316L cracks', '[Duplex 2304](/seamless-pipes/duplex-2304-seamless-pipe/)', 'ASTM A790'],
+            ['Long low-pressure line with a thin wall', '[Lean duplex 2101](/seamless-pipes/lean-duplex-2101-seamless-pipe/)', 'ASTM A790'],
+            ['Exchanger tubes with hot, chlorinated seawater', '[Hyper duplex S32707](/seamless-pipes/hyper-duplex-s32707-seamless-pipe/)', 'ASTM A789'],
+            ['Strong machined part, such as a sleeve or a hollow shaft', '[17-4 PH](/seamless-pipes/17-4-ph-seamless-pipe/), [15-5 PH](/seamless-pipes/15-5-ph-seamless-pipe/) or [13-8 Mo](/seamless-pipes/13-8-mo-seamless-pipe/)', 'None for pipe']
+          ]
+        },
+        bullets: [
+          'Duplex steels have their own pipe standard. "2205 to ASTM A312" names a line that the standard does not have.',
+          'Heat limit for long service: 280 °C for 2205 and 2304, 250 °C for 2507 and S32707.',
+          'Ask early for 2101 and S32707. 2101 is mostly offered as welded pipe, S32707 mostly as exchanger tube.'
+        ]
       },
       {
         h2: 'Writing the Order for Seamless Pipe',

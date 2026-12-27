@@ -372,7 +372,7 @@ export const SEAMLESS_PIPE_GUIDES = {
           'Read the carbon first. Under 0.04% the pipe is TP347, whatever the stamp says.',
           'Look for the anneal temperature and the grain size. Without them nobody can prove the H.',
           'An XRF analyser finds niobium but does not measure carbon. For carbon you need the certificate or a laboratory test.',
-          'Mistake: using the 316L stock pipe "for a few weeks". 316L is a low-carbon grade. For creep, ASTM A312 has the H grades.',
+          'Mistake: putting in 316L pipe from stock "for a few weeks". 316L is a low-carbon grade. For creep, ASTM A312 has the H grades.',
           'Mistake: mixing up 347H and 1.4961 in a European project.',
         ],
         cta: CTA('347H pipe'),

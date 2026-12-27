@@ -52,42 +52,218 @@ export const gradePages = {
   },
   'duplex-2205-products': {
     slug: 'duplex-2205-products',
-    title: 'Duplex 2205 (S31803/S32205) Flanges & Fittings | India',
-    h1: 'Duplex 2205 (S31803 / S32205) Flanges, Fittings & Bars',
-    gradeCode: 'Duplex 2205 (UNS S31803 / S32205 / F51 / F60)',
-    category: 'Duplex Stainless Steel (PREN >= 34)',
-    desc: 'High-strength dual-phase austenitic-ferritic stainless steel flanges and forged fittings. Double the yield strength of 316L with high resistance to stress corrosion cracking.',
+    title: 'Duplex 2205 Flanges, Fittings, Pipe & Bolts Supplier | Mumbai',
+    h1: 'Duplex 2205 (S31803 / S32205) Flanges, Fittings, Pipe & Bolts',
+    crumbs: [{ name: 'Products', url: '/products/' }, { name: 'Duplex 2205 Products', url: '/duplex-2205-products/' }],
+    gradeCode: 'Duplex 2205',
+    category: 'Duplex Stainless Steel',
+    desc: 'Duplex 2205 is one steel with a different standard for every product. Sakshi Forge supplies it as pipe, flanges, fittings, bolts, bar and coil, with an EN 10204 3.1 certificate traced to the heat number. This page shows what to write for each product and how to order a complete line in one enquiry.',
     chemistryTable: [
-      { grade: 'Duplex 2205 (F51/F60)', c: '0.03 max', cr: '22.0 - 23.0', ni: '4.5 - 6.5', mo: '3.0 - 3.5', other: 'N 0.14 - 0.20 (PREN 34+)' }
+      { grade: 'S32205 (flange name F60)', c: '0.030 max', cr: '22.0–23.0', ni: '4.5–6.5', mo: '3.0–3.5', other: 'N 0.14–0.20' },
+      { grade: 'S31803 (flange name F51)', c: '0.030 max', cr: '21.0–23.0', ni: '4.5–6.5', mo: '2.5–3.5', other: 'N 0.08–0.20' }
     ],
     mechanicalTable: [
-      { property: 'Duplex 2205 Annealed', tensile: '620 min', yield: '450 min', elongation: '25% min', hardness: '290 HB max' }
+      { property: 'S32205 pipe, ASTM A790', tensile: '655 min', yield: '450 min', elongation: '25 min', hardness: '290 HBW max' },
+      { property: 'S31803 pipe, ASTM A790', tensile: '620 min', yield: '450 min', elongation: '25 min', hardness: '290 HBW max' }
     ],
     applications: [
-      { title: 'Oil & Gas Production', desc: 'High-pressure sour gas lines and offshore subsea manifold flanges.' }
+      { title: 'Oil and Gas', desc: 'Flowlines, process piping and flanges. In sour gas only inside the limits of NACE MR0175.' },
+      { title: 'Pulp and Paper', desc: 'Process lines in which chlorides and heat come together.' },
+      { title: 'Brackish Water Coolers', desc: 'Exchanger tubes and connecting pipe for water with more chloride than 316L can take.' },
+      { title: 'Chemical Plants', desc: 'Lines with chlorides where 316L pits or cracks, up to about 280 °C.' }
     ],
+    guide: {
+      updated: '2026-12-27',
+      sources: [
+        'https://www.alleima.com/en/technical-center/material-datasheets/tube-and-pipe-seamless/saf-2205/',
+        'https://standards.iteh.ai/catalog/standards/astm/9c76769c-2f94-4140-b11b-b411a559b487/astm-a790-a790m-24',
+        'https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24',
+        'https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/duplex/ati_2205_tds_en_v4.pdf'
+      ],
+      sections: [
+        {
+          h2: 'Which Standard Do You Write for Each 2205 Product?',
+          paragraphs: [
+            'The steel is the same, but every product form has its own ASTM standard. Pipe is A790, flanges are A182 and butt-weld fittings are A815. Write the standard and the UNS number in every line of the enquiry. The name "2205" alone leaves both open, and then two offers can mean different things.'
+          ],
+          table: {
+            caption: 'Duplex 2205 by product. Standards from the Alleima SAF 2205 datasheet, bolting as on our fastener page',
+            compact: true,
+            head: ['Product', 'Write in the order', 'Page'],
+            rows: [
+              ['Pipe', 'ASTM A790, UNS S32205, seamless or welded', '[2205 pipe](/seamless-pipes/duplex-2205-seamless-pipe/)'],
+              ['Exchanger tube', 'ASTM A789, UNS S32205, outside diameter and wall', '[2205 pipe](/seamless-pipes/duplex-2205-seamless-pipe/)'],
+              ['Flanges', 'ASTM A182 F60 (S32205) or F51 (S31803), ASME B16.5', '[2205 flanges](/duplex-2205-f51-f60-flange/)'],
+              ['Butt-weld fittings', 'ASTM A815, UNS S32205, ASME B16.9', '[2205 fittings](/duplex-2205-pipe-fittings/)'],
+              ['Forged fittings', 'ASTM A182 F60 or F51, ASME B16.11', '[Forged fittings](/asme-b16-11-forged-fittings/)'],
+              ['Bolts and nuts', 'ASTM A1082, bar to A276 or A479', '[2205 fasteners](/duplex-2205-fasteners/)'],
+              ['Round bar', 'ASTM A276 or A479, UNS S32205', '[Duplex bar](/duplex-steel-round-bar/)'],
+              ['Sheet and coil', 'ASTM A240, UNS S32205', '[2205 coil](/duplex-2205-f1-f60-steel-coil/)'],
+              ['Electropolished pipe', 'ASTM A790 or A789, and the Ra limit', '[Duplex EP pipe](/electropolished-pipes/duplex-electropolished-pipe/)']
+            ]
+          }
+        },
+        {
+          h2: 'Does an F51 Flange Match S32205 Pipe?',
+          paragraphs: [
+            'It fits, but it may be the weaker part in chlorides. F51 is the flange name for S31803, which may contain less chromium, molybdenum and nitrogen. Worked out from the lowest permitted values, its pitting index is 30.5. For S32205, which is called F60 as a flange, it is 34.1.'
+          ],
+          bullets: [
+            'Your pipe line says S32205: order the flanges as F60, or with F51 and F60 on one certificate.',
+            'Fittings to A815 take the UNS number, so write S32205 there too.',
+            'An old drawing says F51 and S31803 for everything: S32205 material fits it as well, because its limits lie inside the older ones.'
+          ]
+        },
+        {
+          h2: 'How Do You Order a Complete 2205 Line in One Enquiry?',
+          paragraphs: [
+            'Give every product its own line, and count the bolts from the joints. This example is a short process line in NPS 4. Pipe, flange bore and elbows all say Sch 10S, so the walls match at every weld.'
+          ],
+          bullets: [
+            '"Pipe: ASTM A790 UNS S32205, seamless, NPS 4 Sch 10S (3.05 mm), 120 m in 6 m cut lengths (20 pieces), bevelled ends." That is about 1.0 tonne.',
+            '"Flanges: 12 weld neck, ASTM A182 F60, ASME B16.5, NPS 4 Class 150, raised face, bore for Sch 10S."',
+            '"Elbows: 16 pieces 90°, long radius, ASTM A815 UNS S32205, ASME B16.9, NPS 4 Sch 10S."',
+            '"Stud bolts: 48 pieces 5/8 in with two nuts each, UNS S32205 to ASTM A1082." Twelve flanges make six joints, and a joint in this size and class has eight bolts.',
+            '"For all lines: EN 10204 3.1 certificate, PMI, medium ___, chlorides ___ ppm, temperature ___ °C."'
+          ],
+          cta: { label: 'Send your 2205 list', href: '/contact-us/' }
+        },
+        {
+          h2: 'What Should You Check When a Mixed 2205 Delivery Arrives?',
+          bullets: [
+            'Magnet: it holds on every duplex piece. Where it does not hold, the piece is austenitic, for example 316L.',
+            'Certificate: the UNS number and a heat number that you also find on the piece. A line that says only "2205" is not enough.',
+            'Nitrogen of 0.14% or more on every S32205 certificate.',
+            'Analyser: molybdenum of 3.0 to 3.5%. 2304 has 0.60% at most, and chromium near 25% means super duplex.',
+            'Mistake: closing a gap in the delivery with one 316L elbow. That elbow pits or cracks first.'
+          ]
+        },
+        {
+          h2: 'Up to Which Temperature Can You Use 2205?',
+          paragraphs: [
+            'Keep long service below 280 °C. That is the limit of the pipe maker Alleima, because the steel loses toughness above it. The ASME pressure vessel code goes up to 316 °C. That is a design limit and no promise that the steel stays tough for years.'
+          ],
+          bullets: [
+            'Hotter lines need an austenitic steel, for example [SS 321 pipe](/seamless-pipes/ss-321-seamless-pipe/).',
+            'Hot water with only a little chloride: [duplex 2304 pipe](/seamless-pipes/duplex-2304-seamless-pipe/) also resists cracking there.',
+            'Seawater or hot brine: go one step up to [super duplex products](/super-duplex-2507-products/).'
+          ]
+        }
+      ],
+      faqs: []
+    },
     faqs: [
-      { q: 'What is the yield strength advantage of Duplex 2205?', a: 'Duplex 2205 has a yield strength of 450 MPa, nearly double that of standard SS 316L (205 MPa).' }
+      { q: 'How much stronger is duplex 2205 than 316L?', a: 'ASTM A790 asks for a yield strength of at least 450 MPa in 2205 pipe. For 316L pipe, ASTM A312 asks for 170 MPa. So 2205 is more than two and a half times as strong.' },
+      { q: 'Which duplex 2205 products does Sakshi Forge supply?', a: 'Pipe, flanges, butt-weld and forged fittings, fasteners, round bar, coil and electropolished pipe. You can send one list for all of them.' },
+      { q: 'Is 1.4462 the same steel as duplex 2205?', a: 'Yes. EN 1.4462 is its European number. It covers both S31803 and S32205, so add the UNS number if you need the tighter grade.' },
+      { q: 'Can one certificate cover a complete 2205 order?', a: 'No. Every heat has its own EN 10204 3.1 certificate, so pipe, flanges and fittings come with separate ones. If you want a list that links each item to its heat number, say so in the enquiry.' },
+      { q: 'What do you need to quote a duplex 2205 list?', a: 'For each line the product, standard, UNS number, size, schedule or class and quantity, plus the medium, its chlorides and the temperature. We quote within 30 minutes of a complete enquiry, 24×7. Dispatch and transit are confirmed in writing with each quotation.' }
     ]
   },
   'super-duplex-2507-products': {
     slug: 'super-duplex-2507-products',
-    title: 'Super Duplex 2507 (F53/F55) Products | Sakshi Forge',
-    h1: 'Super Duplex 2507 (UNS S32750 / S32760 / F53 / F55) Products',
-    gradeCode: 'Super Duplex 2507 (UNS S32750 / F53)',
-    category: 'Super Duplex Stainless Steel (PREN >= 42)',
-    desc: 'Extreme-environment super duplex flanges and fittings engineered for high-salinity seawater desalination, offshore risers, and aggressive chemical plants.',
+    title: 'Super Duplex 2507 & S32760 Flanges, Fittings, Pipe | Mumbai',
+    h1: 'Super Duplex 2507 (S32750) and S32760 Flanges, Fittings, Pipe & Bolts',
+    crumbs: [{ name: 'Products', url: '/products/' }, { name: 'Super Duplex 2507 Products', url: '/super-duplex-2507-products/' }],
+    gradeCode: 'Super Duplex S32750 / S32760',
+    category: 'Super Duplex Stainless Steel',
+    desc: 'Super duplex is bought under two UNS numbers, S32750 (2507) and S32760, and the names change again with the product. Sakshi Forge supplies pipe, flanges, fittings, bolts and bar with an EN 10204 3.1 certificate traced to the heat number. This page helps you keep the two steels apart in one order.',
     chemistryTable: [
-      { grade: 'Super Duplex 2507', c: '0.03 max', cr: '24.0 - 26.0', ni: '6.0 - 8.0', mo: '3.0 - 5.0', other: 'N 0.24 - 0.32, Cu 0.5 (PREN 42+)' }
+      { grade: 'S32750 (2507, flange name F53)', c: '0.030 max', cr: '24.0–26.0', ni: '6.0–8.0', mo: '3.0–5.0', other: 'N 0.24–0.32, Cu 0.50 max' },
+      { grade: 'S32760 (flange name F55)', c: '0.030 max', cr: '24.0–26.0', ni: '6.0–8.0', mo: '3.0–4.0', other: 'N 0.20–0.30, Cu 0.50–1.00, W 0.50–1.00' }
     ],
     mechanicalTable: [
-      { property: 'Super Duplex 2507', tensile: '750 min', yield: '550 min', elongation: '15% min', hardness: '310 HB max' }
+      { property: 'S32750 pipe, ASTM A790', tensile: '800 min', yield: '550 min', elongation: '15 min', hardness: '300 HBW max' },
+      { property: 'S32760 pipe, ASTM A790', tensile: '750 min', yield: '550 min', elongation: '25 min', hardness: '310 HBW max' }
     ],
     applications: [
-      { title: 'Seawater Desalination', desc: 'High-pressure RO pump manifolds and marine intake flanges.' }
+      { title: 'Desalination', desc: 'Seawater pipe, flanges and pressure vessels for reverse osmosis.' },
+      { title: 'Offshore', desc: 'Seawater handling, firewater and process lines.' },
+      { title: 'Refineries and Chemical Plants', desc: 'Coolers and lines with seawater or chlorinated water.' },
+      { title: 'Brine and Geothermal', desc: 'Lines for hot brine and for salt evaporation.' }
     ],
+    guide: {
+      updated: '2026-12-27',
+      sources: [
+        'https://www.alleima.com/en/technical-center/material-datasheets/tube-and-pipe-seamless/saf-2507/',
+        'https://standards.iteh.ai/catalog/standards/astm/9c76769c-2f94-4140-b11b-b411a559b487/astm-a790-a790m-24',
+        'https://www.rolledalloys.com/products/duplex-stainless/zeron-100/',
+        'https://www.rolledalloys.com/wp-content/uploads/2022/07/ZERON-100-V-S-2507_AC_rolled-alloys.pdf',
+        'https://www.outokumpu.com/en/products/product-ranges/forta'
+      ],
+      sections: [
+        {
+          h2: 'F53, F55, S32750, S32760: Which Name Goes on Which Product?',
+          paragraphs: [
+            'There are two steels behind these four names. S32750 is 2507, and as a flange it is called F53. S32760 is called F55 as a flange. Pipe, fittings and bar use the UNS number itself. Pick one column of the table and stay in it for the whole line.'
+          ],
+          table: {
+            caption: 'The two super duplex steels by product. Standards from the Alleima SAF 2507 datasheet and the Rolled Alloys ZERON 100 product page',
+            compact: true,
+            head: ['Product', '2507 (S32750)', 'S32760'],
+            rows: [
+              ['Pipe', '[ASTM A790 S32750](/seamless-pipes/super-duplex-2507-seamless-pipe/)', '[ASTM A790 S32760](/seamless-pipes/super-duplex-s32760-seamless-pipe/)'],
+              ['Exchanger tube', 'ASTM A789 S32750', 'ASTM A789 S32760'],
+              ['Flanges', '[ASTM A182 F53](/duplex-2507-f53-f55-flange/)', '[ASTM A182 F55](/flanges/super-duplex-s32760-flange/)'],
+              ['Butt-weld fittings', 'ASTM A815 S32750', 'ASTM A815 S32760'],
+              ['Round bar', 'ASTM A479 S32750', 'ASTM A479 S32760'],
+              ['Bolts and nuts', '[S32750 fasteners](/super-duplex-2507-fasteners/)', '[S32760 fasteners](/super-duplex-s32760-fasteners/)'],
+              ['Sheet and coil', '[ASTM A240 S32750](/duplex-2507-f53-f55-steel-coil/)', 'ASTM A240 S32760'],
+              ['EN number', '1.4410', '1.4501']
+            ]
+          }
+        },
+        {
+          h2: 'Does a Pitting Index Above 41 Rule Out Pitting?',
+          paragraphs: [
+            'No. The index compares steels with each other, it does not promise a service life. ASTM A790 asks for at least 41 for both super duplex steels. Still, in a six-month test by Alleima with chlorinated seawater, 2507 tubes passed at a wall temperature of 50 °C and pitted at 70 °C.'
+          ],
+          bullets: [
+            'Write the water temperature, the chlorine content and the hottest wall into the enquiry, not only "seawater".',
+            'Gaps under gaskets and deposits are attacked first. Plan as few flanged joints as the line allows.',
+            'For hot tube walls compare [hyper duplex S32707](/seamless-pipes/hyper-duplex-s32707-seamless-pipe/).'
+          ]
+        },
+        {
+          h2: 'Why Are Thick 2507 Forgings Weaker on Paper?',
+          paragraphs: [
+            'Because ASTM A182 and A479 permit a lower strength for 2507 from two inches (50.8 mm) upward. Rolled Alloys points this out in its comparison sheet: S32760 keeps 750 MPa tensile and 550 MPa yield strength in every section. So check the thickness before a heavy flange, a valve body or a thick bar is calculated with 550 MPa.'
+          ]
+        },
+        {
+          h2: 'What Does a Complete Super Duplex Order Look Like?',
+          paragraphs: [
+            'One list, one steel, and the same tests on every product. This example is a seawater line in NPS 6.'
+          ],
+          bullets: [
+            '"Pipe: ASTM A790 UNS S32750, seamless, NPS 6 Sch 10S (3.40 mm), 90 m in 6 m cut lengths (15 pieces), bevelled ends." That is about 1.2 tonnes.',
+            '"Flanges: 8 weld neck, ASTM A182 F53, ASME B16.5, NPS 6 Class 150, raised face, bore for Sch 10S."',
+            '"Elbows: 10 pieces 90°, long radius, ASTM A815 UNS S32750, ASME B16.9, NPS 6 Sch 10S."',
+            '"Stud bolts: 32 pieces 3/4 in with two nuts each, super duplex S32750." Eight flanges make four joints with eight bolts each.',
+            '"For all lines: ASTM G48 Method A at 50 °C and ferrite count per heat, EN 10204 3.1 certificate, PMI."',
+            'Ask for these tests on flanges and elbows too. Thick parts cool more slowly than thin pipe, and slow cooling is what lets brittle phases form.'
+          ],
+          cta: { label: 'Send your super duplex list', href: '/contact-us/' }
+        },
+        {
+          h2: 'How Do You Tell the Two Steels Apart on Arrival?',
+          bullets: [
+            'Analyser: S32760 shows 0.50 to 1.00% of both copper and tungsten. 2507 has 0.50% copper at most, and ASTM A790 names no tungsten for it.',
+            'Marking: F53 belongs to S32750 and F55 to S32760. "F53/F55" on one flange needs an explanation.',
+            'Index: work it out from the certificate. For S32760 half of the tungsten counts like molybdenum.',
+            'A magnet does not help here. It holds on both steels, and on [2205](/duplex-2205-products/) as well.',
+            'Mistake: filling a gap with 2205. It looks the same, but its pitting index is about 35.'
+          ]
+        }
+      ],
+      faqs: []
+    },
     faqs: [
-      { q: 'What is the PREN rating of Super Duplex 2507?', a: 'Super Duplex 2507 achieves a PREN value >= 42, guaranteeing zero pitting corrosion in hot seawater.' }
+      { q: 'What is the PREN rating of super duplex 2507?', a: 'ASTM A790 asks for at least 41, worked out as Cr + 3.3 × Mo + 16 × N. Outokumpu gives 43 as a typical value. A high index lowers the risk of pitting, but hot chlorinated seawater can still pit the steel.' },
+      { q: 'Can F55 flanges go on 2507 pipe?', a: 'Only with the approval of whoever wrote the piping class. The two steels share P-number 10H, Group 1, in ASME Section IX and can be welded to each other. But their names, certificates and design stresses differ.' },
+      { q: 'How much stronger is super duplex than duplex 2205?', a: 'The minimum yield strength of super duplex pipe is 550 MPa, against 450 MPa for 2205. Both values are from ASTM A790, and the difference is 22%.' },
+      { q: 'Which super duplex products does Sakshi Forge supply?', a: 'Pipe and tube, flanges, butt-weld fittings, fasteners, round bar and coil. You can send one list for all of them.' },
+      { q: 'What do you need to quote a super duplex list?', a: 'For each line the product, UNS number, size, schedule or class and quantity, plus the tests, the medium, its temperature and the chlorine. We quote within 30 minutes of a complete enquiry, 24×7. Dispatch and transit are confirmed in writing with each quotation.' }
     ]
   },
   'inconel-625-flanges': {

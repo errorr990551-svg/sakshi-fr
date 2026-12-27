@@ -14153,7 +14153,7 @@
     "CTA": "Request Price & Specs",
     "Product Description": "SS 321 is the pipe for lines that are welded and then stay hot. Titanium ties up the carbon, so the steel beside the weld keeps its corrosion resistance. Sakshi Forge supplies SS 321 seamless pipe to ASTM A312 together with an EN 10204 3.1 certificate for every heat.",
     "Key Features": "Titanium protects the welded zone in long hot service; TP321 for general use and TP321H for creep design; Resists scaling in air up to about 850 °C; Titanium checked by PMI on every length",
-    "Applications": "Heating furnaces in hydrotreating plants, Heat exchangers with hydrogen sulphide gas, Ethylene and vinyl chloride cracking furnaces, Hot chemical and petrochemical piping, Welded steam and flue gas lines",
+    "Applications": "Heating furnaces in hydrotreating plants, Heat exchangers with hydrogen sulphide gas, Ethylene and vinyl chloride cracking furnaces, Hot chemical and petrochemical piping, Welded lines between 427 and 816 °C",
     "Image": "/flanges_pipes.webp",
     "FAQs": [
       {
@@ -14285,7 +14285,7 @@
     "H1 Tag": "SS 904L Seamless Pipe: ASTM A312 UNS N08904 for Acids and Chlorides",
     "Primary Keyword": "SS 904L seamless pipe supplier",
     "Secondary Keywords (3-5)": "904L seamless tube supplier India, UNS N08904 pipe, 1.4539 pipe, ASTM A312 904L pipe",
-    "Key Specs": "Specification | Value\nProduct | SS 904L seamless pipe and tube\nStandard | ASTM A312 (pipe), ASTM A269 (tube)\nNumbers | UNS N08904; EN 1.4539\nNickel, molybdenum, copper | 23–28%, 4–5%, 1–2%\nProof strength of the maker | 230 MPa at 20 °C, 155 MPa at 200 °C\nLong service limit | 550 °C\nWeight | NPS 2 Sch 10S 4.0 kg/m; NPS 4 Sch 10S 8.5 kg/m\nCertificate | EN 10204 3.1, traced to the heat number; PMI on every length\nState in the order | UNS N08904, NPS, schedule, metres, ends, acid and temperature",
+    "Key Specs": "Specification | Value\nProduct | SS 904L seamless pipe and tube\nStandard | ASTM A312 (pipe), ASTM A269 (tube)\nNumbers | UNS N08904; EN 1.4539\nNickel, molybdenum, copper | 23–28%, 4–5%, 1–2%\nProof strength (maker) | 230 MPa at 20 °C, 155 MPa at 200 °C\nLong service limit | 550 °C\nWeight | NPS 2 Sch 10S 4.0 kg/m; NPS 4 Sch 10S 8.5 kg/m\nCertificate | EN 10204 3.1, traced to the heat number; PMI on every length\nState in the order | UNS N08904, NPS, schedule, metres, ends, acid and temperature",
     "Schema Type": "Product",
     "Internal Links": "'254 SMO Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/254-smo-6mo-seamless-pipe/\n'Duplex 2205 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/duplex-2205-seamless-pipe/\n'904L Stainless Steel Flange' -> https://steelmanufacturer.in/904l-stainless-steel-flange/\n'904L Electropolished Pipes' -> https://steelmanufacturer.in/ss-904l-electropolished-pipes/",
     "CTA": "Request Price & Specs",
@@ -14519,7 +14519,7 @@
     "Schema Type": "Product",
     "Internal Links": "'Duplex 2304 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/duplex-2304-seamless-pipe/\n'Duplex 2205 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/duplex-2205-seamless-pipe/\n'Lean Duplex 2101 Flange' -> https://steelmanufacturer.in/flanges/lean-duplex-2101-flange/\n'Pipe Schedule Chart' -> https://steelmanufacturer.in/pipe-schedule-chart/",
     "CTA": "Request Price & Specs",
-    "Product Description": "Lean duplex 2101 saves nickel and still beats 304L and 316L in strength by far. In thin schedules it needs 530 MPa of yield strength, close to super duplex. Sakshi Forge supplies 2101 pipe to ASTM A790 together with an EN 10204 3.1 certificate for every heat, and tells you early if your size is offered seamless or welded.",
+    "Product Description": "Lean duplex 2101 saves nickel and still beats 304L and 316L in strength by far. In thin schedules the standard asks for 530 MPa of yield strength, close to super duplex. Sakshi Forge supplies 2101 pipe to ASTM A790 together with an EN 10204 3.1 certificate for every heat, and tells you early if your size is offered seamless or welded.",
     "Key Features": "530 MPa minimum yield strength in walls up to 5 mm; Less than 2% nickel; Good resistance to cracking in warm chloride water; Manganese and chromium checked by PMI on every length",
     "Applications": "Pipework around storage tanks, Water heaters, Pulp digesters, Paper machines, Long low-pressure water lines",
     "Image": "/Duplex Pipe Fittings.webp",
@@ -14641,7 +14641,7 @@
         "a": "NPS, schedule, metres, lengths, the tests, the medium and the temperature. We quote within 30 minutes of a complete enquiry, 24×7."
       }
     ],
-    "TL;DR": "S32760 seamless pipe is ordered to ASTM A790. It needs 750 MPa tensile and 550 MPa yield strength and contains 0.50 to 1.00% of both copper and tungsten. It is not interchangeable with 2507 on paper, because the copper limits exclude each other. ASME gives it a slightly lower design stress."
+    "TL;DR": "S32760 seamless pipe is ordered to ASTM A790. The standard asks for 750 MPa tensile and 550 MPa yield strength, and for 0.50 to 1.00% of both copper and tungsten. It is not interchangeable with 2507 on paper, because the copper limits exclude each other. ASME gives it a slightly lower design stress."
   },
   {
     "S.No": "384",

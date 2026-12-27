@@ -101,6 +101,8 @@ Each city page covers the EP pipe and tube range above; dispatch and transit are
 ## Other products
 - [EP Pipe Fittings](https://steelmanufacturer.in/electropolished-pipe-fittings/)
 - [Flanges](https://steelmanufacturer.in/flanges/), [Buttweld Fittings](https://steelmanufacturer.in/buttweld-fittings/), [SS Pipes](https://steelmanufacturer.in/stainless-steel-pipes/)
+- [Seamless Pipes](https://steelmanufacturer.in/seamless-pipes/): table from service to grade, with one page each for SS 321, 347, 347H, 904L, 254 SMO, 253 MA, duplex 2205, 2304 and 2101, super duplex 2507 and S32760, hyper duplex S32707, 17-4 PH, 15-5 PH and 13-8 Mo
+- [Duplex 2205 Products](https://steelmanufacturer.in/duplex-2205-products/), [Super Duplex Products](https://steelmanufacturer.in/super-duplex-2507-products/): which ASTM standard and grade name to write for each product
 - [Weight Calculator](https://steelmanufacturer.in/weight-calculator/): free tool
 
 ## Company

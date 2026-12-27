@@ -87,6 +87,7 @@ export const HUB_GUIDES = {
         ],
         table: {
           caption: 'Seamless and welded stainless pipe compared',
+          compact: true,
           head: ['Point', 'Seamless', 'Welded'],
           rows: [
             ['How it is made', 'Pierced billet, hot-finished or cold-finished', 'Formed strip or plate with a longitudinal weld'],

@@ -3,7 +3,7 @@
 // Every figure was read on 26 Dec 2026 in the source named in the caption or in `sources`. Weights: kg/m = π × t × (OD − t) × density.
 // Mill test pressures: ASTM A999, P = 2St/D with S = half the minimum yield strength, rounded and capped as A999 says.
 
-const U = '2026-12-26';
+const U = '2026-12-27';
 const CTA = (what) => ({ label: `Request a ${what} quotation`, href: '/contact-us/' });
 const A312 = 'https://standards.iteh.ai/catalog/standards/astm/c7ab4aa9-55f6-4170-863d-7cbdc6036084/astm-a312-a312m-24';
 const A376 = 'https://standards.iteh.ai/catalog/standards/astm/5ed441dc-786c-44f7-854e-80dc562461aa/astm-a376-a376m-06-2011';
@@ -29,6 +29,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
         table: {
           caption: 'TP321 and TP321H seamless pipe in ASTM A312-24',
+          compact: true,
           head: ['Point', 'TP321', 'TP321H'],
           rows: [
             ['UNS number', 'S32100', 'S32109'],
@@ -512,10 +513,10 @@ export const SEAMLESS_PIPE_GUIDES = {
       {
         h2: 'Which 6Mo Pipe Grade Do You Order?',
         paragraphs: [
-          'For 254 SMO write ASTM A312, UNS S31254. If your specification only says "6Mo pipe", four different steels fit. All stand in ASTM A312, each with its own composition and anneal temperature.',
+          'For 254 SMO write ASTM A312, UNS S31254. If your specification only says "6Mo pipe", at least four steels fit. In A312-24 their molybdenum range starts at 6.0%, and each has its own nickel content and anneal temperature.',
         ],
         table: {
-          caption: 'The four 6Mo steels in ASTM A312-24: nickel and nitrogen in %, lowest anneal temperature',
+          caption: 'Steels in ASTM A312-24 whose molybdenum range starts at 6.0%: nickel and nitrogen in %, lowest anneal temperature',
           compact: true,
           head: ['UNS', 'Nickel', 'Nitrogen', 'Anneal'],
           rows: [
@@ -614,7 +615,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         bullets: [
           'Analyser: molybdenum 6.0 to 6.5% with nickel near 18%. Nickel near 25% means one of the other 6Mo steels.',
           'Certificate: nitrogen 0.18 to 0.25%, carbon 0.020% or less, anneal at 1150 °C or hotter.',
-          'Mistake: ordering "6Mo" and accepting the first of the four steels that arrives.',
+          'Mistake: ordering only "6Mo" and accepting whichever of these steels arrives.',
           'Mistake: taking 254 SMO where strength decides. [Super duplex 2507](/seamless-pipes/super-duplex-2507-seamless-pipe/) has a similar pitting index and 550 MPa yield strength.',
           'Mistake: ordering pipe in 254 SMO and vent or drain nipples in 316L.',
         ],
@@ -652,6 +653,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
         table: {
           caption: 'Creep strength of 253 MA in MPa, mean values from the Alleima datasheet',
+          compact: true,
           head: ['Temperature', '1% stretch in 10,000 h', 'Break after 10,000 h', 'Break after 100,000 h'],
           rows: [
             ['600 °C', '117', '138', '82'],
@@ -1344,6 +1346,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
         table: {
           caption: 'S32707 and S32750 (2507) in ASTM A790-24',
+          compact: true,
           head: ['Point', 'S32707', 'S32750'],
           rows: [
             ['Chromium', '26.0–29.0%', '24.0–26.0%'],
@@ -1459,12 +1462,13 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
         table: {
           caption: 'Tubes bored from round bar, per metre, at 7.82 g/cm³. The bar sizes are examples',
-          head: ['Finished tube', 'Bar', 'Tube weight', 'Chips'],
+          compact: true,
+          head: ['Tube, mm', 'Bar', 'Tube, kg', 'Chips'],
           rows: [
-            ['33.4 × 6.35 mm', '38 mm, 8.9 kg', '4.2 kg', '52%'],
-            ['60.3 × 8.74 mm', '65 mm, 25.9 kg', '11.1 kg', '57%'],
-            ['88.9 × 11.13 mm', '95 mm, 55.4 kg', '21.3 kg', '62%'],
-            ['114.3 × 13.49 mm', '120 mm, 88.4 kg', '33.4 kg', '62%'],
+            ['33.4 × 6.35', '38 mm, 8.9 kg', '4.2', '52%'],
+            ['60.3 × 8.74', '65 mm, 25.9 kg', '11.1', '57%'],
+            ['88.9 × 11.13', '95 mm, 55.4 kg', '21.3', '62%'],
+            ['114.3 × 13.49', '120 mm, 88.4 kg', '33.4', '62%'],
           ],
         },
         bullets: [

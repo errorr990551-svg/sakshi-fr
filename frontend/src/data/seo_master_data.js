@@ -58,14 +58,19 @@ export const gradePages = {
     gradeCode: 'Duplex 2205',
     category: 'Duplex Stainless Steel',
     desc: 'Duplex 2205 is one steel with a different standard for every product. Sakshi Forge supplies it as pipe, flanges, fittings, bolts, bar and coil, with an EN 10204 3.1 certificate traced to the heat number. This page shows what to write for each product and how to order a complete line in one enquiry.',
-    chemistryTable: [
-      { grade: 'S32205 (flange name F60)', c: '0.030 max', cr: '22.0–23.0', ni: '4.5–6.5', mo: '3.0–3.5', other: 'N 0.14–0.20' },
-      { grade: 'S31803 (flange name F51)', c: '0.030 max', cr: '21.0–23.0', ni: '4.5–6.5', mo: '2.5–3.5', other: 'N 0.08–0.20' }
+    elementsHead: ['Property', 'S32205 (F60)', 'S31803 (F51)'],
+    elements: [
+      ['Carbon, max', '0.030%', '0.030%'],
+      ['Chromium', '22.0–23.0%', '21.0–23.0%'],
+      ['Nickel', '4.5–6.5%', '4.5–6.5%'],
+      ['Molybdenum', '3.0–3.5%', '2.5–3.5%'],
+      ['Nitrogen', '0.14–0.20%', '0.08–0.20%'],
+      ['Tensile, min', '655 MPa', '620 MPa'],
+      ['Yield, min', '450 MPa', '450 MPa'],
+      ['Elongation, min', '25%', '25%'],
+      ['Hardness, max', '290 HBW', '290 HBW']
     ],
-    mechanicalTable: [
-      { property: 'S32205 pipe, ASTM A790', tensile: '655 min', yield: '450 min', elongation: '25 min', hardness: '290 HBW max' },
-      { property: 'S31803 pipe, ASTM A790', tensile: '620 min', yield: '450 min', elongation: '25 min', hardness: '290 HBW max' }
-    ],
+    elementsNote: 'Limits for pipe in ASTM A790-24. F60 and F51 are the names of the same two steels as flanges in ASTM A182.',
     applications: [
       { title: 'Oil and Gas', desc: 'Flowlines, process piping and flanges. In sour gas only inside the limits of NACE MR0175.' },
       { title: 'Pulp and Paper', desc: 'Process lines in which chlorides and heat come together.' },
@@ -168,14 +173,21 @@ export const gradePages = {
     gradeCode: 'Super Duplex S32750 / S32760',
     category: 'Super Duplex Stainless Steel',
     desc: 'Super duplex is bought under two UNS numbers, S32750 (2507) and S32760, and the names change again with the product. Sakshi Forge supplies pipe, flanges, fittings, bolts and bar with an EN 10204 3.1 certificate traced to the heat number. This page helps you keep the two steels apart in one order.',
-    chemistryTable: [
-      { grade: 'S32750 (2507, flange name F53)', c: '0.030 max', cr: '24.0–26.0', ni: '6.0–8.0', mo: '3.0–5.0', other: 'N 0.24–0.32, Cu 0.50 max' },
-      { grade: 'S32760 (flange name F55)', c: '0.030 max', cr: '24.0–26.0', ni: '6.0–8.0', mo: '3.0–4.0', other: 'N 0.20–0.30, Cu 0.50–1.00, W 0.50–1.00' }
+    elementsHead: ['Property', '2507, S32750 (F53)', 'S32760 (F55)'],
+    elements: [
+      ['Carbon, max', '0.030%', '0.030%'],
+      ['Chromium', '24.0–26.0%', '24.0–26.0%'],
+      ['Nickel', '6.0–8.0%', '6.0–8.0%'],
+      ['Molybdenum', '3.0–5.0%', '3.0–4.0%'],
+      ['Nitrogen', '0.24–0.32%', '0.20–0.30%'],
+      ['Copper', '0.50% max', '0.50–1.00%'],
+      ['Tungsten', 'No limit given', '0.50–1.00%'],
+      ['Tensile, min', '800 MPa', '750 MPa'],
+      ['Yield, min', '550 MPa', '550 MPa'],
+      ['Elongation, min', '15%', '25%'],
+      ['Hardness, max', '300 HBW', '310 HBW']
     ],
-    mechanicalTable: [
-      { property: 'S32750 pipe, ASTM A790', tensile: '800 min', yield: '550 min', elongation: '15 min', hardness: '300 HBW max' },
-      { property: 'S32760 pipe, ASTM A790', tensile: '750 min', yield: '550 min', elongation: '25 min', hardness: '310 HBW max' }
-    ],
+    elementsNote: 'Limits for pipe in ASTM A790-24. F53 and F55 are the names of the same two steels as flanges in ASTM A182.',
     applications: [
       { title: 'Desalination', desc: 'Seawater pipe, flanges and pressure vessels for reverse osmosis.' },
       { title: 'Offshore', desc: 'Seawater handling, firewater and process lines.' },

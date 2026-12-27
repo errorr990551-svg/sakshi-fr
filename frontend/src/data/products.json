@@ -14342,7 +14342,7 @@
     "FAQs": [
       {
         "q": "Is 6Mo pipe the same as 254 SMO pipe?",
-        "a": "254 SMO is one of the 6Mo steels. The name 6Mo only says that there is about 6% molybdenum, and at least four grades in ASTM A312 fit it."
+        "a": "254 SMO is one of the 6Mo steels. The name 6Mo only says that there is about 6% molybdenum. In ASTM A312 the range of four grades starts at 6.0%."
       },
       {
         "q": "What does 254 SMO pipe weigh per metre?",
@@ -14365,7 +14365,7 @@
         "a": "NPS, schedule, metres, water temperature, chlorine, and any NORSOK or IOGP data sheet with its revision. We quote within 30 minutes of a complete enquiry, 24×7."
       }
     ],
-    "TL;DR": "254 SMO seamless pipe is UNS S31254 in ASTM A312. It is one of four 6Mo steels in that standard, so write the UNS number and not only \"6Mo\". Its yield strength of 310 MPa allows thinner schedules than 316L. Seamless pipe is usual up to about NPS 8, larger lines are mostly welded."
+    "TL;DR": "254 SMO seamless pipe is UNS S31254 in ASTM A312. In that standard the molybdenum range of four steels starts at 6.0%, so write the UNS number and not only \"6Mo\". Its yield strength of 310 MPa allows thinner schedules than 316L. Seamless pipe is usual up to about NPS 8, larger lines are mostly welded."
   },
   {
     "S.No": "378",

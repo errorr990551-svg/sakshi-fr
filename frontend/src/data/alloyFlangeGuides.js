@@ -1367,7 +1367,7 @@ export const ALLOY_FLANGE_GUIDES = {
     ]
   },
   'flanges/duplex-2304-flange': {
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "sections": [
       {
         "h2": "F68 or F60: Which Grade Is Duplex 2304?",
@@ -1411,7 +1411,7 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "Does the Extra Strength Give a Higher Class?",
         "paragraphs": [
-          "No. ASME B16.5 does not list S32304, so an F68 flange has no class table at all. (That is from a list older than the 2020 edition. If your contract names B16.5-2025, have it checked there.) Your engineer has to set the rating. The way round it is a listed grade on 2304 pipe: [2205 flanges](/duplex-2205-f51-f60-flange/) (F51, Group 2.8), or [316L](/316l-stainless-steel-flange/) where its corrosion resistance is enough.",
+          "No. ASME B16.5 does not list S32304, so an F68 flange has no class table at all. (That is from a list older than the 2020 edition. If your contract names B16.5-2025, have it checked there.) Your engineer has to set the rating. The way round it is a listed grade on [2304 pipe](/seamless-pipes/duplex-2304-seamless-pipe/): [2205 flanges](/duplex-2205-f51-f60-flange/) (F51, Group 2.8), or [316L](/316l-stainless-steel-flange/) where its corrosion resistance is enough.",
           "Ask which one your project allows before you send the RFQ. It changes the grade, the quantity and the bolting on the order."
         ]
       },

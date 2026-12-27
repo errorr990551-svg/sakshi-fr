@@ -615,7 +615,7 @@ export const FLANGE_GUIDES = {
     ],
   },
   'duplex-2205-f51-f60-flange': {
-    updated: '2026-12-08',
+    updated: '2026-12-27',
     sources: [
       'https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24',
     ],
@@ -666,7 +666,7 @@ export const FLANGE_GUIDES = {
           'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, and every piece gets a PMI check.',
         ],
         paragraphs: [
-          'For seawater duty beyond 2205, see [super duplex 2507 flanges](/duplex-2507-f53-f55-flange/). Where 316L resists the pitting but cracks, compare [duplex 2304 flanges](/flanges/duplex-2304-flange/) and [lean duplex 2101 flanges](/flanges/lean-duplex-2101-flange/). Matching [duplex pipe fittings](/duplex-pipe-fittings/) and all [duplex 2205 products](/duplex-2205-products/) are listed separately.',
+          'For seawater duty beyond 2205, see [super duplex 2507 flanges](/duplex-2507-f53-f55-flange/). Where 316L resists the pitting but cracks, compare [duplex 2304 flanges](/flanges/duplex-2304-flange/) and [lean duplex 2101 flanges](/flanges/lean-duplex-2101-flange/). Matching [duplex 2205 seamless pipe](/seamless-pipes/duplex-2205-seamless-pipe/), [duplex pipe fittings](/duplex-pipe-fittings/) and all [duplex 2205 products](/duplex-2205-products/) are listed separately.',
         ],
         cta: CTA,
       },
@@ -890,7 +890,7 @@ export const FLANGE_GUIDES = {
     ]
   },
   '904l-stainless-steel-flange': {
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "sections": [
       {
         "h2": "When Is 904L Worth It Over 316L?",
@@ -941,7 +941,7 @@ export const FLANGE_GUIDES = {
         "h2": "RFQ Line for 904L Flanges",
         "paragraphs": [
           "\"48 slip-on flanges, NPS 3, ASME B16.5 Class 150, raised face, ASTM A182 F904L (UNS N08904), solution annealed at 1050–1150 °C and quenched, copper and molybdenum on the certificate, EN 10204 3.1.\"",
-          "Send the acid data with it: concentration, temperature, chlorides and solids. If the choice is still open, ask for 316L, 904L and 254 SMO on the same sheet. Same sizes, same quantity, three grades: that makes the decision easy."
+          "Send the acid data with it: concentration, temperature, chlorides and solids. If the choice is still open, ask for 316L, 904L and 254 SMO on the same sheet. Same sizes, same quantity, three grades: that makes the decision easy. For the line itself, sizes and weights are on the [904L seamless pipe page](/seamless-pipes/ss-904l-seamless-pipe/)."
         ]
       },
       {
@@ -967,7 +967,7 @@ export const FLANGE_GUIDES = {
     ]
   },
   '17-4-ph-steel-flange': {
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "sections": [
       {
         "h2": "Which Standard Covers a 17-4 PH Flange?",
@@ -1026,7 +1026,7 @@ export const FLANGE_GUIDES = {
       {
         "h2": "Can You Weld a 17-4 Flange to a Pipe?",
         "paragraphs": [
-          "Yes, but plan for a furnace. The weld and the metal beside it need heat treatment afterwards to reach the ordered condition. With a soft filler such as 308L the joint can be welded without matching strength. If neither fits your site, take a blind, a threaded or a bolted design."
+          "Yes, but plan for a furnace. The weld and the metal beside it need heat treatment afterwards to reach the ordered condition. With a soft filler such as 308L the joint can be welded without matching strength. If neither fits your site, take a blind, a threaded or a bolted design. The same holds for [17-4 PH tube](/seamless-pipes/17-4-ph-seamless-pipe/)."
         ]
       },
       {
@@ -1137,7 +1137,7 @@ export const FLANGE_GUIDES = {
     ]
   },
   '347-stainless-steel-flange': {
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "sections": [
       {
         "h2": "Do You Need 347, or Is 304L Enough?",
@@ -1175,7 +1175,7 @@ export const FLANGE_GUIDES = {
       {
         "h2": "Which Pressure Table Applies?",
         "paragraphs": [
-          "Group 2.5 of ASME B16.5, for both F347 and F347H. It is not the 304 table (Group 2.1), nor the 321 table (Group 2.4). If the line runs above about 537 °C, read our [347H page](/347h-stainless-steel-flange/) before you order plain 347."
+          "Group 2.5 of ASME B16.5, for both F347 and F347H. It is not the 304 table (Group 2.1), nor the 321 table (Group 2.4). If the line runs above about 537 °C, read our [347H page](/347h-stainless-steel-flange/) before you order plain 347. The pipe between the flanges has its own page: [SS 347 seamless pipe](/seamless-pipes/ss-347-seamless-pipe/)."
         ]
       },
       {
@@ -1215,7 +1215,7 @@ export const FLANGE_GUIDES = {
     ]
   },
   '347h-stainless-steel-flange': {
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "sections": [
       {
         "h2": "What Does the H in 347H Change?",
@@ -1240,7 +1240,7 @@ export const FLANGE_GUIDES = {
         "h2": "Can One Flange Be Both 347 and 347H?",
         "paragraphs": [
           "Yes. The carbon has to fall between 0.04 and 0.08%, the niobium has to be at least ten times the carbon, and the annealing has to reach 1095 °C. Then the forging meets every line of both grades. Rolled Alloys says many product forms do meet both.",
-          "For a mixed order this is the easy route. Ask for \"F347 / F347H\" and one stock covers the hot lines and the ordinary ones."
+          "For a mixed order this is the easy route. Ask for \"F347 / F347H\" and one stock covers the hot lines and the ordinary ones. Pipe has other annealing rules, see [SS 347H seamless pipe](/seamless-pipes/ss-347h-seamless-pipe/)."
         ]
       },
       {
@@ -1300,12 +1300,12 @@ export const FLANGE_GUIDES = {
     ]
   },
   'duplex-2507-f53-f55-flange': {
-    "updated": "2026-12-25",
+    "updated": "2026-12-27",
     "sections": [
       {
         "h2": "F53 or F55: What Is the Difference?",
         "paragraphs": [
-          "They are two super duplex steels of the same strength and the same class table. F53 is 2507 (UNS S32750). F55 is [UNS S32760](/flanges/super-duplex-s32760-flange/), which adds tungsten and more copper. Follow the grade of your pipe."
+          "They are two super duplex steels of the same strength and the same class table. F53 is 2507 (UNS S32750). F55 is [UNS S32760](/flanges/super-duplex-s32760-flange/), which adds tungsten and more copper. Follow the grade of your pipe: F53 goes with [2507 pipe](/seamless-pipes/super-duplex-2507-seamless-pipe/) and F55 with [S32760 pipe](/seamless-pipes/super-duplex-s32760-seamless-pipe/)."
         ],
         "table": {
           "caption": "F53 and F55 in ASTM A182-24. Pitting index and plate strength from Outokumpu",
@@ -1362,7 +1362,7 @@ export const FLANGE_GUIDES = {
       {
         "h2": "Checks on Arrival and Common Mistakes",
         "bullets": [
-          "Chromium 24–26% on the analyser. 2205 stays at or below 23%. [Hyper duplex S32707](/flanges/hyper-duplex-s32707-flange/) is a third steel, sold as tube and pipe only.",
+          "Chromium 24–26% on the analyser. 2205 stays at or below 23%. [Hyper duplex S32707](/flanges/hyper-duplex-s32707-flange/) is a third steel, sold as [tube and pipe](/seamless-pipes/hyper-duplex-s32707-seamless-pipe/) only.",
           "Pitting index of 41 or more, worked out from the certificate: Cr + 3.3 × Mo + 16 × N. For S32760 half the tungsten is added to the molybdenum.",
           "Hardness 32 HRC or less where the order names NACE.",
           "Mistake: ordering \"F53/F55\" on one line. The supplier then decides, and you may get both.",

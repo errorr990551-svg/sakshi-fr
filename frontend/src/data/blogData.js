@@ -1616,8 +1616,8 @@ Problems found after installation are expensive to fix.<br />
     tags: ["Pipe Schedules", "ASME B36.10M", "Barlow Formula", "Schedule 40", "Schedule 80", "ASTM A312"],
     keyTakeaways: [
       "Pipe Schedule numbers (e.g. Sch 10S, Sch 40, Sch 80, Sch 160) define wall thickness relative to outer diameter.",
-      "For NPS 1/8 to NPS 8, STD wall thickness equals Schedule 40. For NPS 10 and above, STD wall thickness remains constant at 9.53 mm (0.375 in).",
-      "For NPS 1/8 to NPS 8, XS wall thickness equals Schedule 80. For NPS 10 and above, XS wall thickness remains fixed at 12.7 mm (0.500 in).",
+      "For NPS 1/8 to NPS 10, STD wall thickness equals Schedule 40. From NPS 12, STD stays at 9.53 mm (0.375 in).",
+      "For NPS 1/8 to NPS 8, XS wall thickness equals Schedule 80. From NPS 8, XS stays at 12.70 mm (0.500 in), while Schedule 80 keeps growing with the size.",
       "Stainless steel pipe schedules carry an 'S' suffix (e.g. 5S, 10S, 40S, 80S) defined under ASME B36.19M."
     ],
     content: `
@@ -1682,7 +1682,7 @@ Problems found after installation are expensive to fix.<br />
         <td>3.40 mm</td>
         <td>7.11 mm (STD)</td>
         <td>10.97 mm (XS)</td>
-        <td>14.27 mm</td>
+        <td>18.26 mm</td>
       </tr>
       <tr>
         <td>8" (DN 200)</td>
@@ -1690,14 +1690,14 @@ Problems found after installation are expensive to fix.<br />
         <td>3.76 mm</td>
         <td>8.18 mm (STD)</td>
         <td>12.70 mm (XS)</td>
-        <td>22.23 mm</td>
+        <td>23.01 mm</td>
       </tr>
       <tr>
         <td>10" (DN 250)</td>
         <td>273.1 mm</td>
         <td>4.19 mm</td>
-        <td>9.27 mm / (STD=9.53)</td>
-        <td>12.70 mm (XS)</td>
+        <td>9.27 mm (STD)</td>
+        <td>15.09 mm (XS: 12.70 mm)</td>
         <td>28.58 mm</td>
       </tr>
     </tbody>

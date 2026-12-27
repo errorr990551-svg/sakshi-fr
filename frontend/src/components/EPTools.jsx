@@ -158,11 +158,11 @@ const PIPE_SCHEDULE_DATABASE = [
   { nps: '2.5"', nb: '65', od_mm: 73.0, sch5s: 2.11, sch10s: 3.05, sch40s: 5.16, sch80s: 7.01 },
   { nps: '3"', nb: '80', od_mm: 88.9, sch5s: 2.11, sch10s: 3.05, sch40s: 5.49, sch80s: 7.62 },
   { nps: '4"', nb: '100', od_mm: 114.3, sch5s: 2.11, sch10s: 3.05, sch40s: 6.02, sch80s: 8.56 },
-  { nps: '5"', nb: '125', od_mm: 141.3, sch5s: 2.77, sch10s: 3.41, sch40s: 6.55, sch80s: 9.53 },
-  { nps: '6"', nb: '150', od_mm: 168.3, sch5s: 2.77, sch10s: 3.41, sch40s: 7.11, sch80s: 10.97 },
+  { nps: '5"', nb: '125', od_mm: 141.3, sch5s: 2.77, sch10s: 3.40, sch40s: 6.55, sch80s: 9.53 },
+  { nps: '6"', nb: '150', od_mm: 168.3, sch5s: 2.77, sch10s: 3.40, sch40s: 7.11, sch80s: 10.97 },
   { nps: '8"', nb: '200', od_mm: 219.1, sch5s: 2.77, sch10s: 3.76, sch40s: 8.18, sch80s: 12.70 },
-  { nps: '10"', nb: '250', od_mm: 273.1, sch5s: 3.41, sch10s: 4.19, sch40s: 9.27, sch80s: 15.09 },
-  { nps: '12"', nb: '300', od_mm: 323.8, sch5s: 3.96, sch10s: 4.57, sch40s: 9.53, sch80s: 17.48 }
+  { nps: '10"', nb: '250', od_mm: 273.1, sch5s: 3.40, sch10s: 4.19, sch40s: 9.27, sch80s: 12.70 },
+  { nps: '12"', nb: '300', od_mm: 323.8, sch5s: 3.96, sch10s: 4.57, sch40s: 9.53, sch80s: 12.70 }
 ];
 
 const MATERIAL_GRADES = [

@@ -239,7 +239,7 @@ export const gradePages = {
         {
           h2: 'Why Are Thick 2507 Forgings Weaker on Paper?',
           paragraphs: [
-            'Because ASTM A182 and A479 permit a lower strength for 2507 from two inches (50.8 mm) upward. Rolled Alloys points this out in its comparison sheet: S32760 keeps 750 MPa tensile and 550 MPa yield strength in every section. So check the thickness before a heavy flange, a valve body or a thick bar is calculated with 550 MPa.'
+            'Because ASTM A182 and A479 permit a lower strength for 2507 in sections of about two inches (50 mm) and more. The comparison sheet of Rolled Alloys shows it for forgings: about 730 MPa tensile and 515 MPa yield strength in place of 800 and 550 MPa. S32760 keeps 750 and 550 MPa in every section. So check the thickness before a heavy flange, a valve body or a thick bar is calculated with 550 MPa.'
           ]
         },
         {

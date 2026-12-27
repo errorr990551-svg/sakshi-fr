@@ -30,7 +30,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         table: {
           caption: 'TP321 and TP321H seamless pipe in ASTM A312-24',
           compact: true,
-          head: ['Point', 'TP321', 'TP321H'],
+          head: ['Property', 'TP321', 'TP321H'],
           rows: [
             ['UNS number', 'S32100', 'S32109'],
             ['Carbon', '0.08% max', '0.04 to 0.10%'],
@@ -286,7 +286,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
         table: {
           caption: 'TP347 and TP347H seamless pipe. Composition and anneal: ASTM A312-24. Grain size: ASTM A376',
-          head: ['Point', 'TP347', 'TP347H'],
+          head: ['Property', 'TP347', 'TP347H'],
           rows: [
             ['UNS number', 'S34700', 'S34709'],
             ['Carbon', '0.08% max', '0.04 to 0.10%'],
@@ -753,7 +753,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
         table: {
           caption: 'The two 2205 pipe grades in ASTM A790-24. The lowest pitting index is worked out from the lowest permitted values: Cr + 3.3 × Mo + 16 × N',
-          head: ['Point', 'S31803', 'S32205'],
+          head: ['Property', 'S31803', 'S32205'],
           rows: [
             ['Chromium', '21.0–23.0%', '22.0–23.0%'],
             ['Molybdenum', '2.5–3.5%', '3.0–3.5%'],
@@ -794,7 +794,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         h2: 'What Else Is Better Than in 316L?',
         table: {
           caption: '2205 against 316L, Alleima SAF 2205 datasheet',
-          head: ['Point', '2205', '316L'],
+          head: ['Property', '2205', '316L'],
           rows: [
             ['Pitting index', 'Above 35 (SAF 2205)', '24'],
             ['Cracking in chloride water', 'Far less likely', 'Possible above 60 °C'],
@@ -850,7 +850,7 @@ export const SEAMLESS_PIPE_GUIDES = {
       {
         h2: 'Checks on Arrival and Common Mistakes With 2205 Pipe',
         bullets: [
-          'A magnet holds on 2205. On 316L it does not.',
+          'A magnet holds on 2205. On annealed 316L it does not.',
           'Analyser: chromium 22 to 23%, molybdenum 3.0 to 3.5%. Chromium near 25% means super duplex.',
           'Hardness not above 290 HBW or 30 HRC.',
           'Mistake: ordering duplex pipe to ASTM A312. That standard is for austenitic pipe.',
@@ -1107,7 +1107,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
         table: {
           caption: 'S32750 pipe in ASTM A790-24',
-          head: ['Point', 'Requirement'],
+          head: ['Property', 'Requirement'],
           rows: [
             ['Chromium, molybdenum', '24.0–26.0%, 3.0–5.0%'],
             ['Nitrogen', '0.24–0.32%'],
@@ -1229,7 +1229,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
         table: {
           caption: 'The two super duplex pipe grades in ASTM A790-24',
-          head: ['Point', 'S32760', 'S32750 (2507)'],
+          head: ['Property', 'S32760', 'S32750 (2507)'],
           rows: [
             ['Copper', '0.50–1.00%', '0.50% max'],
             ['Tungsten', '0.50–1.00%', 'No limit given'],
@@ -1347,7 +1347,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         table: {
           caption: 'S32707 and S32750 (2507) in ASTM A790-24',
           compact: true,
-          head: ['Point', 'S32707', 'S32750'],
+          head: ['Property', 'S32707', 'S32750'],
           rows: [
             ['Chromium', '26.0–29.0%', '24.0–26.0%'],
             ['Molybdenum', '4.0–5.0%', '3.0–5.0%'],
@@ -1367,7 +1367,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         ],
         table: {
           caption: 'One tube, two steels: 19.05 mm outside diameter, minimum yield strength from ASTM A790-24, weight at 7.8 g/cm³',
-          head: ['Point', '2507', 'S32707'],
+          head: ['Property', '2507', 'S32707'],
           rows: [
             ['Wall', '2.11 mm', '1.65 mm'],
             ['Wall × yield strength', '1,161', '1,155'],

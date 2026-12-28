@@ -26,6 +26,7 @@ const epBuildSpecData = fs.existsSync(epBuildSpecPath)
 import { blogPosts } from './src/data/blogData.js';
 import { caseStudies } from './src/data/caseStudies.js';
 import { isRedirectedPath } from './src/data/redirects.js';
+import { INDEXABLE_CITY_SLUGS } from './src/data/indexableCities.js';
 
 const newPages = [
   'gallery',
@@ -194,74 +195,25 @@ const sitemapIndexPath = path.join(__dirname, 'public/sitemap_index.xml');
 fs.writeFileSync(sitemapIndexPath, sitemapIndex);
 console.log(`Master sitemap index generated successfully at ${sitemapIndexPath}.`);
 
-// 2. Dedicated City Sitemap (sitemap-cities.xml) - Reduced to 30 Highest-Priority Industrial Cities
-export const PRIORITY_30_CITY_SLUGS = [
-  'mumbai',
-  'delhi',
-  'chennai',
-  'pune',
-  'ahmedabad',
-  'bengaluru',
-  'hyderabad',
-  'kolkata',
-  'surat',
-  'vadodara',
-  'thane',
-  'indore',
-  'visakhapatnam',
-  'coimbatore',
-  'vapi',
-  'ankleshwar',
-  'hosur',
-  'tarapur',
-  'nashik',
-  'aurangabad',
-  'bhopal',
-  'lucknow',
-  'jaipur',
-  'ludhiana',
-  'bhubaneswar',
-  'cuttack',
-  'rajkot',
-  'cuddalore',
-  'tiruchirappalli',
-  'nagpur'
-];
-
+// 2. Dedicated City Sitemap (sitemap-cities.xml): only the indexable city hubs in src/data/indexableCities.js.
+// Every other city page is noindex (see prerender.js), so it is left out of the sitemap.
 const cityUrlsSet = new Set();
 let citySitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 `;
 
-// Filter market cities: 30 priority cities first, then all remaining cities so all 516 live pages are indexed
-PRIORITY_30_CITY_SLUGS.forEach(slug => {
-  const city = marketCities.find(c => c.slug === slug || c.path === `/market-area/${slug}`);
-  if (!city) {
-    console.warn(`Warning: Priority city ${slug} not found in marketCities!`);
-    return;
-  }
-  const formatted = formatUrl(`${BASE_URL}${city.path}`);
-  if (cityUrlsSet.has(formatted) || isRedirected(formatted)) return;
+INDEXABLE_CITY_SLUGS.forEach(slug => {
+  const city = marketCities.find(c => c.path === `/market-area/${slug}`);
+  const formatted = city && formatUrl(`${BASE_URL}${city.path}`);
+  // A kept city that is missing or redirected would silently drop out of the sitemap: stop the build instead
+  if (!city || isRedirected(formatted)) throw new Error(`Indexable city "${slug}" has no live page in market_cities.json`);
+  if (cityUrlsSet.has(formatted)) return;
   cityUrlsSet.add(formatted);
   citySitemap += `  <url>
     <loc>${formatted}</loc>
     <lastmod>${TODAY_LASTMOD}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>\n`;
-});
-
-// Add all remaining market cities (resolves H3: ~474 pages missing from sitemap)
-marketCities.forEach(city => {
-  if (!city.path || city.path === '/') return;
-  const formatted = formatUrl(`${BASE_URL}${city.path}`);
-  if (cityUrlsSet.has(formatted) || isRedirected(formatted)) return;
-  cityUrlsSet.add(formatted);
-  citySitemap += `  <url>
-    <loc>${formatted}</loc>
-    <lastmod>${TODAY_LASTMOD}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
   </url>\n`;
 });
 

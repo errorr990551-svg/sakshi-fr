@@ -3,6 +3,7 @@ import crypto from 'crypto';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { REDIRECTED_PATHS, isRedirectedPath } from './src/data/redirects.js';
+import { cityRobots } from './src/data/indexableCities.js';
 import { buildCityFaqs } from './src/data/cityContent.js';
 import { customCityData } from './src/data/customCityData.js';
 import { visibleProductFaqs } from './src/utils/productFaqs.js';
@@ -147,7 +148,7 @@ async function runPrerender() {
       slug: cleanPath.startsWith('/') ? cleanPath.substring(1) : cleanPath, // remove starting slash
       title: c.pageTitle,
       description: c.metaDescription,
-      robots: 'index, follow',
+      robots: cityRobots(cleanPath), // noindex unless the city is in src/data/indexableCities.js
       keywords: c.primaryKeyword ? (c.topSecondaryKeywords ? `${c.primaryKeyword}, ${c.topSecondaryKeywords}` : c.primaryKeyword) : '',
       data: c
     });

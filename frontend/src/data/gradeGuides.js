@@ -80,7 +80,7 @@ export const GRADE_GUIDES = {
         h2: 'When to Order F316 and When F316L',
         paragraphs: [
           'Order F316L where the flange is welded and the joint must resist corrosion next to the weld: weld neck and slip-on flanges on lines that see chlorides or acids. ASTM A182 holds F316L to 0.030% carbon against 0.08% for F316, which limits carbide formation in the weld zone. Order F316 for blind flanges and bolted-only duty, and where its higher rating saves a class. Both grades carry 2.00 to 3.00% molybdenum.',
-          'If your specification accepts dual-certified 316/316L, say so in the enquiry, and ask your design engineer which rating column your code lets you use for it. For the full A182 limits of all four common grades see the [stainless steel flange page](/stainless-steel-flange/); for the F316L table across all classes see the [316L flange page](/316l-stainless-steel-flange/).',
+          'If your specification accepts dual-certified 316/316L, say so in the enquiry, and ask your design engineer which rating column your code lets you use for it. For the full A182 limits of all four common grades see the [stainless steel flange page](/stainless-steel-flanges/); for the F316L table across all classes see the [316L flange page](/316l-stainless-steel-flange/).',
         ],
       },
       {

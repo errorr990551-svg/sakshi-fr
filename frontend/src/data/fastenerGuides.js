@@ -154,7 +154,7 @@ export const FASTENER_GUIDES = {
         ],
         bullets: [
           'Which one when: 304 (B8, A2) for dry, indoor and fresh-water joints; [316 (B8M, A4)](/316-stainless-steel-fasteners/) once chlorides are present; [duplex 2205](/duplex-2205-fasteners/) when stress-corrosion cracking is the risk.',
-          'Bolting a 316 flange with 304 studs leaves the studs as the least corrosion-resistant part of the joint. See [stainless steel flanges](/stainless-steel-flange/) for flange grades.',
+          'Bolting a 316 flange with 304 studs leaves the studs as the least corrosion-resistant part of the joint. See [stainless steel flanges](/stainless-steel-flanges/) for flange grades.',
         ],
       },
       {

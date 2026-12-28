@@ -115,6 +115,7 @@ export default function Footer({ onNavigate, onEnquireClick, hasUnlockedContact 
               <li><a href="/super-duplex-2507-products/" onClick={(e) => handleLinkClick(e, '/super-duplex-2507-products/')}>Super Duplex 2507 Products</a></li>
               <li><a href="/inconel-625-flanges/" onClick={(e) => handleLinkClick(e, '/inconel-625-flanges/')}>Inconel 625 Flanges</a></li>
               <li><a href="/astm-a105-flanges/" onClick={(e) => handleLinkClick(e, '/astm-a105-flanges/')}>ASTM A105 Flanges</a></li>
+              <li><a href="/stainless-steel-flanges/" onClick={(e) => handleLinkClick(e, '/stainless-steel-flanges/')}>Stainless Steel Flanges</a></li>
               <li><a href="/stainless-steel-flanges-with-hub/" onClick={(e) => handleLinkClick(e, '/stainless-steel-flanges-with-hub/')}>SS Flanges with Hub</a></li>
               <li><a href="/316ti-stainless-steel-seamless-pipe/" onClick={(e) => handleLinkClick(e, '/316ti-stainless-steel-seamless-pipe/')}>316Ti Seamless Pipes</a></li>
               <li><a href="/sheets-plates-coils/" onClick={(e) => handleLinkClick(e, '/sheets-plates-coils/')}>Sheets, Plates & Coils</a></li>

@@ -190,7 +190,7 @@ export const CATEGORY_GUIDES = {
         bullets: [
           'Custom cut lengths and sizes, with heat-number traceability that survives fabrication.',
           'An EN 10204 3.1 certificate with every lot, traced to the heat number, ready to file in a validation or customer-audit package.',
-          'Matching [electropolished pipe fittings](/electropolished-pipe-fittings/), so bends, tees and reducers carry the same finish and documentation as the tube; [stainless steel flanges](/flanges/) and [buttweld fittings](/buttweld-fittings/) for process connections.',
+          'Matching [electropolished pipe fittings](/electropolished-pipe-fittings/), so bends, tees and reducers carry the same finish and documentation as the tube; [stainless steel flanges](/stainless-steel-flanges/) and [buttweld fittings](/buttweld-fittings/) for process connections.',
           'Packing: PVC end caps, polyethylene sleeves and wooden boxes.',
           'Dispatch and transit confirmed in writing with each quotation, for delivery to your site or your fabricator\'s shop.'
         ],
@@ -379,7 +379,7 @@ export const CATEGORY_GUIDES = {
           caption: 'Flange materials, their forging specifications and grades, and where to read more',
           head: ['Material', 'Forging specification and grades', 'Page'],
           rows: [
-            ['Stainless steel', 'ASTM A182 F304, F304L, F316, F316L', '[Stainless steel flanges](/stainless-steel-flange/)'],
+            ['Stainless steel', 'ASTM A182 F304, F304L, F316, F316L', '[Stainless steel flanges](/stainless-steel-flanges/)'],
             ['Heat-resisting stainless', 'ASTM A182, 310 family; order 310S as UNS S31008 (carbon 0.08% max)', '[SS 310S flanges](/flanges/ss-310s-flange/)'],
             ['Duplex 2205', 'ASTM A182 F51 (S31803), F60 (S32205)', '[Duplex 2205 flanges](/duplex-2205-f51-f60-flange/)'],
             ['Super duplex', 'ASTM A182 F53 (S32750), F55 (S32760)', '[Super duplex flanges](/duplex-2507-f53-f55-flange/)'],

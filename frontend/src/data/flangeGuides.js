@@ -727,7 +727,7 @@ export const FLANGE_GUIDES = {
           'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with chemistry from a NABL-accredited laboratory.',
         ],
         paragraphs: [
-          'Matching material: [SS 310S pipe](/310s-stainless-steel-pipe/), [SS 310S round bar](/310s-stainless-steel-round-bar/) and [SS 310S coil](/ss-310s-stainless-steel-coil/). For other grades, see [stainless steel flanges](/stainless-steel-flange/) or all [flanges](/flanges/).',
+          'Matching material: [SS 310S pipe](/310s-stainless-steel-pipe/), [SS 310S round bar](/310s-stainless-steel-round-bar/) and [SS 310S coil](/ss-310s-stainless-steel-coil/). For other grades, see [stainless steel flanges](/stainless-steel-flanges/) or all [flanges](/flanges/).',
         ],
         cta: CTA,
       },

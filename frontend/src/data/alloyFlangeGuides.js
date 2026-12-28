@@ -2135,7 +2135,7 @@ export const ALLOY_FLANGE_GUIDES = {
         "bullets": [
           "Welded to pipe, clean service: F304L. The low carbon protects the metal beside the weld.",
           "Bolted or threaded, no welding: F304.",
-          "Salt spray, chlorides or a coastal site: F316L. All four common grades are compared on the [stainless steel flange page](/stainless-steel-flange/).",
+          "Salt spray, chlorides or a coastal site: F316L. All four common grades are compared on the [stainless steel flange page](/stainless-steel-flanges/).",
           "Hot above about 540 °C for years: [304H](/flanges/ss-304h-flange/).",
           "High strength and a hard surface: [17-4 PH](/17-4-ph-steel-flange/), which has its own ordering rules."
         ]

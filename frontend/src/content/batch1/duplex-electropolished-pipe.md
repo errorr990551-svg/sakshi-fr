@@ -1,6 +1,6 @@
 # Duplex 2205 and Super Duplex Electropolished Pipe Manufacturer in India
 
-Sakshi Forge supplies duplex 2205 (UNS S31803 / S32205) and super duplex (UNS S32750 / S32760) electropolished pipe to ASTM A790 from Mumbai, in sizes from 1/2" to 12", seamless or welded as specified. Duplex is chosen where chlorides cause pitting or stress corrosion cracking in 316L: seawater and brackish water lines, desalination, offshore topsides and chloride-bearing chemical streams. The standard electropolished finish is Ra ≤ 0.4 µm, with Ra ≤ 0.2 µm on request. Every lot ships with an EN 10204 3.1 certificate traced to the heat number, 100% PMI and an Ra report for each electropolished lot.
+Sakshi Forge supplies duplex 2205 (UNS S31803 / S32205) and super duplex (UNS S32750 / S32760) electropolished pipe to ASTM A790 from Mumbai, in sizes from 1/2" to 12", seamless or welded as specified. Duplex is chosen where chlorides cause pitting or stress corrosion cracking in 316L: seawater and brackish water lines, desalination, offshore topsides and chloride-bearing chemical streams. The standard electropolished finish is Ra ≤ 0.38 µm, with Ra ≤ 0.2 µm on request. Every lot ships with an EN 10204 3.1 certificate traced to the heat number, 100% PMI and an Ra report for each electropolished lot.
 
 Other grades and the full size range are on the [electropolished pipe range](/electropolished-pipes/) page.
 

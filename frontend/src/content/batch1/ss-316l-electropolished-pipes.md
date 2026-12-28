@@ -1,6 +1,6 @@
 # SS 316L Electropolished Pipe Manufacturer in India
 
-Sakshi Forge manufactures SS 316L (UNS S31603) electropolished pipe and tube in Mumbai for WFI, clean steam, bioprocess and API plants. 316L is supplied to ASTM A312 as NPS pipe and to ASTM A270, A269 and ASME BPE dimensions as OD tube, with the standard electropolished finish of Ra ≤ 0.4 µm and Ra ≤ 0.2 µm on request. For lines that will be orbitally welded, 316L can be ordered with sulphur controlled to 0.005–0.017% as required by ASME BPE. Every lot ships with an EN 10204 3.1 certificate traced to the heat number, 100% PMI and an Ra report for each electropolished lot.
+Sakshi Forge manufactures SS 316L (UNS S31603) electropolished pipe and tube in Mumbai for WFI, clean steam, bioprocess and API plants. 316L is supplied to ASTM A312 as NPS pipe and to ASTM A270, A269 and ASME BPE dimensions as OD tube, with the standard electropolished finish of Ra ≤ 0.38 µm and Ra ≤ 0.2 µm on request. For lines that will be orbitally welded, 316L can be ordered with sulphur controlled to 0.005–0.017% as required by ASME BPE. Every lot ships with an EN 10204 3.1 certificate traced to the heat number, 100% PMI and an Ra report for each electropolished lot.
 
 For the full grade range, sizes and schedules, see the [electropolished pipe range](/electropolished-pipes/).
 
@@ -136,7 +136,7 @@ ASTM A312, A269 and A270 set 0.035% maximum for TP316L. The UNS S31603 designati
 By PMI. XRF analysis detects the molybdenum in 316L. Every length is PMI checked and recorded against its heat number on the EN 10204 3.1 certificate.
 
 ### What finish is supplied on 316L electropolished pipe?
-The standard electropolished finish is Ra ≤ 0.4 µm, with Ra ≤ 0.2 µm on request. An Ra report is supplied for each electropolished lot.
+The standard electropolished finish is Ra ≤ 0.38 µm, with Ra ≤ 0.2 µm on request. An Ra report is supplied for each electropolished lot.
 
 ## Request a Quote for SS 316L Electropolished Pipe
 

@@ -1,6 +1,6 @@
 # Electropolished Tubes Manufacturer in India
 
-Sakshi Forge manufactures electropolished stainless steel tubes in Mumbai in 304L and 316L, to ASTM A270 sanitary tubing, ASTM A269 general service tubing and ASME BPE dimensions. Tube is supplied by outside diameter and wall, from 1/4" to 6" OD, for hygienic process lines, bioprocess systems and instrumentation. The standard electropolished finish is Ra ≤ 0.4 µm, with Ra ≤ 0.2 µm on request. Every lot ships with an EN 10204 3.1 certificate traced to the heat number, 100% PMI and an Ra report for each electropolished lot.
+Sakshi Forge manufactures electropolished stainless steel tubes in Mumbai in 304L and 316L, to ASTM A270 sanitary tubing, ASTM A269 general service tubing and ASME BPE dimensions. Tube is supplied by outside diameter and wall, from 1/4" to 6" OD, for hygienic process lines, bioprocess systems and instrumentation. The standard electropolished finish is Ra ≤ 0.38 µm, with Ra ≤ 0.2 µm on request. Every lot ships with an EN 10204 3.1 certificate traced to the heat number, 100% PMI and an Ra report for each electropolished lot.
 
 ## Tube or Pipe: OD Tubing vs NPS Pipe
 
@@ -69,7 +69,7 @@ Notes:
 | --- | --- | --- |
 | ASME BPE SF1 | 0.51 | Mechanically polished |
 | ASME BPE SF4 | 0.38 | Mechanically polished and electropolished |
-| **Sakshi Forge standard EP finish** | **≤ 0.4** | **Electropolished** |
+| **Sakshi Forge standard EP finish** | **≤ 0.38** | **Electropolished** |
 | **Sakshi Forge on request** | **≤ 0.2** | **Electropolished, quoted against your specification** |
 
 The bore is the product-contact surface and is the surface normally specified. The OD is usually left bright annealed or mechanically polished unless the tube runs exposed in a cleanroom or wash-down area. State ID, OD or both on the enquiry.
@@ -152,7 +152,7 @@ ASTM A270 sanitary tubing, ASTM A269 general service tubing, ASTM A249 welded tu
 Not by default. The bore is electropolished; the OD is usually bright annealed or mechanically polished. Specify an electropolished OD if required.
 
 ### What finish and documents come with electropolished tubes?
-The standard electropolished finish is Ra ≤ 0.4 µm, with Ra ≤ 0.2 µm on request. Each lot ships with an EN 10204 3.1 certificate traced to the heat number, 100% PMI and an Ra report for each electropolished lot.
+The standard electropolished finish is Ra ≤ 0.38 µm, with Ra ≤ 0.2 µm on request. Each lot ships with an EN 10204 3.1 certificate traced to the heat number, 100% PMI and an Ra report for each electropolished lot.
 
 ## Request a Quote for Electropolished Tubes
 

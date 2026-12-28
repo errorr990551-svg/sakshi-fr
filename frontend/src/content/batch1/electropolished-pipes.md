@@ -1,6 +1,6 @@
 # Electropolished Stainless Steel Pipe Manufacturer in India
 
-Sakshi Forge manufactures electropolished stainless steel pipe and tube in Mumbai and supplies it to pharmaceutical, biotech, chemical, food and EPC buyers across India and for export. Pipe is supplied to ASTM A312 and ASTM A790, hygienic tube to ASTM A270, A269 and ASME BPE dimensions, in 304L, 316L, duplex 2205 and super duplex. The standard electropolished finish is Ra ≤ 0.4 µm, with Ra ≤ 0.2 µm on request. Every lot ships with an EN 10204 3.1 certificate traced to the heat number, 100% PMI and an Ra report for each electropolished lot.
+Sakshi Forge manufactures electropolished stainless steel pipe and tube in Mumbai and supplies it to pharmaceutical, biotech, chemical, food and EPC buyers across India and for export. Pipe is supplied to ASTM A312 and ASTM A790, hygienic tube to ASTM A270, A269 and ASME BPE dimensions, in 304L, 316L, duplex 2205 and super duplex. The standard electropolished finish is Ra ≤ 0.38 µm, with Ra ≤ 0.2 µm on request. Every lot ships with an EN 10204 3.1 certificate traced to the heat number, 100% PMI and an Ra report for each electropolished lot.
 
 ## What Electropolishing Changes on a Stainless Steel Surface
 
@@ -46,7 +46,7 @@ ASME BPE grades product-contact finishes by maximum Ra. SF1 to SF3 are mechanica
 | SF4 | 0.38 | 15 | Mechanically polished and electropolished |
 | SF5 | 0.51 | 20 | Mechanically polished and electropolished |
 | SF6 | 0.64 | 25 | Mechanically polished and electropolished |
-| **Sakshi Forge standard EP finish** | **≤ 0.4** | **≤ 16** | **Electropolished** |
+| **Sakshi Forge standard EP finish** | **≤ 0.38** | **≤ 15** | **Electropolished** |
 | **Sakshi Forge on request** | **≤ 0.2** | **≤ 8** | **Electropolished, quoted against your specification** |
 
 How to write the finish on an enquiry:
@@ -163,7 +163,7 @@ More detail: [how to specify electropolished pipe](/blog/how-to-specify-electrop
 ## Frequently Asked Questions
 
 ### What Ra does Sakshi Forge supply on electropolished pipe?
-The standard electropolished finish is Ra ≤ 0.4 µm. Ra ≤ 0.2 µm is supplied on request. Each electropolished lot ships with its Ra report.
+The standard electropolished finish is Ra ≤ 0.38 µm. Ra ≤ 0.2 µm is supplied on request. Each electropolished lot ships with its Ra report.
 
 ### Which grades are available as electropolished pipe?
 304L, 316L, duplex 2205 and super duplex, plus 904L. 316L is the usual choice for WFI, clean steam and bioprocess lines; duplex is chosen where chlorides attack 316L.

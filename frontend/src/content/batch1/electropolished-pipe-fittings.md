@@ -1,6 +1,6 @@
 # Electropolished Pipe Fittings Manufacturer and Supplier in India
 
-Sakshi Forge supplies electropolished pipe fittings in 304L and 316L from Mumbai: sanitary ASME BPE fittings for hygienic OD tube, and butt-weld fittings for NPS process pipe. The range covers 45° and 90° elbows, equal and reducing tees, concentric and eccentric reducers, tri-clamp ferrules, stub ends and end caps. The standard electropolished finish is Ra ≤ 0.4 µm, with Ra ≤ 0.2 µm on request. Every lot ships with an EN 10204 3.1 certificate traced to the heat number, 100% PMI and an Ra report for each electropolished lot.
+Sakshi Forge supplies electropolished pipe fittings in 304L and 316L from Mumbai: sanitary ASME BPE fittings for hygienic OD tube, and butt-weld fittings for NPS process pipe. The range covers 45° and 90° elbows, equal and reducing tees, concentric and eccentric reducers, tri-clamp ferrules, stub ends and end caps. The standard electropolished finish is Ra ≤ 0.38 µm, with Ra ≤ 0.2 µm on request. Every lot ships with an EN 10204 3.1 certificate traced to the heat number, 100% PMI and an Ra report for each electropolished lot.
 
 A hygienic line is only as cleanable as its roughest surface. Fittings are where residue collects: the inside radius of an elbow, the branch of a tee and the step at a reducer. EP fittings are therefore specified to the same bore finish as the tube or pipe they join.
 
@@ -48,7 +48,7 @@ For orbital welding, specify 316L with sulphur 0.005–0.017% for both fittings 
 | --- | --- | --- |
 | ASME BPE SF1 | 0.51 | Mechanically polished |
 | ASME BPE SF4 | 0.38 | Mechanically polished and electropolished |
-| **Sakshi Forge standard EP finish** | **≤ 0.4** | **Electropolished, ID and OD as ordered** |
+| **Sakshi Forge standard EP finish** | **≤ 0.38** | **Electropolished, ID and OD as ordered** |
 | **Sakshi Forge on request** | **≤ 0.2** | **Electropolished, quoted against your specification** |
 
 Fittings are harder to finish evenly than straight tube, because the inside radius of an elbow and the crotch of a tee see different current density during electropolishing. Each electropolished lot is measured and visually inspected, and the measured Ra values are reported. If your specification fixes measurement locations or the number of readings on fittings, include it in the enquiry.
@@ -153,7 +153,7 @@ Short ferrules are 12.70 mm long up to 3", which may not leave enough straight l
 They are not recommended. Threads and socket gaps leave crevices that hold product and are hard to clean in place. Product-contact hygienic lines are orbitally welded or joined with clamp ferrules.
 
 ### What finish and documents come with electropolished fittings?
-The standard electropolished finish is Ra ≤ 0.4 µm, with Ra ≤ 0.2 µm on request. Each lot ships with an EN 10204 3.1 certificate traced to the heat number, 100% PMI and an Ra report for each electropolished lot.
+The standard electropolished finish is Ra ≤ 0.38 µm, with Ra ≤ 0.2 µm on request. Each lot ships with an EN 10204 3.1 certificate traced to the heat number, 100% PMI and an Ra report for each electropolished lot.
 
 ## Request a Quote for Electropolished Pipe Fittings
 

@@ -1,5 +1,5 @@
 import { useState, useId } from 'react';
-import { CheckCircle2, Loader2, AlertCircle, Phone, Mail, MapPin, Gift, Clock, ArrowRight } from 'lucide-react';
+import { CheckCircle2, Loader2, AlertCircle, Phone, MessageCircle, Mail, MapPin, Gift, Clock, ArrowRight } from 'lucide-react';
 import { trackEvent, trackLeadSubmission } from '../utils/analytics';
 import { ADDRESS_LINE } from '../data/business.js';
 import { EMPTY_RFQ, RFQ_VERSION, productInterest, rfqErrors, isBot, toPayload } from '../utils/rfq.js';
@@ -88,7 +88,9 @@ export default function RfqForm({ formType, product = '', prefill = null, onDone
         <h3>Got it, {data.name.trim()}.</h3>
         <p>Your quote is on its way within 30 minutes.</p>
         <div className="rfq-contact">
-          <div><Phone size={16} /> <a href="tel:+918291366340">+91 82913 66340</a></div>
+          {/* The only place the phone and WhatsApp show: after the RFQ is sent (GA4 phone_call_click / whatsapp_click via utils/analytics.js) */}
+          <div><Phone size={16} /> <a href="tel:+918291366340" data-placement="rfq_thank_you" data-form-name={formType}>+91 82913 66340</a></div>
+          <div><MessageCircle size={16} /> <a href="https://wa.me/918291366340" target="_blank" rel="noopener noreferrer" data-placement="rfq_thank_you" data-form-name={formType}>Chat on WhatsApp</a></div>
           <div><Mail size={16} /> <a href="mailto:info@steelmanufacturer.in">info@steelmanufacturer.in</a> · <a href="mailto:sakshiforge1737@gmail.com">sakshiforge1737@gmail.com</a></div>
           <div><MapPin size={16} /> <span>{ADDRESS_LINE}</span></div>
         </div>

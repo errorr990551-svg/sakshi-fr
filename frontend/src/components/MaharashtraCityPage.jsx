@@ -855,15 +855,6 @@ export default function MaharashtraCityPage({ cityData, onEnquireClick, hasUnloc
                   <>
                     <div style={{ backgroundColor: 'var(--bg-dark-800)', padding: '1.5rem', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
                       <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', color: 'var(--primary-yellow)', fontWeight: '700', marginBottom: '0.4rem' }}>
-                        <Phone size={18} /> Direct Works Hotline
-                      </div>
-                      <p style={{ margin: 0, color: 'var(--text-secondary)', fontSize: '0.95rem', lineHeight: '1.5', fontWeight: '600' }}>
-                        <a href="tel:+918291366340" style={{ color: '#fff', textDecoration: 'none' }}>+91 82913 66340</a>
-                      </p>
-                    </div>
-
-                    <div style={{ backgroundColor: 'var(--bg-dark-800)', padding: '1.5rem', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', color: 'var(--primary-yellow)', fontWeight: '700', marginBottom: '0.4rem' }}>
                         <Mail size={18} /> Email
                       </div>
                       <p style={{ margin: 0, color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: '1.5' }}>

@@ -3,6 +3,7 @@ import crypto from 'crypto';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { REDIRECTED_PATHS, isRedirectedPath } from './src/data/redirects.js';
+import { cityRobots } from './src/data/indexableCities.js';
 import { buildCityFaqs } from './src/data/cityContent.js';
 import { customCityData } from './src/data/customCityData.js';
 import { visibleProductFaqs } from './src/utils/productFaqs.js';
@@ -14,6 +15,8 @@ import { CERT_FAQS, MARKET_FAQS } from './src/data/trustPages.js';
 import { gradePages, standardPages } from './src/data/seo_master_data.js';
 import { PHONE, EMAIL, GBP, localBusinessSchema } from './src/data/business.js';
 import { EP_PROCESS_VIDEO } from './src/data/videos.js';
+import { BATCH1_PAGES } from './src/data/batch1Pages.js';
+import { draftFaqs } from './src/utils/draftMarkdown.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -147,7 +150,7 @@ async function runPrerender() {
       slug: cleanPath.startsWith('/') ? cleanPath.substring(1) : cleanPath, // remove starting slash
       title: c.pageTitle,
       description: c.metaDescription,
-      robots: 'index, follow',
+      robots: cityRobots(cleanPath), // noindex unless the city is in src/data/indexableCities.js
       keywords: c.primaryKeyword ? (c.topSecondaryKeywords ? `${c.primaryKeyword}, ${c.topSecondaryKeywords}` : c.primaryKeyword) : '',
       data: c
     });
@@ -249,6 +252,15 @@ async function runPrerender() {
       data: cs
     });
   });
+
+  // Batch 1 pages: the reviewed draft's exact title and description, and schema from the draft (type 'draft')
+  const batch1Routes = routes.filter((r) => BATCH1_PAGES[`/${r.slug}/`]);
+  const batch1Count = Object.keys(BATCH1_PAGES).length;
+  if (batch1Routes.length !== batch1Count || new Set(batch1Routes.map((r) => r.slug)).size !== batch1Count) {
+    console.error('Batch 1 pages without exactly one route each:', Object.keys(BATCH1_PAGES), batch1Routes.map((r) => r.slug));
+    process.exit(1);
+  }
+  batch1Routes.forEach((r) => Object.assign(r, { type: 'draft', title: BATCH1_PAGES[`/${r.slug}/`].title, description: BATCH1_PAGES[`/${r.slug}/`].description }));
 
   console.log(`Prepared ${routes.length} routes to render.`);
 
@@ -519,6 +531,18 @@ async function runPrerender() {
           "mainEntity": faqEntities
         });
       }
+    }
+
+    if (route.type === 'draft') {
+      const page = rendered.route.data;
+      schemasGraph.push({
+        "@type": "BreadcrumbList",
+        "itemListElement": [{ name: 'Home', url: '/' }, ...page.crumbs].map((c, i) => ({ "@type": "ListItem", "position": i + 1, "name": c.name, "item": `${BASE_URL}${c.url}` }))
+      });
+      schemasGraph.push({
+        "@type": "FAQPage",
+        "mainEntity": draftFaqs(page.md).map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
+      });
     }
 
     const epData = route.type === 'ep-spec' ? (route.data || rendered.route?.data) : null;

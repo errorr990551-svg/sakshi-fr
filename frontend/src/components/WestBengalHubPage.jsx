@@ -159,7 +159,7 @@ export default function WestBengalHubPage({ onEnquireClick, onShowContactDetails
                 style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', padding: '0.85rem 1.6rem', fontSize: '0.95rem', fontWeight: '600' }}
               >
                 <Phone size={17} />
-                +91 82913 66340
+                Show Contact Details
               </button>
             </div>
           </div>

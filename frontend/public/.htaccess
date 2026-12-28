@@ -8,6 +8,9 @@ RewriteEngine On
 # Every rule below redirects straight to the final https://steelmanufacturer.in/.../ URL,
 # so http://, www. and missing-slash variants all resolve in ONE 301 hop (no chains).
 # The protocol/host rule (F) runs last, only for URLs no earlier rule rewrote.
+# Hostinger's own "Force HTTPS" (hPanel) answers http:// requests before this file is read and keeps
+# the host, so while it is on, http://www. takes 2 hops (http://www -> https://www -> apex). Switch it
+# off and these rules send every http://, www. and https://www. URL to the apex in 1 hop.
 
 # A. Strip index.php / index.html from URLs
 RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.(php|html?)[\s?] [NC]

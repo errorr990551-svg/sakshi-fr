@@ -38,6 +38,7 @@ export const PAGE_COMPONENTS = {
   'chart-tool': 'ChartToolsPage',
   'export': 'ExportPage',
   'ep-spec': 'EPBuildSpecRenderer',
+  'draft': 'DraftPage',
   '404': 'NotFoundPage',
 };
 
@@ -53,6 +54,7 @@ const loaders = {
   ChartToolsPage: () => import('./components/ChartToolsPage.jsx'),
   CityPage: () => import('./components/CityPage.jsx'),
   ClientsPage: () => import('./components/ClientsPage.jsx'),
+  DraftPage: () => import('./components/DraftPage.jsx'),
   ContactPage: () => import('./components/ContactPage.jsx'),
   EPBuildSpecRenderer: () => import('./components/EPBuildSpecRenderer.jsx'),
   ElbowProductPage: () => import('./components/ElbowProductPage.jsx'),

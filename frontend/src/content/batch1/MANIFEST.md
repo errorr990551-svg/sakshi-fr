@@ -1,0 +1,15 @@
+# Batch 1 drafts: manifest table
+
+The per-file table from the reviewed Batch 1 MANIFEST.md (28 Dec 2026), rows copied unchanged. The review notes stay outside this public repo. draftMarkdown.test.js checks every page against these rows.
+
+| Clean file | Target URL | Title tag (from header) | Meta description (from header) | H1 (body) | Tables (data rows) | FAQ Q&As | Internal links (md) | Flagged links |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| electropolished-pipes.md | /electropolished-pipes/ | Electropolished Stainless Steel Pipe Manufacturer India | Electropolished stainless steel pipe manufacturer in India: 304L, 316L and duplex to ASTM A270, A269, A312 and A790. 3.1 MTC, 100% PMI, Ra report. | Electropolished Stainless Steel Pipe Manufacturer in India | 6 (49) | 6 | 31 | none |
+| ss-316l-electropolished-pipes.md | /ss-316l-electropolished-pipes/ | SS 316L Electropolished Pipe Manufacturer India | SS 316L electropolished pipe manufacturer in India: UNS S31603 chemistry, sulphur 0.005–0.017% for orbital welding, WFI and bioprocess lines. 3.1 MTC, PMI. | SS 316L Electropolished Pipe Manufacturer in India | 5 (30) | 5 | 24 | none |
+| duplex-electropolished-pipe.md | /electropolished-pipes/duplex-electropolished-pipe/ | Duplex 2205 Electropolished Pipe Manufacturer India | Duplex 2205 electropolished pipe manufacturer in India: ASTM A790 S31803/S32205 and super duplex S32750/S32760, PREN vs 316L, for seawater and brine. | Duplex 2205 and Super Duplex Electropolished Pipe Manufacturer in India | 6 (32) | 5 | 17 | none |
+| stainless-steel-flanges.md | /stainless-steel-flanges/ | Stainless Steel Flanges Manufacturer India \| ASME B16.5 | Stainless steel flanges manufacturer India: ASTM A182 F304, F316L, F51 and F53 flanges to ASME B16.5 Class 150-2500. EN 10204 3.1 MTC, 100% PMI. | Stainless Steel Flanges Manufacturer in India: ASME B16.5 and B16.47 | 6 (33) | 6 | 25 | none |
+| electropolished-tubes.md | /electropolished-tubes/ | Electropolished Tubes Manufacturer India \| OD Tube | Electropolished tubes manufacturer in India: 304L and 316L OD tubing to ASTM A270, A269 and ASME BPE, BWG wall chart, orbital weld and tri-clamp fit. | Electropolished Tubes Manufacturer in India | 9 (53) | 5 | 23 | none |
+| electropolished-pipe-fittings.md | /electropolished-pipe-fittings/ | Electropolished Pipe Fittings India \| BPE & Buttweld | Electropolished pipe fittings India: 304L and 316L elbows, tees, reducers, tri-clamp ferrules and stub ends to ASME BPE and ASTM A403. 3.1 MTC, PMI, Ra report. | Electropolished Pipe Fittings Manufacturer and Supplier in India | 8 (55) | 5 | 31 | none |
+| flange-dimension-chart.md | /flange-dimension-chart/ | ASME B16.5 Flange Dimensions Chart, Class 150 to 2500 | ASME B16.5 flange dimensions chart in mm for Class 150, 300, 600, 900, 1500 and 2500: outside diameter, bolt circle, bolt holes, thickness and RF diameter. | ASME B16.5 Flange Dimensions Chart in mm: Class 150 to Class 2500 | 9 (132) | 5 | 8 | none |
+
+Totals: 49 tables, 37 FAQ pairs, 159 markdown links.

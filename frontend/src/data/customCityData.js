@@ -162,7 +162,7 @@ export const customCityData = {
       },
       {
         q: 'How do I order electropolished pipes from Australia?',
-        a: 'Send the grade, OD × wall, finish, length and quantity through the RFQ form, by phone on +91 82913 66340, or to info@steelmanufacturer.in. A written quote comes back within 30 minutes, 24×7.'
+        a: 'Send the grade, OD × wall, finish, length and quantity through the RFQ form or to info@steelmanufacturer.in. A written quote comes back within 30 minutes, 24×7.'
       }
     ],
     rfq: {
@@ -337,7 +337,7 @@ export const customCityData = {
       },
       {
         q: 'How do I order electropolished pipes for Abu Dhabi?',
-        a: 'Send the grade, OD × wall, finish, length and quantity through the RFQ form, by phone on +91 82913 66340, or to info@steelmanufacturer.in. A written quote comes back within 30 minutes, 24×7.'
+        a: 'Send the grade, OD × wall, finish, length and quantity through the RFQ form or to info@steelmanufacturer.in. A written quote comes back within 30 minutes, 24×7.'
       }
     ],
     rfq: {
@@ -592,7 +592,7 @@ export const customCityData = {
       },
       {
         q: 'How do I order electropolished tube for Al Ain?',
-        a: 'Send the grade, OD × wall, finish, length and quantity through the RFQ form, by phone on +91 82913 66340, or to info@steelmanufacturer.in. A written quote comes back within 30 minutes, 24×7.'
+        a: 'Send the grade, OD × wall, finish, length and quantity through the RFQ form or to info@steelmanufacturer.in. A written quote comes back within 30 minutes, 24×7.'
       }
     ],
     rfq: {

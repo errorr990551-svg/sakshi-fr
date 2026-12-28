@@ -696,15 +696,6 @@ export default function CityPage({ cityData, custom = null, onEnquireClick, hasU
                 <>
                   <div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--primary-yellow)', fontWeight: '700', marginBottom: '0.35rem', fontSize: '0.88rem' }}>
-                      <Phone size={16} /> Phone
-                    </div>
-                    <p style={{ margin: 0, color: 'var(--text-secondary)', fontSize: '0.85rem', lineHeight: '1.5' }}>
-                      {custom.cta.phones.join(' | ')}
-                    </p>
-                  </div>
-
-                  <div>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--primary-yellow)', fontWeight: '700', marginBottom: '0.35rem', fontSize: '0.88rem' }}>
                       <Mail size={16} /> Email
                     </div>
                     <p style={{ margin: 0, color: 'var(--text-secondary)', fontSize: '0.85rem', lineHeight: '1.5' }}>

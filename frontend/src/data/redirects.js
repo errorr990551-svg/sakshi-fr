@@ -85,7 +85,9 @@ const intentMerges = {
   // Inconel 625 (the survivor is a grade page), 317 with 317L, and 309 with 309S
   '/inconel-625-flanges/': ['/flanges/inconel-625-flange/'],
   '/flanges/ss-317-flange/': ['/flanges/ss-317l-flange/'],
-  '/flanges/ss-309s-flange/': ['/flanges/ss-309-flange/']
+  '/flanges/ss-309s-flange/': ['/flanges/ss-309-flange/'],
+  // 28 Dec 2026: the singular SS flange page competed with the stainless steel flanges page for the same queries
+  '/stainless-steel-flanges/': ['/stainless-steel-flange/']
 };
 
 export const REDIRECTED_PATHS = { ...CITY_DUPLICATES };

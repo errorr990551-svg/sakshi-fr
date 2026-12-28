@@ -95,6 +95,7 @@ export default function Header({ currentPage, onNavigate, onEnquireClick }) {
               </a>
               <ul className="dropdown-menu">
                 <li><a href="/flanges/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/flanges/'); }}>Industrial Flanges</a></li>
+                <li><a href="/stainless-steel-flanges/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/stainless-steel-flanges/'); }}>Stainless Steel Flanges</a></li>
                 <li><a href="/forged-fittings/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/forged-fittings/'); }}>Forged Steel Fittings</a></li>
                 <li><a href="/electropolished-pipes/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/electropolished-pipes/'); }}>Electropolished Pipes</a></li>
                 <li><a href="/stainless-steel-pipe/" onClick={(e) => { closeMenu(); handleLinkClick(e, '/stainless-steel-pipe/'); }}>Stainless Steel Pipes</a></li>

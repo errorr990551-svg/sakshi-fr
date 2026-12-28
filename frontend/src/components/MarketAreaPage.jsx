@@ -85,7 +85,7 @@ export default function MarketAreaPage({ cities = [], stateHubs = {} }) {
         <p style={{ color: 'var(--text-secondary)', maxWidth: '820px', fontSize: '1.05rem', lineHeight: 1.7, margin: '0 0 2.5rem' }}>
           Sakshi Forge supplies electropolished stainless steel pipes, tubes and fittings, ASME B16.5 flanges and
           ASME B16.11 forged fittings from Mumbai to the {states.length} Indian states and {indiaCount} cities listed
-          below. Each city page covers that city's industries and what to put in an RFQ. To ask about a city that is not listed, call +91 82913 66340, email
+          below. Each city page covers that city's industries and what to put in an RFQ. To ask about a city that is not listed, email
           info@steelmanufacturer.in or use the{' '}
           <a href="/contact-us/" onClick={(e) => handleLinkClick(e, '/contact-us/')} style={{ color: 'var(--primary-yellow)' }}>
             contact page

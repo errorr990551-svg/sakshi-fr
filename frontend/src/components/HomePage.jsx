@@ -189,6 +189,7 @@ export default function HomePage({ onEnquireClick }) {
               </span>
               {[
                 { name: 'Industrial Flanges', href: '/flanges/' },
+                { name: 'Stainless Steel Flanges', href: '/stainless-steel-flanges/' },
                 { name: 'Forged Fittings', href: '/forged-fittings/' },
                 { name: 'Electropolished Pipes', href: '/electropolished-pipes/' },
                 { name: 'Stainless Steel Pipes', href: '/stainless-steel-pipe/' },

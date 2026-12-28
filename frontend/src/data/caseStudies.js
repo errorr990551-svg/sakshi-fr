@@ -420,7 +420,7 @@ export const caseHub = {
 <li>PMI on every length, with chemical analysis at a NABL-accredited laboratory;</li>
 <li>documents issued under our ISO 9001:2015 quality system.</li>
 </ul>
-<p>We electropolish 304, 304L, 316 and 316L and also supply 904L electropolished, as tube and pipe to ASTM A270, A269, A249 and A312. Send the grade, standard, size, finish and Ra limit through <a href="/contact-us/">our contact page</a>, call +91 82913 66340 or email info@steelmanufacturer.in for a quote in 30 minutes, 24×7. The <a href="/electropolished-pipes/">electropolished pipes hub</a> lists every size and standard page.</p>
+<p>We electropolish 304, 304L, 316 and 316L and also supply 904L electropolished, as tube and pipe to ASTM A270, A269, A249 and A312. Send the grade, standard, size, finish and Ra limit through <a href="/contact-us/">our contact page</a> or email info@steelmanufacturer.in for a quote in 30 minutes, 24×7. The <a href="/electropolished-pipes/">electropolished pipes hub</a> lists every size and standard page.</p>
 
 <h2>Why few plants electropolish pipe</h2>
 <p>Electropolishing adds a small chemical plant to tube making. The published literature points to five reasons it stays a specialised step:</p>
@@ -464,6 +464,6 @@ ${ref("ECA Academy GMP News. Rouging in Pharmaceutical Water and Pure Steam Syst
     { q: "What is the main benefit of electropolished pipe in these cases?", a: "Easier cleaning. In a brewery fermenter the electropolished surface reached the cleanest hygiene level after CIP, and in poultry-rinse and raw-milk studies it carried fewer bacteria than sand-blasted, sanded or 2B steel. The finish does not replace validated cleaning." },
     { q: "Does electropolishing always improve corrosion resistance?", a: "No. In 80,000 ppm chloride at 80 °C it gave 316L no gain in pitting potential, and in a 50-day saline test pits formed along grinding lines left before electropolishing. With good bath settings it raised 316L polarization resistance as much as 59 times in mild saline." },
     { q: "Why do fewer plants electropolish pipe than make plain pickled pipe?", a: "Electropolishing needs a controlled acid bath under direct current, regular bath renewal, treatment of wastewater carrying nickel and chromium, disposal of hazardous sludge, pollution-control consent and roughness measurement for every lot." },
-    { q: "How do I get a quote for electropolished pipe or tube?", a: "Send the grade, standard, size, finish (SF1 or SF4) and Ra limit through the contact page, by phone on +91 82913 66340 or by email to info@steelmanufacturer.in. Sakshi Forge quotes in 30 minutes, 24×7." }
+    { q: "How do I get a quote for electropolished pipe or tube?", a: "Send the grade, standard, size, finish (SF1 or SF4) and Ra limit through the contact page or by email to info@steelmanufacturer.in. Sakshi Forge quotes in 30 minutes, 24×7." }
   ]
 };

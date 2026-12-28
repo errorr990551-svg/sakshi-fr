@@ -701,15 +701,6 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
                 <>
                   <div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--primary-yellow)', fontWeight: '700', marginBottom: '0.4rem', fontSize: '0.9rem' }}>
-                      <Phone size={16} /> Direct Phones
-                    </div>
-                    <p style={{ margin: 0, color: 'var(--text-secondary)', fontSize: '0.85rem', lineHeight: '1.5' }}>
-                      <a href="tel:+918291366340" style={{ color: 'inherit', textDecoration: 'none' }}>+91 82913 66340</a>
-                    </p>
-                  </div>
-
-                  <div>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', color: 'var(--primary-yellow)', fontWeight: '700', marginBottom: '0.4rem', fontSize: '0.9rem' }}>
                       <Mail size={16} /> Email
                     </div>
                     <p style={{ margin: 0, color: 'var(--text-secondary)', fontSize: '0.85rem', lineHeight: '1.5' }}>

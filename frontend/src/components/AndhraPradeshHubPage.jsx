@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { MapPin, ArrowRight, ShieldCheck, Phone, Mail, Award, CheckCircle2, Factory } from 'lucide-react';
+import { MapPin, ArrowRight, ShieldCheck, Mail, Award, CheckCircle2, Factory } from 'lucide-react';
 import { handleLinkClick, withSlash } from '../utils/router';
 
 export default function AndhraPradeshHubPage({ onEnquireClick, onShowContactDetails }) {
@@ -167,23 +167,6 @@ export default function AndhraPradeshHubPage({ onEnquireClick, onShowContactDeta
               >
                 Get Andhra Pradesh Quote in 30 Minutes
               </button>
-              <a 
-                href="tel:+918291366340"
-                style={{
-                  backgroundColor: 'rgba(255, 255, 255, 0.08)',
-                  color: '#ffffff',
-                  fontWeight: '600',
-                  padding: '0.9rem 1.8rem',
-                  borderRadius: '6px',
-                  textDecoration: 'none',
-                  border: '1px solid rgba(255, 255, 255, 0.2)',
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '0.5rem'
-                }}
-              >
-                Call +91 82913 66340
-              </a>
             </div>
           </div>
         </div>
@@ -342,12 +325,6 @@ export default function AndhraPradeshHubPage({ onEnquireClick, onShowContactDeta
             Operating sister units in Visakhapatnam, Parawada, Sri City, Vijayawada or Guntur? Send your combined bill of materials for consolidated freight, single document formatting and fast turnaround.
           </p>
           <div style={{ display: 'flex', justifyContent: 'center', gap: '1.5rem', flexWrap: 'wrap' }}>
-            <a 
-              href="tel:+918291366340" 
-              style={{ color: 'var(--text-primary)', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '0.5rem', fontWeight: '600' }}
-            >
-              <Phone size={16} style={{ color: 'var(--primary-yellow)' }} /> +91 82913 66340
-            </a>
             <a 
               href="mailto:info@steelmanufacturer.in" 
               style={{ color: 'var(--text-primary)', textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '0.5rem', fontWeight: '600' }}

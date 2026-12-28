@@ -27,6 +27,7 @@ import { blogPosts } from './src/data/blogData.js';
 import { caseStudies } from './src/data/caseStudies.js';
 import { isRedirectedPath } from './src/data/redirects.js';
 import { INDEXABLE_CITY_SLUGS } from './src/data/indexableCities.js';
+import { BATCH1_PAGES } from './src/data/batch1Pages.js';
 
 const newPages = [
   'gallery',
@@ -232,6 +233,8 @@ let imageSitemap = `<?xml version="1.0" encoding="UTF-8"?>
 let imageCount = 0;
 products.forEach(prod => {
   if (isRedirectedPath(`/${prod['URL Slug']}`)) return;
+  // A Batch 1 draft page shows no product image
+  if (BATCH1_PAGES[`/${prod['URL Slug']}/`]) return;
   if (prod.Image && prod['URL Slug']) {
     const pageLoc = formatUrl(`${BASE_URL}/${prod['URL Slug']}/`);
     let imgPath = prod.Image.trim();

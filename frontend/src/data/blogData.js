@@ -700,7 +700,7 @@ export const blogPosts = [
     </tbody>
   </table>
 </div>
-<p>Points 2, 7, 8 and 10 are better judged in a conversation than in a table. Call +91 82913 66340 and put them to us directly.</p>
+<p>Points 2, 7, 8 and 10 are better judged in a conversation than in a table. Put them to us directly through the <a href="/contact-us/">RFQ form</a>.</p>
 `,
     faqs: [
       {

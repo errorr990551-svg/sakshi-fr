@@ -19,6 +19,7 @@ import marketCitiesData from './data/market_cities.json';
 import { gradePages, standardPages } from './data/seo_master_data';
 import epBuildSpecData from './data/ep_build_spec_data.json';
 import { SPEC_GUIDES } from './data/specGuides.js';
+import { BATCH1_PAGES } from './data/batch1Pages.js';
 import { FITTING_GUIDES } from './data/fittingGuides.js';
 import { epRelatedGroups } from './utils/epRelated';
 import { relatedProductsFor } from './utils/productLinks';
@@ -80,12 +81,21 @@ export function getLegacyRedirect(rawPath) {
   return cityExists ? `/market-area/${citySlug}/` : '/electropolished-pipes/';
 }
 
+// The owner-reviewed Batch 1 drafts as raw Markdown; the page gets its own file in its route data.
+// MANIFEST.md holds internal review notes: only the test reads it, so it stays out of the public bundle.
+const BATCH1_MD = import.meta.glob(['./content/batch1/*.md', '!./content/batch1/MANIFEST.md'], { query: '?raw', import: 'default', eager: true });
+
 function matchRoute(currentPath) {
   const rawPath = currentPath ? currentPath.split('?')[0].split('#')[0] : '/';
   const cleanPath = rawPath === '/' ? '/' : rawPath.replace(/\/+$/, '');
 
   if (cleanPath === '/' || cleanPath === '') {
     return { type: 'home', data: null };
+  }
+  // Batch 1 pages: the reviewed draft replaces the template page at the same URL
+  const batch1 = BATCH1_PAGES[`${cleanPath}/`];
+  if (batch1) {
+    return { type: 'draft', data: { url: `${cleanPath}/`, ...batch1, md: BATCH1_MD[`./content/batch1/${batch1.file}.md`] } };
   }
   if (cleanPath === '/about-us' || cleanPath === '/about') {
     return { type: 'about', data: null };
@@ -458,6 +468,11 @@ export function resolveRoute(path) {
   if (route.type === 'category') {
     route.products = categoryProducts(route.data);
     route.crossLinkSlugs = crossLinkSlugs(route.data);
+  }
+  if (route.type === 'draft' && route.data.categorySlug) {
+    const category = categoriesData.find((c) => c['Category Slug'] === route.data.categorySlug);
+    route.products = categoryProducts(category);
+    route.categoryName = category['Parent Category'];
   }
   route.related = route.type === '404' ? [] : epRelatedGroups(path);
   return route;

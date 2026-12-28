@@ -59,18 +59,6 @@ export default function ContactPage({ onEnquireClick, hasUnlockedContact = false
                   <>
                     <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
                       <div style={{ backgroundColor: 'var(--bg-dark-800)', border: '1px solid var(--border-color)', borderRadius: '8px', padding: '0.75rem', color: 'var(--primary-yellow)' }}>
-                        <Phone size={20} />
-                      </div>
-                      <div>
-                        <h3 style={{ fontSize: '0.9rem', color: 'var(--text-muted)', textTransform: 'uppercase', fontWeight: '700', marginBottom: '0.25rem' }}>Phone Number</h3>
-                        <p style={{ fontWeight: '600', fontSize: '1.05rem' }}>
-                          <a href="tel:+918291366340" style={{ color: 'inherit', textDecoration: 'none' }}>+91 82913 66340</a>
-                        </p>
-                      </div>
-                    </div>
-
-                    <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
-                      <div style={{ backgroundColor: 'var(--bg-dark-800)', border: '1px solid var(--border-color)', borderRadius: '8px', padding: '0.75rem', color: 'var(--primary-yellow)' }}>
                         <Mail size={20} />
                       </div>
                       <div>

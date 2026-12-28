@@ -208,7 +208,7 @@ const GROUPS = [
       },
       {
         q: 'Can you support urgent project requirements with ready stock?',
-        a: `Tell us your date first: call +91 82913 66340 or send the list at any hour. A written quotation comes within 30 minutes, 24×7, and confirms the dispatch date. We do not publish a stock list, so ask for your exact size. You gain time by accepting standard sizes, 6 m lengths and an SF1 or SF4 finish, by naming one acceptable alternative, and by saying which lengths you need first.`,
+        a: `Tell us your date first: send the list through the quote form at any hour. A written quotation comes within 30 minutes, 24×7, and confirms the dispatch date. We do not publish a stock list, so ask for your exact size. You gain time by accepting standard sizes, 6 m lengths and an SF1 or SF4 finish, by naming one acceptable alternative, and by saying which lengths you need first.`,
       },
     ],
   },

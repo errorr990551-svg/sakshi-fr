@@ -114,7 +114,7 @@ ${cta('Have a gas line specification to price?', 'Send the specification with it
 <li>Secondary containment, where the outer tube does not touch the process gas.</li>
 </ul>
 
-<p>For electropolished 316L tube with an EN 10204 3.1 certificate, PMI on every length and an Ra report per lot, contact Sakshi Forge, Mumbai, on +91 82913 66340 for a quote within 30 minutes.</p>
+<p>For electropolished 316L tube with an EN 10204 3.1 certificate, PMI on every length and an Ra report per lot, contact Sakshi Forge, Mumbai, through the <a href="/contact-us/">RFQ form</a> for a quote within 30 minutes.</p>
 ${sources([
   ['https://store-us.semi.org/products/f01900-semi-f19-specification-for-the-surface-condition-of-the-wetted-surfaces-of-stainless-steel-components', 'SEMI F19-0815, Specification for the Surface Condition of the Wetted Surfaces of Stainless Steel Components (abstract)'],
   ['https://store-us.semi.org/products/f01700-semi-f17-specification-for-high-purity-quality-electropolished-316l-stainless-steel-tubing-component-tube-stubs-and-fittings-made-from-tubing', 'SEMI F17-95 (Withdrawn 0704), abstract and withdrawal notice'],
@@ -205,7 +205,7 @@ ${cta('Comparing a job-work rate with ready pipe?', 'Send grade, size, length an
 <li>Any line whose specification asks only for a mechanically polished finish such as SF1.</li>
 </ul>
 
-<p>To compare a job-work rate with finished pipe, send your sizes to Sakshi Forge, Mumbai, on +91 82913 66340 for a quote within 30 minutes; our electropolishing is done in-house in the Mumbai area.</p>
+<p>To compare a job-work rate with finished pipe, send your sizes to Sakshi Forge, Mumbai, through the <a href="/contact-us/">RFQ form</a> for a quote within 30 minutes; our electropolishing is done in-house in the Mumbai area.</p>
 ${sources([EURO_INOX, NASA, HARRISON_BPE, HARRISON_EP])}
 `,
     faqs: [
@@ -292,7 +292,7 @@ ${cta('Need a size checked before you order?', 'Send OD, wall, grade and finish.
 <li>The line carries utilities and has no bore finish in its specification.</li>
 </ul>
 
-<p>For electropolished tube with dimensions confirmed in writing, contact Sakshi Forge, Mumbai, on +91 82913 66340 for a quote within 30 minutes.</p>
+<p>For electropolished tube with dimensions confirmed in writing, contact Sakshi Forge, Mumbai, through the <a href="/contact-us/">RFQ form</a> for a quote within 30 minutes.</p>
 ${sources([EURO_INOX, NASA, HARRISON_EP, ['https://www.fergusonindustrial.com/wp-content/uploads/2020/04/A270-POLISHED-ID-and-OD.pdf', 'RathGibson, A270 Sanitary Stainless Steel Tubing data sheet, dimensional tolerances, 2013']])}
 `,
     faqs: [
@@ -379,7 +379,7 @@ ${cta('Planning spools or long runs?', 'Send the line list with tube sizes and t
 <li>Temporary or test piping that will be replaced.</li>
 </ul>
 
-<p>For pre-polished tube or a view on which route suits your spools, call Sakshi Forge, Mumbai, on +91 82913 66340 for a quote within 30 minutes.</p>
+<p>For pre-polished tube or a view on which route suits your spools, contact Sakshi Forge, Mumbai, through the <a href="/contact-us/">RFQ form</a> for a quote within 30 minutes.</p>
 ${sources([
   ['https://ispe.org/pharmaceutical-engineering/july-august-2024/acceptable-discoloration-levels-pharmaceutical-weld', 'ISPE Pharmaceutical Engineering, July–August 2024: review of acceptable discoloration levels in pharmaceutical welds'],
   ['https://www.asme.org/codes-standards/find-codes-standards/discoloration-acceptance-criteria-for-welds-and-heat-affected-zones-on-electropolished-uns-s31603-tubing', 'ASME BPE-EP-2026, Discoloration Acceptance Criteria for Welds and Heat-Affected Zones on Electropolished UNS S31603 Tubing'],
@@ -466,7 +466,7 @@ ${cta('Pricing a retube or a new bundle?', 'Send tube OD, wall, length, quantity
 <li>Abrasive slurries, which wear the surface away.</li>
 </ul>
 
-<p>For A249 or A270 exchanger tube with a standard or electropolished bore, contact Sakshi Forge, Mumbai, on +91 82913 66340 for a quote within 30 minutes.</p>
+<p>For A249 or A270 exchanger tube with a standard or electropolished bore, contact Sakshi Forge, Mumbai, through the <a href="/contact-us/">RFQ form</a> for a quote within 30 minutes.</p>
 ${sources([
   ['https://core.ac.uk/download/185670633.pdf', 'Augustin, Geddert and Scholl, Surface Treatment for the Mitigation of Whey Protein Fouling, 7th International Conference on Heat Exchanger Fouling and Cleaning, 2007'],
   ['https://store.astm.org/a0249_a0249m-24ae01.html', 'ASTM A249/A249M-24ae1, Welded Austenitic Steel Boiler, Superheater, Heat-Exchanger, and Condenser Tubes (abstract and scope)'],
@@ -560,7 +560,7 @@ ${cta('Need 316L tube with a nickel minimum?', 'Write the nickel limit, size and
 <li>Any case where the budget could go to better alloy, wall or testing. Spend it there first.</li>
 </ul>
 
-<p>For 316L tube with the nickel shown on its EN 10204 3.1 certificate, contact Sakshi Forge, Mumbai, on +91 82913 66340 for a quote within 30 minutes.</p>
+<p>For 316L tube with the nickel shown on its EN 10204 3.1 certificate, contact Sakshi Forge, Mumbai, through the <a href="/contact-us/">RFQ form</a> for a quote within 30 minutes.</p>
 ${sources([
   ['https://swagelok.com/en/blog/avoid-hydrogen-embrittlement', 'Swagelok, FAQs: How to Prevent Hydrogen Embrittlement in Steel and Other Hydrogen Handling Issues'],
   ['https://www.osti.gov/servlets/purl/1673558', 'Sandia National Laboratories, R&amp;D for Safety, Codes and Standards: Materials and Components Compatibility, September 2013'],
@@ -652,7 +652,7 @@ ${cta('Need a tight turn with an EP bore?', 'Send tube OD, wall, angle and centr
 <li>Coils where only the outside is seen.</li>
 </ul>
 
-<p>For annealed electropolished tube, or bends finished to match it, contact Sakshi Forge, Mumbai, on +91 82913 66340 for a quote within 30 minutes.</p>
+<p>For annealed electropolished tube, or bends finished to match it, contact Sakshi Forge, Mumbai, through the <a href="/contact-us/">RFQ form</a> for a quote within 30 minutes.</p>
 ${sources([
   ['https://mtl.mit.edu/pipermail/labnetwork/2014-December/001587.html', 'J. R. Weaver, Purdue University, labnetwork mailing list hosted by MIT, 17 December 2014'],
   ['https://patents.justia.com/patent/6691726', 'US Patent 6,691,726, System and method for using bent pipes in high-purity fluid handling systems'],
@@ -741,7 +741,7 @@ ${cta('Considering duplex for a chloride line?', 'Send the fluid, chloride level
 <li>Projects that want a perfect mirror look. Duplex will not match 316L.</li>
 </ul>
 
-<p>For electropolished duplex to ASTM A790 (pipe) or A789 (tube), contact Sakshi Forge, Mumbai, on +91 82913 66340 for a quote within 30 minutes.</p>
+<p>For electropolished duplex to ASTM A790 (pipe) or A789 (tube), contact Sakshi Forge, Mumbai, through the <a href="/contact-us/">RFQ form</a> for a quote within 30 minutes.</p>
 ${sources([
   IMOA_2205,
   ['https://www.imoa.info/molybdenum-uses/process-industries/pharmaceutical-industry.php', 'International Molybdenum Association, Pharmaceutical industry (duplex grades approved by ASME BPE)'],
@@ -821,7 +821,7 @@ ${cta('Want defects limited in writing before you order?', 'Send your acceptance
 <li>The base pipe is pitted or heavily scratched. Electropolishing will show the damage, not hide it.</li>
 </ul>
 
-<p>For electropolished pipe with an Ra report per lot and acceptance limits agreed in writing, contact Sakshi Forge, Mumbai, on +91 82913 66340 for a quote within 30 minutes.</p>
+<p>For electropolished pipe with an Ra report per lot and acceptance limits agreed in writing, contact Sakshi Forge, Mumbai, through the <a href="/contact-us/">RFQ form</a> for a quote within 30 minutes.</p>
 ${sources([
   NASA,
   EURO_INOX,
@@ -919,7 +919,7 @@ ${cta('Need long lengths with an even bore finish?', 'Send OD, wall, length and 
 <li>The line will carry abrasive slurry that wears the finish away.</li>
 </ul>
 
-<p>For full-length bore electropolishing on 304L or 316L tube, done in-house in the Mumbai area, contact Sakshi Forge on +91 82913 66340 for a quote within 30 minutes.</p>
+<p>For full-length bore electropolishing on 304L or 316L tube, done in-house in the Mumbai area, contact Sakshi Forge through the <a href="/contact-us/">RFQ form</a> for a quote within 30 minutes.</p>
 ${sources([
   ['https://patents.justia.com/patent/4705611', 'US Patent 4,705,611, Method for internally electropolishing tubes (process settings for 20 ft tubes)'],
   EURO_INOX,

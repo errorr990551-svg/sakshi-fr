@@ -63,15 +63,16 @@ export function trackQuoteRequest({ product = '', source = 'button' }) {
 }
 
 /**
- * Key Event: Direct Phone Call Click
+ * Phone link click. The number shows only after an RFQ is sent (RfqForm thank-you state).
  */
-export function trackPhoneClick(phoneNumber, placement = 'unknown') {
+export function trackPhoneClick(phoneNumber, placement = 'unknown', formName = '') {
   trackEvent('phone_call_click', {
     event_category: 'Contact',
     event_label: phoneNumber,
     contact_method: 'phone',
     phone_number: phoneNumber,
-    placement: placement
+    placement: placement,
+    ...(formName && { form_name: formName })
   });
 }
 
@@ -89,13 +90,17 @@ export function trackEmailClick(emailAddress, placement = 'unknown') {
 }
 
 /**
- * Key Event: WhatsApp chat link click (wa.me or api.whatsapp.com)
+ * WhatsApp chat link click (wa.me or api.whatsapp.com). The link shows only after an RFQ is sent,
+ * so generate_lead stays the lead event and this one records the follow-up contact.
  */
-export function trackWhatsAppClick(linkUrl) {
+export function trackWhatsAppClick(linkUrl, placement = 'unknown', formName = '') {
   trackEvent('whatsapp_click', {
-    event_category: 'Lead Generation',
+    event_category: 'Contact',
+    contact_method: 'whatsapp',
     link_url: linkUrl,
-    page_path: window.location.pathname
+    page_path: window.location.pathname,
+    placement: placement,
+    ...(formName && { form_name: formName })
   });
 }
 
@@ -131,7 +136,7 @@ export function initGlobalClickTracking() {
     // Track phone clicks
     if (href.startsWith('tel:')) {
       const phone = href.replace('tel:', '');
-      trackPhoneClick(phone, target.dataset.placement || target.className || 'link');
+      trackPhoneClick(phone, target.dataset.placement || target.className || 'link', target.dataset.formName);
     }
 
     // Track email clicks
@@ -142,7 +147,7 @@ export function initGlobalClickTracking() {
 
     // Track WhatsApp chat clicks
     else if (WHATSAPP_LINK.test(href)) {
-      trackWhatsAppClick(target.href);
+      trackWhatsAppClick(target.href, target.dataset.placement || target.className || 'link', target.dataset.formName);
     }
 
     // Track catalogue PDF download clicks

@@ -19,7 +19,7 @@ export default function DraftPage({ page, products = [], categoryName = '', inse
           <article {...article}>
             {page.md.split(/^(?=## )/m).map((part) => {
               const heading = part.match(/^#+ (.+)/)[1].trim();
-              return <Fragment key={heading}>{inserts[heading]}<div dangerouslySetInnerHTML={{ __html: draftToHtml(part) }} /></Fragment>;
+              return <Fragment key={heading}>{inserts[heading]}<div dangerouslySetInnerHTML={{ __html: draftToHtml(part, { compact: true }) }} /></Fragment>;
             })}
             {end}
           </article>

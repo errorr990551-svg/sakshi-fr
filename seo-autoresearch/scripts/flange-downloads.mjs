@@ -57,10 +57,11 @@ const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>
   h1 { font-size: 20pt; margin: 0 0 4px; color: #111827; } h2 { font-size: 13pt; margin: 0 0 4px; color: #111827; } h3 { font-size: 10.5pt; margin: 9px 0 3px; }
   p { margin: 0 0 7px; } ul { margin: 0 0 8px; padding-left: 16px; } li { margin: 0 0 3px; } a { color: #7a5a00; }
   section { break-before: page; } .brand { color: #7a5a00; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: 9pt; }
-  table { width: 100%; border-collapse: collapse; font-size: 8pt; margin-bottom: 6px; } th, td { border: 1px solid #c9ced6; padding: 3.1px 3px; text-align: center; }
-  section h3 + table td, section h3 + table th { padding: 1.9px 3px; font-size: 7.6pt; }
-  th { background: #eef0f3; font-size: 7.4pt; } td:first-child { font-weight: 700; background: #f7f8fa; white-space: nowrap; } tbody tr:nth-child(3n) td { border-bottom-color: #6b7280; }
-  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; } svg { width: 100%; height: auto; border: 1px solid #c9ced6; border-radius: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 8.4pt; margin-bottom: 6px; } th, td { border: 1px solid #c9ced6; padding: 7.6px 2px; text-align: center; white-space: nowrap; }
+  section h3 + table td, section h3 + table th { padding: 3.5px 2px; font-size: 8pt; }
+  section.bolts td, section.bolts th { padding: 3.6px 3px; }
+  th { background: #eef0f3; font-size: 7.4pt; white-space: normal; } td:first-child { font-weight: 700; background: #f7f8fa; white-space: nowrap; } tbody tr:nth-child(3n) td { border-bottom-color: #6b7280; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; } svg { width: 100%; height: auto; box-sizing: border-box; border: 1px solid #c9ced6; border-radius: 6px; }
 </style></head><body>
 <div class="brand">Sakshi Forge, Mumbai</div>
 <h1>ASME B16.5 and B16.47 Flange Chart in mm</h1>
@@ -72,9 +73,10 @@ const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>
 <li>OD: outside diameter of the flange. In B16.5 the figures are the inch sizes converted to mm; other charts may round 152 to 150.</li>
 <li>Thickness: minimum thickness without the raised face.</li>
 <li>Bolt circle: the diameter through the bolt hole centres, also called PCD.</li>
-<li>Stud RF and Stud RTJ: stud bolt length for a raised face and for a ring joint, two nuts, one gasket.</li>
+<li>Stud RF and Stud RTJ: stud bolt length for a raised face and for a ring joint, two nuts, one gasket. Mach. bolt: length of a machine bolt with one nut.</li>
 <li>Hub WN and Hub SO: length through the hub of a weld neck and a slip-on flange, without the raised face.</li>
 <li>Outside diameter, bolt circle, holes and bolts are the same for every flange type of one size and class.</li>
+<li>Class 400 is in the Excel file.</li>
 </ul>
 <h2>How the weights are made</h2>
 <p>We calculated them from the minimum sizes with 7,850 kg/m³ for carbon steel, bolt holes taken out. The weld neck bore fits Standard wall pipe in Class 150 and 300, Schedule 80 in Class 600 and 900, Schedule 160 in Class 1500 and 2500, and a 12.7 mm wall from 26 inch. Real flanges usually weigh a little more.</p>
@@ -84,7 +86,7 @@ const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>
 </div><div>${drawing}</div></div>
 ${CHART_CLASSES.map(classPage).join('')}
 ${['A', 'B'].flatMap((s) => [['150', '300'], ['600', '900']].map((c) => largePage(s, c))).join('')}
-<section><h2>Bolt sizes, spanners and torque</h2><p>${esc(section('Flange Bolt Torque').paragraphs[0])}</p>
+<section class="bolts"><h2>Bolt sizes, spanners and torque</h2><p>${esc(section('Flange Bolt Torque').paragraphs[0])}</p>
 ${table(['Bolt (inch)', 'Dia. mm', 'Hole mm', 'Threads per inch', 'Spanner mm', 'B7 step 1, Nm', 'B7 step 2, Nm', 'B7 final, Nm', 'B8 Class 2 final, Nm'], json.bolts.map((r) => r.map((c) => (c == null ? '–' : typeof c === 'number' ? kg0(c) : c))))}
 <h2>Usual stud and nut grades</h2>${table(section('Which Stud').table.head, section('Which Stud').table.rows)}
 <h2>Sources</h2><p>ASME B16.5 and B16.47 sizes as published by Wermac (wermac.org) and the Engineering ToolBox, checked row by row; Series A also against MSS SP-44 (2010). Weights: our own calculation. If a drawing or the standard says something else, that comes first.</p></section>

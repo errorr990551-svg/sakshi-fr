@@ -1,5 +1,4 @@
 import { handleLinkClick, withSlash } from '../utils/router';
-import ChartTable from './ChartTable';
 
 // Renders "[anchor](/path/)" markup inside guide text as internal links; "[anchor](#id)" jumps within the page.
 function RichText({ text }) {
@@ -37,6 +36,20 @@ function Table({ table }) {
             <tr key={r[0]}>{r.map((c, i) => <td key={i} style={{ padding: pad, borderBottom: '1px solid var(--border-color)', color: 'var(--text-secondary)', whiteSpace: c.length <= 14 ? 'nowrap' : undefined }}><RichText text={c} /></td>)}</tr>
           ))}
         </tbody>
+      </table>
+    </div>
+  );
+}
+
+// Light table for the long flange charts: styled by class (.chart-table in index.css), not by inline styles per cell.
+// It scrolls sideways inside its own box on a phone, with the size column and the caption staying in view.
+export function ChartTable({ table: { caption, head, rows } }) {
+  return (
+    <div className="table-responsive chart-table" tabIndex="0" role="region" aria-label={caption}>
+      <table className="tech-table">
+        <caption>{caption}</caption>
+        <thead><tr>{head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
+        <tbody>{rows.map((r) => <tr key={r[0]}><th scope="row">{r[0]}</th>{r.slice(1).map((c, i) => <td key={i}>{c}</td>)}</tr>)}</tbody>
       </table>
     </div>
   );
@@ -86,6 +99,21 @@ const STANDARDS = [
   [/\bBPE\b/, 'https://www.asme.org/codes-standards/find-codes-standards/bpe-bioprocessing-equipment', 'ASME BPE: Bioprocessing Equipment standard (ASME)'],
 ];
 const SOURCE_TITLES = {
+  'https://www.wermac.org/bolts/dimensions_stud-bolts_class-150_rf-rtj-flanges_asme-b16-5.html': 'Stud bolt dimensions for Class 150 flanges, raised face and ring joint, ASME B16.5 (Wermac)',
+  'https://www.wermac.org/bolts/bolts_method-for-calculating-stud-bolt-lengths-for-flanged-connections.html': 'Method for calculating stud bolt lengths (Wermac)',
+  'https://www.wermac.org/bolts/bolts_bolting-torque-tables_stud-bolts_flange-bolt-up_table2.html': 'Flange bolt torque table for ASTM A193 B7 and B16 studs (Wermac)',
+  'https://www.wermac.org/bolts/bolts_bolting-torque-tables_stud-bolts_flange-bolt-up.html': 'Flange bolt torque table for ASTM A193 and A320 B8 Class 2 studs (Wermac)',
+  'https://www.wermac.org/bolts/bolts_stud-bolts_for-flanged-connections.html': 'Stud bolts for flanged connections: grades, nuts and lengths (Wermac)',
+  'https://www.wermac.org/bolts/dimensions_heavy-hex-nuts_asme-B18-2-2_used-with-stud-bolts-asme-B16-5.html': 'Heavy hex nut dimensions, ASME B18.2.2 (Wermac)',
+  'https://www.wermac.org/flanges/flanges_bolt-hole-orientation.html': 'Bolt hole orientation of flanges (Wermac)',
+  'https://www.wermac.org/flanges/flanges_torque-tightening_torque-wrenches.html': 'Torque tightening of flange joints (Wermac)',
+  'https://www.wermac.org/flanges/weightchart_asme_b16-5.html': 'Weight chart of ASME B16.5 flanges (Wermac)',
+  'https://www.wermac.org/flanges/flanges_1647ab.html': 'ASME B16.47 Series A and Series B flanges: the differences (Wermac)',
+  'https://www.wermac.org/flanges/dimensions_welding-neck_blind-flanges_class-150_asme-b16-47-a.html': 'ASME B16.47 Series A flange dimensions, Class 150 (Wermac)',
+  'https://www.wermac.org/flanges/dimensions_welding-neck_blind-flanges_class-150_asme-b16-47-b.html': 'ASME B16.47 Series B flange dimensions, Class 150 (Wermac)',
+  'https://www.engineeringtoolbox.com/flanges-bolts-dimensions-d_464.html': 'ASME B16.5 flanges and bolt dimensions (Engineering ToolBox)',
+  'https://www.engineeringtoolbox.com/steel-pipe-flanges-d_354.html': 'Steel pipe flange standards, with AWWA C207 (Engineering ToolBox)',
+  'https://law.resource.org/pub/us/cfr/ibr/inc/ansi/mss.sp-44.2010.pdf': 'MSS SP-44-2010: Steel pipeline flanges, full text (Public.Resource.Org)',
   'https://my.fike.com/phoenix/api/files/download/?did=6411': 'Fike Technical Bulletin TB8106 (May 2019): ASME B16.5 (2017) pressure-temperature ratings, 316 (Group 2.2) and 304 (Group 2.1)',
   'https://www.wermac.org/flanges/flanges_pressure-temperature-ratings_astm_asme.html': 'Flanges: pressure-temperature ratings, ASTM and ASME (Wermac)',
   'https://www.wermac.org/flanges/marking_requirements_flanges_fittings_pipes_valves_fasteners.html': 'Marking requirements for flanges, fittings, pipes, valves and fasteners (Wermac)',

@@ -1,6 +1,6 @@
 import { useId, useState } from 'react';
 import { ArrowRight, Download } from 'lucide-react';
-import ChartTable from './ChartTable';
+import { ChartTable } from './CategoryGuide';
 import { flangeDrawing } from '../utils/flangeDrawing';
 import { trackEvent } from '../utils/analytics';
 import {
@@ -76,7 +76,7 @@ export function FlangeFinder({ onEnquireClick }) {
           <div className="tool-picks" role="group" aria-label="Class shown in the drawing">
             {rows.map((f) => <button key={f.cls} type="button" aria-pressed={f.cls === cls} onClick={() => setPicked(f.cls)}>{f.cls}</button>)}
           </div>
-          <div dangerouslySetInnerHTML={{ __html: drawing }} />
+          <div className="tool-drawing" dangerouslySetInnerHTML={{ __html: drawing }} />
         </div>
         <div>
           <h3>{nps} inch Class {cls}: the Full Set</h3>
@@ -112,8 +112,11 @@ function lookUp(size, wantedClass) {
   const classes = Object.keys(series ? B1647[series] : B165).filter(find);
   const order = (series ? LARGE_CLASSES : CLASSES).filter((c) => classes.includes(c));
   const cls = order.includes(wantedClass) ? wantedClass : order[0];
-  return { series, classes: order, cls, r: find(cls), standard: series ? `ASME B16.47 Series ${series}` : 'ASME B16.5' };
+  const standard = series ? `ASME B16.47 Series ${series}` : 'ASME B16.5';
+  const note = cls !== wantedClass && `${standard} has no Class ${wantedClass} flange in ${large || size} inch. This is Class ${cls}.`;
+  return { series, classes: order, cls, r: find(cls), standard, note };
 }
+const Note = ({ children }) => children && <span className="tool-note">{children}</span>; // said when the wanted class or type does not exist
 const ClassSelect = ({ classes, value, onChange }) => <Select label="Pressure class" value={value} onChange={onChange}>{classes.map((c) => <option key={c} value={c}>{classLabel(c)}</option>)}</Select>;
 
 // /flange-bolt-chart/: bolts for one joint and for the whole job
@@ -121,7 +124,7 @@ export function BoltFinder({ onEnquireClick }) {
   const [size, setSize] = useState('4');
   const [wanted, setWanted] = useState('150');
   const [joints, setJoints] = useState('1');
-  const { classes, cls, r, standard, series } = lookUp(size, wanted);
+  const { classes, cls, r, standard, series, note } = lookUp(size, wanted);
   const b = BOLTS[r.bolt];
   const n = count(joints);
   const total = r.kgBolts * n;
@@ -135,6 +138,7 @@ export function BoltFinder({ onEnquireClick }) {
         <Quantity label="Number of joints" value={joints} onChange={setJoints} />
       </div>
       <p aria-live="polite" className="tool-answer">
+        <Note>{note}</Note>
         <strong>{name}: {r.n} stud bolts of {r.bolt} inch × {r.studRf} mm</strong> for one raised face joint, with {2 * r.n} heavy hex nuts.
         {n > 1 && ` For ${n} joints: ${(r.n * n).toLocaleString('en-US')} studs and ${(2 * r.n * n).toLocaleString('en-US')} nuts.`}
       </p>
@@ -163,10 +167,11 @@ export function FlangeWeightCalculator({ onEnquireClick }) {
   const [type, setType] = useState('kgWn');
   const [material, setMaterial] = useState(MATERIALS[0][0]);
   const [qty, setQty] = useState('1');
-  const { classes, cls, r, standard, series } = lookUp(size, wanted);
+  const { classes, cls, r, standard, series, note } = lookUp(size, wanted);
   const types = TYPES.filter(([k]) => r[k] != null);
   const t = types.some(([k]) => k === type) ? type : 'kgWn';
   const typeName = TYPES.find(([k]) => k === t)[1];
+  const typeNote = t !== type && `${standard} has no ${TYPES.find(([k]) => k === type)[1].toLowerCase()} flange in this size and class. This is the weld neck.`;
   const each = (r[t] * MATERIALS.find(([m]) => m === material)[1]) / 7.85;
   const n = count(qty);
   const show = series ? kg0 : kg;
@@ -182,6 +187,8 @@ export function FlangeWeightCalculator({ onEnquireClick }) {
         <Quantity label="Quantity" value={qty} onChange={setQty} />
       </div>
       <p aria-live="polite" className="tool-answer">
+        <Note>{note}</Note>
+        <Note>{typeNote}</Note>
         <strong>About {show(each)} kg each</strong>{n > 1 && <>, <strong>{kg(each * n)} kg for {n.toLocaleString('en-US')} pieces</strong></>}: {name}, {material.toLowerCase().startsWith('carbon') ? 'carbon steel' : material}, {standard}.
       </p>
       <p>Without bolts. The studs and nuts for one joint of this flange weigh about {kg(r.kgBolts)} kg; see the <a href="/flange-bolt-chart/">flange bolt chart</a>.</p>

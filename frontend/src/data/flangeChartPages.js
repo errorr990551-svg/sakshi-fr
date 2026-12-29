@@ -11,6 +11,7 @@ const UPDATED = '2026-12-29';
 const f150 = (nps) => flange('150', nps);
 const f300 = (nps) => flange('300', nps);
 const bolts = (r) => `${r.n} stud bolts of ${r.bolt} inch × ${r.studRf} mm`;
+const jump = (pairs) => pairs.map(([label, id]) => `[${label}](#${id})`).join(', ');
 const threeWeights = (r) => `about ${kg(r.kgWn)} kg as a weld neck, ${kg(r.kgSo)} kg as a slip-on and ${kg(r.kgBl)} kg as a blind`;
 
 // ---------- /flange-bolt-chart/ ----------
@@ -44,6 +45,7 @@ const boltPage = {
         h2: 'How Many Bolts Does a Flange Take, and Which Size?',
         paragraphs: [
           'Find the pipe size on the left and go across to the class. “8 × 5/8” means eight bolts of 5/8 inch. The number is always a multiple of four, and it is the same for every type of that size and class: weld neck, slip-on, blind, socket weld, threaded and lap joint.',
+          `Go straight to the bolt lengths: ${jump(CHART_CLASSES.map((c) => [`Class ${c}`, `class-${c}`]))}.`,
         ],
         table: boltMatrix(),
         bullets: [
@@ -58,7 +60,7 @@ const boltPage = {
           'The lengths are for two flanges of the same size and class with one gasket between them. Check the facing first, because a raised face joint and a ring joint need different studs. A machine bolt has a head and only one nut, so it is shorter than a stud. The last column is the weight of all studs for one joint, with two heavy hex nuts each.',
           'Anything else between the flanges makes the bolts longer. For a [spectacle blind](/flanges/spectacle-blind-flanges/), a [paddle blind or spacer](/flanges/paddle-blind-spacer-flanges/) or a wafer valve, add its thickness and the second gasket.',
         ],
-        subsections: CHART_CLASSES.map((cls) => ({ h3: `Class ${cls} Flange Bolts`, table: boltTable(cls) })),
+        subsections: CHART_CLASSES.map((cls) => ({ id: `class-${cls}`, h3: `Class ${cls} Flange Bolts`, table: boltTable(cls) })),
       },
       {
         h2: 'How Is the Stud Bolt Length Worked Out?',
@@ -67,7 +69,7 @@ const boltPage = {
           `Example, 4 inch Class 150 with a ${stud4.g} mm gasket: 2 × (${mm1(stud4.s)} + ${mm1(stud4.n)} + ${mm1(stud4.h)} + ${stud4.rf}) + ${stud4.g} = ${Math.round(stud4Length)} mm. The chart says ${f150('4').studRf} mm. The formula gives a theoretical length and the lengths in the chart are rounded, so order the chart length. Use the formula for joints that are not in a chart.`,
         ],
         figure: {
-          src: '/diagrams/flange-stud-length-4-inch-class-150.svg', width: 640, height: 656,
+          src: '/diagrams/flange-stud-length-4-inch-class-150.svg', width: 640, height: 657,
           alt: 'Section through one bolt of a 4 inch Class 150 flange joint: free thread, nut, flange, raised face and gasket add up to the stud length',
           caption: 'What makes up the length of a stud bolt: 4 inch Class 150, raised face. Drawn to scale from the figures on this page.',
         },
@@ -208,6 +210,7 @@ const weightPage = {
         h2: 'Flange Weight by Type, Size and Class',
         paragraphs: [
           'Each figure is for one flange in carbon steel with a raised face, without bolts. We calculated the weights from the minimum sizes in ASME B16.5, so a real flange usually weighs a little more. Class 400 is in the calculator above and in the Excel file.',
+          `Go straight to a table: ${jump([['weld neck', 'weld-neck'], ['slip-on', 'slip-on'], ['blind', 'blind'], ['26 to 60 inch, Series A', 'series-a'], ['Series B', 'series-b']])}.`,
         ],
         figure: {
           src: '/diagrams/flange-weight-by-type-4-inch.svg', width: 640, height: 291,
@@ -216,16 +219,19 @@ const weightPage = {
         },
         subsections: [
           {
+            id: 'weld-neck',
             h3: 'Weld Neck Flange Weight Chart',
             paragraphs: ['The bore fits Standard wall pipe in Class 150 and 300, Schedule 80 in Class 600 and 900, and Schedule 160 in Class 1500 and 2500. A thicker pipe means a smaller bore and a heavier flange. See also [weld neck flanges](/flanges/weld-neck-flanges/).'],
             table: weightTable('kgWn'),
           },
           {
+            id: 'slip-on',
             h3: 'Slip-On Flange Weight Chart',
             paragraphs: ['Threaded and socket weld flanges weigh about the same as a slip-on: in a published chart the three are equal in nine of ten rows. ASME B16.5 has no [slip-on flange](/flanges/slip-on-flanges/) in Class 1500 from 3 inch and none in Class 2500.'],
             table: weightTable('kgSo'),
           },
           {
+            id: 'blind',
             h3: 'Blind Flange Weight Chart',
             paragraphs: [`A [blind flange](/flanges/blind-flanges/) has no bore. In large sizes that makes it much heavier than the other types: at 24 inch Class 150 the blind weighs about ${kg(f150('24').kgBl)} kg and the weld neck ${kg(f150('24').kgWn)} kg.`],
             table: weightTable('kgBl'),
@@ -263,8 +269,8 @@ const weightPage = {
           'Up to 36 inch, Series A is always the heavier series. Class 300 turns around at 38 inch: from there Series B is usually heavier. In most sizes the two do not bolt to each other, so choose the series by the joint and not by the weight: see [Series A or Series B](/asme-b16-47-flange-dimensions/#series). The weld neck weights are for a pipe wall of 12.7 mm. A dash means that the standard has no flange of that size in that class.',
         ],
         subsections: [
-          { h3: 'Series A Weight Chart', table: largeWeightTable('A') },
-          { h3: 'Series B Weight Chart', table: largeWeightTable('B') },
+          { id: 'series-a', h3: 'Series A Weight Chart', table: largeWeightTable('A') },
+          { id: 'series-b', h3: 'Series B Weight Chart', table: largeWeightTable('B') },
         ],
       },
       {
@@ -341,9 +347,10 @@ const largePage = {
         paragraphs: [
           'Series A comes from the older standard MSS SP-44, Series B from API 605. Up to 36 inch, a Series A flange is the larger, heavier and stronger one, so it takes more load from the pipe. A Series B flange is lighter, costs less and has a smaller bolt circle.',
           `Do not take this as a rule for every size. In Class 300 from 38 inch up, Series B is the larger flange: at 38 inch it is ${b38.od} mm across, and Series A is ${a38.od} mm.`,
+          `Go straight to the tables: ${jump(['A', 'B'].flatMap((s) => ['150', '300', '600', '900'].map((c) => [`Series ${s} Class ${c}`, `${s.toLowerCase()}-${c}`])))}.`,
         ],
         figure: {
-          src: '/diagrams/asme-b16-47-series-a-b-36-inch.svg', width: 640, height: 561,
+          src: '/diagrams/asme-b16-47-series-a-b-36-inch.svg', width: 640, height: 567,
           alt: `36 inch Class 300 weld neck flanges in section: Series A ${a36x3.od} mm across with ${pair(a36x3)}, Series B ${b36x3.od} mm across with ${pair(b36x3)}`,
           caption: 'A 36 inch Class 300 weld neck flange in both series, to the same scale. Both have 32 bolts, but nothing else fits.',
         },
@@ -379,11 +386,11 @@ const largePage = {
       },
       {
         h2: 'ASME B16.47 Series A Flange Dimensions in mm',
-        subsections: ['150', '300', '600', '900'].map((cls) => ({ h3: `Series A, Class ${cls}`, table: largeTable('A', cls) })),
+        subsections: ['150', '300', '600', '900'].map((cls) => ({ id: `a-${cls}`, h3: `Series A, Class ${cls}`, table: largeTable('A', cls) })),
       },
       {
         h2: 'ASME B16.47 Series B Flange Dimensions in mm',
-        subsections: ['150', '300', '600', '900'].map((cls) => ({ h3: `Series B, Class ${cls}`, table: largeTable('B', cls) })),
+        subsections: ['150', '300', '600', '900'].map((cls) => ({ id: `b-${cls}`, h3: `Series B, Class ${cls}`, table: largeTable('B', cls) })),
       },
       {
         h2: 'Do Series A and Series B Flanges Ever Bolt Together?',

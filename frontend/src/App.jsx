@@ -330,24 +330,16 @@ function App({ path, route, Page }) {
         <Page standardData={resolvedRoute.data} onEnquireClick={handleOpenEnquiry} />
       )}
 
-      {resolvedRoute.type === 'chart-tool' && (
-        <Page onEnquireClick={handleOpenEnquiry} />
-      )}
-
-      {resolvedRoute.type === 'flange-chart' && (
+      {(resolvedRoute.type === 'chart-tool' || resolvedRoute.type === 'flange-chart') && (
         <Page slug={resolvedRoute.data.slug} onEnquireClick={handleOpenEnquiry} />
-      )}
-
-      {resolvedRoute.type === 'flange-dimension-chart' && (
-        <Page page={resolvedRoute.data} onEnquireClick={handleOpenEnquiry} />
       )}
 
       {resolvedRoute.type === 'export' && (
         <Page countryType={resolvedRoute.data.countryType} onEnquireClick={handleOpenEnquiry} />
       )}
 
-      {resolvedRoute.type === 'draft' && (
-        <Page page={resolvedRoute.data} products={resolvedRoute.products} categoryName={resolvedRoute.categoryName} />
+      {(resolvedRoute.type === 'draft' || resolvedRoute.type === 'flange-dimension-chart') && (
+        <Page page={resolvedRoute.data} products={resolvedRoute.products} categoryName={resolvedRoute.categoryName} onEnquireClick={handleOpenEnquiry} />
       )}
 
       {resolvedRoute.type === 'ep-spec' && (

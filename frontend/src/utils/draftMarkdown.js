@@ -17,7 +17,8 @@ const cells = (row) => row.trim().replace(/^\||\|$/g, '').split('|').map((c) => 
 const isTableSep = (line) => /^\|(\s*:?-+:?\s*\|)+\s*$/.test(line || '');
 const LIST = { ul: /^- (.*)$/, ol: /^\d+\. (.*)$/ };
 
-export function draftToHtml(md) {
+// `compact` gives tables with more than six columns the light chart style (.chart-table), so all columns fit on a desktop.
+export function draftToHtml(md, { compact = false } = {}) {
   const lines = md.replace(/\r\n?/g, '\n').split('\n');
   const out = [];
   let i = 0;
@@ -35,9 +36,11 @@ export function draftToHtml(md) {
       const rows = [];
       for (i += 2; i < lines.length && lines[i].startsWith('|'); i++) rows.push(cells(lines[i]));
       // A wide table scrolls sideways inside its own box on a phone instead of widening the page
-      out.push('<div class="table-responsive" tabindex="0"><table class="tech-table">'
+      const dense = compact && head.length > 6;
+      const first = dense ? ['<th scope="row">', '</th>'] : ['<td>', '</td>'];
+      out.push(`<div class="table-responsive${dense ? ' chart-table' : ''}" tabindex="0"><table class="tech-table">`
         + `<thead><tr>${head.map((h) => `<th scope="col">${inline(h)}</th>`).join('')}</tr></thead>`
-        + `<tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody>`
+        + `<tbody>${rows.map((r) => `<tr>${r.map((c, k) => (k ? `<td>${inline(c)}</td>` : first.join(inline(c)))).join('')}</tr>`).join('')}</tbody>`
         + '</table></div>');
       continue;
     }

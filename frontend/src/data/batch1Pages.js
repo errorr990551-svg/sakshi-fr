@@ -41,6 +41,7 @@ export const BATCH1_PAGES = {
     categorySlug: 'electropolished-pipe-fittings',
   },
   '/flange-dimension-chart/': {
+    type: 'flange-dimension-chart', // the draft plus the size finder, drawing and hub tables (FlangeDimensionPage.jsx)
     file: 'flange-dimension-chart',
     title: 'ASME B16.5 Flange Dimensions Chart, Class 150 to 2500',
     description: 'ASME B16.5 flange dimensions chart in mm for Class 150, 300, 600, 900, 1500 and 2500: outside diameter, bolt circle, bolt holes, thickness and RF diameter.',

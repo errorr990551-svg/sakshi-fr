@@ -331,7 +331,15 @@ function App({ path, route, Page }) {
       )}
 
       {resolvedRoute.type === 'chart-tool' && (
-        <Page toolType={resolvedRoute.data.toolType} onEnquireClick={handleOpenEnquiry} />
+        <Page onEnquireClick={handleOpenEnquiry} />
+      )}
+
+      {resolvedRoute.type === 'flange-chart' && (
+        <Page slug={resolvedRoute.data.slug} onEnquireClick={handleOpenEnquiry} />
+      )}
+
+      {resolvedRoute.type === 'flange-dimension-chart' && (
+        <Page page={resolvedRoute.data} onEnquireClick={handleOpenEnquiry} />
       )}
 
       {resolvedRoute.type === 'export' && (
@@ -357,7 +365,7 @@ function App({ path, route, Page }) {
       )}
 
       {/* Call To Action Banner */}
-      {resolvedRoute.type !== 'contact-us' && resolvedRoute.type !== 'draft' && resolvedRoute.type !== 'product' && resolvedRoute.type !== 'market-city' && resolvedRoute.type !== 'maharashtra-city' && resolvedRoute.type !== 'home' && resolvedRoute.type !== 'about' && resolvedRoute.type !== 'tamil-nadu-hub' && resolvedRoute.type !== 'karnataka-hub' && resolvedRoute.type !== 'gujarat-hub' && resolvedRoute.type !== 'telangana-hub' && resolvedRoute.type !== 'west-bengal-hub' && resolvedRoute.type !== 'madhya-pradesh-hub' && resolvedRoute.type !== 'andhra-pradesh-hub' && (
+      {resolvedRoute.type !== 'contact-us' && resolvedRoute.type !== 'draft' && resolvedRoute.type !== 'flange-dimension-chart' && resolvedRoute.type !== 'product' && resolvedRoute.type !== 'market-city' && resolvedRoute.type !== 'maharashtra-city' && resolvedRoute.type !== 'home' && resolvedRoute.type !== 'about' && resolvedRoute.type !== 'tamil-nadu-hub' && resolvedRoute.type !== 'karnataka-hub' && resolvedRoute.type !== 'gujarat-hub' && resolvedRoute.type !== 'telangana-hub' && resolvedRoute.type !== 'west-bengal-hub' && resolvedRoute.type !== 'madhya-pradesh-hub' && resolvedRoute.type !== 'andhra-pradesh-hub' && (
         <section className="cta-sec section-padding">
           <div className="container">
             <div className="cta-grid">

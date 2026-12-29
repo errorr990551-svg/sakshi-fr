@@ -1,4 +1,5 @@
 import { handleLinkClick, withSlash } from '../utils/router';
+import ChartTable from './ChartTable';
 
 // Renders "[anchor](/path/)" markup inside guide text as internal links; "[anchor](#id)" jumps within the page.
 function RichText({ text }) {
@@ -51,7 +52,7 @@ function Block({ block }) {
           <figcaption style={{ color: 'var(--text-secondary)', fontSize: '0.85rem', marginTop: '0.5rem' }}>{block.figure.caption}</figcaption>
         </figure>
       )}
-      {block.table && <Table table={block.table} />}
+      {block.table && (block.table.dense ? <ChartTable table={block.table} /> : <Table table={block.table} />)}
       {block.bullets && (
         <ul style={{ color: 'var(--text-secondary)', lineHeight: 1.75, paddingLeft: '1.25rem', marginBottom: '1rem' }}>
           {block.bullets.map((b, i) => <li key={i} style={{ marginBottom: '0.4rem' }}><RichText text={b} /></li>)}
@@ -74,6 +75,8 @@ const STANDARDS = [
   [/\bB31\.3\b/, 'https://www.asme.org/codes-standards/find-codes-standards/b31-3-process-piping', 'ASME B31.3: Process Piping (ASME)'],
   // ASME pages opened and checked 2026-11-28
   [/\bB16\.5\b/, 'https://www.asme.org/codes-standards/find-codes-standards/b16-5-pipe-flanges-flanged-fittings-nps-1-2-nps-24-metric-inch-standard', 'ASME B16.5: Pipe Flanges and Flanged Fittings, NPS 1/2 through NPS 24 (ASME)'],
+  // ASME page opened and checked 2026-12-29
+  [/\bB16\.47\b/, 'https://www.asme.org/codes-standards/find-codes-standards/b16-47-large-diameter-steel-flanges-nps-26-nps-60-metric-inch-standard', 'ASME B16.47: Large Diameter Steel Flanges, NPS 26 through NPS 60 (ASME)'],
   [/\bB16\.9\b/, 'https://www.asme.org/codes-standards/find-codes-standards/b16-9-factory-made-wrought-buttwelding-fittings', 'ASME B16.9: Factory-Made Wrought Buttwelding Fittings (ASME)'],
   [/\bB16\.36\b/, 'https://www.asme.org/codes-standards/find-codes-standards/b16-36-orifice-flanges', 'ASME B16.36: Orifice Flanges (ASME)'],
   [/\bB16\.48\b/, 'https://www.asme.org/codes-standards/find-codes-standards/b16-48-line-blanks', 'ASME B16.48: Line Blanks (ASME)'],

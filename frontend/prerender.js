@@ -15,6 +15,7 @@ import { CERT_FAQS, MARKET_FAQS } from './src/data/trustPages.js';
 import { gradePages, standardPages } from './src/data/seo_master_data.js';
 import { PHONE, EMAIL, GBP, localBusinessSchema } from './src/data/business.js';
 import { EP_PROCESS_VIDEO } from './src/data/videos.js';
+import { FLANGE_CHART_PAGES, pageCrumbs } from './src/data/flangeChartPages.js';
 import { BATCH1_PAGES } from './src/data/batch1Pages.js';
 import { draftFaqs } from './src/utils/draftMarkdown.js';
 
@@ -172,10 +173,9 @@ async function runPrerender() {
     { url: `${BASE_URL}/asme-b16-5-flanges/`, type: 'standard', slug: 'asme-b16-5-flanges', title: 'ASME B16.5 Flanges Manufacturer in Mumbai | Sakshi Forge', description: 'ASME B16.5 flanges in A182 F304/F304L/F316/F316L: classes and sizes the standard covers, rating by material group, RFQ list. 3.1 MTC, quote in 30 min.', data: null },
     { url: `${BASE_URL}/astm-a105-flanges/`, type: 'standard', slug: 'astm-a105-flanges', title: 'ASTM A105 Carbon Steel Flanges Manufacturer', description: 'ASTM A105 carbon steel forged flanges from Sakshi Forge: weld neck, slip-on, blind and socket weld flanges to ASME B16.5 dimensions.', data: null },
     { url: `${BASE_URL}/astm-a270-sanitary-tube/`, type: 'standard', slug: 'astm-a270-sanitary-tube', title: 'ASTM A270 Sanitary Tubes | EP & BA Finish', description: 'ASTM A270 sanitary stainless steel tubing in 304L and 316L with electropolished (EP) and bright annealed (BA) finishes for food, dairy and pharma lines.', data: null },
-    { url: `${BASE_URL}/flange-dimension-chart/`, type: 'chart-tool', slug: 'flange-dimension-chart', title: 'ASME B16.5 Class 150 Flange Dimensions in mm', description: 'ASME B16.5 Class 150 flange dimensions in mm, NPS 1/2 to 12: outside diameter, bolt circle, bolt holes and hole size. NPS 2 is 152 mm OD, 4 holes.', data: { toolType: 'flange-dimension-chart' } },
-    { url: `${BASE_URL}/flange-weight-chart/`, type: 'chart-tool', slug: 'flange-weight-chart', title: 'Flange Weight Chart: Class 150, 300 & 600', description: 'Approximate weights in kg of ASME B16.5 flanges in Class 150, 300 and 600, NPS 1/2 to 12, for comparing sizes and planning freight.', data: { toolType: 'flange-weight-chart' } },
-    { url: `${BASE_URL}/flange-bolt-chart/`, type: 'chart-tool', slug: 'flange-bolt-chart', title: 'Flange Bolt Chart: Class 150 Bolt Size & Qty', description: 'ASME B16.5 Class 150 flange bolt chart: number of bolts and bolt diameter for NPS 1/2 to 12, and what decides stud length and torque.', data: { toolType: 'flange-bolt-chart' } },
-    { url: `${BASE_URL}/pipe-schedule-chart/`, type: 'chart-tool', slug: 'pipe-schedule-chart', title: 'Pipe Schedule Chart: Sch 5S-XXS', description: 'Pipe schedule chart: OD and wall thickness in mm for Sch 5S, 10S, 40S, 80S, 40, 80, 160 and XXS, NPS 1/2 to 12, per ASME B36.10M and B36.19M.', data: { toolType: 'pipe-schedule-chart' } },
+    { url: `${BASE_URL}/flange-dimension-chart/`, type: 'draft', slug: 'flange-dimension-chart', data: null }, // title and description: batch1Pages.js
+    ...Object.entries(FLANGE_CHART_PAGES).map(([slug, { title, description }]) => ({ url: `${BASE_URL}/${slug}/`, type: 'flange-chart', slug, title, description, data: null })),
+    { url: `${BASE_URL}/pipe-schedule-chart/`, type: 'chart-tool', slug: 'pipe-schedule-chart', title: 'Pipe Schedule Chart: Sch 5S-XXS', description: 'Pipe schedule chart: OD and wall thickness in mm for Sch 5S, 10S, 40S, 80S, 40, 80, 160 and XXS, NPS 1/2 to 12, per ASME B36.10M and B36.19M.', data: null },
     { url: `${BASE_URL}/flange-exporter-usa/`, type: 'export', slug: 'flange-exporter-usa', title: 'Indian Flange & Fittings Exporter to USA', description: 'Sakshi Forge exports ASME B16.5 flanges, forged fittings and stainless steel pipe fittings from India to buyers in the USA, with full material traceability.', data: { countryType: 'usa' } },
     { url: `${BASE_URL}/flange-supplier-uae/`, type: 'export', slug: 'flange-supplier-uae', title: 'Flange & Pipe Fittings Supplier to UAE', description: 'Sakshi Forge supplies flanges, forged fittings and stainless steel pipe fittings from India to oil, gas and process plants across the UAE.', data: { countryType: 'uae' } },
     { url: `${BASE_URL}/flange-supplier-saudi-arabia/`, type: 'export', slug: 'flange-supplier-saudi-arabia', title: 'Flange Supplier to Saudi Arabia', description: 'Sakshi Forge supplies ASME flanges, forged fittings and stainless steel pipe fittings from India to industrial and oil and gas projects in Saudi Arabia.', data: { countryType: 'saudi-arabia' } },
@@ -533,15 +533,17 @@ async function runPrerender() {
       }
     }
 
-    if (route.type === 'draft') {
-      const page = rendered.route.data;
+    if (route.type === 'draft' || route.type === 'flange-chart') {
+      const draft = route.type === 'draft';
+      const crumbs = draft ? rendered.route.data.crumbs : pageCrumbs(route.slug);
+      const faqs = draft ? draftFaqs(rendered.route.data.md) : FLANGE_CHART_PAGES[route.slug].guide.faqs;
       schemasGraph.push({
         "@type": "BreadcrumbList",
-        "itemListElement": [{ name: 'Home', url: '/' }, ...page.crumbs].map((c, i) => ({ "@type": "ListItem", "position": i + 1, "name": c.name, "item": `${BASE_URL}${c.url}` }))
+        "itemListElement": [{ name: 'Home', url: '/' }, ...crumbs].map((c, i) => ({ "@type": "ListItem", "position": i + 1, "name": c.name, "item": `${BASE_URL}${c.url}` }))
       });
       schemasGraph.push({
         "@type": "FAQPage",
-        "mainEntity": draftFaqs(page.md).map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
+        "mainEntity": faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
       });
     }
 

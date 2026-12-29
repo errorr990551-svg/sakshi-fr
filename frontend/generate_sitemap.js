@@ -47,6 +47,7 @@ const newPages = [
   'flange-dimension-chart',
   'flange-weight-chart',
   'flange-bolt-chart',
+  'asme-b16-47-flange-dimensions',
   'pipe-schedule-chart',
   'flange-exporter-usa',
   'flange-supplier-uae',

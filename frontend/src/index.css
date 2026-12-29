@@ -2805,6 +2805,41 @@ nav {
   background-color: rgba(255, 193, 7, 0.03);
 }
 
+/* Flange charts (ChartTable.jsx): many short columns. The size column and the caption stay in view while the rest scrolls. */
+.chart-table { container-type: inline-size; margin: 1.25rem 0 1.75rem; }
+.chart-table .tech-table { display: table; max-width: none; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.chart-table caption { position: sticky; left: 0; max-width: 100cqw; padding: 0.75rem 0.8rem; text-align: left; color: var(--text-secondary); }
+.chart-table .tech-table th, .chart-table .tech-table td { padding: 0.5rem 0.8rem; white-space: nowrap; }
+.chart-table .tech-table thead th { white-space: normal; text-transform: none; letter-spacing: 0; vertical-align: bottom; line-height: 1.3; }
+.chart-table .tech-table th:first-child { position: sticky; left: 0; z-index: 1; background-color: var(--bg-dark-700); }
+.chart-table .tech-table tbody th { color: var(--text-primary); border-bottom: 1px solid rgba(255, 255, 255, 0.05); font-size: 0.9rem; letter-spacing: 0; }
+.chart-table .tech-table tbody tr:last-child th { border-bottom: none; }
+
+/* Size finders and calculators on the flange chart pages (FlangeTools.jsx) */
+.flange-tool { background-color: var(--bg-dark-800); border: 1px solid var(--border-color); border-radius: 12px; padding: 1.5rem; margin: 2rem 0; }
+.flange-tool h2 { margin: 0 0 0.75rem; font-size: 1.5rem; }
+.flange-tool h3 { margin: 0 0 0.75rem; font-size: 1.15rem; }
+.flange-tool p { margin-bottom: 1rem; color: #cbd5e1; line-height: 1.7; }
+.flange-tool .chart-table { margin: 1rem 0; }
+.flange-tool svg { width: 100%; height: auto; display: block; }
+.tool-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 1rem; margin-bottom: 1.25rem; }
+.tool-fields label { display: block; margin-bottom: 0.4rem; font-size: 0.85rem; font-weight: 600; color: var(--text-secondary); }
+.tool-fields select, .tool-fields input { width: 100%; min-height: 46px; padding: 0.6rem 0.8rem; font: inherit; color: var(--text-primary); background-color: var(--bg-dark-700); border: 1px solid var(--border-color); border-radius: 6px; }
+.tool-answer { font-size: 1.1rem; }
+.tool-split { display: grid; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); gap: 1.75rem; align-items: start; margin-top: 1.25rem; }
+.tool-picks { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.75rem; }
+.tool-picks button { min-height: 40px; min-width: 48px; padding: 0.35rem 0.7rem; font: inherit; font-size: 0.9rem; font-weight: 600; color: var(--text-primary); background-color: var(--bg-dark-700); border: 1px solid var(--border-color); border-radius: 6px; cursor: pointer; }
+.tool-picks button[aria-pressed="true"] { color: #000; background-color: var(--primary-yellow); border-color: var(--primary-yellow); }
+.tool-facts > div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.5rem 0; border-bottom: 1px solid var(--border-color); }
+.tool-facts dt { color: var(--text-secondary); }
+.tool-facts dd { margin: 0; text-align: right; color: var(--text-primary); }
+.tool-files { list-style: none; padding: 0; margin: 0; }
+.tool-files li { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin-bottom: 0.75rem; color: var(--text-secondary); }
+@media (max-width: 768px) {
+  .flange-tool { padding: 1.1rem 0.9rem; }
+  .tool-split { grid-template-columns: minmax(0, 1fr); }
+}
+
 /* Screen reader only utility for accessible form labels */
 .sr-only {
   position: absolute;

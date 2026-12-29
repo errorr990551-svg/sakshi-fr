@@ -95,7 +95,7 @@ function matchRoute(currentPath) {
   // Batch 1 pages: the reviewed draft replaces the template page at the same URL
   const batch1 = BATCH1_PAGES[`${cleanPath}/`];
   if (batch1) {
-    return { type: 'draft', data: { url: `${cleanPath}/`, ...batch1, md: BATCH1_MD[`./content/batch1/${batch1.file}.md`] } };
+    return { type: batch1.type || 'draft', data: { url: `${cleanPath}/`, ...batch1, md: BATCH1_MD[`./content/batch1/${batch1.file}.md`] } };
   }
   if (cleanPath === '/about-us' || cleanPath === '/about') {
     return { type: 'about', data: null };
@@ -171,9 +171,11 @@ function matchRoute(currentPath) {
   }
 
   // Check chart tool slugs
-  if (['/flange-dimension-chart', '/flange-weight-chart', '/flange-bolt-chart', '/pipe-schedule-chart'].includes(cleanPath)) {
-    const toolType = cleanPath.substring(1);
-    return { type: 'chart-tool', data: { toolType, slug: toolType } };
+  if (cleanPath === '/pipe-schedule-chart') {
+    return { type: 'chart-tool', data: { slug: 'pipe-schedule-chart' } };
+  }
+  if (['/flange-weight-chart', '/flange-bolt-chart', '/asme-b16-47-flange-dimensions'].includes(cleanPath)) {
+    return { type: 'flange-chart', data: { slug: cleanPath.substring(1) } };
   }
 
   // Check export slugs
@@ -394,7 +396,8 @@ function buildSitemapGroups() {
     link('Metal Weight Calculator', '/weight-calculator/'),
     link('Procurement Tools', '/procurement-tools/'),
     link('Flange Dimension Chart', '/flange-dimension-chart/'), link('Flange Weight Chart', '/flange-weight-chart/'),
-    link('Flange Bolt Chart', '/flange-bolt-chart/'), link('Pipe Schedule Chart', '/pipe-schedule-chart/'),
+    link('Flange Bolt Chart', '/flange-bolt-chart/'), link('ASME B16.47 Flange Dimensions', '/asme-b16-47-flange-dimensions/'),
+    link('Pipe Schedule Chart', '/pipe-schedule-chart/'),
   ]);
   const exportPages = links([
     link('Flange Exporter USA', '/flange-exporter-usa/'), link('Flange Supplier UAE', '/flange-supplier-uae/'),

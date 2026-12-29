@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import Breadcrumbs from './Breadcrumbs';
 import RfqForm from './RfqForm';
 import ProcessVideo from './ProcessVideo';
@@ -7,12 +8,22 @@ import { draftToHtml, draftH1 } from '../utils/draftMarkdown';
 
 // Batch 1 pages (src/data/batch1Pages.js): the owner-reviewed draft exactly as written, its quote form,
 // then what the page already had besides its copy (the EP process video, a category's product cards).
-export default function DraftPage({ page, products = [], categoryName = '' }) {
+// `inserts` (FlangeDimensionPage) puts extra blocks before the draft's "## heading" of the same name; `end` follows the text.
+export default function DraftPage({ page, products = [], categoryName = '', inserts = null, end = null }) {
+  const article = { className: 'container blog-content-body draft-body', style: { maxWidth: '960px' } };
   return (
     <div style={{ backgroundColor: 'var(--bg-dark-900)', color: 'var(--text-primary)', paddingTop: '5.5rem' }}>
       <Breadcrumbs items={page.crumbs} />
       <section style={{ padding: '2rem 0 1rem' }}>
-        <article className="container blog-content-body draft-body" style={{ maxWidth: '960px' }} dangerouslySetInnerHTML={{ __html: draftToHtml(page.md) }} />
+        {!inserts ? <article {...article} dangerouslySetInnerHTML={{ __html: draftToHtml(page.md) }} /> : (
+          <article {...article}>
+            {page.md.split(/^(?=## )/m).map((part) => {
+              const heading = part.match(/^#+ (.+)/)[1].trim();
+              return <Fragment key={heading}>{inserts[heading]}<div dangerouslySetInnerHTML={{ __html: draftToHtml(part) }} /></Fragment>;
+            })}
+            {end}
+          </article>
+        )}
       </section>
       <section id="quote-form" aria-label="Quote form" style={{ padding: '0 0 4rem' }}>
         <div className="container" style={{ maxWidth: '960px' }}>

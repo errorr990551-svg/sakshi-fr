@@ -21,7 +21,7 @@ const stud4 = { s: BOLTS['5/8'].mm / 3, n: BOLTS['5/8'].mm, h: f150('4').t, rf: 
 const stud4Length = 2 * (stud4.s + stud4.n + stud4.h + stud4.rf) + stud4.g;
 
 const boltPage = {
-  title: 'Flange Bolt Chart: Bolt Size, Number & Length, Class 150–2500',
+  title: 'Flange Bolt Chart: Size, Number & Length, Class 150 to 2500',
   description: 'Flange bolt size chart for ASME B16.5 Class 150 to 2500, 1/2 to 24 inch: number of bolts, diameter, stud length in mm, spanner size, torque and weight.',
   breadcrumb: 'Flange Bolt Chart',
   h1: 'Flange Bolt Chart: Number, Size and Length of Bolts, Class 150 to 2500',
@@ -201,6 +201,7 @@ const weightPage = {
       `${WERMAC}/flanges/weightchart_asme_b16-5.html`,
       `${ETB}/steel-pipes-dimensions-d_43.html`,
       'https://law.resource.org/pub/us/cfr/ibr/inc/ansi/mss.sp-44.2010.pdf',
+      'https://law.resource.org/pub/us/cfr/ibr/inc/ansi/mss.sp-51.2012.pdf',
       'https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-625.pdf',
       'https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-c-276.pdf',
       'https://www.specialmetals.com/documents/technical-bulletins/monel-alloy-400.pdf',
@@ -274,10 +275,11 @@ const weightPage = {
         ],
       },
       {
-        h2: 'Light or Heavy 300# Flange: What Is the Difference?',
+        h2: 'Light Weight or Heavy Weight 300# Flange: What Is the Difference?',
         paragraphs: [
           `ASME B16.5 has only one minimum thickness for each size and class. It has no light version. If a seller offers a “light” 300# flange, measure the thickness at the rim, without the raised face. A 4 inch Class 300 flange must be at least ${mm1(f300('4').t)} mm thick there.`,
           'Our weights already use the minimum sizes. So a blind or slip-on flange that is clearly lighter than the chart is probably too thin. For a weld neck, check the bore first, because a thin pipe schedule makes it lighter.',
+          `One light flange has its own standard: Class 150LW (light weight) in stainless steel, to MSS SP-51. It has the outside diameter and bolt circle of a Class 150 flange, so it fits. But it is thinner, 17.5 mm instead of ${mm1(f150('4').t)} mm at 4 inch, and rated for only 6.9 bar at up to 38 °C. A Class 150 flange in F316 is rated for 19.0 bar: see [flange pressure ratings](/blog/asme-b16-5-flange-dimensions-pressure-ratings/). Take 150LW only when the drawing asks for it.`,
         ],
       },
       {

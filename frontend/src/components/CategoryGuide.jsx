@@ -114,6 +114,7 @@ const SOURCE_TITLES = {
   'https://www.engineeringtoolbox.com/flanges-bolts-dimensions-d_464.html': 'ASME B16.5 flanges and bolt dimensions (Engineering ToolBox)',
   'https://www.engineeringtoolbox.com/steel-pipe-flanges-d_354.html': 'Steel pipe flange standards, with AWWA C207 (Engineering ToolBox)',
   'https://law.resource.org/pub/us/cfr/ibr/inc/ansi/mss.sp-44.2010.pdf': 'MSS SP-44-2010: Steel pipeline flanges, full text (Public.Resource.Org)',
+  'https://law.resource.org/pub/us/cfr/ibr/inc/ansi/mss.sp-51.2012.pdf': 'MSS SP-51-2012: Class 150LW corrosion resistant flanges, full text (Public.Resource.Org)',
   'https://my.fike.com/phoenix/api/files/download/?did=6411': 'Fike Technical Bulletin TB8106 (May 2019): ASME B16.5 (2017) pressure-temperature ratings, 316 (Group 2.2) and 304 (Group 2.1)',
   'https://www.wermac.org/flanges/flanges_pressure-temperature-ratings_astm_asme.html': 'Flanges: pressure-temperature ratings, ASTM and ASME (Wermac)',
   'https://www.wermac.org/flanges/marking_requirements_flanges_fittings_pipes_valves_fasteners.html': 'Marking requirements for flanges, fittings, pipes, valves and fasteners (Wermac)',

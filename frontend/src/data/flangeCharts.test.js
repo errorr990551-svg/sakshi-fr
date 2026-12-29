@@ -48,7 +48,7 @@ test('Series A and B: which is larger and where they bolt together, as the B16.4
 test('chart page texts: title and description length, no phone number, no unfinished value', () => {
   for (const [slug, p] of Object.entries(FLANGE_CHART_PAGES)) {
     const text = JSON.stringify(p);
-    assert.ok(p.title.length <= 65 && p.description.length >= 70 && p.description.length <= 160, slug);
+    assert.ok(p.title.length <= 60 && p.description.length >= 70 && p.description.length <= 160, slug);
     assert.doesNotMatch(text, /undefined|NaN|tel:|wa\.me|\+91/, slug);
     for (const s of p.guide.sections) for (const b of [s, ...(s.subsections || [])]) if (b.table) assert.equal(new Set(b.table.rows.map((r) => r[0])).size, b.table.rows.length, `${slug}: ${b.table.caption}`);
   }

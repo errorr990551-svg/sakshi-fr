@@ -97,11 +97,11 @@ const boltPage = {
         h2: 'Flange Bolt Torque Chart in Nm',
         paragraphs: [
           'A torque is only right for its own conditions. This table is for studs tightened to half of their yield strength, with lubricant on the thread and on the nut face (nut factor K = 0.16) and a spiral wound gasket filled with graphite or PTFE. If the gasket maker or your plant gives another value, use that one.',
-          'The formula behind it is T = K × d × F: nut factor, bolt diameter and bolt load. We worked out every value again with this formula, plus 10 % for the load that a bolt loses in the first day. Our results agree with the published tables within about 1 %.',
+          'The formula behind it is T = K × d × F: nut factor, bolt diameter and bolt load. We worked out every value again with this formula, plus 10% for the load that a bolt loses in the first day. Our results agree with the published tables within about 1%.',
         ],
         table: {
           caption: 'Torque in Nm for lubricated studs: ASTM A193 B7 in three steps, stainless B8 Class 2 final value',
-          head: ['Bolt (inch)', 'B7, step 1 (30 %)', 'B7, step 2 (70 %)', 'B7, final (100 %)', 'B8 Class 2, final'],
+          head: ['Bolt (inch)', 'B7, step 1 (30%)', 'B7, step 2 (70%)', 'B7, final (100%)', 'B8 Class 2, final'],
           rows: boltSizes.filter((s) => BOLTS[s].b7[2]).map((s) => [s, ...[...BOLTS[s].b7, BOLTS[s].b8[2]].map((v) => (v ? kg0(v) : '–'))]),
           dense: true,
         },
@@ -121,7 +121,7 @@ const boltPage = {
           rows: [
             ['−29 to 427 °C', 'Carbon steel, ASTM A105', 'ASTM A193 B7', 'ASTM A194 2H'],
             ['−46 to −30 °C', 'Low-temperature steel, ASTM A350 LF2', 'ASTM A320 L7', 'ASTM A194 7'],
-            ['−101 to −47 °C', '3.5 % nickel steel, ASTM A350 LF3', 'ASTM A320 L7', 'ASTM A194 7'],
+            ['−101 to −47 °C', '3.5% nickel steel, ASTM A350 LF3', 'ASTM A320 L7', 'ASTM A194 7'],
             ['−195 to 102 °C', 'Stainless steel, ASTM A182 F304, F304L, F316, F316L, F321, F347', 'ASTM A320 B8 Class 2', 'ASTM A194 8A'],
             ['428 to 537 °C', 'Alloy steel, ASTM A182 F11, F22', 'ASTM A193 B16', 'ASTM A194 2H'],
             ['538 to 648 °C', 'Alloy steel, ASTM A182 F11, F22', 'ASTM A193 B8 Class 1', 'ASTM A194 8A'],
@@ -227,7 +227,7 @@ const weightPage = {
           {
             id: 'slip-on',
             h3: 'Slip-On Flange Weight Chart',
-            paragraphs: ['Threaded and socket weld flanges weigh about the same as a slip-on: in a published chart the three are equal in nine of ten rows. ASME B16.5 has no [slip-on flange](/flanges/slip-on-flanges/) in Class 1500 from 3 inch and none in Class 2500.'],
+            paragraphs: ['Threaded and socket weld flanges weigh about the same as a slip-on: in a published chart the three are equal in 109 of 122 rows. ASME B16.5 has no [slip-on flange](/flanges/slip-on-flanges/) in Class 1500 from 3 inch and none in Class 2500.'],
             table: weightTable('kgSo'),
           },
           {
@@ -242,7 +242,7 @@ const weightPage = {
         h2: 'How Did We Work Out These Weights?',
         paragraphs: [
           'We took the sizes on our [flange dimension chart](/flange-dimension-chart/) and added up the volume of the ring, the hub and the raised face. We took out the bore and the bolt holes and multiplied by 7,850 kg/m³, the density of carbon steel. The hub is counted as a cone.',
-          `Then we compared the result with a published weight chart. For flanges over 5 kg, the average difference for weld necks is less than 10 % in every class. For slip-on and blind flanges the published weights are 6 to 17 % higher on average. Some large flanges differ more: a 24 inch Class 900 weld neck is ${kg0(flange('900', '24').kgWn)} kg here and 948 kg there. For lifting and freight, ask for the actual weight.`,
+          `Then we compared the result with a published weight chart. For flanges over 5 kg, the average difference for weld necks is less than 10% in every class. For slip-on and blind flanges the published weights are 6 to 17% higher on average. Some large flanges differ more: a 24 inch Class 900 weld neck is ${kg0(flange('900', '24').kgWn)} kg here and 948 kg there. For lifting and freight, ask for the actual weight.`,
         ],
         table: {
           caption: 'Our calculated weights and a published chart (Wermac), in kg',
@@ -257,8 +257,8 @@ const weightPage = {
           `Multiply the weight in the chart by the factor of the material. Example: a 4 inch Class 150 weld neck in 316L weighs ${mm1(wn4)} × ${factor(8).toFixed(3)} = ${mm1(wn4 * factor(8))} kg.`,
         ],
         table: {
-          caption: 'Density and weight factor against carbon steel',
-          head: ['Material', 'Density, kg/dm³', 'Factor', '4 inch Class 150 weld neck, kg'],
+          caption: 'Density and weight factor against carbon steel, with a 4 inch Class 150 weld neck as the example',
+          head: ['Material', 'Density, kg/dm³', 'Factor', 'Example, kg'],
           rows: MATERIALS.map(([m, d]) => [m, d.toFixed(2), factor(d).toFixed(3), mm1(wn4 * factor(d))]),
           dense: true,
         },

@@ -587,14 +587,14 @@ ${cta('Need flanges to a piping class?', 'Send the flange type, size, class, fac
 <h2>3. Flange Facings: RF, FF and RTJ</h2>
 <p>The facing is the part of the flange the gasket sits on. It must suit the gasket.</p>
 <ul>
-<li><strong>Raised face (RF).</strong> The most common facing. The gasket sits on a raised ring inside the bolt circle, which concentrates the bolt load on the gasket. It is used with spiral wound and sheet gaskets. On a 6-inch Class 150 flange the raised face is 1.6 mm high.</li>
+<li><strong>Raised face (RF).</strong> The most common facing. The gasket sits on a raised ring inside the bolt circle, which concentrates the bolt load on the gasket. It is used with spiral wound and sheet gaskets. On a 6-inch Class 150 flange the raised face is 1.5 mm high.</li>
 <li><strong>Flat face (FF).</strong> The face is flat across its full width. It is used against flat-faced equipment flanges, with a full-face gasket, so the mating flange is not bent when the bolts are tightened.</li>
 <li><strong>Ring type joint (RTJ).</strong> A machined groove holds a solid metal ring gasket. It is used at high pressure and temperature, typically Class 600 and above.</li>
 </ul>
 <p>Never bolt a raised face flange to a flat-faced cast flange without checking with the equipment maker, and never fit an RTJ ring into a raised face. State the facing and the gasket type on the order, because the facing finish is machined to suit the gasket.</p>
 
 <h2>4. Pressure Classes: ASME B16.5 vs ASME B16.47</h2>
-<p>ASME B16.5 is the standard for pipe flanges and flanged fittings up to NPS 24. Larger flanges are covered by ASME B16.47, which has two series that do not bolt to each other.</p>
+<p>ASME B16.5 is the standard for pipe flanges and flanged fittings up to NPS 24. Larger flanges are covered by ASME B16.47, which has two series with different sizes: see the <a href="/asme-b16-47-flange-dimensions/">ASME B16.47 dimension tables</a>.</p>
 <table>
 <thead><tr><th></th><th>ASME B16.5</th><th>ASME B16.47</th></tr></thead>
 <tbody>

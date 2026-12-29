@@ -177,7 +177,7 @@ export default function WeightCalculatorPage({ onEnquireClick }) {
             Metal <span>Weight Calculator</span>
           </h1>
           <p style={{ color: 'var(--text-secondary)', maxWidth: '700px', margin: '0 auto', fontSize: '1.1rem', lineHeight: '1.6' }}>
-            Quickly calculate the theoretical weight of stainless steel pipes, round bars, sheets, plates, and flanges in various grades instantly.
+            Quickly calculate the theoretical weight of stainless steel pipes, round bars, sheets, plates, and flanges in various grades instantly. For an ASME flange by size and class, use the <a href="/flange-weight-chart/" onClick={(e) => handleLinkClick(e, '/flange-weight-chart/')} style={{ color: 'var(--primary-yellow)', textDecoration: 'underline' }}>flange weight calculator</a>.
           </p>
         </div>
       </section>
@@ -316,6 +316,9 @@ export default function WeightCalculatorPage({ onEnquireClick }) {
                         <label htmlFor="weight-calculator-field-12" style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '0.4rem' }}>Thickness - mm</label>
                         <input id="weight-calculator-field-12" type="number" step="any" required placeholder="e.g. 18" value={dimensions.thickness} onChange={(e) => handleInputChange('thickness', e.target.value)} style={{ width: '100%', padding: '0.8rem', backgroundColor: 'var(--bg-dark-700)', border: '1px solid var(--border-color)', borderRadius: '6px', color: 'var(--text-primary)' }} />
                       </div>
+                      <p style={{ gridColumn: 'span 2', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
+                        This counts a plain ring, without hub and bolt holes. A weld neck flange weighs more.
+                      </p>
                     </>
                   )}
                 </div>

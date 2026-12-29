@@ -125,6 +125,7 @@ RewriteRule ^ https://steelmanufacturer.in%{REQUEST_URI} [L,R=301]
 AddType application/xml .xml
 AddType text/plain .txt
 AddType text/vtt .vtt
+AddType application/vnd.openxmlformats-officedocument.spreadsheetml.sheet .xlsx
 
 # Serve existing physical files directly (images, css, js, robots.txt, sitemaps, etc.)
 RewriteCond %{REQUEST_FILENAME} -f
@@ -180,6 +181,11 @@ RewriteRule ^ - [R=404,L]
   <FilesMatch "^404\.html$">
     Header set Cache-Control "no-store, max-age=0"
     Header unset Expires
+  </FilesMatch>
+  # The flange chart downloads repeat the tables of the chart page: search engines should show the page
+  <FilesMatch "^asme-b16-5-b16-47-flange-chart\.(pdf|xlsx)$">
+    Header set Link "<https://steelmanufacturer.in/flange-dimension-chart/>; rel=\"canonical\""
+    Header set Cache-Control "public, max-age=86400"
   </FilesMatch>
 </IfModule>
 FileETag None

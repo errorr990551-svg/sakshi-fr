@@ -105,6 +105,13 @@ Each city page covers the EP pipe and tube range above; dispatch and transit are
 - [Duplex 2205 Products](https://steelmanufacturer.in/duplex-2205-products/), [Super Duplex Products](https://steelmanufacturer.in/super-duplex-2507-products/): which ASTM standard and grade name to write for each product
 - [Weight Calculator](https://steelmanufacturer.in/weight-calculator/): free tool
 
+## Flange sizes, bolts and weights
+- [ASME B16.5 Flange Dimension Chart](https://steelmanufacturer.in/flange-dimension-chart/): Class 150 to 2500, 1/2 to 24 inch, in mm; size finder with drawing, hub lengths
+- [ASME B16.47 Flange Dimensions](https://steelmanufacturer.in/asme-b16-47-flange-dimensions/): Series A and B, Class 150 to 900, 26 to 60 inch, and where the two series bolt together
+- [Flange Bolt Chart](https://steelmanufacturer.in/flange-bolt-chart/): number, size and length of studs, spanner size, torque in Nm, stud and nut grades
+- [Flange Weight Chart](https://steelmanufacturer.in/flange-weight-chart/): kg for weld neck, slip-on and blind flanges, with a calculator
+- Free downloads of all four charts: [Excel](https://steelmanufacturer.in/downloads/asme-b16-5-b16-47-flange-chart.xlsx), [PDF](https://steelmanufacturer.in/downloads/asme-b16-5-b16-47-flange-chart.pdf)
+
 ## Company
 - [Quality Assurance](https://steelmanufacturer.in/quality-assurance/)
 - [Contact / enquiry form](https://steelmanufacturer.in/contact-us/): info@steelmanufacturer.in

@@ -1236,7 +1236,7 @@ export const ALLOY_FLANGE_GUIDES = {
       {
         "h2": "Do 317L Flanges Have Their Own Dimensions?",
         "paragraphs": [
-          "No. ASME B16.5 sets the dimensions by size, class and type, not by grade. So a 317L flange bolts to a 316L flange of the same size and class. The Class 150 figures are in the [flange dimension chart](/flange-dimension-chart/), and the [flange weight chart](/flange-weight-chart/) helps you plan the freight."
+          "No. ASME B16.5 sets the dimensions by size, class and type, not by grade. So a 317L flange bolts to a 316L flange of the same size and class. The figures for every class are in the [flange dimension chart](/flange-dimension-chart/), and the [flange weight chart](/flange-weight-chart/) helps you plan the freight."
         ]
       },
       {

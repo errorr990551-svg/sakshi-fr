@@ -1421,7 +1421,7 @@ Problems found after installation are expensive to fix.<br />
     keyTakeaways: [
       "ASME B16.5 covers pipe flanges and flanged fittings from NPS 1/2 through NPS 24 in pressure classes 150, 300, 400, 600, 900, 1500, and 2500.",
       "Pressure ratings decrease non-linearly as service temperatures increase due to yield strength reduction in parent metals.",
-      "Raised Face (RF) flanges feature a standard 1.6 mm (1/16 in) high face for Class 150/300 and 6.35 mm (1/4 in) high face for Class 600+.",
+      "Raised Face (RF) flanges feature a standard 1.5 mm (0.06 in) high face for Class 150/300 and a 6.4 mm (0.25 in) high face for Class 400 and above.",
       "Proper bolt tightening sequence (star pattern) with calibrated torque wrenches is critical to prevent gasket crushing or micro-leakage."
     ],
     content: `
@@ -1455,7 +1455,7 @@ Problems found after installation are expensive to fix.<br />
       <tr>
         <th>NPS (Inches)</th>
         <th>Outside Diameter (O) mm</th>
-        <th>Thickness (C) mm</th>
+        <th>Thickness without raised face (tf) mm</th>
         <th>Bolt Circle Diameter (W) mm</th>
         <th>Number of Bolt Holes</th>
         <th>Bolt Hole Diameter (Y) mm</th>
@@ -1466,8 +1466,8 @@ Problems found after installation are expensive to fix.<br />
       <tr>
         <td>1"</td>
         <td>108 mm</td>
-        <td>14.3 mm</td>
-        <td>79.4 mm</td>
+        <td>12.7 mm</td>
+        <td>79.2 mm</td>
         <td>4</td>
         <td>15.9 mm (5/8")</td>
         <td>49.2 mm</td>
@@ -1475,8 +1475,8 @@ Problems found after installation are expensive to fix.<br />
       <tr>
         <td>1-1/2"</td>
         <td>127 mm</td>
-        <td>17.5 mm</td>
-        <td>98.4 mm</td>
+        <td>15.9 mm</td>
+        <td>98.6 mm</td>
         <td>4</td>
         <td>15.9 mm (5/8")</td>
         <td>65.0 mm</td>
@@ -1484,16 +1484,16 @@ Problems found after installation are expensive to fix.<br />
       <tr>
         <td>2"</td>
         <td>152 mm</td>
-        <td>19.1 mm</td>
-        <td>120.7 mm</td>
+        <td>17.5 mm</td>
+        <td>120.6 mm</td>
         <td>4</td>
         <td>19.1 mm (3/4")</td>
         <td>77.7 mm</td>
       </tr>
       <tr>
         <td>3"</td>
-        <td>191 mm</td>
-        <td>23.9 mm</td>
+        <td>190 mm</td>
+        <td>22.4 mm</td>
         <td>152.4 mm</td>
         <td>4</td>
         <td>19.1 mm (3/4")</td>
@@ -1502,7 +1502,7 @@ Problems found after installation are expensive to fix.<br />
       <tr>
         <td>4"</td>
         <td>229 mm</td>
-        <td>23.9 mm</td>
+        <td>22.4 mm</td>
         <td>190.5 mm</td>
         <td>8</td>
         <td>19.1 mm (3/4")</td>
@@ -1511,7 +1511,7 @@ Problems found after installation are expensive to fix.<br />
       <tr>
         <td>6"</td>
         <td>279 mm</td>
-        <td>25.4 mm</td>
+        <td>23.9 mm</td>
         <td>241.3 mm</td>
         <td>8</td>
         <td>22.2 mm (7/8")</td>
@@ -1520,8 +1520,8 @@ Problems found after installation are expensive to fix.<br />
       <tr>
         <td>8"</td>
         <td>343 mm</td>
-        <td>28.6 mm</td>
-        <td>298.5 mm</td>
+        <td>26.9 mm</td>
+        <td>298.4 mm</td>
         <td>8</td>
         <td>22.2 mm (7/8")</td>
         <td>246.1 mm</td>
@@ -1529,6 +1529,8 @@ Problems found after installation are expensive to fix.<br />
     </tbody>
   </table>
 </div>
+
+<p>All sizes from 1/2 to 24 inch in Class 150 to 2500 are on the <a href="/flange-dimension-chart/">flange dimension chart</a>, larger flanges in the <a href="/asme-b16-47-flange-dimensions/">ASME B16.47 tables</a>, and bolt sizes on the <a href="/flange-bolt-chart/">flange bolt chart</a>.</p>
 
 <h2>4. Maximum Allowable Working Pressure (MAWP) vs Temperature</h2>
 <p>For ASTM A182 F316 (Group 2.2), maximum working pressure drops as temperature increases. F316L is in Group 2.3 and rated lower; its table is on the <a href="/316l-stainless-steel-flange/">316L flange page</a>.</p>
@@ -1586,7 +1588,7 @@ Problems found after installation are expensive to fix.<br />
 
 <h2>5. Flange Facing Types & Machining Finish</h2>
 <ul>
-  <li><strong>Raised Face (RF):</strong> Most common facing. 1.6 mm height for Class 150/300; 6.35 mm for Class 600+. Phonographic serrated finish (Ra 3.2 to 6.3 µm / 125 to 250 µin AARH) for spiral wound gaskets.</li>
+  <li><strong>Raised Face (RF):</strong> Most common facing. 1.5 mm height for Class 150/300; 6.4 mm for Class 400 and above. Phonographic serrated finish (Ra 3.2 to 6.3 µm / 125 to 250 µin AARH) for spiral wound gaskets.</li>
   <li><strong>Ring Type Joint (RTJ):</strong> Used in high pressure/high temperature oilfield lines (Class 600 to 2500). Utilizes octagonal or oval metallic ring gaskets.</li>
   <li><strong>Flat Face (FF):</strong> Used when mating with cast iron or low-pressure pumps to prevent bending moments during bolt torquing.</li>
 </ul>

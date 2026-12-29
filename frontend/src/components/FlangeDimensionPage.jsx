@@ -29,7 +29,7 @@ const inserts = (onEnquireClick) => ({
         <img src="/diagrams/flange-dimensions-dn80-class-150.webp" width="1280" height="1734" loading="lazy" style={{ width: '100%', height: 'auto', borderRadius: '12px' }}
           alt={`ASME B16.5 flange drawing, DN 80 (3 inch) Class 150: outside diameter ${r3.od} mm, PCD ${mm1(r3.pcd)} mm, ${r3.n} holes of ${mm1(r3.hole)} mm, thickness ${mm1(r3.t)} mm`} />
         <figcaption style={{ color: 'var(--text-secondary)', fontSize: '0.9rem', marginTop: '0.5rem' }}>
-          The letters of the chart on a 3 inch (DN 80, 80 NB) Class 150 weld neck flange: O outside diameter, tf thickness, R raised face, W bolt circle (PCD). Drawn to scale from the chart.
+          General arrangement (GA) drawing of a 3 inch (DN 80, 80 NB) Class 150 weld neck flange with the letters of the chart: O outside diameter, tf thickness, R raised face, W bolt circle (PCD). Drawn to scale from the chart.
         </figcaption>
       </figure>
       {anchor('150')}

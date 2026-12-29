@@ -44,7 +44,7 @@ export const FLANGE_GUIDES = {
         h2: 'Reading the Bore Table',
         paragraphs: [
           'Each bore is the pipe outside diameter minus twice the wall from the [pipe schedule chart](/pipe-schedule-chart/). A small mismatch can be taken up by tapering the thicker side before welding, but a flange bored for the wrong schedule leaves a ledge that traps product and spoils drainage.',
-          'Outside diameter, bolt circle and holes do not depend on the bore; they come from ASME B16.5 for the class. See the [flange dimension chart](/flange-dimension-chart/) for Class 150 values.',
+          'Outside diameter, bolt circle and holes do not depend on the bore; they come from ASME B16.5 for the class. The [flange dimension chart](/flange-dimension-chart/) has them for Class 150 to 2500, with the hub lengths, and the [weld neck flange weight chart](/flange-weight-chart/#weld-neck) has the weights.',
         ],
       },
       {
@@ -131,7 +131,8 @@ export const FLANGE_GUIDES = {
       {
         h2: 'Before You Order a Blind',
         bullets: [
-          'Match the class of the mating flange exactly. A Class 150 and a Class 300 blind of the same NPS have different bolt circles; see the [flange bolt chart](/flange-bolt-chart/).',
+          'Match the class of the mating flange exactly. A Class 150 and a Class 300 blind of the same NPS have different bolt circles; see the [flange dimension chart](/flange-dimension-chart/).',
+          'Plan the lifting. A blind has no bore, so large ones are heavy: a 24 inch Class 150 blind in carbon steel weighs about 185 kg. See the [blind flange weight chart](/flange-weight-chart/#blind).',
           'Match the facing too: a raised-face blind against a flat-face cast-iron or lined nozzle can crack the mating flange when the bolts are tightened.',
           'For a temporary closure that will be swapped often, compare a [spectacle blind](/flanges/spectacle-blind-flanges/), which stays in the line.',
         ],
@@ -526,7 +527,7 @@ export const FLANGE_GUIDES = {
         bullets: [
           'Sour service. If the fluid contains hydrogen sulphide, the purchase order should name NACE MR0175 / ISO 15156. Send that requirement with the enquiry so it is confirmed before quoting.',
           'Facing. Higher classes on oil and gas lines often use ring-type joint (RTJ) faces in place of raised face. State the facing and the gasket type with the class.',
-          'Size. ASME B16.5 stops at NPS 24. Larger flanges belong to ASME B16.47, which has two series that do not bolt to each other, so the series must be named.',
+          'Size. ASME B16.5 stops at NPS 24. Larger flanges belong to [ASME B16.47](/asme-b16-47-flange-dimensions/), which has two series with different sizes, so the series must be named.',
         ],
       },
       {
@@ -539,7 +540,7 @@ export const FLANGE_GUIDES = {
           'Quantity per size. Every lot comes with an EN 10204 3.1 certificate traced to heat number and a PMI check on every piece.',
         ],
         paragraphs: [
-          'This is what we need to quote without coming back to you. For the reasoning behind each choice, read our [industrial flanges guide](/blog/industrial-flanges-guide-types-faces-classes/) and the [ASME B16.5 vs EN 1092-1 vs JIS B2220 comparison](/blog/asme-b16-5-vs-en-1092-1-vs-jis-b2220-flanges/). Bolt circles and outside diameters for Class 150 are on the [flange dimension chart](/flange-dimension-chart/).',
+          'This is what we need to quote without coming back to you. For the reasoning behind each choice, read our [industrial flanges guide](/blog/industrial-flanges-guide-types-faces-classes/) and the [ASME B16.5 vs EN 1092-1 vs JIS B2220 comparison](/blog/asme-b16-5-vs-en-1092-1-vs-jis-b2220-flanges/). Bolt circles and outside diameters for Class 150 to 2500 are on the [flange dimension chart](/flange-dimension-chart/).',
         ],
         cta: CTA,
       },
@@ -573,7 +574,7 @@ export const FLANGE_GUIDES = {
         h2: 'Flange Type, Class and Facing',
         paragraphs: [
           'The type follows the joint. A [weld neck flange](/flanges/weld-neck-flanges/) is butt-welded to the pipe and suits high-pressure or cyclic duty; a [slip-on flange](/flanges/slip-on-flanges/) is fillet-welded and suits lower-pressure lines; a [blind flange](/flanges/blind-flanges/) closes a line. Small bores use [socket weld](/flanges/socket-weld-flanges/) or [threaded flanges](/flanges/threaded-flanges/), and a [lap joint flange](/flanges/lap-joint-flanges/) rides loose on a stub end.',
-          'The class comes from the ASME B16.5 pressure–temperature table for the material group and design temperature. Raised face (RF) suits most stainless lines; flat face (FF) is used against flat-faced or cast iron equipment flanges; ring type joint (RTJ) is for high-pressure, high-temperature service. Outside diameters and bolt circles for Class 150 are on the [flange dimension chart](/flange-dimension-chart/). For a type-by-service table and notes on oil and gas lines, read the [stainless steel flanges buyer\'s guide](/stainless-steel-flanges/).',
+          'The class comes from the ASME B16.5 pressure–temperature table for the material group and design temperature. Raised face (RF) suits most stainless lines; flat face (FF) is used against flat-faced or cast iron equipment flanges; ring type joint (RTJ) is for high-pressure, high-temperature service. Outside diameters and bolt circles for Class 150 to 2500 are on the [flange dimension chart](/flange-dimension-chart/). For a type-by-service table and notes on oil and gas lines, read the [stainless steel flanges buyer\'s guide](/stainless-steel-flanges/).',
         ],
       },
       {
@@ -763,7 +764,7 @@ export const FLANGE_GUIDES = {
       {
         h2: 'Flange Types in 321',
         paragraphs: [
-          'Forged 321 flanges are ordered to ASTM A182 grade F321 with dimensions to ASME B16.5. The standard covers NPS 1/2 to 24 in Classes 150, 300, 400, 600, 900 and 1500, and NPS 1/2 to 12 in Class 2500; larger sizes fall under ASME B16.47. The common types are listed below; each links to the page that explains it in detail.',
+          'Forged 321 flanges are ordered to ASTM A182 grade F321 with dimensions to ASME B16.5. The standard covers NPS 1/2 to 24 in Classes 150, 300, 400, 600, 900 and 1500, and NPS 1/2 to 12 in Class 2500; larger sizes fall under [ASME B16.47](/asme-b16-47-flange-dimensions/). The common types are listed below; each links to the page that explains it in detail.',
         ],
         bullets: [
           '[Weld neck](/flanges/weld-neck-flanges/): butt-welded, the usual choice for hot, cycling lines where 321 is chosen.',

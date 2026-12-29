@@ -229,7 +229,7 @@ export const FASTENER_GUIDES = {
         bullets: [
           'Which one when: 316 (B8M or A4) for chloride exposure at ambient temperature; [duplex 2205](/duplex-2205-fasteners/) where chloride stress-corrosion cracking is a risk, or where the bolt needs more strength; [super duplex S32760](/super-duplex-s32760-fasteners/) when the specification asks for PREN over 40.',
           'Duplex bolts stop at 600 °F (316 °C) under ASME rules because of 885 °F embrittlement, so hot joints stay with austenitic grades or nickel alloys.',
-          'Matching flanges: [316 stainless steel flanges](/316-stainless-steel-flange/). For flange stud sets in other grades, see [stud bolts](/fasteners/stud-bolts/).',
+          'Matching flanges: [316 stainless steel flanges](/316-stainless-steel-flange/). For flange stud sets in other grades, see [stud bolts](/fasteners/stud-bolts/). The number, size and length of the studs for each flange are on the [flange bolt chart](/flange-bolt-chart/).',
         ],
       },
       {

@@ -1956,7 +1956,7 @@ export const FORGED_GUIDES = {
       {
         "h2": "Why the OD Changes With Class",
         "paragraphs": [
-          "For Class 150, every OD in the table equals the flange bolt circle minus one bolt-hole diameter, to within 0.1 mm, using the ASME B16.5 Class 150 values on our [flange dimension chart](/flange-dimension-chart/). At NPS 2 that is 120.6 − 19.0 = 101.6 mm; at NPS 6, 241.3 − 22.2 = 219.1 mm. In other words, the ring reaches out to the inner edge of the bolt holes; on a Class 300 flange of the same NPS the bolt pattern is bigger, so the ring grows too, to 108 mm against 101.6 mm at NPS 2."
+          "For Class 150, every OD in the table equals the flange bolt circle minus one bolt-hole diameter, to within 0.2 mm, using the ASME B16.5 Class 150 values on our [flange dimension chart](/flange-dimension-chart/). At NPS 2 that is 120.6 − 19.1 = 101.5 mm; at NPS 6, 241.3 − 22.2 = 219.1 mm. In other words, the ring reaches out to the inner edge of the bolt holes; on a Class 300 flange of the same NPS the bolt pattern is bigger, so the ring grows too, to 108 mm against 101.6 mm at NPS 2."
         ]
       },
       {
@@ -2725,11 +2725,11 @@ export const FORGED_GUIDES = {
           "caption": "Flange end checks for common flangeolet outlet sizes, ASME B16.5 Class 150, from our flange dimension chart (mm; bolt size in inches)",
           "head": ["Outlet NPS", "Flange OD", "Holes × diameter", "Bolt circle", "Bolt size"],
           "rows": [
-            ["1/2", "89", "4 × 15.9", "60.3", "1/2"],
-            ["1", "108", "4 × 15.9", "79.4", "1/2"],
-            ["2", "152", "4 × 19.0", "120.6", "5/8"],
-            ["3", "190", "4 × 19.0", "152.4", "5/8"],
-            ["4", "229", "8 × 19.0", "190.5", "5/8"],
+            ["1/2", "89", "4 × 15.9", "60.5", "1/2"],
+            ["1", "108", "4 × 15.9", "79.2", "1/2"],
+            ["2", "152", "4 × 19.1", "120.6", "5/8"],
+            ["3", "190", "4 × 19.1", "152.4", "5/8"],
+            ["4", "229", "8 × 19.1", "190.5", "5/8"],
             ["6", "279", "8 × 22.2", "241.3", "3/4"]
           ]
         },
@@ -2754,7 +2754,7 @@ export const FORGED_GUIDES = {
         "h2": "Worked RFQ: NPS 2 Class 150 Valve Take-Off",
         "paragraphs": [
           "Example line: \"Flanged branch outlet (flangeolet type), NPS 2 outlet, flange end to ASME B16.5 Class 150 raised face, for an NPS 8 Schedule 40S run, ASTM A182 F316L, 2 pieces, bolt holes to straddle the run axis as drawn, dimension drawing and design basis to be submitted for approval, EN 10204 3.1 certificate.\"",
-          "When it arrives, the outlet flange should measure 152 mm across, with four 19.0 mm holes spaced on a 120.6 mm circle to suit the valve it carries."
+          "When it arrives, the outlet flange should measure 152 mm across, with four 19.1 mm holes spaced on a 120.6 mm circle to suit the valve it carries."
         ]
       },
       {

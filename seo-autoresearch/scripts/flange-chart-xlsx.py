@@ -105,11 +105,11 @@ x = put(find, row + 1, 1, 'Quotation for flanges and bolts: info@steelmanufactur
 for c, w in zip('ABCDEF', (44, 32, 18, 12, 12, 12)): find.column_dimensions[c].width = w
 
 # --- Bolts and torque
-header(bolts, 1, ['Bolt (inch)', 'Diameter, mm', 'Bolt hole, mm', 'Threads per inch', 'Spanner for heavy hex nut, mm', 'B7 step 1 (30 %), Nm', 'B7 step 2 (70 %), Nm', 'B7 final, Nm', 'B8 Class 2 final, Nm'])
+header(bolts, 1, ['Bolt (inch)', 'Diameter, mm', 'Bolt hole, mm', 'Threads per inch', 'Spanner for heavy hex nut, mm', 'B7 step 1 (30%), Nm', 'B7 step 2 (70%), Nm', 'B7 final, Nm', 'B8 Class 2 final, Nm'])
 for i, r in enumerate(D['bolts'], 2):
     for j, v in enumerate(r, 1): put(bolts, i, j, '–' if v is None else v if j == 1 else float(v), F(bold=j == 1), '@' if j == 1 else '0.0' if j in (2, 3) else '#,##0', NAME if j == 1 else None)
 i += 2
-for n in ('Torque for ASTM A193 B7 and stainless B8 Class 2 studs, lubricated (nut factor K = 0.16), 50 % of yield strength, spiral wound gasket with graphite or PTFE filler.',
+for n in ('Torque for ASTM A193 B7 and stainless B8 Class 2 studs, lubricated (nut factor K = 0.16), 50% of yield strength, spiral wound gasket with graphite or PTFE filler.',
           'The value of the gasket maker or the procedure of the plant comes first. Source: Wermac flange bolt torque tables, recalculated with T = K × d × F.'):
     bolts.merge_cells(start_row=i, start_column=1, end_row=i, end_column=9)
     put(bolts, i, 1, n, F(size=9, color='374151'), align='left', wrap=True, box=False); bolts.row_dimensions[i].height = 28; i += 1

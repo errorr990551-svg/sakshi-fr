@@ -475,8 +475,8 @@ export const CATEGORY_GUIDES = {
       {
         h2: 'Standard, Pressure Class and Facing',
         paragraphs: [
-          'ASME B16.5 covers flanges from NPS 1/2 to NPS 24 in Classes 150, 300, 400, 600, 900, 1500 and 2500; Class 2500 stops at NPS 12. Flanges above NPS 24 belong to ASME B16.47, Series A or B. For B16.47, EN 1092-1 or a drawing, name it in your RFQ and we confirm in writing before we quote.',
-          'The class is a rating designation, not a pressure. The allowable pressure comes from the B16.5 table for the material group and the design temperature, and falls as the temperature rises. Raised face (RF) suits most lines, flat face (FF) mates with flat-faced equipment, and ring type joint (RTJ) is for high pressure. Class 150 sizes in mm are on the [flange dimension chart](/flange-dimension-chart/).',
+          'ASME B16.5 covers flanges from NPS 1/2 to NPS 24 in Classes 150, 300, 400, 600, 900, 1500 and 2500; Class 2500 stops at NPS 12. Flanges above NPS 24 belong to [ASME B16.47](/asme-b16-47-flange-dimensions/), Series A or B. For B16.47, EN 1092-1 or a drawing, name it in your RFQ and we confirm in writing before we quote.',
+          'The class is a rating designation, not a pressure. The allowable pressure comes from the B16.5 table for the material group and the design temperature, and falls as the temperature rises. Raised face (RF) suits most lines, flat face (FF) mates with flat-faced equipment, and ring type joint (RTJ) is for high pressure. Sizes in mm for Class 150 to 2500 are on the [flange dimension chart](/flange-dimension-chart/), and weights in kg on the [flange weight chart](/flange-weight-chart/).',
         ],
       },
       {

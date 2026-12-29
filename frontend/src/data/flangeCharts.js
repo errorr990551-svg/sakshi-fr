@@ -21,7 +21,7 @@ export const BOLTS = Object.fromEntries(Object.entries(data.bolts)
   .map(([size, [mm, tpi, spanner, ...nm]]) => [size, { mm, tpi, spanner, b7: nm.slice(0, 3), b8: nm.slice(3) }]));
 
 export const CLASSES = ['150', '300', '400', '600', '900', '1500', '2500'];
-export const CHART_CLASSES = CLASSES.filter((c) => c !== '400'); // Class 400 is rare: finders and the Excel file only
+export const CHART_CLASSES = CLASSES.filter((c) => c !== '400'); // Class 400: finders and the Excel file only
 export const LARGE_CLASSES = ['150', '300', '400', '600', '900'];
 export const SIZES = B165['150'].map(({ nps, dn }) => ({ nps, dn }));
 export const LARGE_SIZES = B1647.A['150'].map(({ nps, dn }) => ({ nps, dn }));

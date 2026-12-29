@@ -567,7 +567,7 @@ export const standardPages = {
               ['Flanges', '150, 300, 400, 600, 900, 1500', 'NPS 1/2 to 24'],
               ['Flanges', '2500', 'NPS 1/2 to 12'],
               ['Flanged fittings', '150 and 300', 'NPS 1/2 to 24'],
-              ['Flanges above NPS 24', 'Not in B16.5', 'ASME B16.47, Series A or B'],
+              ['Flanges above NPS 24', 'Not in B16.5', '[ASME B16.47](/asme-b16-47-flange-dimensions/), Series A or B'],
             ],
           },
         },
@@ -587,7 +587,7 @@ export const standardPages = {
         {
           h2: 'Flange Types Made to B16.5',
           paragraphs: [
-            'The standard gives dimensions for the common flange types. Each page below explains how that type joins the pipe and what extra detail its order needs: [weld neck flanges](/flanges/weld-neck-flanges/), [slip-on flanges](/flanges/slip-on-flanges/), [blind flanges](/flanges/blind-flanges/), [socket weld flanges](/flanges/socket-weld-flanges/), [threaded flanges](/flanges/threaded-flanges/) and [lap joint flanges](/flanges/lap-joint-flanges/). Outside diameter, bolt circle and holes for Class 150 are on the [flange dimension chart](/flange-dimension-chart/), and bolt sizes on the [flange bolt chart](/flange-bolt-chart/).',
+            'The standard gives dimensions for the common flange types. Each page below explains how that type joins the pipe and what extra detail its order needs: [weld neck flanges](/flanges/weld-neck-flanges/), [slip-on flanges](/flanges/slip-on-flanges/), [blind flanges](/flanges/blind-flanges/), [socket weld flanges](/flanges/socket-weld-flanges/), [threaded flanges](/flanges/threaded-flanges/) and [lap joint flanges](/flanges/lap-joint-flanges/). Outside diameter, bolt circle and holes for Class 150 to 2500 are on the [flange dimension chart](/flange-dimension-chart/), and bolt sizes on the [flange bolt chart](/flange-bolt-chart/).',
           ],
         },
         {

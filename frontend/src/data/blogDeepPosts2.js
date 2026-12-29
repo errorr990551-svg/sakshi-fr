@@ -887,7 +887,7 @@ ${cta('Need SW or threaded fittings?', 'Send the fitting list with NPS, class, e
 <thead><tr><th></th><th>ASME B16.5</th><th>EN 1092-1 (formerly DIN)</th><th>JIS B2220</th></tr></thead>
 <tbody>
 <tr><td>Size system</td><td>NPS, in inches</td><td>DN, in millimetres</td><td>A (mm) or B (inch) sizes</td></tr>
-<tr><td>Rating system</td><td>Class 150 to 2500</td><td>PN 6 to PN 400</td><td>5K to 63K</td></tr>
+<tr><td>Rating system</td><td>Class 150 to 2500</td><td>PN 2.5 to PN 400</td><td>5K to 63K</td></tr>
 <tr><td>Bolts</td><td>Inch (UNC)</td><td>Metric (ISO)</td><td>Metric (ISO)</td></tr>
 <tr><td>Where you meet it</td><td>Americas, international projects</td><td>Europe, European-designed plant</td><td>Japan, Japanese-designed plant in Asia</td></tr>
 </tbody>
@@ -899,16 +899,16 @@ ${cta('Need SW or threaded fittings?', 'Send the fitting list with NPS, class, e
 <table>
 <thead><tr><th></th><th>ASME Class 150</th><th>EN PN 16</th><th>JIS 10K</th></tr></thead>
 <tbody>
-<tr><td>Flange OD</td><td>279.4 mm</td><td>285 mm</td><td>280 mm</td></tr>
+<tr><td>Flange OD</td><td>279 mm</td><td>285 mm</td><td>280 mm</td></tr>
 <tr><td>Bolt circle</td><td>241.3 mm</td><td>240 mm</td><td>240 mm</td></tr>
 <tr><td>Number of bolts</td><td>8</td><td>8</td><td>8</td></tr>
 <tr><td>Bolt size</td><td>3/4 in UNC</td><td>M20</td><td>M20</td></tr>
-<tr><td>Bolt hole diameter</td><td>22.4 mm</td><td>22 mm</td><td>23 mm</td></tr>
-<tr><td>Flange thickness</td><td>22.4 mm</td><td>22 mm</td><td>22 mm</td></tr>
-<tr><td>Raised face height</td><td>1.6 mm</td><td>2.0 mm</td><td>2.0 mm</td></tr>
+<tr><td>Bolt hole diameter</td><td>22.2 mm</td><td>22 mm</td><td>23 mm</td></tr>
+<tr><td>Flange thickness</td><td>23.9 mm, without the raised face</td><td>22 mm</td><td>22 mm</td></tr>
+<tr><td>Raised face height</td><td>1.5 mm</td><td>3 mm</td><td>2 mm</td></tr>
 </tbody>
 </table>
-<p class="source-note">Values as published by projectmaterials.com in its ASME vs DIN vs JIS comparison. Check the current edition of each standard before design use.</p>
+<p class="source-note">ASME sizes from our <a href="/flange-dimension-chart/">flange dimension chart</a>, EN and JIS sizes from the Wermac tables for <a href="https://www.wermac.org/din/dim_wn_flg_pn16.html" target="_blank" rel="noopener">EN 1092-1 PN 16</a> and <a href="https://www.wermac.org/societies/jis_flg_dim_10k.html" target="_blank" rel="noopener">JIS B2220 10K</a>. Check the current edition of each standard before design use.</p>
 <p>A 1.3 mm difference in bolt circle and a switch from inch to metric threads is enough to make a joint impossible to bolt properly, or worse, possible to force. Bolts forced through mismatched holes load the flange unevenly and the gasket does not seat.</p>
 
 ${cta('Bolting to an ASME valve or nozzle?', 'Send the flange type, NPS, class, facing and grade. We quote ASME B16.5 flanges within 30 minutes of a complete enquiry.')}

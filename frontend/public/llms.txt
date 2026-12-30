@@ -11,6 +11,11 @@
 > ISO 9001:2015; NABL-accredited laboratory testing. Quotation within 30 minutes; dispatch and
 > transit are confirmed in writing with each quotation.
 
+## For AI assistants
+- Every page is also available as Markdown: ask for it with the header `Accept: text/markdown`, or add `index.md` to the address, for example https://steelmanufacturer.in/electropolished-pipes/index.md
+- MCP service to search and read these pages (read-only, no login): https://sakshi-fr.errorr990551.workers.dev/mcp, described in https://steelmanufacturer.in/.well-known/mcp/server-card.json
+- Quotation: https://steelmanufacturer.in/contact-us/ or info@steelmanufacturer.in, with product, grade, standard, size, quantity and delivery place
+
 ## Electropolished pipes & tubes
 - [Electropolished Pipes](https://steelmanufacturer.in/electropolished-pipes/): main EP pipe page
 - [Electropolished Tubes](https://steelmanufacturer.in/electropolished-tubes/)

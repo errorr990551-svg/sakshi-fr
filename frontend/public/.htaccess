@@ -126,6 +126,16 @@ AddType application/xml .xml
 AddType text/plain .txt
 AddType text/vtt .vtt
 AddType application/vnd.openxmlformats-officedocument.spreadsheetml.sheet .xlsx
+AddType application/json .json
+AddType text/markdown .md
+AddCharset UTF-8 .md
+
+# AI agents that ask for Markdown get the page's text as Markdown (index.md, written at build time).
+# Browsers and search engines never send this Accept value: they keep getting the HTML page.
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteCond %{HTTP_ACCEPT} !text/markdown\s*;\s*q=0(?:\.0*)?\s*(?:,|$) [NC]
+RewriteCond %{REQUEST_FILENAME}/index.md -f
+RewriteRule ^ %{REQUEST_FILENAME}/index.md [L]
 
 # Serve existing physical files directly (images, css, js, robots.txt, sitemaps, etc.)
 RewriteCond %{REQUEST_FILENAME} -f
@@ -147,10 +157,10 @@ RewriteRule ^ - [R=404,L]
 
 # ============ 4. Compression ============
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json image/svg+xml
+  AddOutputFilterByType DEFLATE text/html text/markdown text/plain text/xml text/css text/javascript application/javascript application/json image/svg+xml
 </IfModule>
 <IfModule mod_brotli.c>
-  AddOutputFilterByType BROTLI_COMPRESS text/html text/css application/javascript application/json image/svg+xml
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/markdown text/css application/javascript application/json image/svg+xml
 </IfModule>
 
 # ============ 5. Browser Caching & Fast TTFB ============
@@ -170,6 +180,20 @@ RewriteRule ^ - [R=404,L]
 <IfModule mod_headers.c>
   <FilesMatch "\.(html|htm)$">
     Header set Cache-Control "public, max-age=3600, must-revalidate"
+    # Tells AI agents where the overview of the site is (RFC 8288; no inner quotes, see below)
+    Header set Link "</llms.txt>; rel=describedby"
+    Header append Vary Accept
+  </FilesMatch>
+  # The Markdown copy has the address of the page itself: no cache may keep it, or a visitor could get
+  # Markdown instead of the page. Search engines index the page, not the copy.
+  <FilesMatch "\.md$">
+    Header set Cache-Control "no-store"
+    Header set X-Robots-Tag "noindex"
+    Header append Vary Accept
+  </FilesMatch>
+  <FilesMatch "^server-card\.json$">
+    Header set Access-Control-Allow-Origin "*"
+    Header set Cache-Control "public, max-age=3600"
   </FilesMatch>
   # Vite build files in /assets/ carry a content hash in their name, so a
   # changed file always gets a new URL and can be cached for a year.

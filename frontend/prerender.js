@@ -13,11 +13,12 @@ import { ELBOW_GUIDE } from './src/data/elbowGuide.js';
 import { QUALITY_FAQS } from './src/data/qualityPage.js';
 import { CERT_FAQS, MARKET_FAQS } from './src/data/trustPages.js';
 import { gradePages, standardPages } from './src/data/seo_master_data.js';
-import { PHONE, EMAIL, GBP, localBusinessSchema } from './src/data/business.js';
+import { organizationSchema, localBusinessSchema } from './src/data/business.js';
 import { EP_PROCESS_VIDEO } from './src/data/videos.js';
 import { FLANGE_CHART_PAGES, pageCrumbs } from './src/data/flangeChartPages.js';
 import { BATCH1_PAGES } from './src/data/batch1Pages.js';
 import { draftFaqs } from './src/utils/draftMarkdown.js';
+import { writeAgentFiles } from './agentFiles.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -288,6 +289,7 @@ async function runPrerender() {
 
   // 4. Render each route (skipping merged pages the server 301-redirects, see src/data/redirects.js)
   const contentHashes = {};
+  const agentPages = []; // pages open to search, for the Markdown copies and the MCP service
   // Same manifest and rule as writeSitemapLastmods, so schema dateModified matches the sitemap <lastmod>
   const lastmodPath = path.join(__dirname, 'src/data/lastmod.json');
   const lastmods = fs.existsSync(lastmodPath) ? JSON.parse(fs.readFileSync(lastmodPath, 'utf-8')) : {};
@@ -334,25 +336,13 @@ async function runPrerender() {
     contentHashes[pageUrl] = crypto
       .createHash('sha1').update(`${pageTitle}\n${pageDesc}\n${bodyHtml.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ')}`).digest('hex').slice(0, 16);
     const dateModified = lastmods[pageUrl]?.[0] === contentHashes[pageUrl] ? lastmods[pageUrl][1] : buildDay;
+    if (!/noindex/.test(route.robots || '')) agentPages.push({ url: pageUrl, title: pageTitle, description: pageDesc, date: dateModified, bodyHtml });
 
     // Build Schemas graph
     const schemasGraph = [];
 
     // Sitewide schema
-    const org = {
-      "@type": "Organization",
-      "@id": `${BASE_URL}/#org`,
-      "name": "Sakshi Forge",
-      "url": `${BASE_URL}/`,
-      "logo": `${BASE_URL}/favicon.svg`,
-      "sameAs": [GBP.mapsUrl],
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "telephone": PHONE,
-        "contactType": "sales",
-        "email": EMAIL
-      }
-    };
+    const org = organizationSchema(BASE_URL, ['home', 'about-us', 'contact-us'].includes(route.type));
     const website = {
       "@type": "WebSite",
       "@id": `${BASE_URL}/#website`,
@@ -768,6 +758,7 @@ async function runPrerender() {
   }
 
   writeSitemapLastmods(contentHashes);
+  writeAgentFiles(agentPages, BASE_URL, path.join(__dirname, 'dist'), path.join(__dirname, '../backend'));
 
 
   // Create genuine 404.html pre-rendered page

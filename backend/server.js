@@ -2,6 +2,7 @@ import { Hono } from "hono";
 import { cors } from "hono/cors";
 import { serve } from "@hono/node-server";
 import { sendMail } from "./services/emailService.js";
+import { handleMcp, handleServerCard } from "./mcp.js";
 import dotenv from "dotenv";
 
 dotenv.config();
@@ -18,14 +19,13 @@ const ALLOWED_ORIGINS = [
   "http://localhost:4173",
 ];
 
-app.use(
-  "*",
-  cors({
-    origin: (origin) => (ALLOWED_ORIGINS.includes(origin) ? origin : null),
-    allowMethods: ["GET", "POST", "OPTIONS"],
-    allowHeaders: ["Content-Type"],
-  })
-);
+const siteCors = cors({
+  origin: (origin) => (ALLOWED_ORIGINS.includes(origin) ? origin : null),
+  allowMethods: ["GET", "POST", "OPTIONS"],
+  allowHeaders: ["Content-Type"],
+});
+// The MCP service for AI assistants (mcp.js) is public and read-only: it sets its own headers
+app.use("*", (c, next) => (/^\/mcp(\/|$)/.test(c.req.path) ? next() : siteCors(c, next)));
 
 app.use("/api/*", async (c, next) => {
   if (c.req.method === "POST" && !ALLOWED_ORIGINS.includes(c.req.header("origin") || "")) {
@@ -47,6 +47,11 @@ const esc = (v, max = 5000) =>
 // Health Check Routes
 app.get("/", (c) => c.text("Sakshi Forge API is running!"));
 app.get("/health", (c) => c.text("OK"));
+
+// AI assistants: read-only search of the website, and the card that describes it
+app.all("/mcp", (c) => handleMcp(c.req.raw));
+app.all("/mcp/", (c) => handleMcp(c.req.raw));
+app.get("/mcp/server-card", () => handleServerCard());
 
 // Contact Form Endpoint
 const handleContact = async (c) => {

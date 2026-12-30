@@ -33,18 +33,74 @@ export const postalAddressSchema = () => ({
   "addressCountry": ADDRESS.country,
 });
 
+const DESCRIPTION = 'Sakshi Forge, Mumbai, makes electropolished stainless steel pipes and tubes and supplies flanges, forged and butt weld fittings, stainless, duplex and nickel alloy pipes, round bars and fasteners to buyers across India. Electropolished pipe is also exported. Quality management system certified to ISO 9001:2015.';
+
+// Office hours as on the contact page (confirmed by the owner, 24 Dec 2026)
+const OFFICE_HOURS = {
+  "@type": "OpeningHoursSpecification",
+  "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+  "opens": "09:00",
+  "closes": "19:00",
+};
+
+// Company node. `full` adds the details a buyer or an AI assistant asks for; the home, about and
+// contact pages carry them, every other page repeats only the short node with the same @id.
+export const organizationSchema = (baseUrl, full = false) => ({
+  "@type": "Organization",
+  "@id": `${baseUrl}/#org`,
+  "name": "Sakshi Forge",
+  "url": `${baseUrl}/`,
+  "logo": `${baseUrl}/favicon.svg`,
+  "sameAs": [GBP.mapsUrl],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": PHONE,
+    "contactType": "sales",
+    "email": EMAIL,
+    ...(full && {
+      "url": `${baseUrl}/contact-us/`,
+      "areaServed": "IN",
+      "availableLanguage": ["en", "hi"],
+      "hoursAvailable": OFFICE_HOURS,
+    }),
+  },
+  ...(full && {
+    "description": DESCRIPTION,
+    "image": `${baseUrl}/sakshi-forge-banner.webp`,
+    "telephone": PHONE,
+    "email": EMAIL,
+    "address": postalAddressSchema(),
+    "areaServed": { "@type": "Country", "name": "India" },
+    "hasCertification": { "@type": "Certification", "name": "ISO 9001:2015" },
+    "knowsAbout": [
+      "Electropolished stainless steel pipes and tubes",
+      "Stainless steel, duplex and nickel alloy flanges",
+      "Forged pipe fittings",
+      "Butt weld pipe fittings",
+      "Stainless steel, duplex and nickel alloy pipes",
+      "Round bars",
+      "Fasteners",
+    ],
+  }),
+});
+
 // LocalBusiness node (same @id on every page that carries it)
 export const localBusinessSchema = (baseUrl, extra = {}) => ({
   "@type": "LocalBusiness",
   "@id": `${baseUrl}/#local`,
   "name": "Sakshi Forge",
+  "description": DESCRIPTION,
   "url": `${baseUrl}/`,
-  "image": `${baseUrl}/favicon.svg`,
+  "logo": `${baseUrl}/favicon.svg`,
+  "image": `${baseUrl}/sakshi-forge-banner.webp`,
   "telephone": PHONE,
   "email": EMAIL,
   "address": postalAddressSchema(),
   "geo": { "@type": "GeoCoordinates", "latitude": GBP.geo.latitude, "longitude": GBP.geo.longitude },
   "hasMap": GBP.mapsUrl,
+  "openingHoursSpecification": [OFFICE_HOURS],
+  "priceRange": "Price on request",
+  "areaServed": { "@type": "Country", "name": "India" },
   "sameAs": [GBP.mapsUrl],
   "parentOrganization": { "@id": `${baseUrl}/#org` },
   ...extra,

@@ -4,8 +4,7 @@ import { trackEvent, trackLeadSubmission } from '../utils/analytics';
 import { ADDRESS_LINE } from '../data/business.js';
 import { EMPTY_RFQ, RFQ_VERSION, productInterest, rfqErrors, isBot, toPayload } from '../utils/rfq.js';
 import { markRfqSent } from '../utils/enquiryPopup.js';
-
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://sakshi-fr.errorr990551.workers.dev';
+import { agentApis, API_BASE_URL } from '../utils/agentBrowser.js';
 
 // One RFQ form for the pop-up and every on-page form: name, phone, email, location, requirements.
 // prefill: { name, phone, message } typed elsewhere (calculator, old cards)
@@ -40,15 +39,16 @@ export default function RfqForm({ formType, product = '', prefill = null, onDone
   };
   const onChange = (e) => set(e.target.name, e.target.value);
 
-  const submit = async (e) => {
-    e.preventDefault();
-    if (isSubmitting) return;
+  // Returns what happened in one sentence: an AI agent that filled in the form gets it as its answer
+  const send = async () => {
+    if (isSubmitting) return 'The quote request is being sent.';
     setSubmitError('');
     const errs = rfqErrors(data);
     setErrors(errs);
-    if (Object.keys(errs).length) return;
-    // Bot filled the hidden field: show success, send nothing
-    if (isBot(data)) { setIsSubmitted(true); return; }
+    if (Object.keys(errs).length) return `Not sent yet: ${Object.values(errs).join('; ')}.`;
+    // Bot filled the hidden field: show success, send nothing. A buyer's AI agent also sees that field
+    // (the form is a tool for it, see toolname below), so in such a browser it never blocks an enquiry.
+    if (isBot(data) && !agentApis().length) { setIsSubmitted(true); return ''; }
 
     setIsSubmitting(true);
     try {
@@ -70,15 +70,25 @@ export default function RfqForm({ formType, product = '', prefill = null, onDone
           rfqVersion: RFQ_VERSION
         });
         onUnlockContact();
-      } else {
-        setSubmitError(res?.message || 'Failed to send your RFQ. Please try again.');
+        return 'The quote request was sent to Sakshi Forge. The quotation comes by email.';
       }
+      const problem = res?.message || 'Failed to send your RFQ. Please try again.';
+      setSubmitError(problem);
+      return problem;
     } catch (err) {
       console.error('API Error submitting RFQ form:', err);
-      setSubmitError('Unable to connect to server. Please check your connection and try again.');
+      const problem = 'Unable to connect to server. Please check your connection and try again.';
+      setSubmitError(problem);
+      return problem;
     } finally {
       setIsSubmitting(false);
     }
+  };
+
+  const submit = (e) => {
+    e.preventDefault();
+    const outcome = send();
+    if (e.nativeEvent.agentInvoked) e.nativeEvent.respondWith(outcome);
   };
 
   if (isSubmitted) {
@@ -103,7 +113,7 @@ export default function RfqForm({ formType, product = '', prefill = null, onDone
   const input = (name, placeholder, type = 'text', extra = {}) => (
     <div className="form-group">
       <label htmlFor={id(name)} className="sr-only">{placeholder}</label>
-      <input id={id(name)} name={name} type={type} placeholder={placeholder} value={data[name]} onChange={onChange}
+      <input id={id(name)} name={name} type={type} required placeholder={placeholder} value={data[name]} onChange={onChange}
         onFocus={markStarted} className={`form-input ${errors[name] ? 'error' : ''}`}
         aria-invalid={Boolean(errors[name])} aria-describedby={errors[name] ? id(`${name}-err`) : undefined} {...extra} />
       <Err name={name} />
@@ -121,26 +131,31 @@ export default function RfqForm({ formType, product = '', prefill = null, onDone
         <div className="rfq-alert" role="alert"><AlertCircle size={16} /> <span>{submitError}</span></div>
       )}
 
-      <form onSubmit={submit} className="enquiry-form rfq-form" noValidate>
+      {/* toolname and the descriptions let an AI agent in the buyer's browser fill in the form (WebMCP); the buyer presses the button */}
+      <form onSubmit={submit} className="enquiry-form rfq-form" noValidate
+        toolname={formType.endsWith('_modal') ? 'request_quote_popup' : 'request_quote'}
+        tooldescription="Fill in the quote request to Sakshi Forge, Mumbai, for pipes, tubes, flanges, fittings, bars or fasteners. The buyer checks the form and presses the button to send it.">
         <div className="form-group-row">
-          {input('name', 'Your name *', 'text', { autoComplete: 'name' })}
-          {input('phone', 'Phone number *', 'tel', { autoComplete: 'tel' })}
+          {input('name', 'Your name *', 'text', { autoComplete: 'name', toolparamdescription: 'Name of the buyer or contact person' })}
+          {input('phone', 'Phone number *', 'tel', { autoComplete: 'tel', toolparamdescription: "Buyer's phone number, with country code outside India" })}
         </div>
         <div className="form-group-row">
-          {input('email', 'Email *', 'email', { autoComplete: 'email' })}
-          {input('location', 'Location (city) *', 'text', { autoComplete: 'address-level2' })}
+          {input('email', 'Email *', 'email', { autoComplete: 'email', toolparamdescription: 'Email address that gets the quotation' })}
+          {input('location', 'Location (city) *', 'text', { autoComplete: 'address-level2', toolparamdescription: 'City of delivery, with the country if outside India' })}
         </div>
         <div className="form-group">
           <label htmlFor={id('requirements')} className="sr-only">Requirements</label>
-          <textarea id={id('requirements')} name="requirements" rows={3} value={data.requirements} onChange={onChange}
+          <textarea id={id('requirements')} name="requirements" required rows={3} value={data.requirements} onChange={onChange}
             onFocus={markStarted} className={`form-input ${errors.requirements ? 'error' : ''}`}
             placeholder="Requirements * (product, grade, size, quantity)"
+            toolparamdescription="Product, grade, standard, size with schedule or pressure class, quantity, finish, certificates and tests"
             aria-invalid={Boolean(errors.requirements)} aria-describedby={errors.requirements ? id('requirements-err') : undefined} />
           <Err name="requirements" />
         </div>
         <div className="rfq-hp" aria-hidden="true">
           <label htmlFor={id('website')}>Website</label>
-          <input id={id('website')} name="website" type="text" tabIndex={-1} autoComplete="off" value={data.website} onChange={onChange} />
+          <input id={id('website')} name="website" type="text" tabIndex={-1} autoComplete="off" value={data.website} onChange={onChange}
+            toolparamdescription="Leave this empty: it only catches spam robots" />
         </div>
         <button type="submit" disabled={isSubmitting} className="btn btn-primary rfq-submit">
           {isSubmitting ? <><Loader2 size={18} className="rfq-spin" /> Sending...</> : <>Get my quote in 30 minutes <ArrowRight size={16} /></>}

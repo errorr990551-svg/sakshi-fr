@@ -1,6 +1,9 @@
 # robots.txt — steelmanufacturer.in
 
+# How AI services may use the pages (contentsignals.org): search = search results,
+# ai-input = AI answers that read and cite a page, ai-train = training of AI models
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 # Form-submission API (POST only, no pages)
 Disallow: /api/

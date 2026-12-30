@@ -1,7 +1,6 @@
 import React, { useEffect } from 'react';
 import { Calendar, CheckSquare, Truck, Handshake, Shield, HelpCircle, FileText, ArrowRight, Phone, MessageSquare, MapPin, Mail, Award, CheckCircle, Factory, ShieldCheck, Cpu } from 'lucide-react';
 import { handleLinkClick, withSlash } from '../utils/router';
-import { PHONE, EMAIL, GBP, postalAddressSchema } from '../data/business.js';
 import { withoutDuplicateSchemaTypes } from '../utils/schemaHelpers';
 import { imgSize } from '../utils/imgSize';
 
@@ -74,24 +73,6 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
             "name": "Sakshi Forge",
             "url": "https://steelmanufacturer.in/"
           }
-        },
-        {
-          "@type": "Organization",
-          "@id": "https://steelmanufacturer.in/#organization",
-          "name": "Sakshi Forge",
-          "url": "https://steelmanufacturer.in/",
-          "logo": "https://steelmanufacturer.in/favicon.svg",
-          "address": postalAddressSchema(),
-          "contactPoint": [
-            {
-              "@type": "ContactPoint",
-              "telephone": PHONE,
-              "contactType": "sales",
-              "areaServed": ["IN", "US", "AE", "EU", "SG", "MY"],
-              "availableLanguage": ["English", "Hindi"]
-            }
-          ],
-          "sameAs": [GBP.mapsUrl]
         }
       ]
     };

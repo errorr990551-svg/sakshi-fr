@@ -9,7 +9,6 @@ import {
 import { handleLinkClick, withSlash } from '../utils/router';
 import GoogleReviews from './GoogleReviews';
 import RfqForm from './RfqForm';
-import { PHONE, EMAIL, postalAddressSchema } from '../data/business.js';
 import { withoutDuplicateSchemaTypes } from '../utils/schemaHelpers';
 import { PRIORITY_30_CITIES } from '../data/priorityCities';
 import { imgSize } from '../utils/imgSize';
@@ -76,7 +75,7 @@ export default function HomePage({ onEnquireClick }) {
     }
   ];
 
-  // Schema Injection for FAQPage, Organization, and LocalBusiness
+  // FAQPage schema (the company data comes with the page: data/business.js, prerender.js)
   useEffect(() => {
     if (typeof document === 'undefined') return;
     const existingScript = document.getElementById('homepage-seo-schema');
@@ -85,34 +84,6 @@ export default function HomePage({ onEnquireClick }) {
     const schemaData = {
       "@context": "https://schema.org",
       "@graph": [
-        {
-          "@type": "Organization",
-          "@id": "https://steelmanufacturer.in/#organization",
-          "name": "Sakshi Forge",
-          "url": "https://steelmanufacturer.in/",
-          "logo": "https://steelmanufacturer.in/favicon.svg",
-          "address": postalAddressSchema(),
-          "contactPoint": [
-            {
-              "@type": "ContactPoint",
-              "telephone": PHONE,
-              "contactType": "sales",
-              "areaServed": ["IN", "US", "AE", "EU", "SG", "MY"],
-              "availableLanguage": ["English", "Hindi"]
-            }
-          ]
-        },
-        {
-          "@type": "LocalBusiness",
-          "@id": "https://steelmanufacturer.in/#localbusiness",
-          "name": "Sakshi Forge",
-          "image": "https://steelmanufacturer.in/hero_bg.webp",
-          "telephone": PHONE,
-          "email": EMAIL,
-          "address": postalAddressSchema(),
-          "priceRange": "$$",
-          "openingHours": "Mo-Sa 09:00-19:00"
-        },
         {
           "@type": "FAQPage",
           "@id": "https://steelmanufacturer.in/#faq",

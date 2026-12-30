@@ -4,9 +4,13 @@ import './index.css'
 import App from './App.jsx'
 import { loadPage } from './pages.js'
 import { initGlobalClickTracking } from './utils/analytics.js'
+import { agentApis } from './utils/agentBrowser.js'
 
 // Initialize sitewide GA4 click tracking for tel, mailto & catalogue downloads
 initGlobalClickTracking();
+
+// Browsers with a built-in AI agent get tools to search and read the site; no other browser loads them
+if (agentApis().length) import('./utils/webmcp.js').then(({ registerTools }) => registerTools());
 
 const container = document.getElementById('root')
 const path = window.location.pathname

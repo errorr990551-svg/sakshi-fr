@@ -29,7 +29,7 @@ function Table({ table }) {
         {/* Pinned and capped to the visible width, so a wide table on a phone does not clip its caption. */}
         <caption style={{ textAlign: 'left', color: 'var(--text-secondary)', marginBottom: '0.5rem', position: 'sticky', left: 0, maxWidth: '100cqw' }}>{table.caption}</caption>
         <thead>
-          <tr>{table.head.map((h) => <th key={h} scope="col" style={{ textAlign: 'left', padding: pad, borderBottom: '2px solid var(--border-color)', color: 'var(--primary-yellow)' }}>{h}</th>)}</tr>
+          <tr>{table.head.map((h) => <th key={h} scope="col" style={{ textAlign: 'left', padding: pad, borderBottom: '2px solid var(--border-color)', color: 'var(--primary-yellow)' }}><RichText text={h} /></th>)}</tr>
         </thead>
         <tbody>
           {table.rows.map((r) => (

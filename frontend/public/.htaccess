@@ -184,7 +184,8 @@ RewriteRule ^ - [R=404,L]
   </FilesMatch>
   # The flange chart downloads repeat the tables of the chart page: search engines should show the page
   <FilesMatch "^asme-b16-5-b16-47-flange-chart\.(pdf|xlsx)$">
-    Header set Link "<https://steelmanufacturer.in/flange-dimension-chart/>; rel=\"canonical\""
+    # no inner quotes: Hostinger's server prints the backslashes of \" as they are
+    Header set Link "<https://steelmanufacturer.in/flange-dimension-chart/>; rel=canonical"
     Header set Cache-Control "public, max-age=86400"
   </FilesMatch>
 </IfModule>

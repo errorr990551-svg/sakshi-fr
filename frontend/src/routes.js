@@ -11,6 +11,7 @@ import { madhyaPradeshCityData } from './data/madhyaPradeshCityData';
 import { andhraPradeshCityData } from './data/andhraPradeshCityData';
 import { odishaCityData } from './data/odishaCityData';
 import { REDIRECTED_PATHS, isRedirectedPath } from './data/redirects';
+import { INDEXABLE_CITY_SLUGS } from './data/indexableCities.js';
 import productsData from './data/products.json';
 import categoriesData from './data/categories.json';
 import { blogPosts } from './data/blogData';
@@ -37,7 +38,7 @@ function siblingCities(city) {
   return group.slice(at + 1).concat(group.slice(0, at)).slice(0, 6).map((c) => ({ city: c.city, path: c.path }));
 }
 
-// Legacy city URLs -> their 301 destination, or /electropolished-pipes/ when the city has no page
+// Legacy URLs -> their 301 destination
 export function getLegacyRedirect(rawPath) {
   if (!rawPath) return null;
   const clean = rawPath.split('?')[0].split('#')[0].replace(/^\/+|\/+$/g, '').toLowerCase();
@@ -55,30 +56,15 @@ export function getLegacyRedirect(rawPath) {
   if (clean === 'andhra-pradesh') return '/market-area/andhra-pradesh/';
   if (clean === 'odisha') return '/market-area/odisha/';
   if (clean === '306-stainless-steel-round-bar') return '/304-stainless-steel-round-bar/';
-  if (clean === 'forged-pipe-fittings-guide-pressure-classes-standards') return '/blog/asme-b16-11-forged-fittings-guide/';
+  if (clean === 'forged-pipe-fittings-guide-pressure-classes-standards') return '/asme-b16-11-forged-fittings/';
 
-  let citySlug = '';
-  const m1 = clean.match(/^electropolished-pipes?-(?:manufacturer|supplier)-(?:in-)?(.+)$/);
-  if (m1) {
-    citySlug = m1[1];
-  } else {
-    const m2 = clean.match(/^industrial-pipe-flange-manufacturer-in-(.+)-sakshi-forge$/);
-    if (m2) {
-      citySlug = m2[1];
-    }
-  }
-
-  if (!citySlug) return null;
-
-  if (citySlug === 'delhi' || citySlug === 'new-delhi') return '/market-area/delhi/';
-  if (citySlug === 'bangalore' || citySlug === 'bengaluru') return '/market-area/bengaluru/';
-
-  const cityExists = marketCitiesData.some(c => c.slug === citySlug || c.path === `/market-area/${citySlug}`) ||
-    Boolean(maharashtraCityData[citySlug] || karnatakaCityData[citySlug] || gujaratCityData[citySlug] ||
-    telanganaCityData[citySlug] || westBengalCityData[citySlug] || madhyaPradeshCityData[citySlug] ||
-    andhraPradeshCityData[citySlug] || odishaCityData[citySlug] || customCityData[citySlug]);
-
-  return cityExists ? `/market-area/${citySlug}/` : '/electropolished-pipes/';
+  // Same rule as section D of public/.htaccess: a city page that is open to Google, else the product page
+  const pipes = clean.match(/^electropolished-pipes?-(?:manufacturer|supplier)-(?:in-)?(.+)$/);
+  const flanges = clean.match(/^industrial-pipe-flange-manufacturer-in-(.+)-sakshi-forge$/);
+  if (!pipes && !flanges) return null;
+  const citySlug = (pipes || flanges)[1].replace(/^bangalore$/, 'bengaluru');
+  if (INDEXABLE_CITY_SLUGS.includes(citySlug)) return `/market-area/${citySlug}/`;
+  return pipes ? '/electropolished-pipes/' : '/flanges/';
 }
 
 // The owner-reviewed Batch 1 drafts as raw Markdown; the page gets its own file in its route data.

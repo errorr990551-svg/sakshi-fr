@@ -90,11 +90,86 @@ const intentMerges = {
   '/stainless-steel-flanges/': ['/stainless-steel-flange/']
 };
 
+// 31 Dec 2026: near-identical product pages of the clean-up list (steps 1 and 2, approved by the owner on 30 Dec).
+// The page that stays was rewritten first and covers the merged grades, types or names.
+const cleanupMerges = {
+  // Pipes: one page per grade and per way of making
+  '/310s-stainless-steel-seamless-pipe/': ['/310-stainless-steel-pipe/', '/310s-stainless-steel-pipe/', '/310-stainless-steel-seamless-pipe/'],
+  '/seamless-pipes/ss-347-seamless-pipe/': ['/347-stainless-steel-pipe/', '/347-stainless-steel-seamless-pipe/'],
+  '/seamless-pipes/ss-347h-seamless-pipe/': ['/347h-stainless-steel-pipe/', '/347h-stainless-steel-seamless-pipe/'],
+  '/seamless-pipes/ss-321-seamless-pipe/': ['/321-stainless-steel-seamless-pipe/'],
+  '/seamless-pipes/17-4-ph-seamless-pipe/': ['/17-4-ph-stainless-steel-seamless-pipe/'],
+  '/seamless-pipes/super-duplex-2507-seamless-pipe/': ['/duplex-2507-pipe/', '/stainless-steel-pipes/super-duplex-steel-pipes/'],
+  '/seamless-pipes/duplex-2205-seamless-pipe/': ['/stainless-steel-pipes/duplex-steel-pipes/'],
+  '/316-stainless-steel-seamless-pipe/': ['/316ti-stainless-steel-seamless-pipe/'],
+  '/stainless-steel-seamless-pipe/': ['/stainless-steel-pipes/ss-seamless-pipes/'],
+  '/ss-erw-pipes/': ['/stainless-steel-pipes/ss-welded-pipes/'],
+  // Butt weld fittings: one page for the types, one per main grade
+  '/buttweld-fittings/': [
+    '/stainless-steel-tee/', '/buttweld-fittings/buttweld-tees/', '/buttweld-fittings/buttweld-reducers/',
+    '/buttweld-fittings/buttweld-caps/', '/buttweld-fittings/buttweld-stub-ends/', '/buttweld-fittings/buttweld-bends/',
+    '/buttweld-fittings/buttweld-crosses/',
+  ],
+  '/stainless-steel-elbow/': ['/stainless-steel-elbow-grade-316/', '/buttweld-fittings/buttweld-elbows/'],
+  '/stainless-steel-pipe-fittings/': [
+    '/321-stainless-steel-pipe-fittings/', '/347-stainless-steel-pipe-fittings/', '/347h-stainless-steel-pipe-fittings/',
+    '/310-stainless-steel-pipe-fittings/', '/310s-stainless-steel-pipe-fittings/', '/17-4-ph-pipe-fittings/',
+  ],
+  '/304-stainless-steel-pipe-fittings/': ['/304l-stainless-steel-pipe-fittings/'],
+  '/316-stainless-steel-pipe-fittings/': ['/316l-stainless-steel-pipe-fittings/', '/316ti-stainless-steel-pipe-fittings/'],
+  '/duplex-pipe-fittings/': ['/duplex-2205-pipe-fittings/'],
+  // Round bars
+  '/stainless-steel-round-bar/': ['/stainless-steel-rod/'],
+  '/304-stainless-steel-round-bar/': ['/round-bars/ss-304-round-bar/'],
+  '/316-stainless-steel-round-bar/': ['/316l-stainless-steel-round-bar/', '/316ti-stainless-steel-round-bar/', '/round-bars/ss-316-round-bar/'],
+  '/310-stainless-steel-round-bar/': ['/310s-stainless-steel-round-bar/'],
+  '/347-stainless-steel-round-bar/': ['/347h-stainless-steel-round-bar/'],
+  '/17-4-ph-stainless-steel-round-bar/': ['/round-bars/17-4ph-round-bar/'],
+  '/duplex-steel-round-bar/': ['/grade-1-4462-super-duplex-round-bars/', '/round-bars/duplex-round-bar/'],
+  '/bronze-round-bars/': ['/bronze-round-bar/'],
+  // Coils, shims and decorative sheets: one page each
+  '/stainless-steel-coil/': [
+    '/ss-304-stainless-steel-coil/', '/ss-304l-stainless-steel-coil/', '/ss-321-stainless-steel-coil/',
+    '/ss-347-stainless-steel-coil-1/', '/ss-347-stainless-steel-coil-2/', '/ss-316-stainless-steel-coil/',
+    '/ss-316l-stainless-steel-coil/', '/ss-316ti-stainless-steel-coil/', '/ss-310-stainless-steel-coil/',
+    '/ss-310s-stainless-steel-coil/', '/duplex-2205-f1-f60-steel-coil/', '/duplex-2507-f53-f55-steel-coil/',
+    '/17-4-ph-steel-coil/', '/ss-904l-stainless-steel-coil/',
+  ],
+  '/stainless-steel-shims/': [
+    '/304-stainless-steel-shims/', '/316-stainless-steel-shims/', '/304l-ss-shims/',
+    '/316l-ss-shims/', '/409m-ss-shims/', '/303-ss-shims/',
+    '/302-ss-shims/', '/316ti-ss-shims/',
+  ],
+  '/stainless-steel-decorative-sheet/': [
+    '/stainless-steel-decorative-sheets/', '/stainless-steel-gold-sheet/', '/ss-rose-gold-sheet/',
+    '/blue-decorative-sheets/', '/ss-linen-sheet/', '/water-ripple-sheet/',
+  ],
+  // Dairy fittings
+  '/dairy-fittings/': [
+    '/stainless-steel-dairy-bend/', '/stainless-steel-dairy-fitting/', '/ss-dairy-fittings/',
+    '/stainless-steel-dairy-fittings-cat/', '/304-stainless-steel-dairy-fittings/', '/316-stainless-steel-dairy-fittings/',
+  ],
+  '/dairy-fittings/sms-unions/': ['/stainless-steel-sms-union/'],
+  '/electropolished-pipe-fittings/electropolished-tri-clover-clamp/': ['/dairy-fittings/tc-clamp-fittings/'],
+  // Fasteners
+  '/stainless-steel-fasteners/': ['/stainless-steel-fasteners-premium/', '/fasteners/ss-bolts-nuts/'],
+  '/incoloy-800h-fasteners/': ['/incoloy-800-fasteners/'],
+  '/nickel-200-fasteners/': ['/nickel-201-fasteners/'],
+  '/titanium-grade-2-fasteners/': ['/titanium-grade-5-fasteners/'],
+  '/monel-400-fasteners/': ['/monel-k500-fasteners/'],
+  '/super-duplex-s32760-fasteners/': ['/super-duplex-2507-fasteners/'],
+  // Guides and the catalogue
+  '/asme-b16-11-forged-fittings/': ['/blog/asme-b16-11-forged-fittings-guide/'],
+  '/asme-b16-5-flanges/': ['/blog/asme-b16-5-flange-dimensions-pressure-ratings/'],
+  '/pipe-schedule-chart/': ['/blog/pipe-schedules-std-vs-xs-xxs-explained/'],
+  '/catalogue/': ['/resources/download-ep-pipe-catalogue/'],
+};
+
 export const REDIRECTED_PATHS = { ...CITY_DUPLICATES };
 for (const [city, slugs] of Object.entries(cityMerges)) {
   for (const slug of slugs) REDIRECTED_PATHS[`/${slug}/`] = `/market-area/${city}/`;
 }
-for (const [target, sources] of [...Object.entries(productMerges), ...Object.entries(fittingMerges), ...Object.entries(intentMerges)]) {
+for (const [target, sources] of [...Object.entries(productMerges), ...Object.entries(fittingMerges), ...Object.entries(intentMerges), ...Object.entries(cleanupMerges)]) {
   for (const source of sources) REDIRECTED_PATHS[source] = target;
 }
 

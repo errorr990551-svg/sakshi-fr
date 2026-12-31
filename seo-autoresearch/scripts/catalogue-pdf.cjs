@@ -1,5 +1,5 @@
-// Prints frontend/public/Sakshi_Forge_Master_Product_Catalogue.pdf (the /catalogue/ download) from the checked guide data
-// of /resources/download-ep-pipe-catalogue/ and /resources/ep-pipe-size-chart/, so the PDF states nothing the site does not.
+// Prints frontend/public/Sakshi_Forge_Master_Product_Catalogue.pdf (the /catalogue/ download): the range table of /catalogue/,
+// the size tables of /resources/ep-pipe-size-chart/ and the lists below. The cards on /catalogue/ describe these lists.
 // Run from the repo root after editing those guides: node seo-autoresearch/scripts/catalogue-pdf.cjs
 const { chromium } = require('playwright');
 const path = require('path');
@@ -19,6 +19,29 @@ const table = (head, rows, caption) =>
   `<table><caption>${esc(caption)}</caption><thead><tr>${head.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead>` +
   `<tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 
+const FINISHES = [
+  'SF1: mechanically polished, Ra 0.51 µm (20 µin) maximum.',
+  'SF4: mechanically polished and electropolished, Ra 0.38 µm (15 µin) maximum, the usual pharmaceutical and bioprocess finish.',
+  'A stated maximum Ra on the ID of pipe to ASTM A312, where ASME BPE designations are not used.',
+  'OD finish stated separately: as annealed, polished or electropolished.',
+  'See the [ASME BPE surface finish designations](/asme-bpe-electropolished-tubes/) and our [Ra converter](/resources/ra-surface-finish-converter/).',
+];
+const DOCUMENTS = [
+  'EN 10204 3.1 certificate traced to the heat number of each length. See [what a 3.1 certificate shows](/en-10204-31-mtc/).',
+  'Chemical analysis by a NABL-accredited laboratory.',
+  'PMI on every length.',
+  'Internal Ra report for each electropolished lot.',
+  'Issued under our ISO 9001:2015 quality system.',
+];
+const SIZES_TEXT = 'Tube is quoted in the ASME BPE OD series from 1/4 in to 6 in and in other OD x wall combinations on request; pipe is quoted by NPS and ASME B36.19M schedule. Full tables with ID and weight per metre are on the [EP pipe size chart](/resources/ep-pipe-size-chart/). The tables are standard dimension series, not a stock list; confirm sizes and quantities in the enquiry.';
+const ENQUIRY = [
+  'Product standard and grade for each line, for example ASTM A270 / ASME BPE, 316L.',
+  'Tube OD x wall or pipe NPS and schedule, with metres per size.',
+  'ID finish (designation or Ra) and OD finish.',
+  'Any supplementary tests and the certificate type if not 3.1.',
+  'Delivery location. Dispatch and transit are confirmed in writing with the quotation, because they depend on the sizes, quantity and finish.',
+];
+
 (async () => {
   const { STANDARD_GUIDES } = await import(pathToFileURL(path.join(ROOT, 'frontend/src/data/standardGuides.js')).href);
   const section = (page, h2) => {
@@ -26,9 +49,9 @@ const table = (head, rows, caption) =>
     if (!s) throw new Error(`${page} has no section "${h2}"; update this script`);
     return s;
   };
-  const CAT = '/resources/download-ep-pipe-catalogue/';
   const SIZES = '/resources/ep-pipe-size-chart/';
-  const range = section(CAT, 'Electropolished Pipe and Tube Range at a Glance').table;
+  const { CATALOGUE_GUIDE } = await import(pathToFileURL(path.join(ROOT, 'frontend/src/data/catalogueGuide.js')).href);
+  const range = CATALOGUE_GUIDE.sections.find((s) => s.id === 'range').table;
   // The Details column becomes a link on the product name
   const rangeRows = range.rows.map(([product, std, grades, finish, details]) => {
     const href = (details.match(/\((\/[^)]*)\)/) || [])[1];
@@ -72,20 +95,20 @@ const table = (head, rows, caption) =>
 ${table(['Product', 'Standards', 'Grades', 'Finish options'], rangeRows, range.caption)}
 
 <h2>2. Finishes we quote</h2>
-${ul(section(CAT, 'Finishes We Quote').bullets)}
+${ul(FINISHES)}
 
 <h2>3. Documents with every order</h2>
-${ul(section(CAT, 'Documents With Every Order').bullets)}
+${ul(DOCUMENTS)}
 
 <h2 class="page-break">4. Standard sizes</h2>
-<p>${md(section(CAT, 'Sizes').paragraphs[0])}</p>
+<p>${md(SIZES_TEXT)}</p>
 ${table(tube.head, tube.rows, tube.caption)}
 <p class="note">${md(pipeSection.paragraphs[0])}</p>
 ${table(pipe.head, pipe.rows, pipe.caption)}
 
 <div class="keep">
 <h2>5. What to include in your enquiry</h2>
-${ul(section(CAT, 'What to Include in Your Enquiry').bullets)}
+${ul(ENQUIRY)}
 
 <div class="contact">
   <strong>Sakshi Forge</strong><br>

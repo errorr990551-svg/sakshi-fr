@@ -27,6 +27,7 @@ import { blogPosts } from './src/data/blogData.js';
 import { caseStudies } from './src/data/caseStudies.js';
 import { isRedirectedPath } from './src/data/redirects.js';
 import { INDEXABLE_CITY_SLUGS } from './src/data/indexableCities.js';
+import { isHiddenPage } from './src/data/hiddenPages.js';
 import { BATCH1_PAGES } from './src/data/batch1Pages.js';
 
 const newPages = [
@@ -128,6 +129,7 @@ categories.forEach(cat => {
 products.forEach(prod => {
   // Exclude odd/redirected slug to avoid sitemap redirect error (306 redirects to 304)
   if (prod['URL Slug'] === '306-stainless-steel-round-bar') return;
+  if (isHiddenPage(prod['URL Slug'])) return;
   const priorityVal = formatPriority(prod['Sitemap priority'], '0.8');
   addMainUrl(`${BASE_URL}/${prod['URL Slug']}/`, prod['Changefreq'] || 'monthly', priorityVal);
 });
@@ -233,7 +235,7 @@ let imageSitemap = `<?xml version="1.0" encoding="UTF-8"?>
 
 let imageCount = 0;
 products.forEach(prod => {
-  if (isRedirectedPath(`/${prod['URL Slug']}`)) return;
+  if (isRedirectedPath(`/${prod['URL Slug']}`) || isHiddenPage(prod['URL Slug'])) return;
   // A Batch 1 draft page shows no product image
   if (BATCH1_PAGES[`/${prod['URL Slug']}/`]) return;
   if (prod.Image && prod['URL Slug']) {

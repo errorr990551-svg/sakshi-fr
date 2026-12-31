@@ -1,13 +1,13 @@
 import ChartPage from './ChartPage';
-import { PIPE_SCHEDULE_GUIDE } from '../data/chartGuides';
+import { PIPE_SCHEDULE_GUIDE, PIPE_SCHEDULE_CRUMBS } from '../data/chartGuides';
 
 // /pipe-schedule-chart/ (the flange charts are in FlangeChartPage.jsx and FlangeDimensionPage.jsx)
 export default function ChartToolsPage({ onEnquireClick }) {
   return (
     <ChartPage
-      crumbs={[{ name: 'Engineering Tools & Charts', url: '/weight-calculator/' }, { name: 'Pipe Schedule Chart', url: '/pipe-schedule-chart/' }]}
-      h1="Pipe Schedule & Wall Thickness Dimensions (mm & inches)"
-      desc="Outside diameter and wall thickness for Sch 5S, 10S, 40S, 80S, 40, 80, 160 and XXS, NPS 1/2 to 12."
+      crumbs={PIPE_SCHEDULE_CRUMBS}
+      h1="Pipe Schedule Chart: OD, Wall Thickness and Bore in mm"
+      desc="Pipe sizes NPS 1/2 to 12 (DN 15 to 300) in Sch 5S to 80S, Sch 40 to 160, STD, XS and XXS. The outside diameter is the same in every schedule. Only the wall and the bore change."
       cta="Request a Pipe Quote"
       guide={PIPE_SCHEDULE_GUIDE}
       onEnquireClick={onEnquireClick}

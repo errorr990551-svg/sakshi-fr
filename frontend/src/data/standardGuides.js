@@ -761,95 +761,6 @@ export const STANDARD_GUIDES = {
     ]
   },
 
-  '/resources/download-ep-pipe-catalogue/': {
-    updated: '2026-11-27',
-    sections: [
-      {
-        h2: "Electropolished Pipe and Tube Range at a Glance",
-        paragraphs: [
-          "This page is our electropolished product specification sheet in one place: the products, standards, grades, finishes and documents we quote. To receive a quotation and specification for your own line list, send it through the contact page; we reply within 30 minutes of a complete enquiry."
-        ],
-        table: {
-          caption: "Electropolished products, governing standards and finishes",
-          head: ["Product", "Standards", "Grades", "Finish options", "Details"],
-          rows: [
-            ["Sanitary EP tube", "ASTM A270, A270 S2, ASME BPE", "304L, 316L", "SF1, SF4 or stated Ra", "[Electropolished tubes](/electropolished-tubes/)"],
-            ["Instrument and general-service EP tube", "ASTM A269", "304L, 316L", "ID electropolished, OD as specified", "[A269 tubing](/astm-a269-electropolished-tubing/)"],
-            ["Welded EP tube for exchangers", "ASTM A249", "304L, 316L", "Electropolished bore", "[A249 EP tubes](/astm-a249-electropolished-tubes/)"],
-            ["EP process pipe", "ASTM A312", "304, 304L, 316, 316L", "ID Ra stated in the order", "[Electropolished pipes](/electropolished-pipes/)"],
-            ["Acid and chloride service", "As ordered", "904L, supplied electropolished", "As specified", "[High purity pipes](/high-purity-stainless-steel-pipes/)"],
-            ["Electropolished fittings", "ASME BPE and as ordered", "304L, 316L", "To match the tube", "[EP fittings](/electropolished-pipe-fittings/)"]
-          ]
-        }
-      },
-      {
-        h2: "Download the Sheet as a PDF",
-        paragraphs: [
-          "The [PDF version of this sheet](/Sakshi_Forge_Master_Product_Catalogue.pdf) runs to three A4 pages and is dated November 2026. Page one carries the range table above, the two finish designations and the document list. Page two has the ASME BPE tube and ASME B36.19M pipe tables from the [size chart](/resources/ep-pipe-size-chart/). Page three has the enquiry checklist with our address, phone and email. It is produced from the text of this page and the size chart, so the printed copy and the web pages state the same specifications."
-        ],
-        cta: { label: "Download the PDF", href: "/Sakshi_Forge_Master_Product_Catalogue.pdf" }
-      },
-      {
-        h2: "Using the Sheet in a Vendor File or Tender",
-        paragraphs: [
-          "Buyers often keep supplier literature on file when they register a new vendor or compare bids. The sheet is written for that file: it names the standard, grade and finish of each product line and the documents each order carries, so a reviewer can hold it against the project specification line by line. It is not a quotation and carries no prices; price, dispatch and transit are confirmed in writing in the quotation for your line list."
-        ]
-      },
-      {
-        h2: "Points a Reviewer Checks Against the Project Specification",
-        bullets: [
-          "Tube or pipe. A270, A269 and A249 lines are tube, named by actual OD and wall; A312 lines are pipe, named by NPS and schedule. If a piping class says 2 in without naming the standard, settle which is meant before comparing bids: the two ODs differ by 9.53 mm.",
-          "Finish wording. Tube to ASME BPE is ordered by designation, SF1 or SF4; pipe to A312 is ordered by a maximum Ra on the bore. If a specification asks for SF4 on A312 pipe, confirm that it means the SF4 limit of 0.38 µm Ra and write that number into the order.",
-          "Certificate type. The sheet lists EN 10204 3.1. A 3.2 certificate must also be validated by the purchaser's inspector or an inspector designated by official regulations, so name it in the enquiry if the specification calls for it.",
-          "Outside finish. It is a separate item from the bore. Specify it wherever tube will be on view, for example on a skid or in a clean room.",
-          "Supplementary tests. An intergranular corrosion test to ASTM A262, for example, is not part of the standard documents; list each extra test so the quotation can confirm it."
-        ]
-      },
-      {
-        h2: "Finishes We Quote",
-        bullets: [
-          "SF1: mechanically polished, Ra 0.51 µm (20 µin) maximum.",
-          "SF4: mechanically polished and electropolished, Ra 0.38 µm (15 µin) maximum, the usual pharmaceutical and bioprocess finish.",
-          "A stated maximum Ra on the ID of pipe to ASTM A312, where ASME BPE designations are not used.",
-          "OD finish stated separately: as annealed, polished or electropolished.",
-          "See the [ASME BPE surface finish designations](/asme-bpe-electropolished-tubes/) and our [Ra converter](/resources/ra-surface-finish-converter/)."
-        ]
-      },
-      {
-        h2: "Documents With Every Order",
-        bullets: [
-          "EN 10204 3.1 certificate traced to the heat number of each length. See [what a 3.1 certificate shows](/en-10204-31-mtc/).",
-          "Chemical analysis by a NABL-accredited laboratory.",
-          "PMI on every length.",
-          "Internal Ra report for each electropolished lot.",
-          "Issued under our ISO 9001:2015 quality system."
-        ]
-      },
-      {
-        h2: "Sizes",
-        paragraphs: [
-          "Tube is quoted in the ASME BPE OD series from 1/4 in to 6 in and in other OD x wall combinations on request; pipe is quoted by NPS and ASME B36.19M schedule. Full tables with ID and weight per metre are on the [EP pipe size chart](/resources/ep-pipe-size-chart/). The tables are standard dimension series, not a stock list; confirm sizes and quantities in the enquiry."
-        ]
-      },
-      {
-        h2: "What to Include in Your Enquiry",
-        bullets: [
-          "Product standard and grade for each line, for example ASTM A270 / ASME BPE, 316L.",
-          "Tube OD x wall or pipe NPS and schedule, with metres per size.",
-          "ID finish (designation or Ra) and OD finish.",
-          "Any supplementary tests and the certificate type if not 3.1.",
-          "Delivery location. Dispatch and transit are confirmed in writing with the quotation, because they depend on the sizes, quantity and finish."
-        ],
-        cta: { label: "Request a quotation and spec sheet", href: "/contact-us/" }
-      }
-    ],
-    faqs: [
-      { q: "Which electropolished products does Sakshi Forge supply?", a: "Sanitary tube to ASTM A270 and ASME BPE, tube to ASTM A269 and A249, pipe to ASTM A312, in 304, 304L, 316 and 316L, with 904L supplied electropolished, and electropolished fittings to match." },
-      { q: "Which finishes are available?", a: "ASME BPE SF1 (Ra 0.51 µm maximum, mechanically polished) and SF4 (Ra 0.38 µm maximum, electropolished), or a stated maximum Ra for pipe ordered to ASTM A312." },
-      { q: "How do I get a specification sheet for my project?", a: "Send your line list with standards, grades, sizes and finish through the contact page. We reply with a quotation within 30 minutes of a complete enquiry, stating the specification and documents for each line." }
-    ]
-  },
-
   '/resources/': {
     updated: '2026-12-26',
     sections: [
@@ -867,7 +778,7 @@ export const STANDARD_GUIDES = {
             ["Reading sizes", "What OD and wall does 2 in Sch 10S or 2 in BPE tube have?", "[EP pipe size chart](/resources/ep-pipe-size-chart/)"],
             ["Estimating weight", "How many kilograms per metre for freight and supports?", "[Pipe weight calculator](/resources/ss-pipe-weight-calculator/)"],
             ["Checking documents", "What must the 3.1 certificate show?", "[EN 10204 3.1 explained](/en-10204-31-mtc/)"],
-            ["Writing the enquiry", "What does a complete line list contain?", "[Product and spec sheet](/resources/download-ep-pipe-catalogue/)"],
+            ["Writing the enquiry", "What does a complete line list contain?", "[Catalogue and spec sheet](/catalogue/)"],
             ["Planning a bulk order", "MOQ, rate contracts, samples, tests, packing, export: what should I ask?", "[50 bulk buyer questions answered](/resources/electropolished-pipe-faq/)"]
           ]
         }

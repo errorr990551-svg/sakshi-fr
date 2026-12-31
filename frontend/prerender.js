@@ -3,7 +3,8 @@ import crypto from 'crypto';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { REDIRECTED_PATHS, isRedirectedPath } from './src/data/redirects.js';
-import { cityRobots } from './src/data/indexableCities.js';
+import { isHiddenPage } from './src/data/hiddenPages.js';
+import { INDEXABLE_CITY_SLUGS, cityRobots } from './src/data/indexableCities.js';
 import { buildCityFaqs } from './src/data/cityContent.js';
 import { customCityData } from './src/data/customCityData.js';
 import { visibleProductFaqs } from './src/utils/productFaqs.js';
@@ -17,6 +18,8 @@ import { gradePages, standardPages } from './src/data/seo_master_data.js';
 import { organizationSchema, localBusinessSchema } from './src/data/business.js';
 import { EP_PROCESS_VIDEO } from './src/data/videos.js';
 import { FLANGE_CHART_PAGES, pageCrumbs } from './src/data/flangeChartPages.js';
+import { PIPE_SCHEDULE_GUIDE, PIPE_SCHEDULE_CRUMBS } from './src/data/chartGuides.js';
+import { CATALOGUE_GUIDE, CATALOGUE_CRUMBS } from './src/data/catalogueGuide.js';
 import { BATCH1_PAGES } from './src/data/batch1Pages.js';
 import { draftFaqs } from './src/utils/draftMarkdown.js';
 import { writeAgentFiles } from './agentFiles.js';
@@ -126,7 +129,7 @@ async function runPrerender() {
       slug: p['URL Slug'],
       title: p['Meta Title'] || p['Meta Title (<=60 chars)'] || p['Product Name'],
       description: p['Meta Description'] || p['Meta Description (<=160 chars)'] || p['Product Description'] || '',
-      robots: p['Robots'] || 'index, follow',
+      robots: isHiddenPage(p['URL Slug']) ? 'noindex, follow' : 'index, follow', // src/data/hiddenPages.js
       keywords: p['Primary Keyword'] ? (p['Secondary Keywords (3-5)'] ? `${p['Primary Keyword']}, ${p['Secondary Keywords (3-5)']}` : p['Primary Keyword']) : '',
       data: p
     });
@@ -177,7 +180,7 @@ async function runPrerender() {
     { url: `${BASE_URL}/astm-a270-sanitary-tube/`, type: 'standard', slug: 'astm-a270-sanitary-tube', title: 'ASTM A270 Sanitary Tubes | EP & BA Finish', description: 'ASTM A270 sanitary stainless steel tubing in 304L and 316L with electropolished (EP) and bright annealed (BA) finishes for food, dairy and pharma lines.', data: null },
     { url: `${BASE_URL}/flange-dimension-chart/`, type: 'draft', slug: 'flange-dimension-chart', data: null }, // title and description: batch1Pages.js
     ...Object.entries(FLANGE_CHART_PAGES).map(([slug, { title, description }]) => ({ url: `${BASE_URL}/${slug}/`, type: 'flange-chart', slug, title, description, data: null })),
-    { url: `${BASE_URL}/pipe-schedule-chart/`, type: 'chart-tool', slug: 'pipe-schedule-chart', title: 'Pipe Schedule Chart: Sch 5S-XXS', description: 'Pipe schedule chart: OD and wall thickness in mm for Sch 5S, 10S, 40S, 80S, 40, 80, 160 and XXS, NPS 1/2 to 12, per ASME B36.10M and B36.19M.', data: null },
+    { url: `${BASE_URL}/pipe-schedule-chart/`, type: 'chart-tool', slug: 'pipe-schedule-chart', title: 'Pipe Schedule Chart in mm: Sch 5S to XXS, NPS and DN', description: 'Pipe schedule chart in mm for NPS 1/2 to 12 (DN 15 to 300): OD, wall and bore in Sch 5S, 10S, 40, 80, 160, STD, XS and XXS, and where Sch 40 and 40S differ.', data: null },
     { url: `${BASE_URL}/flange-exporter-usa/`, type: 'export', slug: 'flange-exporter-usa', title: 'Indian Flange & Fittings Exporter to USA', description: 'Sakshi Forge exports ASME B16.5 flanges, forged fittings and stainless steel pipe fittings from India to buyers in the USA, with full material traceability.', data: { countryType: 'usa' } },
     { url: `${BASE_URL}/flange-supplier-uae/`, type: 'export', slug: 'flange-supplier-uae', title: 'Flange & Pipe Fittings Supplier to UAE', description: 'Sakshi Forge supplies flanges, forged fittings and stainless steel pipe fittings from India to oil, gas and process plants across the UAE.', data: { countryType: 'uae' } },
     { url: `${BASE_URL}/flange-supplier-saudi-arabia/`, type: 'export', slug: 'flange-supplier-saudi-arabia', title: 'Flange Supplier to Saudi Arabia', description: 'Sakshi Forge supplies ASME flanges, forged fittings and stainless steel pipe fittings from India to industrial and oil and gas projects in Saudi Arabia.', data: { countryType: 'saudi-arabia' } },
@@ -276,6 +279,7 @@ async function runPrerender() {
   const citySlugs = routes
     .map((r) => (r.slug.match(/^market-area\/([a-z0-9-]+)$/) || [])[1])
     .filter((slug) => slug && !isRedirectedPath(`/market-area/${slug}`));
+  // Old city URLs go to the city page only when that page is open to Google (src/data/indexableCities.js)
   // Each rule line holding @CITY_SLUGS@ is repeated with ~1,500-character slug groups,
   // keeping every line well under Apache/LiteSpeed's 8 KB config line limit
   const slugChunks = [];
@@ -286,6 +290,7 @@ async function runPrerender() {
   }
   fs.writeFileSync(htaccessPath, fs.readFileSync(htaccessPath, 'utf-8')
     .replace('# @MERGED_PAGES@', mergedRules)
+    .replaceAll('@OPEN_CITY_SLUGS@', INDEXABLE_CITY_SLUGS.join('|'))
     .replace(/^.*@CITY_SLUGS@.*$/gm, (line) => slugChunks.map((chunk) => line.replace('@CITY_SLUGS@', chunk.join('|'))).join('\n')));
 
   // 4. Render each route (skipping merged pages the server 301-redirects, see src/data/redirects.js)
@@ -538,10 +543,11 @@ async function runPrerender() {
       }
     }
 
-    if (route.type === 'draft' || route.type === 'flange-chart') {
-      const draft = route.type === 'draft';
-      const crumbs = draft ? rendered.route.data.crumbs : pageCrumbs(route.slug);
-      const faqs = draft ? draftFaqs(rendered.route.data.md) : FLANGE_CHART_PAGES[route.slug].guide.faqs;
+    if (['draft', 'flange-chart', 'chart-tool', 'catalogue'].includes(route.type)) {
+      const [crumbs, faqs] = route.type === 'draft' ? [rendered.route.data.crumbs, draftFaqs(rendered.route.data.md)]
+        : route.type === 'chart-tool' ? [PIPE_SCHEDULE_CRUMBS, PIPE_SCHEDULE_GUIDE.faqs]
+        : route.type === 'catalogue' ? [CATALOGUE_CRUMBS, CATALOGUE_GUIDE.faqs]
+        : [pageCrumbs(route.slug), FLANGE_CHART_PAGES[route.slug].guide.faqs];
       schemasGraph.push({
         "@type": "BreadcrumbList",
         "itemListElement": [{ name: 'Home', url: '/' }, ...crumbs].map((c, i) => ({ "@type": "ListItem", "position": i + 1, "name": c.name, "item": `${BASE_URL}${c.url}` }))

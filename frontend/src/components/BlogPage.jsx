@@ -61,10 +61,10 @@ export default function BlogPage() {
             Technical Knowledge Hub & Metallurgical Guides
           </span>
           <h1 style={{ fontSize: '2.8rem', fontWeight: '800', marginBottom: '1rem', lineHeight: '1.2' }}>
-            Steel <span>Knowledge Hub & Guides</span>
+            Flange, Forged Fitting and <span>Electropolished Pipe Guides</span>
           </h1>
           <p style={{ color: 'var(--text-secondary)', maxWidth: '720px', margin: '0 auto 2rem auto', fontSize: '1.1rem', lineHeight: '1.6' }}>
-            Deep technical briefings, ASME dimension matrices, surface electropolishing standards, and metallurgical grade selection guides curated by Sakshi Forge engineers.
+            Guides for buyers and engineers: flange types and pressure classes, forged fittings to ASME B16.11, electropolished finishes and Ra values, choosing a grade, inspection, and what sets the price of a pipe.
           </p>
 
           {/* Search Box */}

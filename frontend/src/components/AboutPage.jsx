@@ -3,6 +3,7 @@ import { Calendar, CheckSquare, Truck, Handshake, Shield, HelpCircle, FileText, 
 import { handleLinkClick, withSlash } from '../utils/router';
 import { withoutDuplicateSchemaTypes } from '../utils/schemaHelpers';
 import { imgSize } from '../utils/imgSize';
+import { ADDRESS_LINE } from '../data/business';
 
 export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, onShowContactDetails }) {
   const handleShowContact = onShowContactDetails || (() => onEnquireClick && onEnquireClick('About Page Contact Request'));
@@ -636,9 +637,9 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
       <section style={{ backgroundColor: 'var(--bg-dark-800)', padding: '2.5rem 0', borderTop: '1px solid var(--border-color)', borderBottom: '1px solid var(--border-color)' }}>
         <div className="container">
           <div style={{ maxWidth: '960px', margin: '0 auto', backgroundColor: 'var(--bg-dark-900)', padding: '1.5rem', borderRadius: '8px', border: '1px solid var(--border-color)' }}>
-            <h3 style={{ fontSize: '1.1rem', color: 'var(--primary-yellow)', marginBottom: '0.5rem' }}>Please Note</h3>
+            <h3 style={{ fontSize: '1.1rem', color: 'var(--primary-yellow)', marginBottom: '0.5rem' }}>Companies With a Similar Name</h3>
             <p style={{ margin: 0, color: 'var(--text-secondary)', fontSize: '0.9rem', lineHeight: '1.6' }}>
-              Sakshi Forge (Mumbai) is an independent, GST-registered manufacturer. It is not affiliated with Sakshi Tube Fitting (Digha) or Sakshi Metal Industries (Ahmedabad).
+              Several companies use the name Sakshi. We are Sakshi Forge, a GST-registered manufacturer at {ADDRESS_LINE}, and our website is steelmanufacturer.in. We are not connected with Sakshi Tube Fitting (Digha) or Sakshi Metal Industries (Ahmedabad). If you were looking for Sakshi Steel, compare the address on your papers with ours.
             </p>
           </div>
         </div>

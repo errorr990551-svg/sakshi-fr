@@ -24,7 +24,7 @@ export const BATCH1_PAGES = {
   '/stainless-steel-flanges/': {
     file: 'stainless-steel-flanges',
     title: 'Stainless Steel Flanges Manufacturer India | ASME B16.5',
-    description: 'Stainless steel flanges manufacturer India: ASTM A182 F304, F316L, F51 and F53 flanges to ASME B16.5 Class 150-2500. EN 10204 3.1 MTC, 100% PMI.',
+    description: 'Forged stainless steel flanges to ASME B16.5: ASTM A182 F304L, F316L, F51 and F53, Class 150 to 2500, NPS 1/2 to 24. 3.1 certificate. Quote in 30 minutes.',
     crumbs: [{ name: 'SS Flanges', url: '/flanges/' }, { name: 'Stainless Steel Flanges', url: '/stainless-steel-flanges/' }],
   },
   '/electropolished-tubes/': {

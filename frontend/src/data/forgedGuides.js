@@ -44,7 +44,7 @@ const SRC = 'Dimensions as published by Wermac from ASME B16.11; confirm them ag
 
 export const FORGED_GUIDES = {
   'forged-fittings/bull-plug': {
-    "updated": "2026-12-19",
+    "updated": "2026-12-31",
     "sections": [
       {
         "h2": "Which Fitting Does \"Bull Plug\" Mean on Your Drawing?",
@@ -101,6 +101,23 @@ export const FORGED_GUIDES = {
         "paragraphs": [
           "Wermac publishes the A and D figures for the ASME B16.11 round head plug, and the pipe OD column follows ASME B36.19M. Where the B16.11 edition on your purchase order differs, that edition governs.",
           "With no hex or square on the head there is nothing for a spanner to grip. That suits a closure that is meant to stay put, such as the end of a header or a drain stub, rather than a port opened at every shutdown. For a port that is opened often, a [hex plug](/forged-fittings/hex-plug/) is easier to remove without damage. The [round head plug](/forged-fittings/round-head-plug/) page compares all three head types side by side."
+        ]
+      },
+      {
+        "h2": "Which Class Do You Order for a Bull Plug?",
+        "paragraphs": [
+          "The published B16.11 plug table has one length and one head diameter for each NPS. It has no separate columns for Class 3000 and Class 6000, as elbows and couplings have. So the plug line on your order gives the standard, the NPS, the thread and the grade, and you add the class of the fitting the plug goes into.",
+          "Material is ASTM A182 F304, F304L, F316 or F316L. Take the same grade as the fitting around it."
+        ]
+      },
+      {
+        "h2": "Where Are Bull Plugs Used?",
+        "bullets": [
+          "The closed end of a small header or manifold.",
+          "Drain and vent stubs that are opened only at a long shutdown.",
+          "The free outlet of a tee, cross or [half coupling](/forged-fittings/half-coupling/) kept for a later branch.",
+          "Test points that are closed for good after the pressure test.",
+          "Spare tappings on skids and vessels, so that dirt stays out until they are used."
         ]
       },
       {

@@ -125,6 +125,14 @@ export default function ContactPage({ onEnquireClick, hasUnlockedContact = false
                   ISO 9001:2015 Registered Manufacturer. EN 10204 3.1 Traceable Consignments.
                 </span>
               </div>
+
+              {/* Similar company names people search for; the first two are other companies */}
+              <div style={{ backgroundColor: 'var(--bg-dark-800)', borderLeft: '4px solid var(--primary-yellow)', borderRadius: '0 8px 8px 0', padding: '1.1rem 1.25rem' }}>
+                <h3 style={{ fontSize: '1rem', color: 'var(--primary-yellow)', marginBottom: '0.4rem' }}>Is this the company you are looking for?</h3>
+                <p style={{ margin: 0, fontSize: '0.9rem', lineHeight: '1.6', color: 'var(--text-secondary)' }}>
+                  You are writing to Sakshi Forge, Kumbharwada, Mumbai. Sakshi Tube Fitting (Digha) and Sakshi Metal Industries (Ahmedabad) are other companies; we cannot answer for their orders. Searching for Sakshi Steel? Check that your papers show the address above.
+                </p>
+              </div>
             </div>
 
             {/* Right: RFQ Form */}

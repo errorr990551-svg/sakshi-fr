@@ -81,7 +81,7 @@ export default function MarketAreaPage({ cities = [], stateHubs = {} }) {
       <Breadcrumbs items={[{ name: 'Market Area', url: '/market-area/' }]} />
 
       <div className="container" style={{ paddingTop: '2.5rem' }}>
-        <h1 style={{ fontSize: '2.4rem', fontWeight: 800, margin: '0 0 1rem', lineHeight: 1.2 }}>Where We Supply: Electropolished Pipes, Flanges and Fittings Across India</h1>
+        <h1 style={{ fontSize: '2.4rem', fontWeight: 800, margin: '0 0 1rem', lineHeight: 1.2 }}>Flange, Forged Fitting and Electropolished Pipe Supplier Across India</h1>
         <p style={{ color: 'var(--text-secondary)', maxWidth: '820px', fontSize: '1.05rem', lineHeight: 1.7, margin: '0 0 2.5rem' }}>
           Sakshi Forge supplies electropolished stainless steel pipes, tubes and fittings, ASME B16.5 flanges and
           ASME B16.11 forged fittings from Mumbai to the {states.length} Indian states and {indiaCount} cities listed

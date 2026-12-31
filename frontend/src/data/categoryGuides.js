@@ -537,8 +537,11 @@ export const CATEGORY_GUIDES = {
     ],
   },
   'forged-fittings': {
-    updated: '2026-12-15',
+    updated: '2026-12-31',
     sources: [
+      'https://www.wermac.org/fittings/dim_thd_elbows.html',
+      'https://www.wermac.org/fittings/dim_thd_couplings.html',
+      'https://www.wermac.org/fittings/dim_sw_tee_cross.html',
       'https://www.asme.org/codes-standards/find-codes-standards/b16-11-forged-fittings-socket-welding-threaded',
       'https://webstore.ansi.org/standards/mss/msssp832025',
       'https://webstore.ansi.org/standards/mss/msssp952024',
@@ -568,6 +571,30 @@ export const CATEGORY_GUIDES = {
         },
       },
       {
+        h2: 'Forged Steel Fitting Dimensions: Elbow, Tee and Coupling (mm)',
+        paragraphs: [
+          'These are the sizes a pipe layout needs first. Threaded elbows and tees share the same centre-to-end length in one class. A threaded coupling keeps its length when the class goes up and only gets thicker.',
+        ],
+        table: {
+          caption: 'Main sizes of B16.11 forged fittings in mm, selected from Wermac\'s tables. Two figures in one cell are Class 3000 / Class 6000',
+          compact: true,
+          head: ['NPS', 'Threaded elbow or tee, centre to end', 'Threaded coupling, length', 'Threaded coupling, outside diameter', 'Socket weld tee, centre to socket bottom', 'Socket bore, min to max'],
+          rows: [
+            ['1/2', '33 / 38', '48', '28 / 38', '15.5 / 19.5', '21.70–21.95'],
+            ['3/4', '38 / 44', '51', '35 / 44', '19.5 / 22.5', '27.05–27.30'],
+            ['1', '44 / 51', '60', '44 / 57', '22 / 27', '33.80–34.05'],
+            ['1-1/2', '60 / 64', '79', '64 / 76', '32 / 38', '48.65–48.90'],
+            ['2', '64 / 83', '86', '76 / 92', '38 / 41', '61.10–61.35'],
+            ['3', '95 / 106', '108', '108 / 127', '57.5 / –', '89.80–90.15'],
+            ['4', '114 / 114', '121', '140 / 159', '66.5 / –', '115.45–115.80'],
+          ],
+        },
+        bullets: [
+          'Example at NPS 1: going from Class 3000 to 6000 makes a threaded elbow 7 mm longer from centre to end (44 to 51 mm). The coupling stays 60 mm long but grows from 44 to 57 mm across.',
+          'If your order names an edition of ASME B16.11, the sizes in that edition decide. All sizes for one part are on its own page, for example the [90° elbow](/forged-fittings/90-degree-elbow/), [equal tee](/forged-fittings/equal-tee/) or [forged coupling](/forged-fittings/coupling/).',
+        ],
+      },
+      {
         h2: 'Find the Fitting by the Job It Does',
         table: {
           caption: 'Forged fittings grouped by what they do in the line',
@@ -579,6 +606,24 @@ export const CATEGORY_GUIDES = {
             ['Take a branch off a run', '[Half coupling](/forged-fittings/half-coupling/), [weldolet](/forged-fittings/weldolet/), [sockolet](/forged-fittings/sockolet/), [threadolet](/forged-fittings/threadolet/)'],
             ['Change size', '[Hex bushing](/forged-fittings/hex-bushing/), [reducing bushing](/forged-fittings/reducing-bushing/), [concentric swage nipple](/forged-fittings/swage-nipple-concentric/)'],
             ['Close an end', '[Pipe cap](/forged-fittings/pipe-cap/), [hex plug](/forged-fittings/hex-plug/), [square head plug](/forged-fittings/square-head-plug/), [bull plug](/forged-fittings/bull-plug/)'],
+          ],
+        },
+      },
+      {
+        h2: 'Where Are High Pressure Forged Fittings Used?',
+        paragraphs: [
+          'On small pipe, where a butt weld is hard to line up and to test. The line decides the end type and the grade:',
+        ],
+        table: {
+          caption: 'Typical small-bore lines and what is ordered for them',
+          head: ['Line', 'Fittings', 'What to check'],
+          rows: [
+            ['Steam drains, traps and vents', 'Elbow, tee, full coupling, cap', 'Socket weld; the class follows the pipe schedule'],
+            ['Gauges, sample points, instrument take-offs', 'Half coupling, sockolet or threadolet, hex plug', 'Weld at the header, NPT thread at the instrument'],
+            ['Chemical dosing', 'F316L elbow, tee, union', 'The gap inside a socket can hold liquid. If the liquid attacks in gaps, use butt weld fittings'],
+            ['Lubricating oil, seal oil and hydraulic units', 'Elbow, tee, reducing coupling, union', 'Clean inside, ends capped for transport'],
+            ['Compressed air, nitrogen and other dry gases', 'Threaded elbow, tee, bushing, plug', 'Threads suit lines without vibration or strong heating and cooling'],
+            ['Hygienic product lines', 'No socket weld or threaded parts', 'Use [electropolished pipe fittings](/electropolished-pipe-fittings/) with butt weld or clamp ends'],
           ],
         },
       },
@@ -604,6 +649,7 @@ export const CATEGORY_GUIDES = {
       },
     ],
     faqs: [
+      { q: 'What sizes do high pressure forged steel fittings come in?', a: 'ASME B16.11 covers NPS 1/8 to 4. Socket weld Class 6000 and 9000 stop at NPS 2. For larger pipe, use butt weld fittings to ASME B16.9.' },
       { q: 'What are high pressure forged steel fittings?', a: 'Small-bore forged fittings made to ASME B16.11 in socket weld Class 3000, 6000 and 9000 or threaded Class 2000, 3000 and 6000. The class matches each fitting to a pipe wall, so a Class 6000 socket weld fitting suits Sch 160 pipe and a Class 9000 one suits XXS.' },
       { q: 'Is a Class 3000 forged fitting rated for 3000 psi?', a: 'No. The class is a designation tied to the pipe wall the fitting matches. The allowable pressure comes from that pipe wall, the material and the design temperature under your piping code.' },
       { q: 'What makes a forged fitting suitable for high pressure?', a: 'It is machined from forged stock with a wall built to match a heavy pipe schedule. A Class 3000 socket weld fitting pairs with Sch 80 pipe, Class 6000 with Sch 160 and Class 9000 with XXS, so the fitting is rated as part of that pipe.' },

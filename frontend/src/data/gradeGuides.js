@@ -416,7 +416,7 @@ export const GRADE_GUIDES = {
     ],
   },
   '304-stainless-steel-pipe-fittings': {
-    "updated": "2026-12-25",
+    "updated": "2026-12-31",
     "sections": [
       {
         "h2": "How Do You Read the Stamp on a 304 Fitting?",
@@ -466,6 +466,43 @@ export const GRADE_GUIDES = {
         "paragraphs": [
           "As much as straight seamless pipe of the same size, wall and material. That is how ASME B16.9 rates butt weld fittings, so there is no separate pressure table. Tell the supplier the schedule of your pipe and the fitting follows it.",
           "CR304 fittings to MSS SP-43 are different. They are light fittings for thin pipe and low pressure, with ratings of their own. Never mix them into a WP order."
+        ]
+      },
+      {
+        "h2": "304 Pipe Fitting Dimensions: Elbow and Tee (mm)",
+        "paragraphs": [
+          "The outside diameter and the lengths below are the same for every schedule and for 304, 304L and 304H. Only the wall changes."
+        ],
+        "table": {
+          "caption": "Butt weld elbow and tee to ASME B16.9 (2003 edition) with the matching pipe walls from ASME B36.19M, a choice of sizes in mm",
+          "compact": true,
+          "head": ["NPS", "Outside diameter", "Wall Sch 10S", "Wall Sch 40S", "90° long radius elbow, centre to end", "Equal tee, centre to end"],
+          "rows": [
+            ["1/2", "21.3", "2.11", "2.77", "38", "25"],
+            ["1", "33.4", "2.77", "3.38", "38", "38"],
+            ["1-1/2", "48.3", "2.77", "3.68", "57", "57"],
+            ["2", "60.3", "2.77", "3.91", "76", "64"],
+            ["3", "88.9", "3.05", "5.49", "114", "86"],
+            ["4", "114.3", "3.05", "6.02", "152", "105"],
+            ["6", "168.3", "3.40", "7.11", "229", "143"],
+            ["8", "219.1", "3.76", "8.18", "305", "178"],
+            ["10", "273.0", "4.19", "9.27", "381", "216"],
+            ["12", "323.8", "4.57", "9.53", "457", "254"]
+          ]
+        },
+        "bullets": [
+          "Example: an NPS 4 elbow welded straight onto an NPS 4 tee puts the two centres 257 mm apart (152 + 105).",
+          "Reducers, caps and stub ends are in the table on the [butt weld fittings page](/buttweld-fittings/)."
+        ]
+      },
+      {
+        "h2": "Where Are 304 Pipe Fittings Used?",
+        "bullets": [
+          "Treated water and cooling water with little salt: butt weld fittings in 304L.",
+          "Compressed air, nitrogen and other dry gases: butt weld for the main line, [threaded or socket weld](/forged-fittings/) for small branches.",
+          "Food and drink plants: 304L on service lines. Product lines use [hygienic electropolished fittings](/electropolished-pipe-fittings/).",
+          "Steam and condensate: 304L, or 304H when the design temperature asks for it.",
+          "Not for sea water, brine or salty air. There 304 pits; look at 316L or duplex."
         ]
       },
       {

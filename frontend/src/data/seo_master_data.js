@@ -685,8 +685,8 @@ export const gradePages = {
 export const standardPages = {
   'asme-b16-11-forged-fittings': {
     slug: 'asme-b16-11-forged-fittings',
-    title: 'ASME B16.11 Forged Fittings: Class 3000, 6000, SW & NPT',
-    h1: 'ASME B16.11 Forged Fittings (Socket Weld & Threaded)',
+    title: 'ASME B16.11 Forged Pipe Fittings: Class 3000, 6000 & 9000',
+    h1: 'ASME B16.11 Forged Pipe Fittings: Pressure Classes 2000 to 9000',
     standardCode: 'ASME B16.11',
     desc: 'Socket weld and NPT threaded forged fittings to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L: which class exists for which end, the pipe wall each class matches, and which standard covers unions, olets and bull plugs.',
     pressureClasses: [

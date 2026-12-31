@@ -541,14 +541,14 @@ ${cta('Not sure which standard your line list needs?', 'Send the service, sizes 
   {
     id: "industrial-flanges-guide-types-faces-classes",
     slug: "industrial-flanges-guide-types-faces-classes",
-    seoTitle: "Industrial Flanges Guide: Types, Faces, Classes & Standards",
-    title: "Industrial Flanges Guide: Types, Facings, Pressure Classes, Standards and How to Choose",
+    seoTitle: "Industrial Flanges Guide: 10 Types, Faces & B16.5 Classes",
+    title: "Industrial Flanges Guide: 10 Types, Facings, Pressure Classes and How to Choose",
     category: "Standards & Specifications",
     date: "December 4, 2026",
     readTime: "10 min read",
     author: AUTHOR,
     authorRole: "Technical Sales Division",
-    desc: "Industrial flanges explained: 10 flange types and where each fits, RF vs FF vs RTJ faces, B16.5 vs B16.47 classes, A182 grades and an RFQ checklist.",
+    desc: "10 industrial flange types and where each one fits, RF, FF and RTJ faces, ASME B16.5 and B16.47 classes, A182 grades, and an RFQ list to get a fast quote.",
     image: "",
     tags: ["Flanges", "ASME B16.5", "ASME B16.47", "Flange Types", "ASTM A182"],
     keyTakeaways: [

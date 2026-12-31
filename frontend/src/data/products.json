@@ -813,6 +813,10 @@
       {
         "q": "Is 304 the same as 18/8?",
         "a": "Yes, 18/8 is the old name for it: about 18% chromium and 8% nickel. Order by the number, S30400 or WP304, because 18/8 is not a grade in the standard."
+      },
+      {
+        "q": "What sizes do 304 stainless steel pipe fittings come in?",
+        "a": "Butt weld fittings to ASME B16.9 go from NPS 1/2 to 48. Socket weld and threaded fittings to ASME B16.11 stop at NPS 4. The outside diameter follows the pipe: 114.3 mm for NPS 4 in every schedule."
       }
     ],
     "TL;DR": "304 stainless steel pipe fittings are elbows, tees, reducers, caps and stub ends that are butt welded into a 304 line. They follow ASTM A403 grade WP304 and ASME B16.9, and they take the same pressure as matching seamless pipe. For welded lines, order the dual grade WP304 / WP304L and always give the pipe schedule."
@@ -3284,9 +3288,9 @@
     "Category": "Bronze Round Bar",
     "Product Name": "C95800 Bronze Round Bar",
     "URL Slug": "c95800-bronze-round-bar",
-    "Meta Title (<=60 chars)": "C95800 Nickel Aluminium Bronze Bar | B505 | Sakshi Forge",
-    "Meta Description (<=160 chars)": "C95800 nickel aluminium bronze bar: CDA limits, the iron-not-above-nickel rule, how it differs from BS 1400 AB2, and an enquiry list. Quote in 30 minutes.",
-    "H1 Tag": "C95800 Nickel Aluminium Bronze Round Bar",
+    "Meta Title (<=60 chars)": "C95800 Bronze Round Bar, ASTM B505 | Quote in 30 Minutes",
+    "Meta Description (<=160 chars)": "C95800 bronze round bar (nickel aluminium bronze) for seawater service: chemistry limits, 85 ksi minimum tensile, C95800 vs AB2. Quote in 30 minutes.",
+    "H1 Tag": "C95800 Bronze Round Bar (Nickel Aluminium Bronze)",
     "Primary Keyword": "C95800 nickel aluminium bronze bar",
     "Secondary Keywords (3-5)": "UNS C95800 bar, NAB round bar, ASTM B505 C95800, C95800 vs AB2, CuAl10Fe5Ni5-C CC333G",
     "Target Industries": "Marine | Ship Building | Valves",
@@ -3298,11 +3302,11 @@
     "Key Features": "Nickel 4.0 to 5.0% on an aluminium bronze base; Iron must not exceed nickel; Continuous cast minimum 85 ksi tensile, 18% elongation; Compared with BS 1400 AB2 in one table",
     "Applications": "Propeller blades and hubs, Valve bodies, Worms and worm wheels, Wear plates, Shafts, Gears, Pickling equipment, Ship building",
     "Standards": "ASTM B505/B505M (continuous cast bar)",
-    "Meta Title": "C95800 Nickel Aluminium Bronze Bar | B505 | Sakshi Forge",
-    "Meta Description": "C95800 nickel aluminium bronze bar: CDA limits, the iron-not-above-nickel rule, how it differs from BS 1400 AB2, and an enquiry list. Quote in 30 minutes.",
-    "H1": "C95800 Nickel Aluminium Bronze Round Bar",
+    "Meta Title": "C95800 Bronze Round Bar, ASTM B505 | Quote in 30 Minutes",
+    "Meta Description": "C95800 bronze round bar (nickel aluminium bronze) for seawater service: chemistry limits, 85 ksi minimum tensile, C95800 vs AB2. Quote in 30 minutes.",
+    "H1": "C95800 Bronze Round Bar (Nickel Aluminium Bronze)",
     "Image": "/Bronze Round Bars.webp",
-    "TL;DR": "UNS C95800 is a nickel aluminium bronze with 4–5% nickel and 8.5–9.5% aluminium, listed by CDA for propellers, marine hardware and seawater valves. Iron must not exceed nickel. CDA continuous cast minimums: 85 ksi tensile, 35 ksi yield, 18% elongation. Quote within 30 minutes: send your RFQ through the quote form.",
+    "TL;DR": "C95800 bronze round bar is a nickel aluminium bronze (UNS C95800) with 4–5% nickel and 8.5–9.5% aluminium, listed by CDA for propellers, marine hardware and seawater valves. Iron must not exceed nickel. CDA continuous cast minimums: 85 ksi tensile, 35 ksi yield, 18% elongation. Quote within 30 minutes: send your RFQ through the quote form.",
     "FAQs": [
       {
         "q": "Is C95800 the same as AB2?",
@@ -7893,8 +7897,8 @@
     "Product Name": "Coupling",
     "URL Slug": "forged-fittings/coupling",
     "Meta Title (<=60 chars)": "Forged Coupling Manufacturer in Mumbai | ASME B16.11",
-    "Meta Description (<=160 chars)": "Forged couplings to ASME B16.11 in F304L and F316L: threaded vs socket weld, Class 3000 vs 6000 length and OD, NPT vs IS 1239 BSP, an RFQ line. Quote in 30 min.",
-    "H1 Tag": "Forged Couplings: Threaded and Socket Weld, Class 3000 vs 6000",
+    "Meta Description (<=160 chars)": "Forged couplings to ASME B16.11 in F304L and F316L: threaded or socket weld, Class 3000 vs 6000 sizes, NPT vs BSP, and an RFQ line. Quote in 30 minutes.",
+    "H1 Tag": "Forged Coupling Manufacturer in Mumbai: Threaded and Socket Weld",
     "Primary Keyword": "coupling manufacturer India",
     "Secondary Keywords (3-5)": "coupling supplier, forged coupling, ASME B16.11 coupling",
     "Key Specs": "Specification | Value\nProduct | Coupling, forged: full, half or reducing\nStandard | ASME B16.11: Table 6.1-5 threaded, 6.1-2 socket weld (2021 edition)\nClass | 3000 or 6000\nThread | Female NPT, ASME B1.20.1\nNPS 2, threaded | Length 86 mm; OD 76 mm Class 3000, 92 mm Class 6000\nGrades | ASTM A182 F304, F304L, F316, F316L",
@@ -7925,7 +7929,7 @@
         "a": "Yes. Sakshi Forge, Kumbharwada, Mumbai, supplies threaded forged couplings to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L, with an EN 10204 3.1 certificate traced to heat number. The quotation follows within 30 minutes, 24×7."
       }
     ],
-    "TL;DR": "A forged coupling is a short sleeve that joins two pipes end to end. ASME B16.11 makes it threaded, with female NPT, or socket weld. In the threaded table the length stays the same from Class 3000 to 6000 and only the outside diameter grows: at NPS 2, 76 mm against 92 mm.",
+    "TL;DR": "Sakshi Forge is a forged coupling manufacturer in Mumbai for full, half and reducing couplings in stainless steel. A forged coupling is a short sleeve that joins two pipes end to end. ASME B16.11 makes it threaded, with female NPT, or socket weld. In the threaded table the length stays the same from Class 3000 to 6000 and only the outside diameter grows: at NPS 2, 76 mm against 92 mm.",
     "Key Features": "Full, half and reducing types; Threaded (female NPT) or socket weld; Same length A in Class 3000 and 6000, threaded; Outside diameter tells the classes apart",
     "Applications": "Joining threaded pipe lengths, Threaded outlets welded to pipes and vessels, Size changes in small-bore lines, Socket weld joints in welded lines"
   },

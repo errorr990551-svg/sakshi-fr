@@ -90,7 +90,7 @@ export default function CategoryPage({ category, products: filteredProducts = []
               marginBottom: '0' 
             }}
           >
-            {category['Category Meta Description']}
+            {category['Category Intro'] || category['Category Meta Description']}
           </p>
         </div>
       </section>

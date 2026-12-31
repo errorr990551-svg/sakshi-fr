@@ -140,8 +140,8 @@ async function runPrerender() {
     url: `${BASE_URL}/market-area/`,
     type: 'market-area',
     slug: 'market-area',
-    title: 'EP Pipes, Flanges & Fittings Supply Across India | Sakshi Forge',
-    description: 'Cities and states across India where Sakshi Forge supplies electropolished pipes, tubes and fittings, ASME B16.5 flanges and forged fittings from Mumbai.',
+    title: 'Flange & EP Pipe Supplier Across India | Quote in 30 Min',
+    description: 'Find your city: ASME B16.5 flanges, B16.11 forged fittings and electropolished pipes supplied from Mumbai across India. ISO 9001:2015. Quote in 30 minutes.',
     robots: 'index, follow',
     keywords: 'electropolished pipe supplier India, flange supplier India, electropolished pipe cities, Sakshi Forge market area',
     data: null
@@ -174,7 +174,7 @@ async function runPrerender() {
     { url: `${BASE_URL}/duplex-2205-products/`, type: 'grade', slug: 'duplex-2205-products', title: 'Duplex 2205 Flanges, Fittings, Pipe & Bolts Supplier | Mumbai', description: 'Duplex 2205 (S31803/S32205) flanges F51/F60, pipe A790, fittings A815 and bolts: what to write for each product. 3.1 certificate. Quote within 30 minutes.', data: null },
     { url: `${BASE_URL}/super-duplex-2507-products/`, type: 'grade', slug: 'super-duplex-2507-products', title: 'Super Duplex 2507 & S32760 Flanges, Fittings, Pipe | Mumbai', description: 'Super duplex S32750 (F53) and S32760 (F55): pipe, flanges, fittings and bolts, the right name for each product, tests and an order list. Quote in 30 minutes.', data: null },
     { url: `${BASE_URL}/inconel-625-flanges/`, type: 'grade', slug: 'inconel-625-flanges', title: 'Inconel 625 Flanges Supplier in Mumbai | ASTM B564 N06625', description: 'Inconel 625 flanges to ASTM B564 (UNS N06625, 2.4856) from Mumbai: Grade 1 or 2, B16.5 Group 3.8, 3.1 certificate, PMI on every piece. Quote in 30 min.', data: null },
-    { url: `${BASE_URL}/asme-b16-11-forged-fittings/`, type: 'standard', slug: 'asme-b16-11-forged-fittings', title: 'ASME B16.11 Forged Fittings: Class 3000, 6000, SW & NPT', description: 'B16.11 forged fittings in F304L and F316L: which class matches which pipe schedule for socket weld and threaded ends, when Class 6000 pays, and an RFQ line.', data: null },
+    { url: `${BASE_URL}/asme-b16-11-forged-fittings/`, type: 'standard', slug: 'asme-b16-11-forged-fittings', title: 'ASME B16.11 Forged Pipe Fittings: Class 3000, 6000 & 9000', description: 'Forged pipe fittings to ASME B16.11 in F304L and F316L: which class fits which pipe schedule, socket weld or threaded, an RFQ line. Quote in 30 minutes.', data: null },
     { url: `${BASE_URL}/asme-b16-5-flanges/`, type: 'standard', slug: 'asme-b16-5-flanges', title: 'ASME B16.5 Flanges Supplier Mumbai | Class 150 to 2500', description: 'ASME B16.5 flanges in F304L, F316L, duplex and nickel alloys: classes and sizes covered, the rating group of each flange steel and a complete RFQ line.', data: null },
     { url: `${BASE_URL}/astm-a105-flanges/`, type: 'standard', slug: 'astm-a105-flanges', title: 'ASTM A105 Flanges Supplier India | Carbon Steel, A105N', description: 'ASTM A105 carbon steel flanges to ASME B16.5: pressure by class, when A105 must be normalised, when to take LF2 or F11. 3.1 certificate, quote in 30 min.', data: null },
     { url: `${BASE_URL}/astm-a270-sanitary-tube/`, type: 'standard', slug: 'astm-a270-sanitary-tube', title: 'ASTM A270 Sanitary Tubes | EP & BA Finish', description: 'ASTM A270 sanitary stainless steel tubing in 304L and 316L with electropolished (EP) and bright annealed (BA) finishes for food, dairy and pharma lines.', data: null },
@@ -222,10 +222,10 @@ async function runPrerender() {
     url: `${BASE_URL}/blog/`,
     type: 'blog',
     slug: 'blog',
-    title: 'Electropolished Pipe & Tube Guides | Sakshi Forge',
-    description: 'Practical guides to electropolished pipes and tubes: Ra values, ASME BPE finishes, 304L vs 316L, orbital welding, passivation, inspection and prices in India.',
+    title: 'Flange, Forged Fitting & EP Pipe Guides | Sakshi Forge',
+    description: 'Buyer guides with tables: flange types and classes, forged fittings, Ra and ASME BPE finishes, 304L vs 316L, passivation, inspection and price factors.',
     robots: 'index, follow',
-    keywords: 'steel knowledge hub, electropolished pipes guide, ASME BPE standards, pharma piping specs',
+    keywords: 'flange guide, forged fittings guide, electropolished pipe guide, ASME BPE finishes, pipe price factors',
     data: null
   });
 

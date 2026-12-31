@@ -1,6 +1,6 @@
 # Stainless Steel Flanges Manufacturer in India: ASME B16.5 and B16.47
 
-Sakshi Forge, Mumbai, is a stainless steel flanges manufacturer in India, supplying forged flanges to ASME B16.5 in forged ASTM A182 grades: F304, F304L, F316, F316L, duplex F51 (UNS S31803) and super duplex F53 (UNS S32750). Types are weld neck, slip-on, blind, socket weld, lap joint and threaded, with raised face, ring-type joint or flat face. Every lot ships with an EN 10204 3.1 certificate traced to the heat number, and every flange is PMI checked before dispatch.
+Sakshi Forge, Mumbai, is a stainless steel flanges manufacturer in India. Our stainless steel forged flanges follow ASME B16.5 and come in ASTM A182 grades F304, F304L, F316, F316L, duplex F51 (UNS S31803) and super duplex F53 (UNS S32750). Types are weld neck, slip-on, blind, socket weld, lap joint and threaded, with raised face, ring-type joint or flat face. Every lot ships with an EN 10204 3.1 certificate traced to the heat number, and every flange is PMI checked before dispatch.
 
 Use this page to fix the three choices that decide a flange order: type, pressure class and grade. Dimensions for every class are on the [ASME B16.5 flange dimensions chart, Class 150 to 2500](/flange-dimension-chart/).
 
@@ -40,6 +40,28 @@ ASME B16.5 covers pipe flanges from NPS 1/2 through NPS 24. ASME B16.47 covers N
 
 Class 400 is a B16.5 class but is rarely specified; Class 600 dimensions apply to Class 400 in NPS 1/2 to 3-1/2. For NPS 26 and above, state Series A or Series B, because a Series A flange will not bolt to a Series B flange of the same size and class.
 
+### Stainless Steel Flange Dimensions, Class 150 and Class 300
+
+F304L and F316L flanges of one size and class have the same outside diameter, bolt circle and bolts. The grade changes the pressure the flange can hold, not the drilling. These are the sizes buyers check first when a new flange has to fit an old one.
+
+| NPS | Class 150 outside diameter, mm | Class 150 bolt circle, mm | Class 150 bolts | Class 300 outside diameter, mm | Class 300 bolt circle, mm | Class 300 bolts |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1/2 | 89 | 60.5 | 4 × 1/2 | 95 | 66.5 | 4 × 1/2 |
+| 3/4 | 99 | 69.8 | 4 × 1/2 | 117 | 82.6 | 4 × 5/8 |
+| 1 | 108 | 79.2 | 4 × 1/2 | 124 | 88.9 | 4 × 5/8 |
+| 1-1/2 | 127 | 98.6 | 4 × 1/2 | 155 | 114.3 | 4 × 3/4 |
+| 2 | 152 | 120.6 | 4 × 5/8 | 165 | 127.0 | 8 × 5/8 |
+| 3 | 190 | 152.4 | 4 × 5/8 | 210 | 168.1 | 8 × 3/4 |
+| 4 | 229 | 190.5 | 8 × 5/8 | 254 | 200.2 | 8 × 3/4 |
+| 6 | 279 | 241.3 | 8 × 3/4 | 318 | 269.7 | 12 × 3/4 |
+| 8 | 343 | 298.4 | 8 × 3/4 | 381 | 330.2 | 12 × 7/8 |
+| 10 | 406 | 362.0 | 12 × 7/8 | 444 | 387.4 | 16 × 1 |
+| 12 | 483 | 431.8 | 12 × 7/8 | 521 | 450.8 | 16 × 1-1/8 |
+
+Bolts are written as number × diameter in inches. Selected from ASME B16.5; thickness, hubs, bolt lengths and the higher classes are on the [flange dimensions chart](/flange-dimension-chart/).
+
+Do not judge the class by the number of bolts alone. At NPS 1 both classes have four bolts, but the bolt circle is 79.2 mm in Class 150 and 88.9 mm in Class 300, so the two do not fit each other.
+
 ### Same Class, Different Rating by Grade
 
 The pressure a flange can hold at a given class depends on its material group. ASTM A182 F316 is in ASME B16.5 Group 2.2. F304L, F316L and F317L are in Group 2.3, which has lower ratings. At ambient temperature, a Class 150 flange is rated 19.0 bar in F316 and 15.9 bar in F316L; in Class 300 the figures are 49.6 bar and 41.4 bar. Swapping F316 for F316L can therefore move a line up one class, which changes the bolt circle, bolts and gasket. Ratings by temperature are on the [316L flange pressure-temperature ratings](/316l-stainless-steel-flange/) page.
@@ -64,6 +86,22 @@ Values in % by weight. Source: ASTM A182 chemical and tensile requirement tables
 **L grades and welding.** F304L and F316L cap carbon at 0.030%, which limits chromium carbide precipitation beside a weld and the intergranular corrosion that follows. Where one stock has to cover both the straight and the L grade, ask whether dual-certified F316/F316L is acceptable.
 
 **Duplex and super duplex.** F51 has more than twice the minimum yield strength of F316L (450 MPa against 170 MPa). Duplex 2205 has a PREN of about 35, against about 24 for 316L (PREN = %Cr + 3.3 × %Mo + 16 × %N). Grade pages: [SS 304 and 304L flanges](/ss-304-pipe-fittings-flanges/), [316 flange](/316-stainless-steel-flange/), [duplex 2205 flanges (F51/F60)](/duplex-2205-f51-f60-flange/), [super duplex 2507 flanges (F53)](/duplex-2507-f53-f55-flange/) and [super duplex S32760 (F55) flanges](/flanges/super-duplex-s32760-flange/). For duplex pipe to match, see [duplex electropolished pipe](/electropolished-pipes/duplex-electropolished-pipe/).
+
+## Forged Flange or Flange Cut From Plate?
+
+ASTM A182 is a specification for forged or rolled parts, so a flange marked A182 F304L or F316L is a stainless steel forged flange. ASME B16.5 lets plate be used only for blind flanges and for reducing flanges without a hub. Weld neck, slip-on, socket weld, lap joint and threaded flanges have a hub, so they are forged or cast. If your specification says "forged", write the A182 grade on the order, then compare the grade and heat number on the flange with the 3.1 certificate.
+
+## Where Stainless Steel Flanges Are Used
+
+| Line | Usual choice | Reason |
+| --- | --- | --- |
+| Chemical and solvent lines | Weld neck, raised face, F316L | Molybdenum helps against acids and chlorides, and the butt weld can be X-rayed |
+| Water, steam and air lines in pharma and food plants | Slip-on or weld neck, F304L or F316L | Flanges serve the utility side; product lines use hygienic clamps or welded joints |
+| Sea water and brine cooling | Weld neck, F51 or F53 | 316L can pit or crack in warm salt water |
+| High-pressure gas and steam | Weld neck, ring-type joint, Class 600 and above | A metal ring seals where soft gaskets reach their limit |
+| Valves, pumps and vessel nozzles | Same class, facing and drilling as the equipment flange | Two flanges only fit when standard, class and facing match |
+| Line ends and later connections | Blind flange | Closes the line until it is extended |
+| Small drains and instrument lines | Socket weld or threaded, small sizes | Quick to fit where a butt weld is hard to reach |
 
 ## Flange Types: Decision Guide
 
@@ -123,6 +161,9 @@ On arrival, match the heat number marked on each flange to the 3.1 certificate, 
 Bolt sizes are on the [flange bolt chart](/flange-bolt-chart/), approximate weights on the [flange weight chart](/flange-weight-chart/), and background on types and faces in the [industrial flanges guide](/blog/industrial-flanges-guide-types-faces-classes/). For [forged flanges in nickel alloys and carbon steel](/flanges/), see the forged flanges range. Matching pipe: [electropolished stainless steel pipes](/electropolished-pipes/).
 
 ## Frequently Asked Questions
+
+### What are stainless steel forged flanges?
+Flanges made from a forging to ASTM A182, for example grade F304L or F316L, and then machined to the sizes in ASME B16.5. Plate is allowed only for blind flanges and for reducing flanges without a hub.
 
 ### Which grades of stainless steel flanges do you supply?
 Forged ASTM A182 F304, F304L, F316, F316L, duplex F51 (UNS S31803) and super duplex F53 (UNS S32750). For another grade, name it in the enquiry and we confirm in writing before quoting.

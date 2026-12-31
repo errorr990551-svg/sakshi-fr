@@ -13,6 +13,21 @@ import { withoutDuplicateSchemaTypes } from '../utils/schemaHelpers';
 import { PRIORITY_30_CITIES } from '../data/priorityCities';
 import { imgSize } from '../utils/imgSize';
 import { EP_PROCESS_VIDEO as EPV } from '../data/videos';
+import { ADDRESS_LINE } from '../data/business';
+
+// Pages for the flange and fitting searches that already show this site in Google
+const FLANGE_FITTING_LINKS = [
+  ['Forged flanges manufacturer in Mumbai', '/flanges/'],
+  ['SS flange manufacturer in Mumbai', '/market-area/mumbai/'],
+  ['Stainless steel flanges', '/stainless-steel-flanges/'],
+  ['Inconel 600 flanges', '/flanges/inconel-600-flange/'],
+  ['High pressure forged steel fittings', '/forged-fittings/'],
+  ['Forged coupling manufacturer in Mumbai', '/forged-fittings/coupling/'],
+  ['Bull plugs', '/forged-fittings/bull-plug/'],
+  ['304 stainless steel pipe fittings', '/304-stainless-steel-pipe-fittings/'],
+  ['ASME B16.11 forged pipe fittings', '/asme-b16-11-forged-fittings/'],
+  ['Industrial flanges guide', '/blog/industrial-flanges-guide-types-faces-classes/'],
+];
 
 export default function HomePage({ onEnquireClick }) {
   const [openFaq, setOpenFaq] = useState(0);
@@ -859,7 +874,7 @@ export default function HomePage({ onEnquireClick }) {
             {[
               {
                 title: "Industrial Flanges",
-                desc: "Weld neck, slip-on, blind, socket weld, lap joint, and threaded flanges to ASME B16.5 & EN 1092.",
+                desc: "Weld neck, slip-on, blind, socket weld, lap joint and threaded flanges to ASME B16.5 and B16.47.",
                 img: "/Stainless Steel Flanges.webp",
                 link: "/flanges"
               },
@@ -930,6 +945,21 @@ export default function HomePage({ onEnquireClick }) {
                 </div>
               </div>
             ))}
+          </div>
+
+          {/* Links to the flange and fitting pages buyers search for (list: FLANGE_FITTING_LINKS) */}
+          <div style={{ paddingTop: '1.75rem', borderTop: '1px solid var(--border-color)', marginBottom: '2rem' }}>
+            <h3 style={{ fontSize: '1.25rem', color: '#fff', marginBottom: '0.6rem' }}>Flanges and Forged Fittings from Mumbai</h3>
+            <p style={{ color: 'var(--text-secondary)', fontSize: '0.98rem', lineHeight: '1.7', marginBottom: '1.1rem' }}>
+              Sakshi Forge is a flanges and forged fittings manufacturer in Mumbai. Each page below has sizes, pressure classes, grades and an enquiry line you can copy.
+            </p>
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexWrap: 'wrap', gap: '0.6rem' }}>
+              {FLANGE_FITTING_LINKS.map(([label, href]) => (
+                <li key={href}>
+                  <a href={href} onClick={(e) => handleLinkClick(e, href)} style={{ display: 'inline-block', padding: '0.5rem 0.95rem', border: '1px solid var(--border-color)', borderRadius: '4px', fontSize: '0.92rem' }}>{label}</a>
+                </li>
+              ))}
+            </ul>
           </div>
 
           {/* Reference Tools & Core Product Hubs */}
@@ -1053,10 +1083,10 @@ export default function HomePage({ onEnquireClick }) {
               {/* Identity notice */}
               <div style={{ backgroundColor: 'var(--bg-dark-800)', borderLeft: '4px solid var(--primary-yellow)', padding: '1.25rem 1.5rem', borderRadius: '0 8px 8px 0', marginBottom: '2rem' }}>
                 <div style={{ color: 'var(--primary-yellow)', fontWeight: '700', fontSize: '0.9rem', marginBottom: '0.25rem' }}>
-                  Independent Identity Notice:
+                  Sakshi Forge, Sakshi Steel, Sakshi Tube Fitting or Sakshi Metal Industries?
                 </div>
                 <p style={{ margin: 0, color: 'var(--text-secondary)', fontSize: '0.88rem', lineHeight: '1.6' }}>
-                  Sakshi Forge (Mumbai) is an independent, GST-registered manufacturer. It is not affiliated with Sakshi Tube Fitting (Digha) or Sakshi Metal Industries (Ahmedabad).
+                  This is the website of Sakshi Forge, a GST-registered manufacturer at {ADDRESS_LINE}. If you searched for Sakshi Steel, compare this address with your papers before you order. Sakshi Tube Fitting (Digha) and Sakshi Metal Industries (Ahmedabad) are other companies and are not connected with us.
                 </p>
               </div>
 

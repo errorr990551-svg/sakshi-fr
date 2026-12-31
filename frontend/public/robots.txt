@@ -10,3 +10,4 @@ Disallow: /api/
 
 # The index lists sitemap.xml, sitemap-cities.xml and image-sitemap.xml
 Sitemap: https://steelmanufacturer.in/sitemap_index.xml
+Sitemap: https://steelmanufacturer.in/sitemap.xml

@@ -405,7 +405,7 @@ export const PIPE_GUIDES = {
               'Each NPS with its schedule, metres and end finish.',
             ],
             paragraphs: [
-              'Grade pages: [304 seamless](/304-stainless-steel-seamless-pipe/), [304L seamless](/304l-stainless-steel-seamless-pipe/), [316 seamless](/316-stainless-steel-seamless-pipe/) and [316L seamless](/316l-stainless-steel-seamless-pipe/).',
+              'Start from your grade page: [304 seamless](/304-stainless-steel-seamless-pipe/), [304L seamless](/304l-stainless-steel-seamless-pipe/), [316 seamless](/316-stainless-steel-seamless-pipe/) or [316L seamless](/316l-stainless-steel-seamless-pipe/). Then add these points:',
             ],
           },
         ],

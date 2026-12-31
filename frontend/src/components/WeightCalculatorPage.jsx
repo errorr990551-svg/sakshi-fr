@@ -280,7 +280,7 @@ export default function WeightCalculatorPage({ onEnquireClick }) {
                         <label htmlFor="weight-calculator-field-3" style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '0.4rem' }}>Wall Thickness - mm</label>
                         <input id="weight-calculator-field-3" type="number" step="any" required placeholder="e.g. 2.0" value={dimensions.wall} onChange={(e) => handleInputChange('wall', e.target.value)} style={{ width: '100%', padding: '0.8rem', backgroundColor: 'var(--bg-dark-700)', border: '1px solid var(--border-color)', borderRadius: '6px', color: 'var(--text-primary)' }} />
                       </div>
-                      <div style={{ gridColumn: 'span 2' }}>
+                      <div style={{ gridColumn: '1 / -1' }}>
                         <label htmlFor="weight-calculator-field-4" style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '0.4rem' }}>Length (meters)</label>
                         <input id="weight-calculator-field-4" type="number" step="any" required placeholder="e.g. 6" value={dimensions.length} onChange={(e) => handleInputChange('length', e.target.value)} style={{ width: '100%', padding: '0.8rem', backgroundColor: 'var(--bg-dark-700)', border: '1px solid var(--border-color)', borderRadius: '6px', color: 'var(--text-primary)' }} />
                       </div>
@@ -310,7 +310,7 @@ export default function WeightCalculatorPage({ onEnquireClick }) {
                         <label htmlFor="weight-calculator-field-8" style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '0.4rem' }}>Width - mm</label>
                         <input id="weight-calculator-field-8" type="number" step="any" required placeholder="e.g. 1250" value={dimensions.width} onChange={(e) => handleInputChange('width', e.target.value)} style={{ width: '100%', padding: '0.8rem', backgroundColor: 'var(--bg-dark-700)', border: '1px solid var(--border-color)', borderRadius: '6px', color: 'var(--text-primary)' }} />
                       </div>
-                      <div style={{ gridColumn: 'span 2' }}>
+                      <div style={{ gridColumn: '1 / -1' }}>
                         <label htmlFor="weight-calculator-field-9" style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '0.4rem' }}>Length (meters)</label>
                         <input id="weight-calculator-field-9" type="number" step="any" required placeholder="e.g. 2.5" value={dimensions.length} onChange={(e) => handleInputChange('length', e.target.value)} style={{ width: '100%', padding: '0.8rem', backgroundColor: 'var(--bg-dark-700)', border: '1px solid var(--border-color)', borderRadius: '6px', color: 'var(--text-primary)' }} />
                       </div>
@@ -327,11 +327,11 @@ export default function WeightCalculatorPage({ onEnquireClick }) {
                         <label htmlFor="weight-calculator-field-11" style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '0.4rem' }}>Inner Diameter - mm</label>
                         <input id="weight-calculator-field-11" type="number" step="any" placeholder="e.g. 50 (optional)" value={dimensions.innerDiameter} onChange={(e) => handleInputChange('innerDiameter', e.target.value)} style={{ width: '100%', padding: '0.8rem', backgroundColor: 'var(--bg-dark-700)', border: '1px solid var(--border-color)', borderRadius: '6px', color: 'var(--text-primary)' }} />
                       </div>
-                      <div style={{ gridColumn: 'span 2' }}>
+                      <div style={{ gridColumn: '1 / -1' }}>
                         <label htmlFor="weight-calculator-field-12" style={{ display: 'block', fontSize: '0.85rem', color: 'var(--text-muted)', marginBottom: '0.4rem' }}>Thickness - mm</label>
                         <input id="weight-calculator-field-12" type="number" step="any" required placeholder="e.g. 18" value={dimensions.thickness} onChange={(e) => handleInputChange('thickness', e.target.value)} style={{ width: '100%', padding: '0.8rem', backgroundColor: 'var(--bg-dark-700)', border: '1px solid var(--border-color)', borderRadius: '6px', color: 'var(--text-primary)' }} />
                       </div>
-                      <p style={{ gridColumn: 'span 2', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
+                      <p style={{ gridColumn: '1 / -1', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
                         This counts a plain ring, without hub and bolt holes. A weld neck flange weighs more.
                       </p>
                     </>
@@ -415,7 +415,7 @@ export default function WeightCalculatorPage({ onEnquireClick }) {
                     onClick={() => {
                     const spec = `${GRADES[grade]} ${SHAPES[shape]}, ${result.size}, ${result.quantity} pcs, ${result.total} kg`;
                     trackQuoteRequest({ product: spec, source: 'weight_calculator' });
-                    onEnquireClick(spec);
+                    onEnquireClick(spec, { message: spec });
                   }}
                     className="btn btn-primary"
                     style={{ width: '100%', marginTop: '2rem', padding: '0.9rem 0' }}

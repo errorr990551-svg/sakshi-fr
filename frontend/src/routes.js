@@ -24,7 +24,7 @@ import { BATCH1_PAGES } from './data/batch1Pages.js';
 import { FITTING_GUIDES } from './data/fittingGuides.js';
 import { epRelatedGroups } from './utils/epRelated';
 import { relatedProductsFor } from './utils/productLinks';
-import { categoryProducts, crossLinkSlugs } from './utils/categoryProducts';
+import { categoryCards, categoryProducts, crossLinkSlugs } from './utils/categoryProducts';
 
 // Up to 6 other live city pages in the same state (India) or country, taken in a ring over the
 // sorted slugs so every city in a group is linked from the same number of its neighbours.
@@ -455,12 +455,12 @@ export function resolveRoute(path) {
     route.sitemap = buildSitemapGroups();
   }
   if (route.type === 'category') {
-    route.products = categoryProducts(route.data);
+    route.products = categoryCards(route.data);
     route.crossLinkSlugs = crossLinkSlugs(route.data);
   }
   if (route.type === 'draft' && route.data.categorySlug) {
     const category = categoriesData.find((c) => c['Category Slug'] === route.data.categorySlug);
-    route.products = categoryProducts(category);
+    route.products = categoryCards(category);
     route.categoryName = category['Parent Category'];
   }
   route.related = route.type === '404' ? [] : epRelatedGroups(path);

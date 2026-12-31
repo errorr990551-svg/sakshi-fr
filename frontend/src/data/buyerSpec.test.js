@@ -94,3 +94,14 @@ test('steel pipe pages get the pipe card, not the fittings card', () => {
   // real fittings keep their card
   for (const n of ['Stainless Steel Tee', 'SS 304 Elbows', 'Stub End', 'Cross Fittings', 'Pipe Caps', 'Concentric Reducer']) assert.equal(card(n, 'Pipe Fittings').form, 'buttweld', n);
 });
+
+test('wear plate, exchanger tube and 904L bolts name the right standard and a check that fits', () => {
+  const card = (name, cat) => buildBuyerSpec({ Category: cat, 'Product Name': name });
+  const hardox = card('Hardox 400 Plate', 'SS Sheet');
+  assert.match(hardox.spec, /SSAB data sheet/);
+  assert.doesNotMatch(JSON.stringify([hardox.spec, hardox.po, hardox.checks, hardox.rfqItem]), /A240|film/i);
+  assert.match(card('S179 Seamless Tubes', 'Seamless Pipes').checks[1], /minimum wall/);
+  assert.match(card('904L Fasteners', 'Fasteners').spec, /N08904, bar to ASTM A276 or A479/);
+  assert.match(card('316 Stainless Steel Fasteners', 'Fasteners').spec, /ISO 3506-1/);
+  assert.equal(card('Stainless Steel Decorative Sheet', 'SS Decorative Sheet').spec, 'ASTM A240');
+});

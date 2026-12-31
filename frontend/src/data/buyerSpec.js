@@ -155,10 +155,10 @@ const PH_BAR = { '17-4': 'ASTM A564 Type 630 (bar) or AMS 5643', '15-5': 'ASTM A
 const SPEC = {
   bar: (g) => g?.fam === 'duplex' ? 'ASTM A276 / A479' : g?.fam === 'ph' ? 'ASTM A564' : g?.fam === 'ni' || g?.fam === 'ti' ? 'the ASTM B bar specification for this alloy' : 'ASTM A276 (general) or A479 (pressure parts)',
   pipe: (g, n = '') => /carbon/i.test(n) ? 'ASTM A106' : g?.fam === 'duplex' || /duplex/i.test(n) ? 'ASTM A790' : g?.fam === 'ph' ? PH_BAR[g.key] : 'ASTM A312',
-  sheet: (g) => alloyB(g, 'plate/sheet') || (g?.fam === 'ph' ? 'ASTM A693' : 'ASTM A240'), coil: (g) => alloyB(g, 'strip/coil') || (g?.fam === 'ph' ? 'ASTM A693' : 'ASTM A240'), shim: () => 'ASTM A240 / A666', angle: () => 'ASTM A276',
+  sheet: (g, n = '') => /hardox/i.test(n) ? 'SSAB data sheet for Hardox 400 (no ASTM standard)' : alloyB(g, 'plate/sheet') || (g?.fam === 'ph' ? 'ASTM A693' : 'ASTM A240'), coil: (g) => alloyB(g, 'strip/coil') || (g?.fam === 'ph' ? 'ASTM A693' : 'ASTM A240'), shim: () => 'ASTM A240 / A666', angle: () => 'ASTM A276',
   flange: (g) => g?.fam === 'ni' ? 'ASME B16.5 / ASTM B564' : 'ASME B16.5 / ASTM A182', forged: (g, n) => [forgedStd(n), 'ASTM A182'].filter(Boolean).join(' / '),
   buttweld: (g) => g?.fam === 'duplex' ? 'ASME B16.9 / ASTM A815' : 'ASME B16.9 / ASTM A403',
-  dairy: () => 'ASME BPE or the drawing standard', fastener: (g) => g && g.fam !== 'aus' ? 'ISO 4014/4017 or ASME B18.2.1 dimensions; material to the alloy\'s own specification' : 'ISO 3506-1 / ASTM F593', stud: () => 'ASTM A193 / A194', tube: (g, n = '') => /s179/i.test(n) ? 'ASTM A179' : 'ASTM A269 / A213',
+  dairy: () => 'ASME BPE or the drawing standard', fastener: (g) => g?.uns === 'N08904' ? 'ISO 4014/4017 dimensions; material UNS N08904, bar to ASTM A276 or A479' : g && g.fam !== 'aus' ? 'ISO 4014/4017 or ASME B18.2.1 dimensions; material to the alloy\'s own specification' : 'ISO 3506-1 / ASTM F593', stud: () => 'ASTM A193 / A194', tube: (g, n = '') => /s179/i.test(n) ? 'ASTM A179' : 'ASTM A269 / A213',
 };
 
 export function poLine(p, form, g) {
@@ -215,6 +215,9 @@ export const CHECKS = {
   stud: ['Studs and nuts carry the grade marks B8M / 8M (or the grade ordered).', 'Length measured end to end, including any chamfered points.', 'Nut count per stud matches the order.'],
 };
 
+// Pages where the check picked from the list of the form would not fit the product
+const OWN_CHECK = [[/hardox/i, CHECKS.sheet[0]], [/s179/i, CHECKS.tube[1]]];
+
 export function buildBuyerSpec(p) {
   const cat = p.Category || '';
   const name = p['Product Name'] || '';
@@ -242,7 +245,7 @@ export function buildBuyerSpec(p) {
     calc,
     po: poLine(p, form, g),
     // one form check per page, picked by name, so pages of one form don't all repeat the same list; the full list is on /procurement-tools/
-    checks: [g && g.L ? `Carbon on the 3.1 certificate of the ${name} is 0.030% or less, as ${g.name} requires.` : `Heat number on the 3.1 certificate matches the marking or tag on each ${name} piece.`, checks[[...name].reduce((h, c) => h + c.charCodeAt(0), 0) % checks.length]],
+    checks: [g && g.L ? `Carbon on the 3.1 certificate of the ${name} is 0.030% or less, as ${g.name} requires.` : `Heat number on the 3.1 certificate matches the marking or tag on each ${name} piece.`, OWN_CHECK.find(([re]) => re.test(name))?.[1] || checks[[...name].reduce((h, c) => h + c.charCodeAt(0), 0) % checks.length]],
     rfqItem: { product: name, grade: g ? g.name : '', standard: spec, size: '', qty: '', unit: ['bar', 'pipe', 'tube', 'angle'].includes(form) ? 'm' : ['sheet', 'shim', 'coil'].includes(form) ? 'kg' : 'pcs' },
   };
 }

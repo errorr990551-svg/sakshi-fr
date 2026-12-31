@@ -40,7 +40,7 @@ export const WEIGHT_GUIDE = {
       table: {
         caption: 'MS pipe with plain ends: wall in mm / kg per metre. Selection from IS 1239 (Part 1): 2004',
         compact: true,
-        head: ['Size', 'Outside, about', 'Light', 'Medium', 'Heavy'],
+        head: ['Size', 'Outside (about)', 'Light', 'Medium', 'Heavy'],
         rows: [
           ['15 NB', '21 mm', '2.0 / 0.95', '2.6 / 1.21', '3.2 / 1.44'],
           ['25 NB', '34 mm', '2.6 / 1.98', '3.2 / 2.41', '4.0 / 2.93'],

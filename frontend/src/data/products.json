@@ -134,7 +134,7 @@
       },
       {
         "q": "What is the formula for the weight of a stainless steel round bar?",
-        "a": "Diameter in mm × diameter in mm × 0.00623. That gives kilograms per metre for 304. For 316 add 0.6%, for duplex take off 1.6%."
+        "a": "Diameter in mm × diameter in mm × 0.00623. That gives kilograms per metre for 304. For 316 add 0.6%, for duplex take off about 1.5%."
       },
       {
         "q": "Which round bar is best for a pump shaft?",
@@ -1124,42 +1124,68 @@
     "Category": "Seamless Pipes",
     "Product Name": "S179 Seamless Tubes",
     "URL Slug": "s179-seamless-tubes",
-    "Meta Title (<=60 chars)": "S179 Seamless Tubes Manufacturer Mumbai | Sakshi Forge",
-    "Meta Description (<=160 chars)": "High-quality S179 grade seamless SS tubes from Sakshi Forge Mumbai. Used in heat exchangers & industrial service.",
-    "H1 Tag": "S179 Seamless Tubes - Industrial Grade | Mumbai",
-    "Primary Keyword": "S179 seamless tubes manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "S179 tube, heat exchanger tube, condenser tube SS, EN 10216-5 tube India",
-    "Target Industries": "Heat Exchangers | Condensers | Power Generation | Chemical | Industrial",
-    "Key Specs": "Grade: S179 (equiv. SS 304/316) | OD: 6-100mm | WT: 0.5-10mm | Std: EN 10216-5/ASTM A213",
+    "Meta Title (<=60 chars)": "SA-179 (S179) Seamless Heat Exchanger Tubes",
+    "Meta Description (<=160 chars)": "S179 tubes are ASTM A179 / SA-179: seamless, cold-drawn, low-carbon steel for heat exchangers. Not stainless: see when to ask for A213 or A249 instead.",
+    "H1 Tag": "S179 (SA-179) Seamless Heat Exchanger Tubes",
+    "Primary Keyword": "SA-179 seamless heat exchanger tubes",
+    "Secondary Keywords (3-5)": "S179 tube, ASTM A179 tube, condenser tube",
+    "Key Specs": "Specification | Value\nStandard | ASTM A179, in the ASME code SA-179\nSteel | Low-carbon steel, not stainless\nManufacture | Seamless, cold-drawn\nOutside diameter | 3.2 to 76.2 mm in the standard\nWall | Ordered as a minimum wall\nCertificate | EN 10204 3.1, traced to the heat number",
     "Schema Type": "Product",
-    "Internal Links": "SS Bright Seamless Tubes | SS Shims",
-    "CTA": "Request Quote",
-    "Product Description": "S179 Seamless Tubes are manufactured to deliver dependable performance in demanding industrial environments. These products offer excellent dimensional accuracy, corrosion resistance and long service life. They are supplied in multiple schedules, sizes and finishes to suit fabrication, process industries, oil & gas, petrochemical, pharmaceutical, food processing and engineering applications.",
-    "Key Features": "High strength; Corrosion resistant; Precision manufactured; Multiple sizes; Custom specifications",
-    "Applications": "Oil & Gas, Petrochemical, Chemical Processing, Food Processing, Pharma, Marine, Engineering",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/flanges_pipes.webp"
+    "Internal Links": "'Carbon Steel Seamless Pipe' -> https://steelmanufacturer.in/carbon-steel-seamless-pipe/\n'Stainless Steel Seamless Pipe' -> https://steelmanufacturer.in/stainless-steel-seamless-pipe/\n'Stainless Steel Pipe' -> https://steelmanufacturer.in/stainless-steel-pipe/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "S179 is the short name for ASTM A179, called SA-179 in the ASME code. It is a seamless, cold-drawn tube of low-carbon steel for heat exchangers and condensers. It is not stainless steel. Where the fluid attacks carbon steel, ask for stainless exchanger tube to ASTM A213 (seamless) or ASTM A249 (welded), and name the grade.",
+    "Key Features": "Seamless and cold-drawn; Wall ordered as a minimum; Heat number on the certificate; Quotation within 30 minutes",
+    "Applications": "Heat exchangers, Condensers, Similar heat transfer equipment",
+    "Image": "/carbon-steel-pipe-and-tube.webp",
+    "TL;DR": "S179 (ASTM A179, SA-179) is a seamless, cold-drawn tube of low-carbon steel for heat exchangers and condensers, 3.2 to 76.2 mm outside diameter in the standard. It is not stainless steel.",
+    "FAQs": [
+      {
+        "q": "Is S179 tube stainless steel?",
+        "a": "No. ASTM A179 is low-carbon steel. For stainless exchanger tube order ASTM A213 (seamless) or ASTM A249 (welded) and name the grade, for example TP304L or TP316L."
+      },
+      {
+        "q": "Which sizes does ASTM A179 cover?",
+        "a": "Tubes from 1/8 to 3 inch (3.2 to 76.2 mm) outside diameter. The wall is a minimum, so no tube may be thinner."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "Outside diameter, minimum wall, tube length, number of tubes and the certificate you need. We reply within 30 minutes."
+      }
+    ]
   },
   {
     "S.No": "40",
     "Category": "Seamless Pipes",
     "Product Name": "Stainless Steel Bright Seamless Tubes",
     "URL Slug": "ss-bright-seamless-tubes",
-    "Meta Title (<=60 chars)": "SS Bright Seamless Tubes Mumbai | BA Finish Supplier",
-    "Meta Description (<=160 chars)": "Bright annealed SS seamless tubes in 304/316. Superior surface finish for hydraulic, instrumentation & medical use.",
-    "H1 Tag": "Stainless Steel Bright Seamless Tubes - BA Finish",
-    "Primary Keyword": "SS bright seamless tubes manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "bright annealed SS tube, BA tube 316, instrumentation tube SS, hydraulic SS tube India",
-    "Target Industries": "Hydraulics | Instrumentation | Medical Devices | Aerospace | Food Processing",
-    "Key Specs": "Grades: 304/316 | Finish: Bright Annealed (BA) | OD: 6-50mm | Std: ASTM A269/EN 10305-1",
+    "Meta Title (<=60 chars)": "SS Bright Annealed Seamless Tubes, 304 and 316",
+    "Meta Description (<=160 chars)": "Bright annealed (BA) stainless seamless tubes in 304 and 316, 6 to 50 mm outside diameter to ASTM A269: what the finish is and what to write in the enquiry.",
+    "H1 Tag": "Stainless Steel Bright Seamless Tubes (BA Finish)",
+    "Primary Keyword": "SS bright annealed seamless tubes",
+    "Secondary Keywords (3-5)": "BA tube 316, instrumentation tube SS",
+    "Key Specs": "Specification | Value\nGrades | 304, 316\nFinish | Bright annealed (BA)\nOutside diameter | 6 to 50 mm\nStandard | ASTM A269\nCertificate | EN 10204 3.1, traced to the heat number",
     "Schema Type": "Product",
-    "Internal Links": "S179 Seamless Tubes | SS Electropolish Pipe",
-    "CTA": "Get a Quote",
-    "Product Description": "Stainless Steel Bright Seamless Tubes are manufactured to deliver dependable performance in demanding industrial environments. These products offer excellent dimensional accuracy, corrosion resistance and long service life. They are supplied in multiple schedules, sizes and finishes to suit fabrication, process industries, oil & gas, petrochemical, pharmaceutical, food processing and engineering applications.",
-    "Key Features": "High strength; Corrosion resistant; Precision manufactured; Multiple sizes; Custom specifications",
-    "Applications": "Oil & Gas, Petrochemical, Chemical Processing, Food Processing, Pharma, Marine, Engineering",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/flanges_pipes.webp"
+    "Internal Links": "'Electropolished Tubes' -> https://steelmanufacturer.in/electropolished-tubes/\n'Stainless Steel Seamless Pipe' -> https://steelmanufacturer.in/stainless-steel-seamless-pipe/\n'Stainless Steel Pipe' -> https://steelmanufacturer.in/stainless-steel-pipe/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "Bright annealed tube is heated in a protective gas. No scale forms, so the tube comes out bright and needs no pickling. It is used for instrument, hydraulic and gas lines. For a smoother inside with a measured roughness, ask for electropolished tube instead.",
+    "Key Features": "Bright, scale-free surface; Seamless; Heat number on the certificate; Quotation within 30 minutes",
+    "Applications": "Instrument lines, Hydraulic lines, Gas lines",
+    "Image": "/electropolish_pipes.webp",
+    "TL;DR": "Bright annealed (BA) seamless tube in 304 or 316 is heated in a protective gas, so it stays bright and free of scale. Outside diameter 6 to 50 mm, ASTM A269.",
+    "FAQs": [
+      {
+        "q": "What does BA mean?",
+        "a": "Bright annealed: heat-treated in a protective gas, so that no scale forms on the steel."
+      },
+      {
+        "q": "Is BA tube the same as electropolished tube?",
+        "a": "No. BA is a heat treatment. Electropolishing takes off a thin layer of metal with electric current and gives a smoother surface."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "Grade, outside diameter, wall, tube length, metres and the surface you need inside. We reply within 30 minutes."
+      }
+    ]
   },
   {
     "S.No": "41",
@@ -1212,21 +1238,34 @@
     "Category": "Seamless Pipes",
     "Product Name": "Carbon Steel Seamless Pipe",
     "URL Slug": "carbon-steel-seamless-pipe",
-    "Meta Title (<=60 chars)": "Carbon Steel Seamless Pipe Manufacturer Mumbai | ASTM",
-    "Meta Description (<=160 chars)": "ASTM A106 Gr A/B/C carbon steel seamless pipes from Sakshi Forge Mumbai. For high-temp & pressure service. MTC provided.",
-    "H1 Tag": "Carbon Steel Seamless Pipe - ASTM A106 | Mumbai",
-    "Primary Keyword": "carbon steel seamless pipe manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "ASTM A106 pipe, Grade B seamless pipe, A53 seamless pipe, API 5L CS pipe India",
-    "Target Industries": "Oil & Gas | Boilers | Refineries | Power Generation | High-Pressure Systems",
-    "Key Specs": "Grade: A/B/C | OD: 1/2\"-24\" | SCH: 40-XXS | Std: ASTM A106/A53/API 5L",
+    "Meta Title (<=60 chars)": "Carbon Steel Seamless Pipe to ASTM A106 | Sakshi Forge",
+    "Meta Description (<=160 chars)": "Carbon steel seamless pipe to ASTM A106, A53 and API 5L, 1/2 to 24 inch, Sch 40 to XXS: what each standard is for and what to write in the enquiry.",
+    "H1 Tag": "Carbon Steel Seamless Pipe: ASTM A106, A53 and API 5L",
+    "Primary Keyword": "carbon steel seamless pipe ASTM A106",
+    "Secondary Keywords (3-5)": "ASTM A106 Grade B pipe, A53 seamless pipe, API 5L pipe",
+    "Key Specs": "Specification | Value\nStandards | ASTM A106, ASTM A53, API 5L\nGrades | A, B, C (ASTM A106)\nSizes | 1/2 to 24 inch\nSchedules | Sch 40 to XXS\nCertificate | EN 10204 3.1, traced to the heat number",
     "Schema Type": "Product",
     "Internal Links": "'P11 Flanges' -> https://steelmanufacturer.in/p11-flanges/\n'Stainless Steel Seamless Pipe' -> https://steelmanufacturer.in/stainless-steel-seamless-pipe/\n'Stainless Steel ERW Pipes' -> https://steelmanufacturer.in/ss-erw-pipes/\n'Flanges' -> https://steelmanufacturer.in/flanges/",
-    "CTA": "Get a Quote",
-    "Product Description": "Carbon Steel Seamless Pipe are manufactured to deliver dependable performance in demanding industrial environments. These products offer excellent dimensional accuracy, corrosion resistance and long service life. They are supplied in multiple schedules, sizes and finishes to suit fabrication, process industries, oil & gas, petrochemical, pharmaceutical, food processing and engineering applications.",
-    "Key Features": "High strength; Corrosion resistant; Precision manufactured; Multiple sizes; Custom specifications",
-    "Applications": "Oil & Gas, Petrochemical, Chemical Processing, Food Processing, Pharma, Marine, Engineering",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/flanges_pipes.webp"
+    "CTA": "Request Price & Specs",
+    "Product Description": "Carbon steel seamless pipe carries steam, hot oil, gas and water where stainless steel is not needed. ASTM A106 is the standard for high-temperature service. ASTM A53 is for general pressure and mechanical use, and API 5L is for pipelines. The steel has no protection of its own against rust, so say in the enquiry whether you want it black, varnished or galvanised.",
+    "Key Features": "Seamless, with no weld seam; Grade and heat number on the certificate; Sch 40 to XXS; Quotation within 30 minutes",
+    "Applications": "Steam and hot oil lines, Boilers, Refineries, Pipelines, Compressed air and water",
+    "Image": "/carbon-steel-pipe-and-tube.webp",
+    "TL;DR": "Carbon steel seamless pipe to ASTM A106 (hot service), A53 (general use) or API 5L (pipelines), 1/2 to 24 inch, Sch 40 to XXS, with EN 10204 3.1 certificate.",
+    "FAQs": [
+      {
+        "q": "A106 or A53: which one do I order?",
+        "a": "ASTM A106 for high-temperature service such as steam. ASTM A53 for ordinary pressure and mechanical use. Follow the piping class of your project if it names one."
+      },
+      {
+        "q": "Does carbon steel pipe rust?",
+        "a": "Yes. It has no chromium to protect it. Order it varnished, painted or galvanised, or take stainless steel where rust would spoil the product."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "Standard and grade, nominal size, schedule, metres, end finish and coating. We reply within 30 minutes."
+      }
+    ]
   },
   {
     "S.No": "43",
@@ -3582,7 +3621,7 @@
     "Key Features": "ASTM A312 TP304 made seamless; Wall within +20% / −12.5% up to NPS 2-1/2; Same tensile minimums as welded TP304; EN 10204 3.1 certificate traced to heat number; PMI on every length",
     "Applications": "Small-bore process lines, Instrument and sampling lines, Compressed air, Utility water, Lines whose class requires SML",
     "Standards": "ASTM A312/A312M; dimensions to ASME B36.19",
-    "Image": "/flanges_pipes.webp",
+    "Image": "/ss-304-seamless-pipe.webp",
     "TL;DR": "ASTM A312 TP304 seamless (SML) pipe: 0.08% C max, 515 MPa tensile min, wall −12.5% / +20% up to NPS 2-1/2. 3.1 certificate and PMI on every length. Quote within 30 minutes: send your RFQ through the quote form.",
     "FAQs": [
       {
@@ -3622,7 +3661,7 @@
     "Key Features": "ASTM A312 TP304L made seamless; Carbon 0.035% max for welded service; A262 Practice E on request (S7); EN 10204 3.1 certificate traced to heat number; PMI on every length",
     "Applications": "Welded process lines not annealed after fabrication, Chemical transfer, Purified water and utilities, Lines whose class requires SML",
     "Standards": "ASTM A312/A312M; dimensions to ASME B36.19",
-    "Image": "/flanges_pipes.webp",
+    "Image": "/ss-304l-seamless-pipe.webp",
     "TL;DR": "ASTM A312 TP304L seamless (SML) pipe: 0.035% C max (0.040% for OD under 12.7 mm or wall under 1.20 mm), 485 MPa tensile min. 3.1 certificate and PMI on every length. Quote within 30 minutes: send your RFQ through the quote form.",
     "FAQs": [
       {
@@ -3767,7 +3806,7 @@
     "Key Features": "ASTM A312 TP316L made seamless; Carbon 0.035% max, molybdenum 2.00 to 3.00%; Heat number marked on each length; EN 10204 3.1 certificate traced to heat number; PMI on every length",
     "Applications": "Welded chloride-service lines, Purified water and CIP lines, Chemical transfer, Lines whose class requires SML",
     "Standards": "ASTM A312/A312M; dimensions to ASME B36.19",
-    "Image": "/flanges_pipes.webp",
+    "Image": "/ss-316l-seamless-pipe.webp",
     "TL;DR": "ASTM A312 TP316L seamless (SML) pipe: 0.035% C max, 2.00–3.00% Mo, 485 MPa tensile min. EN 10204 3.1 certificate traced to heat number and PMI on every length. Quote within 30 minutes: send your RFQ through the quote form.",
     "FAQs": [
       {
@@ -4240,20 +4279,18 @@
     "Category": "Fasteners",
     "Product Name": "904L Fasteners",
     "URL Slug": "904l-fasteners",
-    "Meta Title (<=60 chars)": "904L Fasteners Manufacturer Mumbai | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality 904L fasteners (bolts, nuts, washers, studs) from Sakshi Forge Mumbai. Superior corrosion resistance, custom sizing, MTC provided.",
-    "H1 Tag": "904L Fasteners - High Performance Alloy | Mumbai",
-    "Primary Keyword": "904l fasteners manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "904L bolts, 904L nuts, 904L stud bolts, 904L washers, 904L fasteners price",
-    "Target Industries": "Desalination | Refineries | Chemical Processing | Seawater Systems",
-    "Key Specs": "Grade: 904L (UNS N08904) | Bolts/Nuts/Washers/Studs | Std: ASTM A182, ASME SA182",
+    "Meta Title (<=60 chars)": "904L Fasteners: Bolts, Studs and Nuts in N08904",
+    "Meta Description (<=160 chars)": "904L (UNS N08904) bolts, studs, nuts and washers: what is in the alloy, which bar standards list it and what to write in the enquiry.",
+    "H1 Tag": "904L Fasteners: Bolts, Studs, Nuts and Washers",
+    "Primary Keyword": "904L fasteners",
+    "Secondary Keywords (3-5)": "904L bolts, 904L stud bolts, N08904 fasteners",
+    "Key Specs": "Specification | Value\nGrade | 904L (UNS N08904)\nProducts | Bolts, studs, nuts, washers\nBar | ASTM A276 or A479, N08904\nAlloy | Nickel 23 to 28%, molybdenum 4 to 5%, copper 1 to 2%\nCertificate | EN 10204 3.1, traced to the heat number",
     "Schema Type": "Product",
-    "Internal Links": "'904L Stainless Steel Flange' -> https://steelmanufacturer.in/904l-stainless-steel-flange/\n'316 Stainless Steel Fasteners' -> https://steelmanufacturer.in/316-stainless-steel-fasteners/\n'Alloy 20 Fasteners' -> https://steelmanufacturer.in/alloy-20-fasteners/\n'Super Duplex S32760 Fasteners' -> https://steelmanufacturer.in/super-duplex-s32760-fasteners/",
-    "CTA": "Request Quote",
-    "Product Description": "904L Fasteners are made from high-alloy austenitic stainless steel with a high copper content, offering outstanding resistance to chloride-induced stress corrosion cracking and pitting.",
-    "Key Features": "Outstanding corrosion resistance; High tensile strength; Precision thread matching; Certified raw materials; Custom specifications",
-    "Applications": "Offshore drilling, chemical reactors, marine hardware, aerospace joints, industrial furnace structures, pharmaceutical processing piping.",
-    "Standards": "ASTM / ASME / DIN / ISO / EN",
+    "Internal Links": "'Stainless Steel Fasteners' -> https://steelmanufacturer.in/stainless-steel-fasteners/\n'Alloy 20 Fasteners' -> https://steelmanufacturer.in/alloy-20-fasteners/\n'SS 904L Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/ss-904l-seamless-pipe/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "904L is an austenitic stainless steel with 23 to 28% nickel, 4 to 5% molybdenum and 1 to 2% copper. It is used in lines with sulphuric or phosphoric acid, where 316 does not last. Bolts, studs and nuts are made from bar. ASTM A276 and A479 list the alloy as N08904.",
+    "Key Features": "Nickel 23 to 28%, copper 1 to 2%; Bolts, studs, nuts and washers; Heat number on the certificate; Quotation within 30 minutes",
+    "Applications": "Sulphuric acid lines, Phosphoric acid plants, Chemical reactors, Flanges in 904L",
     "Hero Sub-Headline": "Premium 904L alloy fasteners designed for extreme temperature and highly corrosive industrial environments.",
     "3 Hero Key Feature Bullets": "Outstanding resistance to corrosion\nHigh tensile and yield strength\nPrecision manufactured to ASTM/ASME standards",
     "Trust Badges (copy Remax style)": "ISO Quality | MTC EN10204 3.1 | Fast Delivery | Custom Sizes",
@@ -4287,7 +4324,22 @@
     "FAQ 4 A": "Yes, we offer PTFE (Teflon), Hot Dip Galvanizing, Zinc plating, and Cadmium plating for 904L fasteners.",
     "CTA Button 1 Text": "Request a Quote",
     "CTA Button 2 Text": "Download Catalog",
-    "Image": "/904L Fasteners.webp"
+    "Image": "/904L Fasteners.webp",
+    "TL;DR": "904L (UNS N08904) fasteners are for sulphuric and phosphoric acid service where 316 does not last. Name the thread, length, bar standard and quantity in the enquiry.",
+    "FAQs": [
+      {
+        "q": "When do I need 904L bolts?",
+        "a": "When the flange is 904L, or when acid or salt attacks 316 bolts from outside."
+      },
+      {
+        "q": "Which standard do I write on the order?",
+        "a": "Name the alloy as UNS N08904 and the bar as ASTM A276 or A479. Then give the thread, the length and the certificate."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "Type, thread, length, quantity and certificate. We reply within 30 minutes."
+      }
+    ]
   },
   {
     "S.No": "135",
@@ -11940,40 +11992,34 @@
     "Product Name": "Hardox 400 Plate",
     "Category": "SS Sheet",
     "URL Slug": "hardox-400-plate",
-    "Meta Title": "Hardox 400 Plate Manufacturer, Supplier & Exporter",
-    "Meta Description": "High-quality hardox 400 plate manufactured to international standards and supplied in multiple sizes and specifications.",
     "H1 Tag": "Hardox 400 Plate",
-    "Robots": "index, follow",
-    "Sitemap priority": "0.8",
-    "Changefreq": "monthly",
-    "Breadcrumb trail": "Home > Products > Sheets, Plates & Coils > Hardox 400 Plate",
-    "Schema on page": "Product + BreadcrumbList + FAQPage",
-    "Primary Keyword": "Hardox 400 plate supplier Mumbai",
-    "Secondary Keywords (3-5)": "wear resistant steel plate, AR400 plate, abrasion resistant plate, Hardox SSAB India",
-    "Product Description": "Hardox 400 Plate are engineered for excellent performance, corrosion resistance, dimensional accuracy and durability. These products are widely used across oil & gas, petrochemical, marine, pharmaceutical, food processing, fabrication and engineering industries. Available in custom dimensions and grades as per project requirements.",
-    "TL;DR": "Hardox 400 Plate manufactured by Sakshi Forge, Mumbai. Premium quality materials, conforming to international standards. Get a quote within 30 minutes.",
-    "H2 Outline": "1. Overview\n2. Specifications\n3. Key Features\n4. Applications\n5. Quality Assurance\n6. FAQs",
-    "Key Specs": "Grade: Hardox 400 (SSAB) | Hardness: 370-430 HB | Thickness: 3-130mm | Width: up to 3000mm",
-    "Internal Links Raw": "Carbon Steel Seamless Pipe | SS Sheet category",
-    "Image": "/shims.webp",
-    "Image Alt Texts": "Hardox 400 Plate manufacturer supplier India",
+    "Primary Keyword": "Hardox 400 plate",
+    "Secondary Keywords (3-5)": "wear resistant steel plate, abrasion resistant plate",
+    "Product Description": "Hardox 400 is a wear-resistant steel plate from SSAB. It is made for places where stone, sand or scrap rubs on steel. It is not stainless steel and rusts without paint. In the enquiry give the thickness, the sheet size and the quantity, and say whether the plate will be cut, bent or welded.",
+    "TL;DR": "Hardox 400 is SSAB's wear-resistant steel plate with a hardness of 370 to 430 HB. It is not stainless steel. Send thickness, sheet size and quantity for a quotation.",
+    "Key Specs": "Specification | Value\nGrade | Hardox 400 (SSAB)\nHardness | 370 to 430 HB\nThickness | 3 to 130 mm\nWidth | Up to 3000 mm",
     "FAQs": [
       {
-        "q": "What is the price of Hardox 400 Plate in India?",
-        "a": "The pricing of Hardox 400 Plate depends on the specifications, grade, size, and order volume. Sakshi Forge quotes within 30 minutes with a validity window - contact us with your requirements for a current price."
+        "q": "Is Hardox 400 stainless steel?",
+        "a": "No. It is a hard, wear-resistant steel. It rusts like other carbon steel, so paint it."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for Hardox 400 Plate?",
-        "a": "Yes, all our products are supplied with Material Test Certificates (MTC) as per EN 10204 3.1 along with relevant testing reports."
+        "q": "What is Hardox 400 used for?",
+        "a": "For parts that stone, sand or scrap wears away: dump truck bodies, buckets, hoppers, crushers and blades."
       },
       {
-        "q": "Which grades of Hardox 400 Plate are available?",
-        "a": "We manufacture and stock Hardox 400 Plate in various grades matching international standards. Please refer to the specifications or contact our team for availability."
+        "q": "What do you need for a quotation?",
+        "a": "Thickness, sheet size, quantity and place of delivery. We reply within 30 minutes."
       }
     ],
     "Secondary Keywords": "wear resistant steel plate, AR400 plate, abrasion resistant plate, Hardox SSAB India",
     "Long-tail Keywords": "what is hardox 400 plate; buy hardox 400 plate in India; hardox 400 plate price",
-    "Meta Title (<=60 chars)": "Hardox 400 Plate Manufacturer, Supplier & Exporter"
+    "Meta Title (<=60 chars)": "Hardox 400 Plate: Hardness, Thickness and Enquiry",
+    "Meta Description (<=160 chars)": "Hardox 400 is SSAB's wear-resistant steel plate, 370 to 430 HB. See what it is used for, why it needs paint and what to write in an enquiry.",
+    "Internal Links": "'Stainless Steel Coil' -> https://steelmanufacturer.in/stainless-steel-coil/\n'Stainless Steel Decorative Sheet' -> https://steelmanufacturer.in/stainless-steel-decorative-sheet/\n'Sheets, Plates & Coils' -> https://steelmanufacturer.in/sheets-plates-coils/",
+    "Key Features": "Wear-resistant steel; Hardness 370 to 430 HB; Can be bent and welded; Quotation within 30 minutes",
+    "Applications": "Dump truck bodies, Buckets, Hoppers, Crushers, Blades",
+    "CTA": "Request Price & Specs"
   },
   {
     "S.No": "313",
@@ -12267,40 +12313,35 @@
     "Product Name": "Stainless Steel Honed Pipe",
     "Category": "SS Electropolish Pipe",
     "URL Slug": "stainless-steel-honed-pipe",
-    "Meta Title": "Stainless Steel Honed Pipe Manufacturer, Supplier & Exporter",
-    "Meta Description": "Premium stainless steel honed pipe manufactured as per international standards and available in multiple grades, sizes and finishes.",
     "H1 Tag": "Stainless Steel Honed Pipe",
-    "Robots": "index, follow",
-    "Sitemap priority": "0.8",
-    "Changefreq": "monthly",
-    "Breadcrumb trail": "Home > Products > Electropolished Pipes > Stainless Steel Honed Pipe",
-    "Schema on page": "Product + BreadcrumbList + FAQPage",
-    "Primary Keyword": "SS honed pipe manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "hydraulic cylinder SS tube, honed bore pipe, precision bore SS pipe, cylinder liner SS India",
-    "Product Description": "Stainless Steel Honed Pipe are precision manufactured using quality raw materials to provide superior strength, corrosion resistance and long-term reliability. Suitable for oil & gas, chemical processing, marine, pharmaceutical, food processing, engineering and fabrication industries.",
-    "TL;DR": "Stainless Steel Honed Pipe manufactured by Sakshi Forge, Mumbai. Premium quality materials, conforming to international standards. Get a quote within 30 minutes.",
-    "H2 Outline": "1. Overview\n2. Specifications\n3. Key Features\n4. Applications\n5. Quality Assurance\n6. FAQs",
-    "Key Specs": "Grade: 304/316 | Ra: 0.2-0.8um | Bore Tol: H8/H9 | OD: 20-250mm | Length: custom",
-    "Internal Links Raw": "SS Electropolish Pipe | SS Bright Seamless Tubes",
+    "Primary Keyword": "stainless steel honed pipe",
+    "Secondary Keywords (3-5)": "SS honed tube, cylinder tube",
+    "Product Description": "Honed pipe has a bore finished with abrasive stones, so that it is round, straight and smooth enough for a piston or a seal. In the enquiry give the finished bore, its tolerance (H8 or H9), the roughness Ra, the wall and the length.",
+    "TL;DR": "Honed stainless pipe has a round, smooth bore for a piston or a seal: Ra 0.2 to 0.8 µm, tolerance H8 or H9, outside diameter 20 to 250 mm, in 304 or 316.",
+    "Key Specs": "Specification | Value\nGrades | 304, 316\nBore roughness | Ra 0.2 to 0.8 µm\nBore tolerance | H8 or H9\nOutside diameter | 20 to 250 mm\nLength | To order",
     "Image": "/electropolish_pipes.webp",
-    "Image Alt Texts": "Stainless Steel Honed Pipe manufacturer supplier India",
     "FAQs": [
       {
-        "q": "What is the price of Stainless Steel Honed Pipe in India?",
-        "a": "The pricing of Stainless Steel Honed Pipe depends on the specifications, grade, size, and order volume. Sakshi Forge quotes within 30 minutes with a validity window - contact us with your requirements for a current price."
+        "q": "What is honed pipe?",
+        "a": "Pipe whose bore is finished with abrasive stones until it is round and smooth. It is used for cylinders and sliding seals."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for Stainless Steel Honed Pipe?",
-        "a": "Yes, all our products are supplied with Material Test Certificates (MTC) as per EN 10204 3.1 along with relevant testing reports."
+        "q": "Is honed pipe the same as electropolished pipe?",
+        "a": "No. Honing is mechanical and corrects the size and the shape of the bore. Electropolishing takes off a thin layer of metal with electric current."
       },
       {
-        "q": "Which grades of Stainless Steel Honed Pipe are available?",
-        "a": "We manufacture and stock Stainless Steel Honed Pipe in various grades matching international standards. Please refer to the specifications or contact our team for availability."
+        "q": "What do you need for a quotation?",
+        "a": "Grade, finished bore, tolerance, Ra, outside diameter, length and quantity. We reply within 30 minutes."
       }
     ],
     "Secondary Keywords": "hydraulic cylinder SS tube, honed bore pipe, precision bore SS pipe, cylinder liner SS India",
     "Long-tail Keywords": "what is stainless steel honed pipe; buy stainless steel honed pipe in India; stainless steel honed pipe price",
-    "Meta Title (<=60 chars)": "Stainless Steel Honed Pipe Manufacturer, Supplier & Exporter"
+    "Meta Title (<=60 chars)": "Stainless Steel Honed Pipe: Bore, Ra and Tolerance",
+    "Meta Description (<=160 chars)": "Honed stainless pipe in 304 and 316: bore roughness Ra 0.2 to 0.8 µm, tolerance H8 or H9, OD 20 to 250 mm. See what to write in the enquiry.",
+    "Internal Links": "'Electropolished Pipes' -> https://steelmanufacturer.in/electropolished-pipes/\n'Stainless Steel Pipe' -> https://steelmanufacturer.in/stainless-steel-pipe/\n'Stainless Steel Round Bar' -> https://steelmanufacturer.in/stainless-steel-round-bar/",
+    "Key Features": "Round, smooth bore; Tolerance H8 or H9; Heat number on the certificate; Quotation within 30 minutes",
+    "Applications": "Hydraulic cylinders, Pneumatic cylinders, Sliding seals",
+    "CTA": "Request Price & Specs"
   },
   {
     "S.No": "323",

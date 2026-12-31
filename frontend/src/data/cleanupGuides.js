@@ -443,10 +443,10 @@ export const CLEANUP_GUIDES = {
             ['Tensile strength of the pipe, minimum', '655 MPa', '800 MPa'],
             ['Pitting number (PRE), minimum', '35', '42.5'],
             ['Limit for long service', '280 °C', '250 °C'],
-            ['316L pipe for comparison', 'Yield 170 MPa', 'PRE about 24'],
           ],
         },
         bullets: [
+          'For comparison: 316L pipe has a minimum yield strength of 170 MPa and a pitting number of about 24.',
           'The high strength allows a thinner wall than 316L at the same pressure. Then the fitting must be ordered in that thinner schedule too, or the bores will not line up.',
           'More on the pipes: [duplex 2205 pipe](/seamless-pipes/duplex-2205-seamless-pipe/), [super duplex 2507 pipe](/seamless-pipes/super-duplex-2507-seamless-pipe/) and [S32760 pipe](/seamless-pipes/super-duplex-s32760-seamless-pipe/).',
         ],
@@ -540,7 +540,7 @@ export const CLEANUP_GUIDES = {
           ],
         },
         bullets: [
-          'Other grades: add 0.6% for 316 and 310S. Take off 1.6% for duplex.',
+          'Other grades: add 0.6% for 316 and 310S. Take off about 1.5% for duplex.',
           'A hot-rolled bar may be a little thicker than ordered. At 40 mm, ISO 1035 allows 0.8 mm more, and that alone adds 4% to the weight. A bigger gap on the weighbridge needs an answer.',
           'Tubes, sheets and other shapes: [weight calculator](/weight-calculator/).',
         ],

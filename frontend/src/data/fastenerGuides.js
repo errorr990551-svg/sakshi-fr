@@ -24,6 +24,10 @@ const SMC_718 = 'https://www.specialmetals.com/documents/technical-bulletins/inc
 const SMC_C276 = 'https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-c-276.pdf';
 const SMC_22 = 'https://www.specialmetals.com/documents/technical-bulletins/inconel/inconel-alloy-22.pdf';
 const SMC_400 = 'https://www.specialmetals.com/documents/technical-bulletins/monel-alloy-400.pdf';
+const SMC_K500 = 'https://www.specialmetals.com/documents/technical-bulletins/monel-alloy-k-500.pdf';
+const F468_23 = 'https://standards.iteh.ai/catalog/standards/astm/60cdf034-dce7-4a5f-b273-1481ddc8d8c5/astm-f468-23';
+const A276 = 'https://standards.iteh.ai/catalog/standards/astm/2d2a554b-7f7b-4ee6-b06c-cb79d0c21794/astm-a276-a276m-24a';
+const OK_FORTA = 'https://www.outokumpu.com/en/products/product-ranges/forta';
 const SMC_825 = 'https://www.specialmetals.com/documents/technical-bulletins/incoloy/incoloy-alloy-825.pdf';
 const ATI_2205 = 'https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/duplex/ati_2205_tds_en_v4.pdf';
 const ATI_2205_PAGE = 'https://www.atimaterials.com/Products/Pages/ati-2205.aspx';
@@ -624,8 +628,8 @@ export const FASTENER_GUIDES = {
   },
 
   'monel-400-fasteners': {
-    updated: '2026-12-24',
-    sources: [SMC_400, F468, F467],
+    updated: '2026-12-31',
+    sources: [SMC_400, SMC_K500, F468_23, F467],
     sections: [
       {
         h2: 'Where Do Monel 400 Fasteners Work, and Where Not?',
@@ -663,13 +667,36 @@ export const FASTENER_GUIDES = {
         },
         bullets: [
           'The hot-finished range excludes hexagons over 2-1/8 in and angles.',
-          'Where cold-drawn 400 is not strong enough, [Monel K-500 fasteners](/monel-k500-fasteners/), the age-hardenable nickel-copper alloy, are the usual step up. The flange itself is another question: see [Monel K-500 flanges](/flanges/monel-k500-flange/).',
         ],
       },
       {
-        h2: 'Which Specification Covers Monel 400 Fasteners?',
+        h2: 'When Do You Need Monel K-500 Bolts Instead?',
+        id: 'k500',
         paragraphs: [
-          'For general-service bolts, ASTM F468 covers nonferrous bolts, hex cap screws and studs from 0.250 to 1.500 in, with matching nuts in ASTM F467, and its alloy list has included N04400. For bar, Special Metals lists ASTM B164 (rod, bar and wire), ASTM B564 (forgings), SAE AMS 4675 and QQ-N-281.',
+          'When cold-drawn 400 is not strong enough. K-500 is the same nickel-copper metal with aluminium and titanium added. A heat treatment, called ageing, then makes it hard. An aged K-500 bar starts at a yield strength where the strongest 400 bar ends.',
+        ],
+        table: {
+          caption: 'Monel 400 and K-500 for bolts. ASTM F468-23; strength ranges from Special Metals, not for specification',
+          head: ['Point', 'Monel 400', 'Monel K-500'],
+          rows: [
+            ['UNS number', 'N04400', 'N05500'],
+            ['Alloy number in ASTM F468', '400', '500'],
+            ['Condition of the finished bolt', 'As formed or stress relieved', 'Solution annealed and aged'],
+            ['Aluminium', 'None specified', '2.30–3.15%'],
+            ['Titanium', 'None specified', '0.35–0.85%'],
+            ['Yield of the strongest bar', '379–690 MPa, cold-drawn', '690–1034 MPa, hot-finished and aged'],
+          ],
+        },
+        bullets: [
+          'Corrosion is no reason to change. Special Metals calls the two about equal, but aged K-500 cracks more easily from stress corrosion in some media.',
+          'For pressure vessels to ASME Section VIII, Code Case 1192 gives K-500 bolting stresses up to 260 °C (500 °F).',
+          'Ask for the hardness and the ageing record. What a good record shows is on the [Monel K-500 flange page](/flanges/monel-k500-flange/).',
+        ],
+      },
+      {
+        h2: 'Which Specification Covers Monel Fasteners?',
+        paragraphs: [
+          'For general-service bolts, ASTM F468 covers nonferrous bolts, hex cap screws and studs from 0.250 to 1.500 in, with matching nuts in ASTM F467. Its list names alloy 400 (N04400) and alloy 500 (N05500). For Monel 400 bar, Special Metals lists ASTM B164 (rod, bar and wire), ASTM B564 (forgings), SAE AMS 4675 and QQ-N-281.',
         ],
         bullets: [
           'Which one when: Monel 400 for hydrofluoric acid and flowing seawater; [Inconel 625](/inconel-625-fasteners/), which Special Metals credits with freedom from pitting and crevice corrosion in seawater, where the bolt may sit in stagnant water; see [Monel 400 flanges](/flanges/monel-400-flange/) for the matching flange.',
@@ -679,13 +706,15 @@ export const FASTENER_GUIDES = {
         h2: 'What to Write on the Order',
         bullets: [
           'Write on the order: hex bolts, ASTM F468, UNS N04400, 5/8 in UNC × 3 in, with ASTM F467 nuts in N04400, EN 10204 3.1 certificate, qty __.',
+          'K-500: stud bolts, ASTM F468 alloy 500 (UNS N05500), solution annealed and aged, 1 in UNC × 180 mm, each with 2 heavy hex nuts in N05500, EN 10204 3.1 certificate with the ageing record, qty __ sets.',
           'For larger or special bolts: stud bolts, Monel 400 (UNS N04400), bar to ASTM B164, cold-drawn and stress-relieved, minimum tensile and yield stated, 1 in UNC × 180 mm, each with 2 heavy hex nuts in N04400, EN 10204 3.1 certificate, qty __ sets.',
         ],
         cta: CTA,
       },
       {
-        h2: 'Checks and Mistakes With Monel 400 Bolting',
+        h2: 'Checks and Mistakes With Monel Bolting',
         bullets: [
+          'K-500: aluminium and titanium must stand on the certificate. Without them it is Monel 400.',
           'Certificate chemistry: nickel plus cobalt 63.0% minimum and copper 28.0–34.0%.',
           'The bar condition on the certificate matches the order, since annealed and cold-drawn bar differ widely in yield.',
           'Mistake: calling Monel 400 "seawater-proof". It does well in flowing seawater; under stagnant conditions it can pit and crevice-corrode.',
@@ -845,9 +874,35 @@ export const FASTENER_GUIDES = {
   },
 
   'super-duplex-s32760-fasteners': {
-    updated: '2026-12-24',
-    sources: [RA_Z100, ATI_2205],
+    updated: '2026-12-31',
+    sources: [A276, RA_Z100, ATI_2205, OK_FORTA],
     sections: [
+      {
+        h2: 'S32750 (2507) or S32760: Which Bolts Do You Order?',
+        id: 's32750',
+        paragraphs: [
+          'Order the grade of your flange. F53 flanges are S32750, which most people call 2507. F55 flanges are S32760. Both steels are super duplex with about 25% chromium, and both beat 2205 against pitting. The difference is copper and tungsten:',
+        ],
+        table: {
+          caption: 'The two super duplex bars in ASTM A276-24a',
+          compact: true,
+          head: ['Point', 'S32750', 'S32760'],
+          rows: [
+            ['European number', '1.4410', '1.4501'],
+            ['Chromium', '24–26%', '24–26%'],
+            ['Molybdenum', '3.0–5.0%', '3.0–4.0%'],
+            ['Nitrogen', '0.24–0.32%', '0.20–0.30%'],
+            ['Copper', '0.50% max', '0.50–1.00%'],
+            ['Tungsten', 'Not listed', '0.50–1.00%'],
+            ['Pitting number, min', '41', '40'],
+          ],
+        },
+        bullets: [
+          'If your specification accepts either grade, ask for both in one enquiry and compare.',
+          'Sour service: for both grades Outokumpu quotes ISO 15156-3 (NACE MR0175) with up to 232 °C and 0.2 bar of hydrogen sulphide.',
+          'On site an analyser tells them apart: tungsten on the screen means S32760.',
+        ],
+      },
       {
         h2: 'What Is in Super Duplex S32760?',
         paragraphs: [
@@ -890,7 +945,7 @@ export const FASTENER_GUIDES = {
           'Rolled Alloys advises avoiding prolonged exposure above 572 °F (300 °C), because it causes a substantial reduction in toughness. That is lower than the 600 °F (316 °C) ASME limit ATI gives for duplex 2205, so check the design temperature against the super duplex figure.',
         ],
         bullets: [
-          'Which one when: S32760 where PREN above 40 is specified, such as aggressive chloride service; [duplex 2205](/duplex-2205-fasteners/) (typical PREN about 35 to 36, per ATI) where that margin is not needed; [super duplex 2507 fasteners](/super-duplex-2507-fasteners/) where the specification names S32750; [Inconel 625](/inconel-625-fasteners/) where the joint runs hot. Matching flanges: [S32760 flanges](/flanges/super-duplex-s32760-flange/) and [F53 / F55 flanges](/duplex-2507-f53-f55-flange/).',
+          'Which one when: S32760 where PREN above 40 is specified, such as aggressive chloride service; [duplex 2205](/duplex-2205-fasteners/) (typical PREN about 35 to 36, per ATI) where that margin is not needed; S32750 where the specification or the flange names it; [Inconel 625](/inconel-625-fasteners/) where the joint runs hot. Matching flanges: [S32760 flanges](/flanges/super-duplex-s32760-flange/) and [F53 / F55 flanges](/duplex-2507-f53-f55-flange/).',
         ],
       },
       {

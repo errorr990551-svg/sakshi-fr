@@ -536,7 +536,7 @@ export const blogPosts = [
       "Factory Inspection",
       "ASME BPE"
     ],
-    keyTakeaways: ["Qualified Indian EP pipe manufacturers now supply material conforming to ASTM A270, ASTM A312, and ASME BPE standards with complete MTC 3.1 certification.", "Local manufacturing slashes project lead times from months to days, protecting tight plant shutdown schedules and commissioning deadlines.", "Domestic procurement eliminates sea freight, import duties, clearing charges, currency exchange risks, and port demurrage costs.", "Allows custom cut-to-length pipes, small batch top-ups, on-site engineer visits, and direct pre-dispatch witness testing."],
+    keyTakeaways: ["Qualified Indian EP pipe manufacturers now supply material conforming to ASTM A270, ASTM A312, and ASME BPE standards with complete MTC 3.1 certification.", "A local order needs no sea freight and no import clearance, so there are fewer steps that can delay a shutdown or a commissioning date.", "Domestic procurement avoids import duties, clearing charges, currency exchange risks and port demurrage costs.", "Allows custom cut-to-length pipes, small batch top-ups, on-site engineer visits, and direct pre-dispatch witness testing."],
     content: `
 <h2>1. The Import vs Domestic Question</h2>
 <p>For years, high-purity piping for Indian pharma, biotech and food projects was assumed to come from abroad. Consultants wrote imported brands into specifications, and buyers accepted the cost and wait as the price of quality.</p>
@@ -546,7 +546,7 @@ export const blogPosts = [
 <h2>2. Reason 1: Shorter Lead Time</h2>
 <p>Imported EP pipe has to be produced, packed, shipped by sea or air, cleared through customs and delivered inland. Each stage can slip: production queues, port congestion, documentation errors and inspection holds.</p>
 <p>For a project with a fixed commissioning date, or a plant shutdown with a narrow window, these delays are expensive. A missed shutdown can mean weeks of lost production or a rescheduled contractor crew.</p>
-<p>Local manufacturers deliver in a far shorter and more predictable window, and urgent top-up orders can often be turned around quickly. If a few extra metres are needed mid-project, you can get them in days, not months. Always confirm quoted lead times in writing and ask what stock the supplier keeps.</p>
+<p>A local order skips the sea voyage and the port, so its date is easier to predict. A small top-up order in the middle of a project is easier too. Always get the delivery date confirmed in writing and ask what stock the supplier keeps.</p>
 
 <h2>3. Reason 2: Lower Landed Cost</h2>
 <p>The ex-works price of an imported pipe is only the start. To get it to your site, you pay for sea or air freight, marine insurance, customs duty and applicable taxes, port and clearing agent charges, and inland transport.</p>
@@ -561,14 +561,14 @@ export const blogPosts = [
 <div class="blog-mid-cta">
   <div class="blog-mid-cta-content">
     <p class="blog-mid-cta-title">Need custom lengths or a small trial lot?</p>
-    <p>Talk directly with our EP pipe technical sales team for immediate dispatch and custom cutting requirements.</p>
+    <p>Send your sizes, lengths and finish. Dispatch and transit are confirmed in writing with each quotation.</p>
   </div>
   <a href="/contact-us/" class="btn btn-primary blog-mid-cta-btn">Talk to Our EP Pipe Team</a>
 </div>
 
 <h2>5. Reason 4: Faster Support and Easier Inspection</h2>
 <p>When a problem appears on an imported order, such as a finish defect, a wrong dimension or missing paperwork, resolution involves emails across time zones, shipping the pipe back or accepting a credit note. It can take weeks.</p>
-<p>With a domestic manufacturer, you can call, send photos, and often have a representative at your site quickly. Replacements are dispatched in days. You can also visit the plant to see the electropolishing line, review the quality process and witness testing before dispatch.</p>
+<p>With a domestic manufacturer, you can call, send photos, and often have a representative at your site quickly. A replacement does not have to pass customs again. You can also visit the plant to see the electropolishing line, review the quality process and witness testing before dispatch.</p>
 <p>Third-party inspection is simpler too. An independent inspector can attend the factory, check dimensions, finish and documents against your purchase order, and release the material, all without international travel. For regulated projects, this makes pre-dispatch verification practical.</p>
 
 <h2>6. Reason 5: Standards and Quality Are Now on Par</h2>

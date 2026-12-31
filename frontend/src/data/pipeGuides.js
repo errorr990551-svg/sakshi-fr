@@ -8,6 +8,9 @@
 const U = '2026-11-28';
 const CTA = { label: 'Request a pipe quotation', href: '/contact-us/' };
 const A312 = 'https://standards.iteh.ai/catalog/standards/astm/c7ab4aa9-55f6-4170-863d-7cbdc6036084/astm-a312-a312m-24';
+const A358 = 'https://standards.iteh.ai/catalog/standards/astm/2e1603a9-aeca-460d-ab51-ed72df1e4a99/astm-a358-a358m-24';
+const A409 = 'https://standards.iteh.ai/catalog/standards/astm/93aea067-9d11-4bf3-ad25-6dbf9d3436a2/astm-a409-a409m-24';
+const A778 = 'https://standards.iteh.ai/catalog/standards/astm/aa29f397-4232-49a4-acf7-f727cf7c87c3/astm-a778-a778m-24';
 
 export const PIPE_GUIDES = {
   'stainless-steel-pipe': {
@@ -86,17 +89,19 @@ export const PIPE_GUIDES = {
   },
 
   'ss-erw-pipes': {
-    updated: U,
+    updated: '2026-12-31',
     sections: [
       {
-        h2: 'ERW in a Stainless Pipe Enquiry',
+        h2: 'What Do ERW and EFW Mean in a Stainless Pipe Enquiry?',
+        id: 'erw-efw',
         paragraphs: [
           'ERW stands for electric resistance welded, a name that comes from carbon-steel line pipe. In stainless enquiries it is often used loosely for any pipe with a longitudinal seam. ASTM A312 does not use the word: it calls this product welded pipe, coded WLD, and requires an automatic welding process with no filler metal added.',
+          'EFW stands for electric fusion welded. ASTM uses that name for pipe such as A358, which is welded from plate with filler metal. So the two trade names can point to two different standards, and only the standard on the order tells the mill which pipe you mean.',
           'When a drawing or tender says "SS ERW pipe", the safest way to answer it is to name the standard and code: ASTM A312 TP304L WLD, for example. The quotation and the 3.1 certificate then describe exactly the same product, and nothing depends on how the word ERW was meant.',
         ],
       },
       {
-        h2: 'Welded Pipe Requirements Under ASTM A312',
+        h2: 'What Does ASTM A312 Ask of Welded Pipe?',
         paragraphs: [
           'Welded pipe meets the same chemistry and tensile limits as seamless pipe of the grade. The extra rules concern the seam itself.',
         ],
@@ -110,12 +115,36 @@ export const PIPE_GUIDES = {
             ['Seam testing', 'All weld tests, examinations, inspections or treatments are done on each weld seam', 'Name any weld test your specification adds'],
             ['Heat treatment', 'After welding, 1040 °C minimum with rapid cooling for 304, 304L, 316 and 316L', 'Nothing extra; it is mandatory'],
             ['Wall at the weld', 'Not limited by the over tolerance', 'Ask separately if the bore must be flush'],
-            ['HCW option', 'Wall and weld cold worked at least 35% before the final anneal', 'Ask for HCW only where your specification names it'],
+            ['HCW option', 'Weld X-rayed 100% first, then wall and weld cold worked at least 35% before the final anneal; marked HCW', 'Ask for HCW only where your specification names it'],
           ],
         },
       },
       {
-        h2: 'Before Welded Pipe Replaces Seamless',
+        h2: 'Which Standard Fits Which Welded Stainless Pipe?',
+        id: 'welded-pipe-standards',
+        paragraphs: [
+          'Three questions sort the ASTM standards for welded austenitic pipe. Does the seam contain filler metal? Is the pipe heat treated after welding? Is the seam X-rayed? The answers differ from one standard to the next, so a line that only says "SS welded pipe" can bring quotations for different products.',
+        ],
+        table: {
+          caption: 'Welded austenitic stainless pipe, five orders compared (ASTM previews on iTeh, opened 31 December 2026)',
+          head: ['Order', 'Filler metal', 'Heat treatment after welding', 'X-ray of the seam', 'Range'],
+          rows: [
+            ['A312 WLD', 'None', 'Always', 'Not called for', 'Sizes to ASME B36.19'],
+            ['A312 HCW', 'None', 'Always, after the cold work', '100%, before the cold work', 'Sizes to ASME B36.19'],
+            ['A358 Class 1 to 5', 'Yes; in Class 4 the pass inside the pipe may be without', 'Yes, unless the order says otherwise', 'Class 1, 3 and 4 100%; Class 5 spot; Class 2 none', 'Any size that meets the standard; ordered by outside diameter and wall'],
+            ['A409', 'With or without', 'Yes, unless the order says otherwise', 'Extra tests only when ordered', 'NPS 14 to 30, light walls 5S and 10S, straight or spiral seam'],
+            ['A778', 'May be used', 'None: sold as welded', 'Not part of the basic product', '75 to 1200 mm outside diameter, 1.57 to 12.70 mm wall'],
+          ],
+        },
+        bullets: [
+          'A778 pipe skips the heat treatment, so its scope is limited to low and moderate temperatures and to service where heat treatment is not needed for corrosion resistance. Do not accept it in place of A312 without your designer\'s agreement.',
+          'A358 and A409 let the buyer give up the final heat treatment. Each pipe is then stencilled HT-O when its plate was solution annealed, or HT-SO when it was not. If you ordered heat treated pipe and see one of these marks, stop and ask.',
+          'Duplex pipe has its own pair: A790 without filler metal and A928 with it. See [welded duplex pipe](/seamless-pipes/duplex-2205-seamless-pipe/#welded-duplex-pipe).',
+          'We quote stainless ERW and welded pipe enquiries to ASTM A312. If your line list names another standard, write it on the enquiry and the quotation will say what can be supplied.',
+        ],
+      },
+      {
+        h2: 'When May Welded Pipe Replace Seamless?',
         paragraphs: [
           'Piping codes such as ASME B31.3 can apply a weld joint quality factor to welded pipe when the allowable pressure is worked out, so welded and seamless pipe of the same schedule do not always carry the same rating. Check the factor the line was designed with before switching. The broader comparison of the two forms is on the [seamless pipes](/seamless-pipes/) page.',
         ],
@@ -129,7 +158,7 @@ export const PIPE_GUIDES = {
         cta: CTA,
       },
     ],
-    sources: [A312],
+    sources: [A312, A358, A409, A778],
   },
 
   '304-stainless-steel-pipe': {
@@ -317,10 +346,10 @@ export const PIPE_GUIDES = {
     sources: [A312],
   },
   'stainless-steel-seamless-pipe': {
-    updated: U,
+    updated: '2026-12-31',
     sections: [
       {
-        h2: 'Seamless Routes ASTM A312 Allows',
+        h2: 'What Does ASTM A312 Fix for Seamless Pipe?',
         paragraphs: [
           'In ASTM A312 a seamless pipe, coded SML, is one made by a process with no welding at any stage of production. Inside that single rule the standard leaves the mill several choices. The table separates what A312 fixes for seamless pipe from what it leaves open, so you can tell which points your order needs to settle.',
         ],
@@ -338,7 +367,29 @@ export const PIPE_GUIDES = {
         },
       },
       {
-        h2: 'Points the Standard Leaves to the Manufacturer',
+        h2: 'Do You Need Product Analysis on Top of the Certificate?',
+        id: 'product-analysis',
+        paragraphs: [
+          'Every A312 pipe comes with a heat analysis: the chemistry of the heat of steel it was made from. Section 8 adds a second check, the product analysis. It is made only when the purchaser asks for it, on one billet or one length of flat-rolled stock from each heat, or on two pipes from each lot.',
+          'Here a lot means the lengths of one size and wall from one heat. How many lengths it may hold depends on the size:',
+        ],
+        table: {
+          caption: 'Lots for product analysis, ASTM A312 section 8.1, with 1,000 m from one heat in 6 m lengths (167 lengths) worked out',
+          head: ['NPS', 'Lengths per lot', 'Pipes analysed per lot', '1,000 m order'],
+          rows: [
+            ['Under 2', 'Up to 400', '2', '1 lot, 2 pipes'],
+            ['2 to 5', 'Up to 200', '2', '1 lot, 2 pipes'],
+            ['6 and over', 'Up to 100', '2', '2 lots, 4 pipes'],
+          ],
+        },
+        bullets: [
+          'If one analysis fails, section 8.3 lets each remaining billet or pipe of that heat or lot be analysed on its own. The ones that conform are accepted.',
+          'The results are reported to the purchaser (section 8.2), so ask for them with the certificate.',
+          'To order it, write "product analysis per ASTM A312 section 8" and give the lengths per size. The number of lots is then clear before the price is agreed.',
+        ],
+      },
+      {
+        h2: 'What Must the Order Settle Itself?',
         paragraphs: [
           'Because finishing route and anneal route are the mill\'s call, two seamless lengths that both meet A312 may have reached their final condition by different paths. If your project specification insists on one, for example cold finished pipe, the order has to say it; quoting the standard alone will not.',
           'Proof of the anneal works the same way. Footnote C to Table 2 asks for cooling fast enough to stop carbides forming again, and says passing ASTM A262 Practice E can demonstrate it. The manufacturer is not obliged to run that test unless the purchase order names Supplementary Requirement S7.',
@@ -447,12 +498,59 @@ export const PIPE_GUIDES = {
     sources: [A312],
   },
   '316-stainless-steel-seamless-pipe': {
-    updated: U,
+    updated: '2026-12-31',
     sections: [
       {
-        h2: 'Where the Over Tolerance Changes on 316 Seamless',
+        h2: 'TP316, 316L, 316H or 316Ti: Which Seamless Pipe Do You Order?',
         paragraphs: [
-          'From NPS 3 upward, Table 3 of A312 sets the allowance above nominal wall by the ratio of wall to outside diameter, t/D. Up to 5% it is +22.5%; above 5% it is +15.0%. The minus side stays at −12.5% throughout. Seamless pipe is also limited indirectly by the weight tolerance of ASTM A999. Since t/D depends on schedule as well as size, one schedule can sit on different sides of the 5% line.',
+          'Take TP316L when the line is welded on site, and TP316 when your engineer needs its higher strength. TP316H and TP316Ti are for pipe that runs hot. Against chloride pitting the four are about equal, because each has 2 to 3% molybdenum.',
+        ],
+        table: {
+          caption: 'The four 316 pipe grades in ASTM A312-24',
+          head: ['Grade', 'UNS number', 'Carbon', 'Why it exists'],
+          rows: [
+            ['TP316', 'S31600', '0.08% max', 'The standard grade: 515 MPa tensile, 205 MPa yield'],
+            ['[TP316L](/316l-stainless-steel-seamless-pipe/)', 'S31603', '0.035% max', 'Low carbon for welded lines: 485 and 170 MPa'],
+            ['TP316H', 'S31609', '0.04–0.10%', 'A carbon minimum for strength in heat: 515 and 205 MPa'],
+            ['TP316Ti', 'S31635', '0.08% max', 'Titanium holds the carbon: 5 × (C + N) up to 0.70%'],
+          ],
+        },
+        bullets: [
+          'European drawings write 1.4401 for 316, 1.4404 for 316L and 1.4571 for 316Ti.',
+          'One pipe can meet both TP316 and TP316L: carbon not above 0.035% and at least 515 MPa tensile. Ask for "TP316/316L" if you want both names on the certificate.',
+        ],
+      },
+      {
+        h2: 'When Is 316Ti Pipe Worth Keeping on the Drawing?',
+        id: '316ti',
+        paragraphs: [
+          'When the pipe stays hot for years. Between 425 and 815 °C chromium and carbon can join at the grain borders, and the steel then corrodes there. In 316Ti the titanium takes the carbon first. ATI says that low-carbon 316L also resists this, but not for ever. The strength holds up well too:',
+        ],
+        table: {
+          caption: '316Ti when hot: typical values from the ATI data sheet, not for design',
+          compact: true,
+          head: ['Temperature', 'Tensile', 'Yield'],
+          rows: [
+            ['93 °C', '518 MPa', '208 MPa'],
+            ['204 °C', '455 MPa', '179 MPa'],
+            ['316 °C', '443 MPa', '159 MPa'],
+            ['427 °C', '433 MPa', '146 MPa'],
+            ['538 °C', '423 MPa', '145 MPa'],
+            ['649 °C', '375 MPa', '146 MPa'],
+            ['760 °C', '261 MPa', '146 MPa'],
+          ],
+        },
+        bullets: [
+          'At normal temperature 316L does the same job. Outokumpu itself calls 316Ti an alternative to 316L.',
+          'A drawing that names 1.4571 needs a written approval before you change to 316L.',
+          'For the best protection ATI adds a second heat treatment at 845 to 900 °C. Basic A312 pipe does not get it, so it has to stand in the order.',
+          'The flanges must match. [316Ti flanges](/316ti-stainless-steel-flange/) have no class table of their own in ASME B16.5.',
+        ],
+      },
+      {
+        h2: 'How Thick or Thin May the Wall Be?',
+        paragraphs: [
+          'Up to 12.5% under the nominal wall in every size. On the plus side it depends on the size. From NPS 3 upward, Table 3 of A312 looks at the ratio of wall to outside diameter, t/D. Up to 5% it allows 22.5% extra; above 5% only 15%.',
         ],
         table: {
           caption: 'TP316 seamless, NPS 3 to 12: t/D and the wall that complies (A312 Table 3; walls from ASME B36.19M)',
@@ -466,27 +564,30 @@ export const PIPE_GUIDES = {
             ['12', '2.94% (+22.5)', '8.34 to 11.67', '1.41% (+22.5)', '4.00 to 5.60'],
           ],
         },
-        subsections: [
-          {
-            h3: 'Reading the table',
-            paragraphs: [
-              'Sch 40S crosses the 5% line between NPS 4 and NPS 6, so an NPS 6 Sch 40S length may legitimately carry more extra metal, relative to nominal, than an NPS 4 one. Sch 10S stays below 5% at every size shown. Metal on the plus side adds weight, which matters if you buy by the metre and check by the kilogram; the [weight calculator](/weight-calculator/) gives the nominal figure. Why TP316 is picked over 304 is covered by the PREN comparison on the [316 pipe page](/316-stainless-steel-pipe/).',
-            ],
-          },
-          {
-            h3: 'What to send for 316 seamless',
-            bullets: [
-              'ASTM A312 TP316 SML.',
-              'NPS and schedule for each line item, since together they decide the tolerance band.',
-              'Metres per size, and plain or bevelled ends.',
-              'Passivation, if the line needs it.',
-            ],
-          },
+        bullets: [
+          'Sch 40S crosses the 5% line between NPS 4 and NPS 6. So an NPS 6 length may carry more extra metal than an NPS 4 length.',
+          'Extra metal costs money if you buy by the kilogram. The [weight calculator](/weight-calculator/) gives the nominal weight to compare with.',
+        ],
+      },
+      {
+        h2: 'RFQ Line and Checks for 316 Seamless Pipe',
+        paragraphs: [
+          'Copy and change: "ASTM A312 TP316Ti, seamless, NPS 3 Sch 40S (5.49 mm), 120 m in 6 m cut lengths (20 pieces, about 1.4 tonnes), solution annealed, bevelled ends, EN 10204 3.1 certificate, PMI on every length." For the standard grade write TP316 or TP316/316L.',
+        ],
+        bullets: [
+          'Analyser: 2 to 3% molybdenum on every length. 316Ti also shows titanium, plain 316 shows none.',
+          'Marking: the pipe must say SML for seamless. WLD means welded.',
+          'Wall: measure both ends and compare with the table above.',
+          'Mistake: ordering "316" when the welds will not be heat treated. Then TP316L is the grade. [316 or 304](/316-stainless-steel-pipe/) is a separate question.',
         ],
         cta: CTA,
       },
     ],
-    sources: [A312],
+    sources: [
+      A312,
+      'https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_316ti_tds_en_v1.pdf',
+      'https://www.outokumpu.com/en/products/product-ranges/supra',
+    ],
   },
   '316l-stainless-steel-seamless-pipe': {
     updated: U,

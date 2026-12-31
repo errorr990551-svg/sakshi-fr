@@ -1069,11 +1069,48 @@ export const BRONZE_GUIDES = {
   },
 
   'bronze-round-bars': {
-    updated: U,
-    sources: [CDA('C51000'), CDA('C93200'), CDA('C95400'), B139, BS1400, EN1982, EN1982_PREVIEW, SMITHS_SAE660, SMITHS_AB2, SMITHS_LG2, RB_LG4, ZOLLERN_RG5, VULCAN],
+    updated: '2026-12-31',
+    sources: [CDA('C51000'), CDA('C93200'), CDA('C95400'), CDA('C95800'), CDA('C86300'), B139, BS1400, EN1982, EN1982_PREVIEW, SMITHS_SAE660, SMITHS_AB2, SMITHS_LG2, RB_LG4, ZOLLERN_RG5, VULCAN],
     sections: [
       {
-        h2: 'Three ASTM Specifications for Bronze Bar',
+        h2: 'Which Bronze Family Fits the Part?',
+        id: 'families',
+        paragraphs: [
+          'A drawing that only says "bronze" leaves the real decision open. The copper alloys sold as bronze bar fall into five families. What is added to the copper (tin, lead, aluminium or zinc) decides how strong the bar is, how it wears and how fast it cuts.',
+          'The table gives one example grade per family, with Copper Development Association (CDA) figures. The tensile strength is a minimum for continuous cast bar, except where the row says typical rod.',
+        ],
+        table: {
+          caption: 'Bronze bar families at a glance (CDA data; each grade page has the full limits)',
+          head: ['Family', 'Main additions', 'Example grade', 'Tensile strength', 'Machinability', 'Usual duty'],
+          rows: [
+            ['Phosphor bronze, wrought', 'Tin 3.5 – 9%, a little phosphorus', '[C51000](/c51000-bronze-round-bar/)', '75 ksi typical rod, half hard', '20', 'Springs, contacts, light bearings'],
+            ['Leaded tin bronze, cast', 'Tin 6 – 11%, lead 6 – 13%', '[C93200](/c93200-bronze-round-bar/)', '35 ksi min', '70', 'Bushes and plain bearings'],
+            ['Aluminium bronze, cast', 'Aluminium 10 – 11.5%, iron 3 – 5%', '[C95400](/c95400-bronze-round-bar/)', '85 ksi min', '60', 'Gears, heavy bearings, valve parts'],
+            ['Nickel aluminium bronze, cast', 'Aluminium 8.5 – 9.5%, nickel 4 – 5%', '[C95800](/c95800-bronze-round-bar/)', '85 ksi min', '20', 'Seawater parts, propellers'],
+            ['Manganese bronze, cast', 'Zinc 22 – 28% with aluminium, iron, manganese', '[C86300](/c86300-steel-round-bar/)', '110 ksi min', '8', 'Heavy slow-moving loads'],
+          ],
+        },
+        subsections: [
+          {
+            h3: 'Start from the duty, not from the name',
+            bullets: [
+              'A steel shaft and only fair lubrication: a leaded tin bronze. The lead helps the bearing through short dry spells. Compare [C93200](/c93200-bronze-round-bar/), [C93600](/c93600-bronze-round-bar/) and [C93700](/c93700-bronze-round-bar/).',
+              'A part that must flex, spring back and often carry current: wrought [phosphor bronze](/phosphor-bronze-round-bar/), bought as drawn rod.',
+              'High load or shock with reliable lubrication: aluminium bronze [C95400](/c95400-bronze-round-bar/), which can also be heat treated. The Vulcan datasheet warns that alloy 954 needs full film lubrication, because it seizes easily when it runs dry.',
+              'Sea water: nickel aluminium bronze [C95800](/c95800-bronze-round-bar/).',
+              'The highest strength, where slow machining is acceptable: manganese bronze [C86300](/c86300-steel-round-bar/).',
+            ],
+          },
+          {
+            h3: 'What more strength costs you',
+            paragraphs: [
+              'Read the machinability column against the strength column. From C93200 to C86300 the minimum tensile strength roughly triples, but the machinability rating falls from 70 to 8. For a bush that is mostly bored and turned, the stronger alloy can cost more in machine time than it saves in wall thickness.',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Which ASTM Standard Goes With Which Bar?',
         paragraphs: [
           'Bronze bar is bought to a specification that matches how it was made. The CDA alloy pages name three for the grades on this site: one for wrought rod, one for continuous castings and one for centrifugal castings. The same alloy number can appear under more than one, with different minimums.',
         ],
@@ -1088,7 +1125,7 @@ export const BRONZE_GUIDES = {
         },
       },
       {
-        h2: 'Same Alloy, Different Minimum',
+        h2: 'Why Does the Same Alloy Have Two Minimum Strengths?',
         paragraphs: [
           'Why the specification belongs on the order: CDA publishes different minimum properties for the same alloy cast by different routes, and for some alloys by temper as well. These rows are copied from the grade pages.',
         ],
@@ -1104,7 +1141,7 @@ export const BRONZE_GUIDES = {
         },
       },
       {
-        h2: 'Old British Names and Their Current Codes',
+        h2: 'What Replaces LG2, LG4, AB2 and PB1 on Old Drawings?',
         paragraphs: [
           'Many drawings still name grades from BS 1400, withdrawn by BSI on 15 March 1999. EN 1982 has replaced it, with material numbers such as CC491K and a process code in the order: GC for continuous casting. Datasheets from distributors and foundries link the old names to current ones, but a related grade is not always identical, so the order should give one designation and its limits.',
         ],
@@ -1122,7 +1159,7 @@ export const BRONZE_GUIDES = {
         },
       },
       {
-        h2: 'Writing a Bronze Bar Enquiry',
+        h2: 'What Should a Bronze Bar Enquiry Say?',
         bullets: [
           'One designation: a UNS number, an EN 1982 material, or the old BS 1400 name together with the limits you accept.',
           'The specification and form: B139 rod, B505 continuous cast bar or B271 centrifugal casting.',

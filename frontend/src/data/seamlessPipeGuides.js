@@ -17,6 +17,7 @@ const ANSI = 'https://www.alleima.com/en/products/tube-pipe/tubular-products/ans
 const A511 = 'https://standards.iteh.ai/catalog/standards/astm/b23dc572-1de9-4ff9-a616-64642a20d1bd/astm-a511-a511m-21a';
 const SUPRA = 'https://www.outokumpu.com/en/products/product-ranges/supra';
 const B36 = 'https://www.engineeringtoolbox.com/asme-steel-pipes-sizes-d_42.html';
+const A0110 = 'https://standards.iteh.ai/catalog/tc/astm/236dfb40-5a75-473a-b5c9-eeeea4d762ff/a01-10';
 
 export const SEAMLESS_PIPE_GUIDES = {
   'seamless-pipes/ss-321-seamless-pipe': {
@@ -744,7 +745,7 @@ export const SEAMLESS_PIPE_GUIDES = {
   },
 
   'seamless-pipes/duplex-2205-seamless-pipe': {
-    updated: U,
+    updated: '2026-12-31',
     sections: [
       {
         h2: 'S31803 or S32205: What Do You Write for 2205 Pipe?',
@@ -844,7 +845,30 @@ export const SEAMLESS_PIPE_GUIDES = {
         h2: 'Bulk RFQ Line for Duplex 2205 Seamless Pipe',
         paragraphs: [
           '"ASTM A790 UNS S32205, seamless, NPS 6 Sch 10S (3.40 mm), 480 m in 6 m cut lengths (80 pieces), solution annealed and pickled, bevelled ends, ASTM G48 Method A at 25 °C and ferrite count per heat, EN 10204 3.1 certificate, PMI on every length."',
-          'This lot weighs about 6.6 tonnes. Without a fixed length you get mill lengths, normally 4.6 to 7.3 m up to NPS 8 in A790. [2205 flanges](/duplex-2205-f51-f60-flange/) and [2205 butt-weld fittings](/duplex-2205-pipe-fittings/) can go in the same enquiry.',
+          'This lot weighs about 6.6 tonnes. Without a fixed length you get mill lengths, normally 4.6 to 7.3 m up to NPS 8 in A790. [2205 flanges](/duplex-2205-f51-f60-flange/) and [2205 butt-weld fittings](/duplex-pipe-fittings/) can go in the same enquiry.',
+        ],
+      },
+      {
+        h2: 'Does Duplex Pipe Have to Be Seamless?',
+        id: 'welded-duplex-pipe',
+        paragraphs: [
+          'Not always. ASTM A790 covers seamless pipe and also pipe that a machine welds without filler metal. Pipe made from plate, with filler metal in the seam, belongs to another standard: ASTM A928. It has five classes. They tell you how the seam was welded and how much of it was X-rayed.',
+        ],
+        table: {
+          caption: 'The five classes of welded duplex pipe in ASTM A928-14 (2021)',
+          compact: true,
+          head: ['Class', 'Seam welded from', 'X-ray of the seam'],
+          rows: [
+            ['1', 'Both sides', 'All of it'],
+            ['2', 'Both sides', 'None'],
+            ['3', 'One side', 'All of it'],
+            ['4', 'One side; inner pass may be without filler', 'All of it'],
+            ['5', 'Both sides', 'Spots only'],
+          ],
+        },
+        bullets: [
+          'Always write the class. Offers for "duplex pipe to A928" without a class cannot be compared.',
+          'Your piping code may ask for a thicker wall on welded pipe. Let your engineer check before you change from seamless.',
         ],
       },
       {
@@ -861,7 +885,7 @@ export const SEAMLESS_PIPE_GUIDES = {
       },
     ],
     faqs: [],
-    sources: [A790, A999, AL('saf-2205'), FORTA, ANSI, B36],
+    sources: [A790, A999, AL('saf-2205'), FORTA, ANSI, B36, A0110],
   },
 
   'seamless-pipes/duplex-2304-seamless-pipe': {
@@ -1098,7 +1122,7 @@ export const SEAMLESS_PIPE_GUIDES = {
   },
 
   'seamless-pipes/super-duplex-2507-seamless-pipe': {
-    updated: U,
+    updated: '2026-12-31',
     sections: [
       {
         h2: 'What Do You Write for Super Duplex 2507 Pipe?',
@@ -1117,6 +1141,9 @@ export const SEAMLESS_PIPE_GUIDES = {
             ['Anneal', '1025–1125 °C, then a fast quench'],
           ],
         },
+        bullets: [
+          'Welded 2507 pipe: ASTM A790 covers it when the seam has no filler metal. With filler metal it is ASTM A928, which comes in [five classes](/seamless-pipes/duplex-2205-seamless-pipe/#welded-duplex-pipe).',
+        ],
       },
       {
         h2: 'How Much Thinner Can the Wall Be Than in 2205?',
@@ -1200,7 +1227,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         h2: 'Bulk RFQ Line for Super Duplex 2507 Pipe',
         paragraphs: [
           '"ASTM A790 UNS S32750, seamless, NPS 8 Sch 10S (3.76 mm), 240 m in 6 m cut lengths (40 pieces), solution annealed and quenched, pickled, bevelled ends, ASTM G48 Method A at 50 °C and ferrite count per heat, hardness 32 HRC maximum, EN 10204 3.1 certificate, PMI on every length."',
-          'This lot weighs about 4.8 tonnes. Order the [F53 flanges](/duplex-2507-f53-f55-flange/) and the [2507 bolts](/super-duplex-2507-fasteners/) with it, so that nobody fills the gap with 2205.',
+          'This lot weighs about 4.8 tonnes. Order the [F53 flanges](/duplex-2507-f53-f55-flange/) and the [2507 bolts](/super-duplex-s32760-fasteners/#s32750) with it, so that nobody fills the gap with 2205.',
         ],
       },
       {

@@ -205,7 +205,7 @@ export default function AboutPage({ onEnquireClick, hasUnlockedContact = false, 
             <div className="accent-line-left" style={{ marginBottom: '1.5rem' }}></div>
 
             <p style={{ fontSize: '1.15rem', color: '#fff', fontWeight: '600', lineHeight: '1.7', marginBottom: '2rem', padding: '1.25rem', backgroundColor: 'var(--bg-dark-800)', borderRadius: '8px', borderLeft: '4px solid var(--primary-yellow)' }}>
-              <strong>Our mission:</strong> To deliver high-performance industrial steel products with uncompromised quality, competitive pricing and dependable service, and to build long-term partnerships with our clients.
+              <strong>Our mission:</strong> To deliver high-performance industrial steel products with uncompromised quality, clear written quotations and dependable service, and to build long-term partnerships with our clients.
             </p>
 
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '1.5rem' }}>

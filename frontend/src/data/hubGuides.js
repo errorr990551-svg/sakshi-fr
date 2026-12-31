@@ -269,7 +269,12 @@ export const HUB_GUIDES = {
   },
 
   'dairy-fittings': {
-    updated: U,
+    updated: '2026-12-31',
+    sources: [
+      'https://law.resource.org/pub/in/bis/S06/is.3382.1965.pdf',
+      'https://cdn.standards.iteh.ai/samples/7849/7360e8ff02364de1a2be509b07a587ce/ISO-2851-1993.pdf',
+      'https://cdn.standards.iteh.ai/samples/60259/a19d888a969b445b87cffb82fd80447a/SIST-EN-10374-2021.pdf',
+    ],
     sections: [
       {
         h2: 'Identify the Connection Before You Order',
@@ -306,12 +311,37 @@ export const HUB_GUIDES = {
         }
       },
       {
+        h2: 'Which Dairy Bend Fits an Existing Line?',
+        id: 'bends',
+        paragraphs: [
+          'The one with the same length from its centre to its face. The tube size alone is not enough. On a 2 inch line the Indian standard gives 82 mm and ISO 2851 gives 110 mm, so a bend of one kind leaves a gap in a line built for the other. Measure the old bend first.'
+        ],
+        table: {
+          caption: 'Centre to face of a 90° dairy bend with its couplings, mm. IS 3382:1965 and ISO 2851:1993',
+          compact: true,
+          head: ['Tube OD', 'IS 3382', 'ISO 2851'],
+          rows: [
+            ['25.4 / 25', '55', '65'],
+            ['38.1 / 38', '70', '85'],
+            ['50.8 / 51', '82', '110'],
+            ['63.5', '105', '135'],
+            ['76.2 / 76.1', '110', '155']
+          ]
+        },
+        bullets: [
+          'ISO has withdrawn ISO 2851. So write the length in mm on the order too, not only the standard.',
+          'For new welded lines there is a European standard, EN 10374. A short bend is BS-90, a bend with longer straight ends is BL-90. An order reads: "40 elbows, EN 10374, BS-90 53 × 1.5, 1.4404, a, option 7.2.2 (f)". The "a" is the heat treatment, the "f" stands for finished welds.',
+          'Longer straight ends help when an orbital welding machine has to clamp the tube.',
+          'Do not forget the "f" when milk touches the seam. If the order is silent, the maker decides whether the weld stays as it is.'
+        ]
+      },
+      {
         h2: 'Grade, Finish and What to Send',
         paragraphs: [
           '304 or 304L covers most milk, curd and beverage duty. 316L is the better choice where the line sees acid cleaning, salt brines or chloride-bearing water. Ask for the internal finish your plant standard names; a fitting rougher than the tube it joins becomes the hardest spot in the line to clean.'
         ],
         bullets: [
-          'Fitting type and connection system, for example SMS union or clamp ferrule.',
+          'Fitting type and connection system, for example [SMS or DIN union](/dairy-fittings/sms-unions/) or [clamp ferrule](/electropolished-pipe-fittings/electropolished-tri-clover-clamp/).',
           'Tube OD and wall, and which series it belongs to.',
           'Grade and internal finish.',
           'Seal material if seals are included.',
@@ -324,6 +354,7 @@ export const HUB_GUIDES = {
       { q: 'Are SMS and DIN dairy unions interchangeable?', a: 'No. SMS 1145 and DIN 11851 unions have different thread dimensions and are made for different tube ODs. Order the same system the plant already uses.' },
       { q: 'How do I tell which tube series my plant uses?', a: 'Measure the outside diameter of the tube. At the 2 inch size, for example, SMS tube is 51.0 mm, inch tube to ASME BPE is 50.80 mm and DIN 11850 series 2 tube is 53.0 mm.' },
       { q: 'Should dairy fittings be 304 or 316L?', a: '304 or 304L covers most milk and beverage lines. 316L is preferred where acid cleaning, brines or chloride-bearing water are present, because its molybdenum content raises resistance to pitting.' },
+      { q: 'What is the centre to face length of a 2 inch dairy bend?', a: 'It depends on the standard. IS 3382 gives 82 mm for 50.8 mm tube, and ISO 2851 gives 110 mm for 51 mm tube. Both figures include the couplings.' },
       { q: 'Do clamp fittings need a special gasket?', a: 'A clamp joint seals with a gasket between the two ferrule faces. The gasket must match the ferrule standard and size, and its material must suit the product and the cleaning chemicals.' }
     ]
   },

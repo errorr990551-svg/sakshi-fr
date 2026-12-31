@@ -685,54 +685,85 @@ export const gradePages = {
 export const standardPages = {
   'asme-b16-11-forged-fittings': {
     slug: 'asme-b16-11-forged-fittings',
-    title: 'ASME B16.11 Forged Fittings Manufacturer | Class 2000–9000',
+    title: 'ASME B16.11 Forged Fittings: Class 3000, 6000, SW & NPT',
     h1: 'ASME B16.11 Forged Fittings (Socket Weld & Threaded)',
     standardCode: 'ASME B16.11',
     desc: 'Socket weld and NPT threaded forged fittings to ASME B16.11 in ASTM A182 F304, F304L, F316 and F316L: which class exists for which end, the pipe wall each class matches, and which standard covers unions, olets and bull plugs.',
     pressureClasses: [
-      { class: 'Class 2000', desc: 'Threaded (NPT) fittings only. The lightest B16.11 class.' },
-      { class: 'Class 3000', desc: 'Made with both ends: socket weld (matches Sch 80 pipe) and threaded. The default for small-bore process lines.' },
-      { class: 'Class 6000', desc: 'Socket weld (matches Sch 160 pipe, up to NPS 2) and threaded. For heavier wall and higher pressure.' },
+      { class: 'Class 2000', desc: 'Threaded (NPT) fittings only. The lightest B16.11 class, for Sch 80 pipe walls.' },
+      { class: 'Class 3000', desc: 'Made with both ends: socket weld (matches Sch 80 pipe) and threaded (matches Sch 160 pipe).' },
+      { class: 'Class 6000', desc: 'Socket weld (matches Sch 160 pipe, up to NPS 2) and threaded (matches XXS pipe).' },
       { class: 'Class 9000', desc: 'Socket weld only, up to NPS 2, for XXS heavy-wall pipe.' }
     ],
     faqs: [
-      { q: 'Which fittings does ASME B16.11 cover?', a: 'Forged 90° and 45° elbows, street elbows, tees, crosses, full and half couplings, caps, and threaded plugs and bushings, from NPS 1/8 to NPS 4. Unions are covered by MSS SP-83, swage nipples and bull plugs by MSS SP-95, and branch outlets (olets) by MSS SP-97.' },
+      { q: 'Which fittings does ASME B16.11 cover?', a: 'Forged 90° and 45° elbows, street elbows, tees, crosses, full and half couplings, caps, and threaded plugs and bushings, from NPS 1/8 to NPS 4 (DN 6 to DN 100). Unions are covered by MSS SP-83, swage nipples and bull plugs by MSS SP-95, and branch outlets (olets) by MSS SP-97.' },
       { q: 'Is a Class 3000 fitting rated for 3000 psi?', a: 'No. The class is a designation tied to the pipe wall the fitting matches, not a pressure in psi. The allowable pressure comes from the matching pipe, the material and the temperature under the piping code.' },
+      { q: 'What is the difference between Class 3000 and Class 6000 fittings?', a: 'The wall they are made for. In socket weld ends Class 3000 matches Schedule 80 pipe and Class 6000 matches Schedule 160. In threaded ends Class 3000 matches Schedule 160 and Class 6000 matches XXS. A Class 6000 socket weld elbow also weighs about twice as much.' },
+      { q: 'Which class do I need for Schedule 160 pipe?', a: 'Class 6000 for socket weld fittings, up to NPS 2, or Class 3000 for threaded fittings. Write the end type next to the class, because the number alone does not say which wall is meant.' },
       { q: 'Which grades do you supply B16.11 fittings in?', a: 'ASTM A182 F304, F304L, F316 and F316L. For any other grade, name it in the enquiry and we confirm in writing before quoting.' }
     ],
     guide: {
-      updated: '2026-12-04',
+      updated: '2026-12-31',
       sources: [
+        'https://www.engineeringtoolbox.com/threaded-socket-welded-fittings-d_33.html',
+        'https://bonneyforge.com/assets/files/FSFU.pdf',
         'https://webstore.ansi.org/standards/mss/msssp832025',
         'https://webstore.ansi.org/standards/mss/msssp952024',
         'https://store.accuristech.com/mss/products/2932051',
       ],
       sections: [
         {
-          h2: 'Class, End Type and the Pipe Wall It Matches',
+          h2: 'Which B16.11 Class Matches Which Pipe Wall?',
+          id: 'class-and-schedule',
           paragraphs: [
-            'A B16.11 class is only available with certain end types, and for socket weld fittings it is tied to the wall of the pipe the fitting will meet. Read the table across: pick the class your piping specification names, then check that the end type exists in it.',
+            'Match the fitting class to the pipe schedule and to the end type, in that order. For Schedule 80 pipe use Class 3000 socket weld or Class 2000 threaded fittings. For Schedule 160 pipe use Class 6000 socket weld or Class 3000 threaded. For XXS pipe use Class 9000 socket weld or Class 6000 threaded.',
+            'So "Class 3000" stands for two different walls. That is why an enquiry should always say SW 3000 or NPT 3000, never the number alone.',
           ],
           table: {
-            caption: 'ASME B16.11 classes by end type, with the pipe wall each socket weld class matches',
-            head: ['Class', 'Socket weld (SW)', 'Threaded (NPT)', 'SW matches pipe wall'],
+            caption: 'ASME B16.11 classes by end type, with the pipe wall each one is rated as (Engineering ToolBox; Bonney Forge catalogue)',
+            head: ['Class', 'Socket weld (SW)', 'SW is rated as pipe', 'Threaded (NPT)', 'NPT is rated as pipe'],
             rows: [
-              ['2000', 'Not made', 'Yes', '–'],
-              ['3000', 'Yes, NPS 1/8 to 4', 'Yes', 'Sch 80 / 80S'],
-              ['6000', 'Yes, up to NPS 2', 'Yes', 'Sch 160'],
-              ['9000', 'Yes, up to NPS 2', 'Not made', 'XXS'],
+              ['2000', 'Not made', '–', 'Yes', 'Sch 80 (XS)'],
+              ['3000', 'Yes, NPS 1/8 to 4', 'Sch 80 (XS)', 'Yes', 'Sch 160'],
+              ['6000', 'Yes, up to NPS 2', 'Sch 160', 'Yes', 'XXS'],
+              ['9000', 'Yes, up to NPS 2', 'XXS', 'Not made', '–'],
             ],
           },
-        },
-        {
-          h2: 'Why the Class Is Not a Pressure in psi',
-          paragraphs: [
-            'Supplier sheets often describe Class 3000 as "3000 psi". The standard does not work that way. A fitting is rated as if it were a piece of the straight pipe it matches, so its allowable pressure follows from that pipe wall, the A182 grade and the design temperature under ASME B31.3 or your plant code. Two Class 3000 elbows in F304 and F316L at different temperatures carry different ratings.',
-            'For threaded fittings the class-to-schedule pairing is printed in the B16.11 correlation table; published supplier guides do not agree on it, so take it from the standard and your piping class. Schedule walls are on our [pipe schedule chart](/pipe-schedule-chart/).',
+          bullets: [
+            'Thinner pipe in the same fitting is fine. Bonney Forge states the rule for its own fittings: the nominal wall of the pipe must be less than or equal to the wall in the table.',
+            'The other way round is the expensive mistake: a Class 3000 socket weld tee on a Schedule 160 line is the weakest part of that line.',
+            'The walls in millimetres for every schedule are on the [pipe schedule chart](/pipe-schedule-chart/).',
           ],
         },
         {
-          h2: 'Which Standard Covers Which Forged Fitting',
+          h2: 'Why Is the Class Not a Pressure in psi?',
+          paragraphs: [
+            'Supplier sheets often describe Class 3000 as "3000 psi". The standard does not work that way. A fitting is rated as if it were a piece of the straight pipe it matches, so its allowable pressure follows from that pipe wall, the A182 grade and the design temperature under ASME B31.3 or your plant code. Two Class 3000 elbows in F304 and F316L at different temperatures carry different ratings.',
+          ],
+        },
+        {
+          h2: 'When Is Class 6000 Worth It?',
+          id: 'class-6000',
+          paragraphs: [
+            'Class 3000 socket weld is the usual choice for small-bore process and utility lines in Schedule 40 to 80 pipe. Step up to Class 6000 in three cases: the line list calls for Schedule 160, the design pressure at design temperature is more than Schedule 80 pipe may carry, or the designer wants extra wall as corrosion allowance.',
+            'The step costs steel and space. The table shows one maker\'s 90° socket weld elbow in both classes.',
+          ],
+          table: {
+            caption: '90° socket weld elbow, Class 3000 against Class 6000 (Bonney Forge catalogue, carbon steel A105; inches and pounds converted)',
+            head: ['NPS', 'Centre to end, 3000', 'Centre to end, 6000', 'Weight, 3000', 'Weight, 6000'],
+            rows: [
+              ['1/2', '28.6 mm', '33.3 mm', '0.20 kg', '0.44 kg'],
+              ['1', '38.1 mm', '44.5 mm', '0.48 kg', '1.06 kg'],
+              ['1-1/2', '50.8 mm', '60.3 mm', '0.94 kg', '2.59 kg'],
+              ['2', '60.3 mm', '63.5 mm', '1.53 kg', '2.91 kg'],
+            ],
+          },
+          bullets: [
+            'Because the centre-to-end length changes, a finished spool drawing for Class 3000 does not fit Class 6000 fittings. Decide the class before the spools are cut.',
+          ],
+        },
+        {
+          h2: 'Which Standard Covers Which Forged Fitting?',
           paragraphs: [
             'Not every small forged fitting is a B16.11 part. Naming the right standard on the purchase order avoids a quotation for the wrong item.',
           ],
@@ -752,26 +783,27 @@ export const standardPages = {
         {
           h2: 'Socket Weld or Threaded?',
           paragraphs: [
-            'A socket weld joint is sealed by a fillet weld, so there is no thread to loosen or leak; it needs a qualified welder and inspection of that weld. Threaded joints are made with a wrench, so they suit areas where hot work is barred and lines that are taken apart. Neither belongs in product contact on hygienic pharma or food piping, where crevices are not allowed; those lines use [electropolished fittings](/electropolished-pipe-fittings/). The full side-by-side comparison is in [socket weld vs threaded fittings](/blog/socket-weld-vs-threaded-fittings/).',
+            'A socket weld joint is sealed by a fillet weld, so there is no thread to loosen or leak. It needs a qualified welder, a gap of about 1.6 mm under the pipe end before welding, and inspection of the weld; see [socket weld fittings](/forged-fittings/socket-weld-fittings/). Threaded joints are made with a wrench, so they suit areas where hot work is barred and lines that are taken apart; see [threaded fittings](/forged-fittings/threaded-fittings/).',
+            'Neither belongs in product contact on hygienic pharma or food piping, where crevices are not allowed; those lines use [electropolished fittings](/electropolished-pipe-fittings/). The full side-by-side comparison is in [socket weld vs threaded fittings](/blog/socket-weld-vs-threaded-fittings/).',
           ],
         },
         {
-          h2: 'Grades for B16.11 Fittings',
+          h2: 'Which A182 Grade Should the Fitting Be?',
           paragraphs: [
             'Stainless forged fittings are made to ASTM A182. Choose the grade of the pipe they join: F304L for welded 304L lines, F316L where chlorides or acids are present and the joint is welded, F304 or F316 for threaded, unwelded duty.',
           ],
         },
         {
-          h2: 'Send These Details for a B16.11 Quote',
+          h2: 'What Should a B16.11 Enquiry Say?',
+          paragraphs: [
+            'A complete line reads: "90° elbow, NPS 1, SW Class 3000, ASME B16.11, ASTM A182 F316L, for Schedule 80S pipe, 200 pieces, EN 10204 3.1." Browse all types on the [forged fittings](/forged-fittings/) page. For larger lines, compare [buttweld and forged fittings](/blog/butt-weld-vs-forged-fittings-guide/).',
+          ],
           bullets: [
             'Fitting type and size (NPS); both sizes for reducing tees, couplings and bushings.',
             'End type and class written together, such as SW 3000 or NPT 6000.',
-            'For socket weld fittings, the pipe schedule, so the bore matches the pipe.',
+            'The pipe schedule, so that class and wall can be checked against each other.',
             'A182 grade: F304, F304L, F316 or F316L.',
             'Quantity per item. Each lot ships with an EN 10204 3.1 certificate traced to heat number, and every piece is PMI tested.',
-          ],
-          paragraphs: [
-            'Background on every class and end is in our [ASME B16.11 forged fittings guide](/blog/asme-b16-11-forged-fittings-guide/). Browse all types on the [forged fittings](/forged-fittings/) page.',
           ],
           cta: { label: 'Request a B16.11 fittings quotation', href: '/contact-us/' },
         },
@@ -780,10 +812,10 @@ export const standardPages = {
   },
   'asme-b16-5-flanges': {
     slug: 'asme-b16-5-flanges',
-    title: 'ASME B16.5 Flanges Manufacturer in Mumbai | Sakshi Forge',
+    title: 'ASME B16.5 Flanges Supplier Mumbai | Class 150 to 2500',
     h1: 'ASME B16.5 Flanges: What the Standard Covers and How to Order',
     standardCode: 'ASME B16.5 (NPS 1/2 to 24)',
-    desc: 'Forged stainless flanges to ASME B16.5 in ASTM A182 F304, F304L, F316 and F316L: the classes and sizes the standard covers, why the same class carries a different rating in F316 and F316L, and what to put on the order.',
+    desc: 'Forged stainless flanges to ASME B16.5 in ASTM A182 F304, F304L, F316 and F316L: the classes and sizes the standard covers, the rating group of each flange steel, and what to put on the order.',
     pressureClasses: [
       { class: 'Class 150, 300, 400, 600, 900, 1500', desc: 'Flanges from NPS 1/2 to NPS 24.' },
       { class: 'Class 2500', desc: 'Flanges from NPS 1/2 to NPS 12 only.' },
@@ -792,19 +824,21 @@ export const standardPages = {
     faqs: [
       { q: 'What size range does ASME B16.5 cover?', a: 'Flanges in Classes 150, 300, 400, 600, 900 and 1500 from NPS 1/2 to NPS 24, and Class 2500 from NPS 1/2 to NPS 12. Flanges above NPS 24 are made to ASME B16.47.' },
       { q: 'Is a Class 150 flange rated for 150 psi?', a: 'No. The class is a rating designation. The allowable pressure depends on the material group and the temperature. At ambient temperature a Class 150 flange in A182 F316 (Group 2.2) is rated 19.0 bar, and the same flange in F316L (Group 2.3) is rated 15.9 bar.' },
+      { q: 'Which ASME B16.5 group is F316L in?', a: 'Group 2.3, together with F304L and F317L. F316 is in Group 2.2 and F304 in Group 2.1. The low-carbon group has the lower ratings, so do not read an F316L flange from the F316 table.' },
       { q: 'Can a B16.5 blind flange be made from plate?', a: 'Yes. B16.5 limits flanges to cast or forged material, but blind flanges and certain reducing flanges may also be made from plate. If your specification accepts a plate blind, say so in the enquiry; otherwise the blind is forged.' },
       { q: 'Which grades do you supply B16.5 flanges in?', a: 'Forged ASTM A182 F304, F304L, F316 and F316L, with nickel alloys to ASTM B564 on request. Every lot ships with an EN 10204 3.1 certificate traced to the heat number. For another grade, name it in the enquiry.' }
     ],
     guide: {
-      updated: '2026-12-13',
+      updated: '2026-12-31',
       sources: [
         'https://www.asme.org/codes-standards/find-codes-standards/b16-5-pipe-flanges-flanged-fittings-nps-1-2-nps-24-metric-inch-standard',
+        'https://www.wermac.org/flanges/list_material_specifications_astm_asme.html',
         'https://my.fike.com/phoenix/api/files/download/?did=6411',
         'https://www.wermac.org/flanges/flanges_pressure-temperature-ratings_astm_asme.html',
       ],
       sections: [
         {
-          h2: 'What ASME B16.5 Covers',
+          h2: 'What Does ASME B16.5 Cover?',
           paragraphs: [
             'ASME B16.5 sets the pressure-temperature ratings, materials, dimensions, tolerances, marking and testing of pipe flanges and flanged fittings. Requirements are given in metric and US customary units, but bolt and bolt-hole diameters are always in inches. The table sets out the coverage a buyer most often needs to check.',
           ],
@@ -820,35 +854,65 @@ export const standardPages = {
           },
         },
         {
-          h2: 'Same Class, Different Rating: F316 and F316L',
+          h2: 'Which Rating Group Is Your Flange Steel In?',
+          id: 'material-groups',
           paragraphs: [
-            'A B16.5 class is not a pressure. The allowable pressure is read from the table for the material group at the design temperature. A182 F316 sits in Group 2.2; F304L, F316L and F317L sit together in Group 2.3, which carries lower ratings. At ambient temperature a Class 150 flange is rated 19.0 bar in F316 and 15.9 bar in F316L; in Class 300 the figures are 49.6 and 41.4 bar.',
+            'B16.5 sorts flange steels into material groups, and each group has its own table of pressure against temperature. A change of steel inside one group keeps the class you have. A change to another group means the class must be checked again at your design temperature.',
+          ],
+          table: {
+            caption: 'ASME B16.5 material groups of common flange forgings (list by Wermac, from an edition before 2020; check the group in the edition your order names)',
+            head: ['Group', 'Forged grades', 'Our pages'],
+            rows: [
+              ['1.1', 'A105, A350 LF2', '[A105 flanges](/astm-a105-flanges/)'],
+              ['1.9 and 1.10', 'F11 Class 2 (1.9), F22 Class 3 (1.10)', '[P11 and F11 flanges](/p11-flanges/)'],
+              ['2.1', 'F304, F304H', '[304H flange](/flanges/ss-304h-flange/)'],
+              ['2.2', 'F316, F316H, F317', '[316 flange](/316-stainless-steel-flange/), [317 flange](/flanges/ss-317-flange/)'],
+              ['2.3', 'F304L, F316L, F317L', '[316L flange](/316l-stainless-steel-flange/)'],
+              ['2.4 and 2.5', 'F321, F321H (2.4); F347, F347H (2.5)', '[321 flange](/321-stainless-steel-flange-1/), [347 flange](/347-stainless-steel-flange/), [347H flange](/347h-stainless-steel-flange/)'],
+              ['2.8', 'F44 (254 SMO), F51 (2205), F53 (2507), F55 (S32760)', '[2205](/duplex-2205-f51-f60-flange/), [2507](/duplex-2507-f53-f55-flange/), [S32760](/flanges/super-duplex-s32760-flange/), [254 SMO](/flanges/254-smo-6mo-flange/)'],
+              ['3.2 and 3.4', 'Nickel 200 (3.2), Monel 400 (3.4)', '[Nickel 200](/flanges/nickel-200-flange/), [Monel 400](/flanges/monel-400-flange/)'],
+              ['3.5 and 3.6', 'Inconel 600 (3.5), Incoloy 800 (3.6)', '[Inconel 600](/flanges/inconel-600-flange/), [Incoloy 800](/flanges/incoloy-800-flange/)'],
+              ['3.7', 'Hastelloy B-2 and B-3', '[B-2](/flanges/hastelloy-b2-flange/), [B-3](/flanges/hastelloy-b3-flange/)'],
+              ['3.8', 'Hastelloy C-276, C-22 and C-2000, Inconel 625, Incoloy 825', '[Hastelloy flanges](/hastelloy-flanges/), [Inconel 625](/inconel-625-flanges/), [Incoloy 825](/flanges/incoloy-825-flange/)'],
+              ['3.11 and 3.15', '904L (3.11), Incoloy 800H (3.15)', '[904L flange](/904l-stainless-steel-flange/), [Incoloy 800H](/flanges/incoloy-800h-flange/)'],
+            ],
+          },
+          bullets: [
+            'Example: 2205 and 2507 share Group 2.8, so the flange class stays the same when a line moves from one to the other.',
+            'Example: 800 and 800H look alike on a drawing but sit in different groups, 3.6 and 3.15.',
+          ],
+        },
+        {
+          h2: 'Does a Class 150 Flange Carry the Same Pressure in F316 and F316L?',
+          paragraphs: [
+            'No. A B16.5 class is not a pressure. The allowable pressure is read from the table for the material group at the design temperature, and the L grades have the lower table. At ambient temperature a Class 150 flange is rated 19.0 bar in F316 and 15.9 bar in F316L; in Class 300 the figures are 49.6 and 41.4 bar.',
             'So swapping F316 for F316L on a drawing can push a line up one class, which changes the bolt circle, bolts and gasket. The full tables by temperature are on the [316 flange](/316-stainless-steel-flange/) and [316L flange](/316l-stainless-steel-flange/) pages.',
           ],
         },
         {
-          h2: 'Material Forms the Standard Allows',
+          h2: 'Must a B16.5 Flange Be Forged?',
           paragraphs: [
             'B16.5 flanges must be cast or forged. Blind flanges and certain reducing flanges are the exception and may also be cut from plate. For stainless steel that means forged ASTM A182 grades for every type, with ASTM A240 plate accepted for a [blind flange](/flanges/blind-flanges/) only where the project specification allows it.',
           ],
         },
         {
-          h2: 'Flange Types Made to B16.5',
+          h2: 'Which Flange Types and Facings Belong to B16.5?',
           paragraphs: [
-            'The standard gives dimensions for the common flange types. Each page below explains how that type joins the pipe and what extra detail its order needs: [weld neck flanges](/flanges/weld-neck-flanges/), [slip-on flanges](/flanges/slip-on-flanges/), [blind flanges](/flanges/blind-flanges/), [socket weld flanges](/flanges/socket-weld-flanges/), [threaded flanges](/flanges/threaded-flanges/) and [lap joint flanges](/flanges/lap-joint-flanges/). Outside diameter, bolt circle and holes for Class 150 to 2500 are on the [flange dimension chart](/flange-dimension-chart/), and bolt sizes on the [flange bolt chart](/flange-bolt-chart/).',
+            'The standard gives dimensions for the common flange types. Each page explains how that type joins the pipe and what extra detail its order needs: [weld neck](/flanges/weld-neck-flanges/), [slip-on](/flanges/slip-on-flanges/), [blind](/flanges/blind-flanges/), [socket weld](/flanges/socket-weld-flanges/), [threaded](/flanges/threaded-flanges/) and [lap joint flanges](/flanges/lap-joint-flanges/).',
+            'Raised face, ring-type joint and flat face are compared, with face heights and finish, on the [stainless steel flanges](/stainless-steel-flanges/) page. Outside diameter, bolt circle and holes for Class 150 to 2500 are on the [flange dimension chart](/flange-dimension-chart/), weights on the [flange weight chart](/flange-weight-chart/) and bolt sizes on the [flange bolt chart](/flange-bolt-chart/).',
           ],
         },
         {
-          h2: 'Send These Details for a B16.5 Flange Quote',
+          h2: 'What Should a B16.5 Flange Enquiry Say?',
+          paragraphs: [
+            'A complete line reads: "Weld neck flange, NPS 4, Class 300, raised face, bore for Schedule 40S, ASME B16.5, ASTM A182 F316L, 60 pieces, EN 10204 3.1." For the ten flange types and where each fits, read the [industrial flanges guide](/blog/industrial-flanges-guide-types-faces-classes/).',
+          ],
           bullets: [
             'Flange type and NPS, with the pipe schedule for weld neck and socket weld bores.',
             'Class and facing, for example Class 300 raised face or ring-type joint.',
             'Grade: ASTM A182 F304, F304L, F316 or F316L, or the nickel alloy to ASTM B564.',
             'Material form if a plate blind is acceptable.',
             'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, and every piece is PMI tested.',
-          ],
-          paragraphs: [
-            'For background on faces and types, read the [industrial flanges guide](/blog/industrial-flanges-guide-types-faces-classes/); for the grade range, see [stainless steel flanges](/stainless-steel-flanges/).',
           ],
           cta: { label: 'Request a B16.5 flange quotation', href: '/contact-us/' },
         },

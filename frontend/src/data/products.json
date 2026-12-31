@@ -108,63 +108,138 @@
     "Category": "SS Round Bars",
     "Product Name": "Stainless Steel Round Bar",
     "URL Slug": "stainless-steel-round-bar",
-    "Meta Title (<=60 chars)": "Stainless Steel Round Bar Manufacturer | Sakshi Forge",
-    "Meta Description (<=160 chars)": "All-grade SS round bars from Sakshi Forge Mumbai. ASTM A276/A484. Bright, black & turned finish. Pan-India supply.",
-    "H1 Tag": "Stainless Steel Round Bar - All Grades | Mumbai",
-    "Primary Keyword": "stainless steel round bar manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "AISI SS round bar, SS bar stock, ASTM A276 bar, SS rod manufacturer India",
-    "Target Industries": "General Engineering | Food Processing | Pharma | Construction | Oil & Gas",
-    "Key Specs": "Grades: 304/316/321/347/Duplex | Dia: 3-600mm | Finish: Bright/Black/Turned | Std: ASTM A276",
+    "Meta Title (<=60 chars)": "Stainless Steel Round Bar & Rod Supplier | Weight Chart",
+    "Meta Description (<=160 chars)": "Stainless steel round bar and rod in 304, 316, 310, 347, 17-4 PH and duplex: grade guide, weight per metre from 6 to 200 mm, cutting allowance, RFQ line.",
+    "H1 Tag": "Stainless Steel Round Bar and Rod: Grades, Weight per Metre and Ordering",
+    "Primary Keyword": "stainless steel round bar supplier in India",
+    "Secondary Keywords (3-5)": "stainless steel rod, SS round bar weight chart, SS bright bar, ASTM A276 round bar, custom stainless steel rods",
+    "Key Specs": "Specification | Value\nProduct | Stainless steel round bar, also called SS rod\nGrades | 304, 304L, 316, 316L, 316Ti, 310, 310S, 347, 347H, 17-4 PH, duplex 2205 and 2507\nStandards | ASTM A276 (general use), A479 (pressure parts), A564 (17-4 PH)\nDiameter | 3 to 600 mm, depending on the grade\nSurface | Hot rolled and pickled, peeled, cold drawn or ground\nWeight, 25 mm | 3.89 kg per metre in 304\nCertificate | EN 10204 3.1, traced to the heat number; PMI on every length\nState in the order | Grade, standard, diameter with tolerance, surface, lengths, pieces",
     "Schema Type": "Product",
-    "Internal Links": "'304 Stainless Steel Round Bar' -> https://steelmanufacturer.in/304-stainless-steel-round-bar/\n'316 Stainless Steel Round Bar' -> https://steelmanufacturer.in/316-stainless-steel-round-bar/\n'347 Stainless Steel Round Bar' -> https://steelmanufacturer.in/347-stainless-steel-round-bar/\n'17-4 PH Stainless Steel Round Bar' -> https://steelmanufacturer.in/17-4-ph-stainless-steel-round-bar/",
-    "CTA": "Request Quote",
-    "Product Description": "Stainless Steel Round Bar are precision engineered round bars manufactured for demanding industrial environments. They offer dependable performance, excellent dimensional accuracy and long service life. Suitable for oil & gas, chemical processing, power generation, food processing, marine, pharmaceutical and engineering industries. Available in various sizes, schedules, finishes and specifications with custom manufacturing on request.",
-    "Key Features": "High strength; Corrosion resistance; Accurate dimensions; Durable finish; Custom sizes available",
-    "Applications": "Oil & Gas, Chemical, Petrochemical, Power Plants, Marine, Food Processing, Pharma, Engineering",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/Stainless Steel Round Bar.webp"
+    "Internal Links": "'304 Stainless Steel Round Bar' -> https://steelmanufacturer.in/304-stainless-steel-round-bar/\n'316 Stainless Steel Round Bar' -> https://steelmanufacturer.in/316-stainless-steel-round-bar/\n'Duplex Steel Round Bar' -> https://steelmanufacturer.in/duplex-steel-round-bar/\n'17-4 PH Stainless Steel Round Bar' -> https://steelmanufacturer.in/17-4-ph-stainless-steel-round-bar/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "A stainless round bar becomes a shaft, a pin, a stud or a turned part. Sakshi Forge, Mumbai, supplies round bar in the common stainless grades, from 304 to duplex and 17-4 PH, with an EN 10204 3.1 certificate for every heat. This page helps you choose the grade and work out the weight.",
+    "Key Features": "One supplier for austenitic, duplex and age-hardening grades; Full bars or cut pieces, as you ask; Heat number on the bar matches the certificate; Alloy checked by PMI on every length",
+    "Applications": "Shafts and spindles, Pins and bushes, Studs and bolts, Valve stems, Turned and forged parts, Furnace hooks",
+    "Image": "/Stainless Steel Round Bar.webp",
+    "FAQs": [
+      {
+        "q": "What is the weight of a 25 mm stainless steel round bar?",
+        "a": "About 3.89 kg per metre in 304. A 6 m bar weighs about 23 kg."
+      },
+      {
+        "q": "What is the formula for the weight of a stainless steel round bar?",
+        "a": "Diameter in mm × diameter in mm × 0.00623. That gives kilograms per metre for 304. For 316 add 0.6%, for duplex take off 1.6%."
+      },
+      {
+        "q": "Which round bar is best for a pump shaft?",
+        "a": "That depends on the liquid. 316 is common for clean water, duplex 2205 for salt water, and 17-4 PH where the shaft must be very strong and the liquid is mild. Your pump maker decides."
+      },
+      {
+        "q": "What is the difference between a bright bar and a black bar?",
+        "a": "A black bar comes straight from the hot rolling mill and still has scale or a rough skin. A bright bar was drawn, peeled or ground afterwards, so it is smooth and closer to size."
+      },
+      {
+        "q": "Can I order round bar cut to length?",
+        "a": "Yes. Send the length, its tolerance and the number of pieces. If you plan the quantity of full bars yourself, add 6.5 mm per piece for the saw."
+      },
+      {
+        "q": "What do you need for a round bar quotation?",
+        "a": "Grade, diameter, tolerance, surface, length and quantity, plus the certificate you need. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "Stainless round bar is ordered by grade, diameter, tolerance, surface and length. The weight of 304 bar in kg per metre is the diameter in mm squared times 0.00623, so a 25 mm bar weighs 3.89 kg per metre. 304 suits most dry and fresh-water jobs, 316 suits salt air, and 17-4 PH or duplex carries high loads."
   },
   {
     "S.No": "5",
     "Category": "SS Round Bars",
     "Product Name": "304 Stainless Steel Round Bar",
     "URL Slug": "304-stainless-steel-round-bar",
-    "Meta Title (<=60 chars)": "SS 304 Round Bar Manufacturer Mumbai | ASTM A276",
-    "Meta Description (<=160 chars)": "ASTM A276 SS 304 & 304L round bars from Sakshi Forge Mumbai. Corrosion-resistant, food-grade. Bulk supply with MTC.",
-    "H1 Tag": "SS 304 Round Bar - ASTM A276 | Mumbai Supplier",
-    "Primary Keyword": "304 stainless steel round bar manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "AISI 304 round bar, 1.4301 bar, 18/8 stainless bar, SS 304L bar India",
-    "Target Industries": "Food Processing | Architecture | Pharma | Chemical | General Engineering",
-    "Key Specs": "Grade: 304/304L | UNS S30400 | Dia: 3-600mm | Finish: Bright/Black | Std: ASTM A276",
+    "Meta Title (<=60 chars)": "SS 304 Round Bar Supplier India | A276 304/304L Tolerance",
+    "Meta Description (<=160 chars)": "SS 304 and 304L round bar to ASTM A276: strength of soft and cold-drawn bar, h9 and h11 tolerances, why a magnet sticks, 304 or 303, order line.",
+    "H1 Tag": "SS 304 and 304L Round Bar: Strength, Tolerance and Checks",
+    "Primary Keyword": "SS 304 round bar supplier in India",
+    "Secondary Keywords (3-5)": "304 stainless steel round bar, SS 304L round bar, ASTM A276 304 bar, 1.4301 round bar, 304 bright bar h9",
+    "Key Specs": "Specification | Value\nProduct | SS 304 and 304L round bar\nStandard | ASTM A276; ASTM A479 for pressure parts\nNumbers | 304: S30400, 1.4301. 304L: S30403, 1.4307\nIndian name | X04Cr19Ni9 (304), X02Cr19Ni10 (304L) in IS 6603\nChromium, nickel | 18–20%, 8–11% (304)\nCarbon | 0.08% max (304), 0.030% max (304L)\nDiameter | 3 to 600 mm\nSurface | Hot rolled and pickled, peeled, cold drawn or ground\nCertificate | EN 10204 3.1, traced to the heat number; PMI on every length",
     "Schema Type": "Product",
-    "Internal Links": "'304 Stainless Steel Pipe' -> https://steelmanufacturer.in/304-stainless-steel-pipe/\n'304 Stainless Steel Pipe Fittings' -> https://steelmanufacturer.in/304-stainless-steel-pipe-fittings/\n'316 Stainless Steel Round Bar' -> https://steelmanufacturer.in/316-stainless-steel-round-bar/\n'304 Stainless Steel Fasteners' -> https://steelmanufacturer.in/304-stainless-steel-fasteners/",
-    "CTA": "Get a Quote",
-    "Product Description": "304 Stainless Steel Round Bar are precision engineered round bars manufactured for demanding industrial environments. They offer dependable performance, excellent dimensional accuracy and long service life. Suitable for oil & gas, chemical processing, power generation, food processing, marine, pharmaceutical and engineering industries. Available in various sizes, schedules, finishes and specifications with custom manufacturing on request.",
-    "Key Features": "High strength; Corrosion resistance; Accurate dimensions; Durable finish; Custom sizes available",
-    "Applications": "Oil & Gas, Chemical, Petrochemical, Power Plants, Marine, Food Processing, Pharma, Engineering",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/304 Stainless Steel Round Bar.webp"
+    "Internal Links": "'316 Stainless Steel Round Bar' -> https://steelmanufacturer.in/316-stainless-steel-round-bar/\n'Stainless Steel Round Bar' -> https://steelmanufacturer.in/stainless-steel-round-bar/\n'304 Stainless Steel Pipe' -> https://steelmanufacturer.in/304-stainless-steel-pipe/\n'304 Stainless Steel Fasteners' -> https://steelmanufacturer.in/304-stainless-steel-fasteners/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "SS 304 is the everyday round bar for shafts, pins, spindles and food machines. Sakshi Forge, Mumbai, supplies 304, 304L and dual-certified 304/304L bar to ASTM A276, hot rolled or bright, with an EN 10204 3.1 certificate for every heat.",
+    "Key Features": "304, 304L or both grades on one certificate; Bright bar to h9 or h11 when the order says so; Cold-drawn strength when the order names the MPa value; Chromium and nickel checked by PMI on every length",
+    "Applications": "Shafts and spindles, Pins and rollers, Food machinery, Studs and bolts, Railings and frames, Turned parts",
+    "Image": "/304 Stainless Steel Round Bar.webp",
+    "FAQs": [
+      {
+        "q": "Is 304 round bar magnetic?",
+        "a": "Annealed 304 is practically not. Cold-drawn bright bar can pull a magnet lightly, because drawing changes a small part of the steel. That is normal and no sign of a wrong grade."
+      },
+      {
+        "q": "What is the difference between 304 and 304L round bar?",
+        "a": "Carbon: up to 0.08% in 304 and up to 0.030% in 304L. Choose 304L for welded parts. For turned parts both work."
+      },
+      {
+        "q": "What does h9 mean on a round bar?",
+        "a": "It is a tolerance class. The bar is never thicker than its size and only a little thinner. For a 25 mm bar h9 allows 0.05 mm under, h11 allows 0.13 mm."
+      },
+      {
+        "q": "Which Indian standard covers SS 304 bar?",
+        "a": "IS 6603, for stainless bars and flats. 304 is called X04Cr19Ni9 there, and 304L is X02Cr19Ni10. IS 6911 is for plate, sheet and strip."
+      },
+      {
+        "q": "How much does a 20 mm SS 304 round bar weigh?",
+        "a": "About 2.49 kg per metre, so a 3 m bar weighs about 7.5 kg."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "304 or 304L, diameter with tolerance, surface, length and quantity. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "SS 304 round bar is ordered to ASTM A276, as 304L when the part will be welded. Soft bar yields at about 200 MPa, cold-drawn thin bar can reach more than 900 MPa. A bright h9 bar of 25 mm is at most 0.05 mm under size, a hot-rolled one can be 0.5 mm off. A light magnetic pull on bright bar is normal."
   },
   {
     "S.No": "7",
     "Category": "SS Round Bars",
     "Product Name": "316 Stainless Steel Round Bar",
     "URL Slug": "316-stainless-steel-round-bar",
-    "Meta Title (<=60 chars)": "316 SS Round Bar Manufacturer Mumbai | Marine Grade",
-    "Meta Description (<=160 chars)": "SS 316 round bars with 2-3% Mo for superior chloride resistance. ASTM A276. Sakshi Forge Mumbai manufacturer & exporter.",
-    "H1 Tag": "316 Stainless Steel Round Bar - Marine Grade | Mumbai",
-    "Primary Keyword": "316 stainless steel round bar manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "AISI 316 round bar, 1.4401 bar, molybdenum SS bar, marine grade SS rod India",
-    "Target Industries": "Marine | Chemical | Pharma | Oil & Gas | Food & Beverage",
-    "Key Specs": "Grade: 316 | UNS S31600 | Mo: 2-3% | Dia: 3-500mm | Std: ASTM A276",
+    "Meta Title (<=60 chars)": "SS 316 Round Bar Supplier India | 316L & 316Ti, ASTM A276",
+    "Meta Description (<=160 chars)": "SS 316, 316L and 316Ti round bar to ASTM A276: which one to order, what marine grade means, machining speeds, PMI checks and a ready order line.",
+    "H1 Tag": "SS 316 Round Bar: 316, 316L or 316Ti, Machining and Checks",
+    "Primary Keyword": "SS 316 round bar supplier in India",
+    "Secondary Keywords (3-5)": "316 stainless steel round bar, SS 316L round bar, SS 316Ti round bar, 1.4404 round bar, marine grade stainless rod",
+    "Key Specs": "Specification | Value\nProduct | SS 316, 316L and 316Ti round bar\nStandard | ASTM A276; ASTM A479 for pressure parts\nNumbers | S31600, S31603, S31635\nEN numbers | 1.4401, 1.4404, 1.4571\nMolybdenum | 2–3%\nDiameter | 3 to 500 mm\nHardness, annealed | About 150 HB (typical)\nSurface | Hot rolled and pickled, peeled, cold drawn or ground\nCertificate | EN 10204 3.1, traced to the heat number; PMI on every length",
     "Schema Type": "Product",
-    "Internal Links": "'316L Stainless Steel Round Bar' -> https://steelmanufacturer.in/316l-stainless-steel-round-bar/\n'304 Stainless Steel Round Bar' -> https://steelmanufacturer.in/304-stainless-steel-round-bar/\n'316 Stainless Steel Pipe' -> https://steelmanufacturer.in/316-stainless-steel-pipe/\n'316 Stainless Steel Flange' -> https://steelmanufacturer.in/316-stainless-steel-flange/",
-    "CTA": "Get a Quote",
-    "Product Description": "316 Stainless Steel Round Bar are precision engineered round bars manufactured for demanding industrial environments. They offer dependable performance, excellent dimensional accuracy and long service life. Suitable for oil & gas, chemical processing, power generation, food processing, marine, pharmaceutical and engineering industries. Available in various sizes, schedules, finishes and specifications with custom manufacturing on request.",
-    "Key Features": "High strength; Corrosion resistance; Accurate dimensions; Durable finish; Custom sizes available",
-    "Applications": "Oil & Gas, Chemical, Petrochemical, Power Plants, Marine, Food Processing, Pharma, Engineering",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/316 Stainless Steel Round Bar.webp"
+    "Internal Links": "'304 Stainless Steel Round Bar' -> https://steelmanufacturer.in/304-stainless-steel-round-bar/\n'Duplex Steel Round Bar' -> https://steelmanufacturer.in/duplex-steel-round-bar/\n'316 Stainless Steel Flange' -> https://steelmanufacturer.in/316-stainless-steel-flange/\n'316L Stainless Steel Pipe' -> https://steelmanufacturer.in/316l-stainless-steel-pipe/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "SS 316 round bar has 2 to 3% molybdenum, which slows down pitting in salty and mildly acid places. Sakshi Forge, Mumbai, supplies 316, 316L and 316Ti bar to ASTM A276 for shafts, stems and turned parts, with an EN 10204 3.1 certificate for every heat.",
+    "Key Features": "316, 316L and 316Ti from one supplier; 316 and 316L on one certificate where the heat meets both; Bright bar to h9 or h11 when the order says so; Molybdenum checked by PMI on every length",
+    "Applications": "Pump and mixer shafts, Valve stems, Marine fittings on deck, Pharmaceutical equipment, Chemical plants, Studs and bolts",
+    "Image": "/316 Stainless Steel Round Bar.webp",
+    "FAQs": [
+      {
+        "q": "Is 316 round bar the same as marine grade?",
+        "a": "\"Marine grade\" is a trade name for 316. It suits sea air and salt spray. For parts that stand in sea water, Carpenter rates it only as moderate, so look at duplex."
+      },
+      {
+        "q": "Should I buy 316 or 316L round bar?",
+        "a": "316L if anything will be welded to it. For parts that are only turned, both do the job. Many bars are certified as 316/316L."
+      },
+      {
+        "q": "What is 316Ti round bar?",
+        "a": "316 with titanium, number S31635 or 1.4571. The titanium keeps the steel resistant beside a weld that works hot. Some European drawings name it."
+      },
+      {
+        "q": "Can 316 round bar be hardened?",
+        "a": "Not by heat treatment. Only cold work makes it harder. If you need a hard stainless shaft, look at 17-4 PH."
+      },
+      {
+        "q": "How much does a 50 mm SS 316 round bar weigh?",
+        "a": "About 15.7 kg per metre, so a 3 m bar weighs about 47 kg."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "316, 316L or 316Ti, diameter with tolerance, surface, length, quantity and the liquid it will touch. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "Order 316L round bar for welded parts, 316 for machined parts, and 316Ti when the drawing asks for it. All three have 2 to 3% molybdenum. They handle sea air well and sea water only moderately. Start turning at about 31 to 37 m/min with high-speed steel or 107 to 122 m/min with plain carbide."
   },
   {
     "S.No": "8",
@@ -192,42 +267,92 @@
     "Category": "SS Round Bars",
     "Product Name": "310 Stainless Steel Round Bar",
     "URL Slug": "310-stainless-steel-round-bar",
-    "Meta Title (<=60 chars)": "SS 310 Round Bar Manufacturer Mumbai | High-Heat Grade",
-    "Meta Description (<=160 chars)": "SS 310 (25Cr-20Ni) round bars for high-temperature furnace & heat-treatment applications. Sakshi Forge Mumbai supplier.",
-    "H1 Tag": "310 Stainless Steel Round Bar - High Temperature",
-    "Primary Keyword": "310 stainless steel round bar manufacturer",
-    "Secondary Keywords (3-5)": "AISI 310 bar, 1.4845 round bar, heat resistant SS rod, 310 furnace bar India",
-    "Target Industries": "Furnaces | Heat Treatment | Petrochemical | Power | Boilers",
-    "Key Specs": "Grade: 310/310S | Cr: 24-26% | Ni: 19-22% | Dia: 10-300mm | Temp: up to 1100C",
+    "Meta Title (<=60 chars)": "SS 310 & 310S Round Bar Supplier India | Heat-Resistant",
+    "Meta Description (<=160 chars)": "SS 310 and 310S round bar for furnaces: 310, 310S or 314, load table for hot hangers, heat growth, order line to ASTM A276 and arrival checks.",
+    "H1 Tag": "SS 310 and 310S Round Bar for Furnaces: Grade, Hot Load and Checks",
+    "Primary Keyword": "SS 310S round bar supplier in India",
+    "Secondary Keywords (3-5)": "SS 310 round bar, 310S stainless steel round bar, 1.4845 round bar, 1.4841 bar, heat resistant stainless steel rod",
+    "Key Specs": "Specification | Value\nProduct | SS 310 and 310S round bar\nStandard | ASTM A276; ASTM A479 for pressure parts\nNumbers | 310S: S31008, 1.4845. 310: S31000\nChromium, nickel | 24–26%, 19–22%\nCarbon | 0.08% max (310S), 0.25% max (310)\nHighest temperature | About 1050 °C in dry air (guidance figure for 310S)\nDiameter | 10 to 300 mm\nHeat growth | About 15 mm per metre from 20 to 800 °C\nCertificate | EN 10204 3.1, traced to the heat number; PMI on every length",
     "Schema Type": "Product",
-    "Internal Links": "'310 Stainless Steel Pipe' -> https://steelmanufacturer.in/310-stainless-steel-pipe/\n'SS 310S Flange' -> https://steelmanufacturer.in/flanges/ss-310s-flange/\n'310S Stainless Steel Round Bar' -> https://steelmanufacturer.in/310s-stainless-steel-round-bar/\n'310 Stainless Steel Pipe Fittings' -> https://steelmanufacturer.in/310-stainless-steel-pipe-fittings/",
-    "CTA": "Get a Quote",
-    "Product Description": "310 Stainless Steel Round Bar are precision engineered round bars manufactured for demanding industrial environments. They offer dependable performance, excellent dimensional accuracy and long service life. Suitable for oil & gas, chemical processing, power generation, food processing, marine, pharmaceutical and engineering industries. Available in various sizes, schedules, finishes and specifications with custom manufacturing on request.",
-    "Key Features": "High strength; Corrosion resistance; Accurate dimensions; Durable finish; Custom sizes available",
-    "Applications": "Oil & Gas, Chemical, Petrochemical, Power Plants, Marine, Food Processing, Pharma, Engineering",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/310 Stainless Steel Round Bar.webp"
+    "Internal Links": "'310S Seamless Pipe' -> https://steelmanufacturer.in/310s-stainless-steel-seamless-pipe/\n'SS 310S Flange' -> https://steelmanufacturer.in/flanges/ss-310s-flange/\n'347 Stainless Steel Round Bar' -> https://steelmanufacturer.in/347-stainless-steel-round-bar/\n'Stainless Steel Round Bar' -> https://steelmanufacturer.in/stainless-steel-round-bar/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "SS 310 and 310S round bar goes where 304 burns away: furnace hooks, hangers, basket frames and thermowells. Sakshi Forge, Mumbai, supplies it to ASTM A276 with an EN 10204 3.1 certificate for every heat, as full bars or cut pieces.",
+    "Key Features": "25% chromium and 20% nickel against scale; 310S with low carbon for welded furnace parts; Full bars or cut hanger lengths; Grade confirmed by PMI on every length",
+    "Applications": "Furnace hooks and hangers, Heat treatment baskets, Thermowells, Furnace equipment, Steam boiler parts, Valve parts for hot gas",
+    "Image": "/310 Stainless Steel Round Bar.webp",
+    "FAQs": [
+      {
+        "q": "What is the maximum temperature for SS 310S round bar?",
+        "a": "About 1050 °C in dry air, according to Outokumpu. That is the limit for scaling. The load it can carry is much lower at that heat, so check the load table too."
+      },
+      {
+        "q": "Is 1.4841 the same as SS 310?",
+        "a": "No. 1.4841 is grade 314, with 1.5 to 3% silicon. 310S is 1.4845. They are often mixed up in offers."
+      },
+      {
+        "q": "Should furnace hooks be made of 310 or 310S?",
+        "a": "Take 310S when hooks are welded or bent often. Plain 310 has up to 0.25% carbon and gives more trouble at the weld."
+      },
+      {
+        "q": "Can 310S bar be used at 1100 °C?",
+        "a": "Not for long. Outokumpu gives about 1050 °C in air. Above that, grades such as 253 MA or 314, rated to 1150 °C, are the ones to compare."
+      },
+      {
+        "q": "How much does a 20 mm SS 310S round bar weigh?",
+        "a": "About 2.5 kg per metre. A hook made from 1.2 m of bar weighs about 3 kg."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "310 or 310S, diameter, length, pieces, the highest temperature, the gas and the load per bar. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "For furnace parts order round bar in 310S (S31008, 1.4845). It resists scale in dry air up to about 1050 °C, but it holds little load there: a 20 mm bar that breaks at 576 kg after 100,000 hours at 700 °C breaks at 96 kg at 900 °C. The number 1.4841 means 314, not 310."
   },
   {
     "S.No": "10",
     "Category": "SS Round Bars",
     "Product Name": "347 Stainless Steel Round Bar",
     "URL Slug": "347-stainless-steel-round-bar",
-    "Meta Title (<=60 chars)": "SS 347 Round Bar Manufacturer Mumbai | Nb Stabilised",
-    "Meta Description (<=160 chars)": "Niobium-stabilised SS 347 round bars resist sensitisation at high temps. ASTM A276. Sakshi Forge Mumbai.",
-    "H1 Tag": "347 Stainless Steel Round Bar - Niobium Stabilised",
-    "Primary Keyword": "347 stainless steel round bar manufacturer",
-    "Secondary Keywords (3-5)": "AISI 347 bar, Nb stabilised SS bar, 1.4550 round bar, 347 SS rod India",
-    "Target Industries": "Aerospace | Petrochemical | Power Generation | High-Temp Welded Fabrications",
-    "Key Specs": "Grade: 347 | UNS S34700 | Nb: 10xC min | Dia: 10-300mm | Std: ASTM A276",
+    "Meta Title (<=60 chars)": "SS 347 & 347H Round Bar Supplier India | ASTM A276, A479",
+    "Meta Description (<=160 chars)": "SS 347 and 347H round bar: which standard covers which grade, hot strength up to 816 °C, heat treatment after forging, order lines and checks.",
+    "H1 Tag": "SS 347 and 347H Round Bar: Standards, Hot Strength and Heat Treatment",
+    "Primary Keyword": "SS 347 round bar supplier in India",
+    "Secondary Keywords (3-5)": "347 stainless steel round bar, SS 347H round bar, 1.4550 round bar, ASTM A479 347H bar, niobium stabilised bar",
+    "Key Specs": "Specification | Value\nProduct | SS 347 and 347H round bar\nStandards | 347: ASTM A276 or A479. 347H: ASTM A479\nNumbers | S34700 (1.4550), S34709\nNiobium | 10 × carbon to 1.10% (347); 8 × carbon to 1.10% (347H)\nCarbon | 0.08% max (347); 0.04–0.10% (347H)\nDiameter | 10 to 300 mm\nHardness, annealed | About 150 HB (typical)\nCertificate | EN 10204 3.1 with C and Nb; PMI on every length\nState in the order | 347 or 347H, standard, diameter, surface, lengths, pieces",
     "Schema Type": "Product",
-    "Internal Links": "'347 Stainless Steel Flange' -> https://steelmanufacturer.in/347-stainless-steel-flange/\n'347 Stainless Steel Pipe' -> https://steelmanufacturer.in/347-stainless-steel-pipe/\n'347H Stainless Steel Round Bar' -> https://steelmanufacturer.in/347h-stainless-steel-round-bar/\n'347 Stainless Steel Pipe Fittings' -> https://steelmanufacturer.in/347-stainless-steel-pipe-fittings/",
-    "CTA": "Send Inquiry",
-    "Product Description": "347 Stainless Steel Round Bar are precision engineered round bars manufactured for demanding industrial environments. They offer dependable performance, excellent dimensional accuracy and long service life. Suitable for oil & gas, chemical processing, power generation, food processing, marine, pharmaceutical and engineering industries. Available in various sizes, schedules, finishes and specifications with custom manufacturing on request.",
-    "Key Features": "High strength; Corrosion resistance; Accurate dimensions; Durable finish; Custom sizes available",
-    "Applications": "Oil & Gas, Chemical, Petrochemical, Power Plants, Marine, Food Processing, Pharma, Engineering",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/347 Stainless Steel Round Bar.webp"
+    "Internal Links": "'SS 347 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/ss-347-seamless-pipe/\n'SS 347H Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/ss-347h-seamless-pipe/\n'347 Stainless Steel Flange' -> https://steelmanufacturer.in/347-stainless-steel-flange/\n'310 Stainless Steel Round Bar' -> https://steelmanufacturer.in/310-stainless-steel-round-bar/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "SS 347 round bar contains niobium, so the metal beside a weld stays resistant even when the part works hot for years. Sakshi Forge, Mumbai, supplies 347 and 347H bar for turned, welded and forged parts, with an EN 10204 3.1 certificate that shows carbon and niobium.",
+    "Key Features": "347 and 347H clearly separated by standard; Niobium and carbon printed on the certificate; Anneal temperature and grain size on request for 347H; Niobium checked by PMI on every length",
+    "Applications": "Exhaust manifolds, Expansion joints, Hanger rods in refineries, Hot chemical process equipment, Welded parts for hot service",
+    "Image": "/347 Stainless Steel Round Bar.webp",
+    "FAQs": [
+      {
+        "q": "What is the difference between 347 and 347H round bar?",
+        "a": "347H has 0.04 to 0.10% carbon and a coarse grain, both for strength over many years above about 540 °C. 347 has 0.08% carbon at most and no grain size rule."
+      },
+      {
+        "q": "Does ASTM A276 include 347H?",
+        "a": "No. The 2024 edition lists 347 but not 347H. Order 347H bar to ASTM A479."
+      },
+      {
+        "q": "Is 347 better than 321?",
+        "a": "For hot parts that also get wet, often yes. ATI reports that 321 loses much more corrosion resistance than 347 between 427 and 816 °C. For many other parts both do the job."
+      },
+      {
+        "q": "Can 347 round bar be hardened by heat treatment?",
+        "a": "No. Like 304 it gets harder only by cold work. The anneal leaves it soft, at about 150 HB."
+      },
+      {
+        "q": "How much does a 50 mm SS 347 round bar weigh?",
+        "a": "About 15.6 kg per metre, so a 3 m bar weighs about 47 kg."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "347 or 347H, the standard, diameter, surface, length, quantity and the working temperature. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "Order 347 round bar to ASTM A276 or A479, but 347H only to A479, because A276 does not list it. In short tests 347 has a yield strength of about 250 MPa at room temperature and 169 MPa at 649 °C. After forging the bar needs a water quench or an anneal to get its full corrosion resistance back."
   },
   {
     "S.No": "11",
@@ -276,21 +401,46 @@
     "Category": "SS Round Bars",
     "Product Name": "Duplex Steel Round Bar",
     "URL Slug": "duplex-steel-round-bar",
-    "Meta Title (<=60 chars)": "Duplex Steel Round Bar Manufacturer Mumbai | 2205/2507",
-    "Meta Description (<=160 chars)": "Duplex 2205 & 2507 SS round bars - high strength + corrosion resistance. ASTM A276. Sakshi Forge Mumbai.",
-    "H1 Tag": "Duplex Stainless Steel Round Bar - 2205 & 2507",
-    "Primary Keyword": "duplex stainless steel round bar manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "duplex 2205 round bar, 2507 super duplex bar, UNS S31803 bar, F51 round bar India",
-    "Target Industries": "Oil & Gas | Offshore | Chemical | Desalination | Pulp & Paper",
-    "Key Specs": "Grade: 2205 (S31803) / 2507 (S32750) | PREN: 35-42 | Dia: 15-500mm | Std: ASTM A276",
+    "Meta Title (<=60 chars)": "Duplex Round Bar Supplier India | 2205, 2507, 1.4462, S32205",
+    "Meta Description (<=160 chars)": "Duplex round bar in 2205 (1.4462, S32205) and super duplex 2507: names on drawings, thinner shafts, tests for thick bars, sour limits, RFQ line.",
+    "H1 Tag": "Duplex and Super Duplex Round Bar: 2205 (1.4462), 2507 and S32760",
+    "Primary Keyword": "duplex steel round bar supplier in India",
+    "Secondary Keywords (3-5)": "duplex 2205 round bar, 1.4462 round bar, S32205 round bar, super duplex 2507 round bar, S32760 bar",
+    "Key Specs": "Specification | Value\nProduct | Duplex and super duplex round bar\nStandards | ASTM A276; ASTM A479 for pressure parts\n2205 | S32205 or S31803; EN 1.4462\n2507 | S32750; EN 1.4410\nZeron 100 type | S32760; EN 1.4501\nYield strength, minimum | 2205: 450 MPa. 2507: 530 MPa (EN 10088-3)\nLimit for long service | 280 °C (2205)\nDiameter | 15 to 500 mm\nCertificate | EN 10204 3.1 with heat treatment; PMI on every length",
     "Schema Type": "Product",
-    "Internal Links": "'Grade 1.4462 Super Duplex Round Bars' -> https://steelmanufacturer.in/grade-1-4462-super-duplex-round-bars/\n'Duplex 2205 Fasteners' -> https://steelmanufacturer.in/duplex-2205-fasteners/\n'Duplex 2205 F51/F60 Flange' -> https://steelmanufacturer.in/duplex-2205-f51-f60-flange/\n'Duplex 2507 F53/F55 Flange' -> https://steelmanufacturer.in/duplex-2507-f53-f55-flange/",
-    "CTA": "Get a Quote",
-    "Product Description": "Duplex Steel Round Bar are precision engineered round bars manufactured for demanding industrial environments. They offer dependable performance, excellent dimensional accuracy and long service life. Suitable for oil & gas, chemical processing, power generation, food processing, marine, pharmaceutical and engineering industries. Available in various sizes, schedules, finishes and specifications with custom manufacturing on request.",
-    "Key Features": "High strength; Corrosion resistance; Accurate dimensions; Durable finish; Custom sizes available",
-    "Applications": "Oil & Gas, Chemical, Petrochemical, Power Plants, Marine, Food Processing, Pharma, Engineering",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/Duplex Steel Round Bar 3.webp"
+    "Internal Links": "'Duplex 2205 F51/F60 Flange' -> https://steelmanufacturer.in/duplex-2205-f51-f60-flange/\n'Duplex 2205 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/duplex-2205-seamless-pipe/\n'Duplex 2205 Fasteners' -> https://steelmanufacturer.in/duplex-2205-fasteners/\n'17-4 PH Stainless Steel Round Bar' -> https://steelmanufacturer.in/17-4-ph-stainless-steel-round-bar/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "Duplex round bar is about twice as strong as 316 and stands up better to salt. Sakshi Forge, Mumbai, supplies 2205, 2507 and S32760 bar for shafts, stems, bolts and forged parts, solution annealed and water quenched, with an EN 10204 3.1 certificate for every heat.",
+    "Key Features": "Offered by UNS number, so every quote means the same steel; Heat treatment printed on the certificate; Extra tests for thick bars when the order names them; Chromium and nickel checked by PMI on every length",
+    "Applications": "Pump shafts for salt water, Valve stems, Desalination plants, Offshore bolts and pins, Pulp and paper machines, Forging stock",
+    "Image": "/Duplex Steel Round Bar 3.webp",
+    "FAQs": [
+      {
+        "q": "Is 1.4462 super duplex?",
+        "a": "No. 1.4462 is the European number of standard duplex 2205. Super duplex steels are 1.4410 (2507) and 1.4501 (S32760)."
+      },
+      {
+        "q": "What is the difference between S31803 and S32205 round bar?",
+        "a": "Both are 2205. S32205 has higher minimum values for chromium, molybdenum and nitrogen, so its resistance is more certain. A bar that meets S32205 also meets the S31803 chemistry."
+      },
+      {
+        "q": "Is duplex round bar magnetic?",
+        "a": "Yes. Roughly half of the steel is ferrite, so a magnet sticks firmly."
+      },
+      {
+        "q": "Which standard do I name for duplex round bar?",
+        "a": "ASTM A276 for general parts and ASTM A479 for boilers and pressure vessels. F51, F53 and F60 belong to forgings in ASTM A182."
+      },
+      {
+        "q": "How much does a 60 mm duplex round bar weigh?",
+        "a": "About 22 kg per metre. Duplex is slightly lighter than 304."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "The UNS number, diameter, surface, length, quantity, the liquid with its temperature, and any extra tests. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "Duplex round bar is best ordered by UNS number: S32205 for 2205 (1.4462), S32750 for super duplex 2507. 1.4462 is not a super duplex. With at least 450 MPa yield strength, a 2205 shaft can be about a fifth thinner than one in 316 for the same twist, but it bends more. For thick bars, order test S6 of ASTM A479."
   },
   {
     "S.No": "14",
@@ -339,21 +489,46 @@
     "Category": "SS Round Bars",
     "Product Name": "17-4 PH Stainless Steel Round Bar",
     "URL Slug": "17-4-ph-stainless-steel-round-bar",
-    "Meta Title (<=60 chars)": "17-4 PH SS Round Bar Manufacturer | Sakshi Forge",
-    "Meta Description (<=160 chars)": "UNS S17400 (630) precipitation-hardened SS round bars. High strength up to 1310 MPa. Aerospace & oil & gas grade. Mumbai.",
-    "H1 Tag": "17-4 PH Stainless Steel Round Bar - Precipitation Hardened",
-    "Primary Keyword": "17-4 PH stainless steel round bar manufacturer",
-    "Secondary Keywords (3-5)": "UNS S17400 bar, 630 SS bar, precipitation hardened bar, 1.4542 round bar India",
-    "Target Industries": "Aerospace | Defence | Oil & Gas | Medical | Nuclear",
-    "Key Specs": "Grade: UNS S17400 | UTS: 930-1310 MPa | H900-H1150 | Dia: 10-300mm | Std: ASTM A564",
+    "Meta Title (<=60 chars)": "17-4 PH Round Bar Supplier India | A564 Type 630, H900–H1150",
+    "Meta Description (<=160 chars)": "17-4 PH round bar to ASTM A564 Type 630: buy it annealed or aged, ageing table H900 to H1150, load of a 25 mm bar, and the hardness test trap.",
+    "H1 Tag": "17-4 PH Round Bar (S17400, Type 630): Condition, Ageing and Checks",
+    "Primary Keyword": "17-4 PH round bar supplier in India",
+    "Secondary Keywords (3-5)": "17-4PH stainless steel round bar, ASTM A564 Type 630 bar, UNS S17400 bar, 1.4542 round bar, 17-4 PH H1150 bar",
+    "Key Specs": "Specification | Value\nProduct | 17-4 PH round bar\nStandard | ASTM A564 Type 630\nNumbers | UNS S17400; EN 1.4542\nCopper | 3–5%, the element that hardens it\nConditions | A (solution annealed), H900 to H1150, H1150-M\nYield strength | 725 MPa (H1150) to 1170 MPa (H900), minimum in AMS 5604\nUpper temperature | About 315 °C (ASTM A564)\nDiameter | 10 to 300 mm\nCertificate | EN 10204 3.1 with heat treatment and hardness; PMI on every length",
     "Schema Type": "Product",
-    "Internal Links": "'17-4 PH Steel Flange' -> https://steelmanufacturer.in/17-4-ph-steel-flange/\n'17 4 PH Pipe Fittings' -> https://steelmanufacturer.in/17-4-ph-pipe-fittings/\n'17 4 PH Stainless Steel Seamless Pipe' -> https://steelmanufacturer.in/17-4-ph-stainless-steel-seamless-pipe/\n'17 4 PH Steel Coil' -> https://steelmanufacturer.in/17-4-ph-steel-coil/",
-    "CTA": "Send Inquiry",
-    "Product Description": "17-4 PH Stainless Steel Round Bar are precision engineered round bars manufactured for demanding industrial environments. They offer dependable performance, excellent dimensional accuracy and long service life. Suitable for oil & gas, chemical processing, power generation, food processing, marine, pharmaceutical and engineering industries. Available in various sizes, schedules, finishes and specifications with custom manufacturing on request.",
-    "Key Features": "High strength; Corrosion resistance; Accurate dimensions; Durable finish; Custom sizes available",
-    "Applications": "Oil & Gas, Chemical, Petrochemical, Power Plants, Marine, Food Processing, Pharma, Engineering",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/17-4 PH Stainless Steel Round Bar.webp"
+    "Internal Links": "'17-4 PH Steel Flange' -> https://steelmanufacturer.in/17-4-ph-steel-flange/\n'17-4 PH Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/17-4-ph-seamless-pipe/\n'Duplex Steel Round Bar' -> https://steelmanufacturer.in/duplex-steel-round-bar/\n'Stainless Steel Round Bar' -> https://steelmanufacturer.in/stainless-steel-round-bar/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "17-4 PH round bar gives a stainless shaft the strength of a hardened alloy steel after one short furnace step. Sakshi Forge, Mumbai, supplies it to ASTM A564 Type 630, solution annealed or aged, with the condition, the ageing temperature and the hardness on the EN 10204 3.1 certificate.",
+    "Key Features": "Condition A for machining or aged for direct use; Ageing temperature stated on the certificate; Hardness reported with the condition; Copper content checked by PMI on every length",
+    "Applications": "Shafts and gears, High-strength fasteners, Oilfield valve parts, Chemical process equipment, Aircraft fittings, Surgical tools",
+    "Image": "/17-4 PH Stainless Steel Round Bar.webp",
+    "FAQs": [
+      {
+        "q": "What is the difference between 17-4 PH and Type 630?",
+        "a": "None. Type 630, UNS S17400 and 1.4542 are other names for the same steel. ASTM A564 lists it as Type 630."
+      },
+      {
+        "q": "Should I buy 17-4 PH bar in condition A or H1150?",
+        "a": "Condition A if you will machine a lot and can age the part afterwards. H1150 or H1075 if the part should be ready to use after light machining."
+      },
+      {
+        "q": "How hard is 17-4 PH round bar?",
+        "a": "28 to 37 HRC at H1150 and 40 to 47 HRC at H900 (AMS 5604). Condition A is typically at 36 HRC, so hardness alone does not prove that the bar was aged."
+      },
+      {
+        "q": "Is 17-4 PH good for sea water?",
+        "a": "Not for parts that stand in it. Carpenter rates it \"restricted\" there. Duplex bar is the better choice."
+      },
+      {
+        "q": "Can 17-4 PH round bar be welded?",
+        "a": "Yes, but the weld zone needs a new heat treatment to get its strength back. Ask your welding engineer before you order."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "Condition with its H-number, diameter with tolerance, length, quantity and the hardness limits, if any. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "17-4 PH round bar is ordered to ASTM A564 Type 630 with a condition. Condition A is for machining and must be aged afterwards. H1150 gives at least 725 MPa yield strength, H900 at least 1170 MPa (AMS 5604). Read the ageing temperature on the certificate: condition A and H1075 both measure about 36 HRC."
   },
   {
     "S.No": "17",
@@ -507,42 +682,88 @@
     "Category": "SS Fittings",
     "Product Name": "Stainless Steel U Clamp",
     "URL Slug": "stainless-steel-u-clamp",
-    "Meta Title (<=60 chars)": "SS U Clamp Manufacturer Mumbai | Pipe Support Clamp",
-    "Meta Description (<=160 chars)": "Heavy-duty SS 304/316 U clamps for pipe support & cable management. Sakshi Forge Mumbai - bulk supplier.",
-    "H1 Tag": "Stainless Steel U Clamp - Pipe Support | Mumbai",
-    "Primary Keyword": "SS U clamp manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "SS pipe clamp, stainless U-bolt clamp, tube clamp SS, 316 pipe support clamp India",
-    "Target Industries": "Oil & Gas | Chemical | Construction | Marine | Structural",
-    "Key Specs": "Material: SS 304/316 | Pipe Size: 1/2\"-8\" | Type: Single/Double Bolt | Finish: Polished",
+    "Meta Title (<=60 chars)": "SS U Clamp Supplier India | 304, 316 U Bolts for Pipe",
+    "Meta Description (<=160 chars)": "Stainless steel U clamps and U bolts in 304 and 316 for 1/2 to 8 inch pipe: rod and hole distance by pipe size, clamps per 100 m, order line, checks.",
+    "H1 Tag": "Stainless Steel U Clamps and U Bolts for Pipe, 304 and 316",
+    "Primary Keyword": "SS U clamp supplier in India",
+    "Secondary Keywords (3-5)": "stainless steel U clamp, SS U bolt, U clamp for pipe, 316 U bolt, pipe U clamp with saddle, U clamp size chart",
+    "Key Specs": "Specification | Value\nProduct | U clamp or U bolt with nuts; with washers and saddle plate on order\nGrades | 304, 316\nPipe size | 1/2 to 8 inch\nRod | M8 to M20, by pipe size\nFinish | Polished\nCertificate | EN 10204 3.1, traced to the heat number; PMI check\nState in the order | Pipe outside, rod, inside width and height, thread length, nuts, saddle",
     "Schema Type": "Product",
-    "Internal Links": "SS Pipe Fittings | SS Elbow",
-    "CTA": "Send Inquiry",
-    "Product Description": "Stainless Steel U Clamp are industrial pipe fittings manufactured for demanding industrial environments. They offer dependable performance, excellent dimensional accuracy and long service life. Suitable for oil & gas, chemical processing, power generation, food processing, marine, pharmaceutical and engineering industries. Available in various sizes, schedules, finishes and specifications with custom manufacturing on request.",
-    "Key Features": "High strength; Corrosion resistance; Accurate dimensions; Durable finish; Custom sizes available",
-    "Applications": "Oil & Gas, Chemical, Petrochemical, Power Plants, Marine, Food Processing, Pharma, Engineering",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/Stainless Steel U Clamp.webp"
+    "Internal Links": "'Stainless Steel Fasteners' -> https://steelmanufacturer.in/stainless-steel-fasteners/\n'316 Stainless Steel Fasteners' -> https://steelmanufacturer.in/316-stainless-steel-fasteners/\n'Stainless Steel Pipes' -> https://steelmanufacturer.in/stainless-steel-pipes/\n'Pipe Schedule Chart' -> https://steelmanufacturer.in/pipe-schedule-chart/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "A U clamp holds a pipe on its beam and keeps it in line. Sakshi Forge, Mumbai, supplies U clamps in 304 and 316 for pipes from 1/2 to 8 inch, with nuts, washers and saddle plates. This page gives rod and hole distance by pipe size and the number of clamps for 100 m of line.",
+    "Key Features": "Sizes named by the pipe, 1/2 to 8 inch; 304 or 316 with a heat-number certificate; Nuts, washers and saddle plate on order; Special widths and heights to your drawing",
+    "Applications": "Pipe racks, Pump rooms, Utility lines, Food and pharma plants, Coastal and marine piping, Railings and frames",
+    "Image": "/Stainless Steel U Clamp.webp",
+    "FAQs": [
+      {
+        "q": "What size U clamp do I need for a 2-inch pipe?",
+        "a": "The pipe measures 60.3 mm outside. ISO 24200 gives an M10 rod and 80 mm between the two holes for it."
+      },
+      {
+        "q": "Is a U clamp the same as a U bolt?",
+        "a": "In daily use, yes. Some buyers say U clamp when a saddle plate is part of the set, so write what must come with it."
+      },
+      {
+        "q": "How far apart should U clamps be?",
+        "a": "One at every support. For a water line in 2-inch steel pipe that is at most 3.0 m, and for 4-inch pipe 4.3 m (ASME B31.1, listed by Wermac)."
+      },
+      {
+        "q": "304 or 316 for a U clamp?",
+        "a": "304 indoors, 316 near the sea and in chemical plants. The thin threaded rod rusts through sooner than the pipe."
+      },
+      {
+        "q": "Should a U clamp be tight on the pipe?",
+        "a": "On most lines no. A gap of up to 3 mm lets the pipe move when it warms up. Lock the nuts with a second nut."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "Pipe outside diameter, rod, inside width and height, grade, what comes with it and the number of sets. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "Order U clamps by the real pipe diameter: a 2-inch pipe is 60.3 mm and usually takes an M10 rod with 80 mm between the holes. Most lines need a small gap, not a tight clamp. 100 m of 2-inch water pipe need 35 clamps. 304 is for indoors, 316 for salt air and chemicals."
   },
   {
     "S.No": "25",
     "Category": "SS Fittings",
     "Product Name": "Stainless Steel Pipe Fittings",
     "URL Slug": "stainless-steel-pipe-fittings",
-    "Meta Title (<=60 chars)": "SS Pipe Fittings Manufacturer Mumbai | All Grades",
-    "Meta Description (<=160 chars)": "Complete buttweld SS pipe fittings in all grades. ASME B16.9. Sakshi Forge Mumbai one-stop supplier.",
-    "H1 Tag": "Stainless Steel Pipe Fittings - All Grades | Mumbai",
-    "Primary Keyword": "SS pipe fittings manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "buttweld SS fittings, ASME B16.9 fittings, stainless pipe fittings India, SS reducing fittings",
-    "Target Industries": "Oil & Gas | Chemical | Power | Petrochemical | Pharma",
-    "Key Specs": "Grades: 304/316/321/347/310/Duplex | Std: ASME B16.9/MSS SP-43 | Size: 1/2\"-24\"",
+    "Meta Title (<=60 chars)": "Stainless Steel Pipe Fittings Supplier | Match Grade to Pipe",
+    "Meta Description (<=160 chars)": "Match SS pipe fittings to your pipe: the A403 or A815 stamp for 304, 316, 310S, 321, 347, 904L and duplex, plus three grades with no stamp at all.",
+    "H1 Tag": "Stainless Steel Pipe Fittings by Grade: Which Stamp Fits Your Pipe?",
+    "Primary Keyword": "stainless steel pipe fittings supplier",
+    "Secondary Keywords (3-5)": "SS pipe fittings, ASTM A403 WP321 fittings, 310S pipe fittings, 347 pipe fittings, 904L pipe fittings, 17-4 PH fittings",
+    "Key Specs": "Specification | Value\nProduct | Stainless steel pipe fittings, butt weld\nShapes | Elbows, tees, reducers, caps, stub ends\nSizes | ASME B16.9; light walls also MSS SP-43\n304, 316, 310S, 321, 347, 904L | ASTM A403, stamp WP + grade\nDuplex 2205 and 2507 | ASTM A815, stamp WPS32205, WPS32750\nNo fitting grade | 316Ti, plain 310, 17-4 PH\nMade as | S seamless; W, WX or WU welded\nCertificate | EN 10204 3.1, traced to the heat number; PMI check\nState in the order | Type, grade with letter, NPS, schedule, pieces",
     "Schema Type": "Product",
-    "Internal Links": "SS Flanges | SS Seamless Pipe | SS Forged Fittings",
-    "CTA": "Get a Quote",
-    "Product Description": "Stainless Steel Pipe Fittings are industrial pipe fittings manufactured for demanding industrial environments. They offer dependable performance, excellent dimensional accuracy and long service life. Suitable for oil & gas, chemical processing, power generation, food processing, marine, pharmaceutical and engineering industries. Available in various sizes, schedules, finishes and specifications with custom manufacturing on request.",
-    "Key Features": "High strength; Corrosion resistance; Accurate dimensions; Durable finish; Custom sizes available",
-    "Applications": "Oil & Gas, Chemical, Petrochemical, Power Plants, Marine, Food Processing, Pharma, Engineering",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/Stainless Steel Pipe Fittings.webp"
+    "Internal Links": "'304 Stainless Steel Pipe Fittings' -> https://steelmanufacturer.in/304-stainless-steel-pipe-fittings/\n'316 Stainless Steel Pipe Fittings' -> https://steelmanufacturer.in/316-stainless-steel-pipe-fittings/\n'Duplex Pipe Fittings' -> https://steelmanufacturer.in/duplex-pipe-fittings/\n'Buttweld Pipe Fittings' -> https://steelmanufacturer.in/buttweld-fittings/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "Sakshi Forge, Mumbai, supplies stainless steel pipe fittings in the grade of your pipe: 304, 316, 310S, 321, 347, 904L and duplex. This page shows which stamp belongs to which pipe, what an analyser should read, and which grades have no butt weld fitting at all.",
+    "Key Features": "One enquiry for a plant with several grades; Every stamp and analyser reading explained; Seamless or welded, as your specification says; EN 10204 3.1 certificate for every heat",
+    "Applications": "Chemical plants, Power plants, Food and dairy lines, Oil and gas, Water treatment",
+    "Image": "/Stainless Steel Pipe Fittings.webp",
+    "FAQs": [
+      {
+        "q": "What are the main types of stainless steel pipe fittings?",
+        "a": "Butt weld fittings to ASME B16.9 (elbows, tees, reducers, caps, stub ends), forged socket weld and threaded fittings to ASME B16.11, and light butt weld fittings to MSS SP-43."
+      },
+      {
+        "q": "What does WP mean on a fitting?",
+        "a": "It is the first part of the grade in ASTM A403 and A815. WP321 is the butt weld fitting for TP321 pipe. The letter after it, S, W, WX or WU, says how the fitting was made and tested."
+      },
+      {
+        "q": "Can I use a 316L fitting on a 304L pipe?",
+        "a": "It is done, but ask your designer first. The joint is only as good as the weaker side, and the drawing and the certificates must show the change."
+      },
+      {
+        "q": "Do 321 and 347 fittings look different from 304?",
+        "a": "No. Only an analyser or the certificate shows the titanium or the niobium. Keep each grade in its own marked box."
+      },
+      {
+        "q": "Can one enquiry cover several grades?",
+        "a": "Yes. Use one row per grade and size, with the schedule and the pieces. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "A stainless butt weld fitting carries the grade of its pipe with WP in front: TP321 pipe takes WP321. ASTM A403 covers 304, 316, 310S, 321, 347 and 904L, ASTM A815 covers duplex. There is no butt weld fitting grade for 316Ti, plain 310 or 17-4 PH, whatever a price list says."
   },
   {
     "S.No": "26",
@@ -616,21 +837,46 @@
     "Category": "SS Fittings",
     "Product Name": "316 Stainless Steel Pipe Fittings",
     "URL Slug": "316-stainless-steel-pipe-fittings",
-    "Meta Title (<=60 chars)": "316 SS Pipe Fittings Manufacturer Mumbai | Marine Grade",
-    "Meta Description (<=160 chars)": "Marine-grade SS 316 ASME B16.9 buttweld fittings. Mo content for chloride resistance. Sakshi Forge Mumbai.",
-    "H1 Tag": "316 Stainless Steel Pipe Fittings - ASME B16.9",
-    "Primary Keyword": "316 SS pipe fittings manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "SS 316 elbow fittings, 316 tee fitting, ASTM A403 WP316, 1.4401 pipe fittings India",
-    "Target Industries": "Marine | Chemical | Oil & Gas | Pharma | Offshore",
-    "Key Specs": "Grade: 316 | Mo: 2-3% | Size: 1/2\"-24\" | Std: ASME B16.9/ASTM A403",
+    "Meta Title (<=60 chars)": "SS 316 & 316L Pipe Fittings Supplier | ASTM A403 WP316L",
+    "Meta Description (<=160 chars)": "SS 316L pipe fittings to ASTM A403 WP316L: when 316, 316H or 316Ti fits, why \"WP316Ti\" is not in the standard, salt limits and arrival checks.",
+    "H1 Tag": "SS 316 and 316L Pipe Fittings: ASTM A403 WP316, WP316L and the 316Ti Problem",
+    "Primary Keyword": "316L pipe fittings supplier",
+    "Secondary Keywords (3-5)": "SS 316 pipe fittings, ASTM A403 WP316L fittings, 316Ti pipe fittings, WP316 elbow and tee, 1.4404 pipe fittings",
+    "Key Specs": "Specification | Value\nProduct | SS 316 and 316L butt weld pipe fittings\nMaterial standard | ASTM A403: WP316, WP316L, WP316H\nSizes | ASME B16.9; light walls also MSS SP-43\nMolybdenum | 2–3%\nCarbon | 0.08% max (316); 0.030% max (316L)\nEN numbers | 1.4401 (316); 1.4404 (316L); 1.4571 (316Ti)\nPitting number (PRE) | 24 for 316, 316L and 316Ti\n316Ti | Not in ASTM A403; ask for EN 10253-4 or WP316L\nCertificate | EN 10204 3.1, traced to the heat number; PMI check",
     "Schema Type": "Product",
-    "Internal Links": "'316 Stainless Steel Pipe' -> https://steelmanufacturer.in/316-stainless-steel-pipe/\n'316L Stainless Steel Pipe Fittings' -> https://steelmanufacturer.in/316l-stainless-steel-pipe-fittings/\n'316 Stainless Steel Flange' -> https://steelmanufacturer.in/316-stainless-steel-flange/\n'304 Stainless Steel Pipe Fittings' -> https://steelmanufacturer.in/304-stainless-steel-pipe-fittings/",
-    "CTA": "Send Inquiry",
-    "Product Description": "316 Stainless Steel Pipe Fittings are manufactured to deliver dependable performance in demanding industrial environments. These products offer excellent dimensional accuracy, corrosion resistance and long service life. They are supplied in multiple schedules, sizes and finishes to suit fabrication, process industries, oil & gas, petrochemical, pharmaceutical, food processing and engineering applications.",
-    "Key Features": "High strength; Corrosion resistant; Precision manufactured; Multiple sizes; Custom specifications",
-    "Applications": "Oil & Gas, Petrochemical, Chemical Processing, Food Processing, Pharma, Marine, Engineering",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/316 Stainless Steel Pipe Fittings.webp"
+    "Internal Links": "'304 Stainless Steel Pipe Fittings' -> https://steelmanufacturer.in/304-stainless-steel-pipe-fittings/\n'Duplex Pipe Fittings' -> https://steelmanufacturer.in/duplex-pipe-fittings/\n'316 Stainless Steel Flange' -> https://steelmanufacturer.in/316-stainless-steel-flange/\n'316L Stainless Steel Pipe' -> https://steelmanufacturer.in/316l-stainless-steel-pipe/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "SS 316L fittings go into welded lines where 304 is not enough because of salt or mild acids. Sakshi Forge, Mumbai, supplies 316 and 316L elbows, tees, reducers, caps and stub ends to ASTM A403 and ASME B16.9, each heat with an EN 10204 3.1 certificate.",
+    "Key Features": "2–3% molybdenum against salt and mild acids; WP316L keeps the metal beside the weld resistant; WP316 and WP316L can be certified on one piece; Molybdenum checked by PMI",
+    "Applications": "Chemical plants, Pharmaceutical utilities, Food and beverage lines, Pulp and paper, Coastal plants",
+    "Image": "/316 Stainless Steel Pipe Fittings.webp",
+    "FAQs": [
+      {
+        "q": "What is the difference between WP316 and WP316L?",
+        "a": "Carbon. WP316L has 0.030% at most, WP316 up to 0.08%. Low carbon keeps the metal beside a weld resistant, so WP316L is the normal choice for welding."
+      },
+      {
+        "q": "Is ASTM A403 WP316Ti a real grade?",
+        "a": "No. The 2022 edition of ASTM A403 lists WP316, WP316L, WP316H, WP316N and WP316LN. For titanium steel ask for a fitting to EN 10253-4 in 1.4571, confirmed in writing by the maker."
+      },
+      {
+        "q": "What are 1.4401 and 1.4404?",
+        "a": "The European numbers for 316 and 316L. 316Ti is 1.4571."
+      },
+      {
+        "q": "Are 316 fittings good for seawater?",
+        "a": "Not in the splash zone or in warm seawater. The steel maker Outokumpu advises higher alloys there. Duplex 2205 or 2507 is the usual next step."
+      },
+      {
+        "q": "How do I tell 316 fittings from 304?",
+        "a": "Not by eye. An X-ray analyser shows 2 to 3% molybdenum in 316 and next to nothing in 304."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "Type of fitting, NPS, schedule, WP316 or WP316L with its letter, and the number of pieces. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "Order WP316L to ASTM A403 for welded 316 lines. WP316H is for hot design, and a WP316Ti fitting does not exist in the standard. The 316 family has a pitting number of about 24; above roughly 50 °C in salty water, or in the splash zone at sea, look at duplex fittings."
   },
   {
     "S.No": "29",
@@ -805,21 +1051,46 @@
     "Category": "SS Fittings",
     "Product Name": "Duplex Pipe Fittings",
     "URL Slug": "duplex-pipe-fittings",
-    "Meta Title (<=60 chars)": "Duplex Stainless Steel Pipe Fittings | 2205 & 2507",
-    "Meta Description (<=160 chars)": "Duplex & Super Duplex 2205/2507 pipe fittings for corrosive high-pressure service. Sakshi Forge Mumbai manufacturer.",
-    "H1 Tag": "Duplex Stainless Steel Pipe Fittings - 2205/2507",
-    "Primary Keyword": "duplex stainless steel pipe fittings manufacturer",
-    "Secondary Keywords (3-5)": "super duplex 2507 fittings, UNS S32750 fittings, duplex elbow, F53/F55 pipe fittings India",
-    "Target Industries": "Offshore | Oil & Gas | Chemical | Subsea | Desalination",
-    "Key Specs": "Grades: 2205 (S31803)/2507 (S32750) | PREN: 35-42 | Size: 1/2\"-24\" | Std: ASTM A815",
+    "Meta Title (<=60 chars)": "Duplex Pipe Fittings 2205, 2507 | ASTM A815 S32205, S32750",
+    "Meta Description (<=160 chars)": "Duplex 2205 and 2507 pipe fittings to ASTM A815: S31803 or S32205, what the HT-O stamp means, welding limits, an order line and arrival checks.",
+    "H1 Tag": "Duplex and Super Duplex Pipe Fittings: 2205, 2507 and S32760 to ASTM A815",
+    "Primary Keyword": "duplex pipe fittings supplier",
+    "Secondary Keywords (3-5)": "duplex 2205 pipe fittings, super duplex 2507 fittings, ASTM A815 S32205 fittings, S32750 elbow, S32760 fittings",
+    "Key Specs": "Specification | Value\nProduct | Duplex and super duplex butt weld pipe fittings\nMaterial standard | ASTM A815 (not A403)\nSizes | ASME B16.9\n2205 | WPS32205 or WPS31803; EN 1.4462\n2507 | WPS32750; EN 1.4410\nZeron 100 type | WPS32760; EN 1.4501\nPitting number (PRE) | 35 or more (2205); 42.5 or more (2507)\nLimit for long service | 280 °C (2205); 250 °C (2507)\nCertificate | EN 10204 3.1 with heat treatment; PMI check",
     "Schema Type": "Product",
-    "Internal Links": "Duplex 2205 Pipe Fittings | Duplex Flanges",
-    "CTA": "Get a Quote",
-    "Product Description": "Duplex Pipe Fittings are manufactured to deliver dependable performance in demanding industrial environments. These products offer excellent dimensional accuracy, corrosion resistance and long service life. They are supplied in multiple schedules, sizes and finishes to suit fabrication, process industries, oil & gas, petrochemical, pharmaceutical, food processing and engineering applications.",
-    "Key Features": "High strength; Corrosion resistant; Precision manufactured; Multiple sizes; Custom specifications",
-    "Applications": "Oil & Gas, Petrochemical, Chemical Processing, Food Processing, Pharma, Marine, Engineering",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/Duplex Pipe Fittings.webp"
+    "Internal Links": "'Duplex 2205 Flanges' -> https://steelmanufacturer.in/duplex-2205-f51-f60-flange/\n'Duplex 2205 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/duplex-2205-seamless-pipe/\n'Super Duplex 2507 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/super-duplex-2507-seamless-pipe/\n'316 Stainless Steel Pipe Fittings' -> https://steelmanufacturer.in/316-stainless-steel-pipe-fittings/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "Duplex fittings join high-strength duplex pipe for brine, seawater and chloride service. Sakshi Forge, Mumbai, supplies elbows, tees, reducers, caps and stub ends in 2205, 2507 and S32760 to ASTM A815 and ASME B16.9, with an EN 10204 3.1 certificate for every heat.",
+    "Key Features": "Stamped by S-number: S32205, S32750 or S32760; Yield strength well over twice that of 316L; Heat treatment stated on the certificate; Chromium and nickel checked by PMI",
+    "Applications": "Brine and seawater lines, Desalination plants, Offshore piping, Pulp and paper, Chemical plants with chlorides",
+    "Image": "/Duplex Pipe Fittings.webp",
+    "FAQs": [
+      {
+        "q": "Is ASTM A403 correct for duplex fittings?",
+        "a": "No. A403 is for austenitic steels such as 304 and 316. Duplex fittings follow ASTM A815, with a stamp such as WPS32205."
+      },
+      {
+        "q": "What is the difference between S31803 and S32205?",
+        "a": "Both are called 2205. S32205 has a higher minimum for chromium, molybdenum and nitrogen, so its resistance is more certain. Name the one your specification asks for."
+      },
+      {
+        "q": "Can duplex and 316L be welded together?",
+        "a": "It is possible with a suitable filler and an approved welding procedure. Ask your welding engineer first, because the 316L side stays the weaker one."
+      },
+      {
+        "q": "How hot can a duplex fitting run?",
+        "a": "For long service the pipe maker Alleima gives 280 °C for 2205 and 250 °C for 2507. Above that the steel slowly turns brittle."
+      },
+      {
+        "q": "What does S32760 stand for?",
+        "a": "A super duplex steel with 0.5 to 1% tungsten and some copper, known by the trade name Zeron 100. Use it when the pipe is S32760."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "Type, NPS, schedule, S-number with its letter, HT-O accepted or not, and the pieces. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "Duplex butt weld fittings are ordered to ASTM A815 by S-number: S32205 or S31803 for 2205, S32750 for 2507. A certificate that says A403 is wrong. A stamp HT-O means that a welded fitting got no heat treatment after it was made, so say on the order whether you accept that."
   },
   {
     "S.No": "38",
@@ -889,21 +1160,46 @@
     "Category": "SS Shims",
     "Product Name": "Stainless Steel Shims",
     "URL Slug": "stainless-steel-shims",
-    "Meta Title (<=60 chars)": "SS Shims Manufacturer Mumbai | 304 & 316 Shim Stock",
-    "Meta Description (<=160 chars)": "Precision SS shims in 304 & 316 grades. Rolls and pre-cut sizes. Sakshi Forge Mumbai - industrial shim supplier.",
-    "H1 Tag": "Stainless Steel Shims - 304 & 316 | Mumbai Supplier",
-    "Primary Keyword": "stainless steel shims manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "SS shim stock, stainless shim roll, 316 shim, precision thin SS sheet, feeler gauge SS India",
-    "Target Industries": "Precision Engineering | Automotive | Aerospace | Industrial Maintenance",
-    "Key Specs": "Grades: 304/316 | Thickness: 0.025-3mm | Width: up to 1000mm | Finish: 2B/BA",
+    "Meta Title (<=60 chars)": "Stainless Steel Shims Supplier India | 304, 316 Shim Strip",
+    "Meta Description (<=160 chars)": "Stainless steel shims and shim strip in 304, 316, 302 and 409M: how to build a gap, thickness tolerance to ISO 9445-1, weight per roll, order line.",
+    "H1 Tag": "Stainless Steel Shims and Shim Strip: Thickness, Tolerance and Grade",
+    "Primary Keyword": "stainless steel shims supplier in India",
+    "Secondary Keywords (3-5)": "SS shim sheet, 304 stainless steel shim, 316 shim strip, 302 shim, 409M shim, metal shims for machine alignment",
+    "Key Specs": "Specification | Value\nProduct | Stainless steel shims and shim strip\nGrades | 304, 304L, 316, 316L, 316Ti, 302, 409M\nThickness | 0.025 to 3 mm\nWidth | Up to 1000 mm\nTolerance | ISO 9445-1: normal, fine (F) or precision (P)\nCondition | Annealed, or hard rolled to ASTM A666\nForm | Rolls, cut strips, or slotted pieces to your drawing\nCertificate | EN 10204 3.1, traced to the heat number; PMI check\nState in the order | Grade, thickness, width, tolerance class, soft or hard, quantity",
     "Schema Type": "Product",
-    "Internal Links": "'304 Stainless Steel Shims' -> https://steelmanufacturer.in/304-stainless-steel-shims/\n'316 Stainless Steel Shims' -> https://steelmanufacturer.in/316-stainless-steel-shims/\n'Stainless Steel Bright Seamless Tubes' -> https://steelmanufacturer.in/ss-bright-seamless-tubes/\n'Stainless Steel Decorative Sheets' -> https://steelmanufacturer.in/stainless-steel-decorative-sheets/",
-    "CTA": "Request Quote",
-    "Product Description": "Stainless Steel Shims are precision manufactured using quality raw materials to provide superior strength, corrosion resistance and long-term reliability. Suitable for oil & gas, chemical processing, marine, pharmaceutical, food processing, engineering and fabrication industries.",
-    "Key Features": "Excellent corrosion resistance; Precision engineered; Durable finish; High strength; Custom sizes",
-    "Applications": "Oil & Gas, Chemical Processing, Marine, Pharmaceutical, Food Processing, Engineering, Construction",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/shims.webp"
+    "Internal Links": "'Stainless Steel Coil' -> https://steelmanufacturer.in/stainless-steel-coil/\n'Sheets, Plates & Coils' -> https://steelmanufacturer.in/sheets-plates-coils/\n'304 Stainless Steel Fasteners' -> https://steelmanufacturer.in/304-stainless-steel-fasteners/\n'Stainless Steel Round Bar' -> https://steelmanufacturer.in/stainless-steel-round-bar/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "A shim fills the last tenth of a millimetre under a motor, a pump or a bearing block. Sakshi Forge, Mumbai, supplies stainless shims as rolls, strips and cut pieces from 0.025 to 3 mm, with an EN 10204 3.1 certificate for every heat.",
+    "Key Features": "Thickness from 0.025 to 3 mm; Tolerance class named on the order, not guessed; Rolls, strips or slotted pieces; 304 for indoors, 316 for salt air",
+    "Applications": "Motor and pump alignment, Bearing blocks, Press tools and dies, Valve seats, Spacers in gearboxes, Flat springs and clips",
+    "Image": "/shims.webp",
+    "FAQs": [
+      {
+        "q": "What are stainless steel shims used for?",
+        "a": "To fill small gaps so that machines stand level and parts sit in the right place: under motor feet, behind bearings and in press tools."
+      },
+      {
+        "q": "Why stainless steel and not brass or mild steel?",
+        "a": "Mild steel rusts under a damp machine foot, and rust changes the thickness. Brass is softer. Stainless keeps its size in both cases."
+      },
+      {
+        "q": "What is the tolerance of a 0.5 mm shim?",
+        "a": "For strip under 125 mm wide, ISO 9445-1 allows ±0.030 mm in the normal class, ±0.020 mm in fine and ±0.014 mm in precision."
+      },
+      {
+        "q": "Is SS 303 available as a shim?",
+        "a": "We do not advise it. 303 is a bar steel for turned parts, and ASTM A240 does not list it as sheet or strip. Take 304 or 302."
+      },
+      {
+        "q": "Are stainless shims magnetic?",
+        "a": "Annealed 304 and 316 are practically not. Hard-rolled 304 pulls a magnet a little, and 409M sticks firmly."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "Grade, thickness, width, tolerance class and metres, or a drawing with the number of pieces. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "Most stainless shims are annealed 304 strip, and 316 where there is salt. Six thicknesses from 0.05 to 2.00 mm build every gap up to 1.80 mm with four pieces or fewer. A normal 0.10 mm shim may be 0.01 mm off; order ISO 9445-1 class F or P if that is too much. 303 is not a sheet grade."
   },
   {
     "S.No": "42",
@@ -2042,21 +2338,46 @@
     "Category": "SS Coil",
     "Product Name": "Stainless Steel Coil",
     "URL Slug": "stainless-steel-coil",
-    "Meta Title (<=60 chars)": "SS Coil Manufacturer Mumbai | All Grades CR/HR",
-    "Meta Description (<=160 chars)": "Cold-rolled & hot-rolled SS coils in all grades from Sakshi Forge Mumbai. Custom widths & gauges. MTC provided.",
-    "H1 Tag": "Stainless Steel Coil - All Grades | Mumbai Supplier",
-    "Primary Keyword": "stainless steel coil manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "SS cold rolled coil, 304 SS coil, 316 HR coil, stainless steel strip India",
-    "Target Industries": "Automotive | Architecture | Kitchenware | Fabrication | Chemical",
-    "Key Specs": "Grades: All | Width: up to 1500mm | Thickness: 0.3-6mm | Finish: 2B/BA/No.4/Mirror",
+    "Meta Title (<=60 chars)": "Stainless Steel Coil Supplier India | 304, 316L, 347, 904L",
+    "Meta Description (<=160 chars)": "Stainless steel coil and strip in 304, 316L, 316Ti, 310S, 321, 347, 904L and duplex: metres per tonne, coil diameter, thickness tolerance, order line.",
+    "H1 Tag": "Stainless Steel Coil and Strip: Grades, Metres per Tonne and Order Checks",
+    "Primary Keyword": "stainless steel coil supplier in India",
+    "Secondary Keywords (3-5)": "SS 316L coil, SS 904L coil, SS 347 strip coil, SS 310S coil, duplex 2205 coil, 17-4 PH strip",
+    "Key Specs": "Specification | Value\nProduct | Stainless steel coil and strip, cold rolled or hot rolled\nGrades | 304, 304L, 316, 316L, 316Ti, 310S, 321, 347, 904L, 2205, 2507, 17-4 PH\nStandards | ASTM A240; ASTM A693 for 17-4 PH\nThickness | 0.3 to 6 mm, depending on the grade\nWidth | Up to 1500 mm, depending on the grade; narrow strip to order\nFinish | No. 1, 2B, BA, No. 4 or mirror\nInside diameter | 508 or 610 mm: state it in the order\nCertificate | EN 10204 3.1, traced to the heat number; PMI check\nState in the order | Grade, thickness, width, finish, edge, bore, heaviest coil, tonnes",
     "Schema Type": "Product",
-    "Internal Links": "'SS 304 Stainless Steel Coil' -> https://steelmanufacturer.in/ss-304-stainless-steel-coil/\n'SS 316 Stainless Steel Coil' -> https://steelmanufacturer.in/ss-316-stainless-steel-coil/\n'SS 316L Stainless Steel Coil' -> https://steelmanufacturer.in/ss-316l-stainless-steel-coil/\n'SS 904L Stainless Steel Coil' -> https://steelmanufacturer.in/ss-904l-stainless-steel-coil/",
-    "CTA": "Get a Quote",
-    "Product Description": "Stainless Steel Coil are manufactured using quality raw materials to deliver excellent durability, corrosion resistance and dimensional accuracy. Suitable for demanding industries including oil & gas, chemical processing, power generation, fabrication and infrastructure.",
-    "Key Features": "High strength; Corrosion resistant; Precision engineered; Custom sizes; Quality tested",
-    "Applications": "Oil & Gas, Petrochemical, Chemical, Marine, Power, Engineering, Construction",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/Stainless Steel Coil.webp"
+    "Internal Links": "'Sheets, Plates & Coils' -> https://steelmanufacturer.in/sheets-plates-coils/\n'Stainless Steel Shims' -> https://steelmanufacturer.in/stainless-steel-shims/\n'Stainless Steel Decorative Sheet' -> https://steelmanufacturer.in/stainless-steel-decorative-sheet/\n'Stainless Steel Round Bar' -> https://steelmanufacturer.in/stainless-steel-round-bar/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "Stainless coil feeds presses, tube mills, slitting lines and kitchens. Sakshi Forge, Mumbai, supplies coil and strip from 304 to super duplex to ASTM A240, with an EN 10204 3.1 certificate for every heat. This page has the numbers that decide an order: metres per tonne, coil diameter and thickness tolerance.",
+    "Key Features": "Common, heat-resistant, acid-resistant and duplex grades; Full-width coil or narrow strip; Heat number on the tag matches the certificate; Alloy checked by PMI",
+    "Applications": "Kitchen equipment and tanks, Tube mills, Pressed and formed parts, Exhaust and heat shields, Expansion joints, Cladding",
+    "Image": "/Stainless Steel Coil.webp",
+    "FAQs": [
+      {
+        "q": "What is the difference between coil, strip and sheet?",
+        "a": "Sheet is flat and cut to length. Coil is the same steel left on the roll. Cold-rolled material narrower than 600 mm is called strip in ASTM A480."
+      },
+      {
+        "q": "How do I calculate the length of a stainless steel coil?",
+        "a": "Metres per tonne = 1,000,000 ÷ (width × thickness × 7.93), with both sizes in millimetres. A 1.0 mm × 1250 mm coil gives about 101 metres per tonne."
+      },
+      {
+        "q": "Which standard covers SS 347 coil and strip?",
+        "a": "ASTM A240, grade 347, UNS S34700. The European number is 1.4550. The niobium must be at least ten times the carbon."
+      },
+      {
+        "q": "Is SS 904L available as coil?",
+        "a": "Yes. Order it as UNS N08904 (1.4539) to ASTM A240, in 0.3 to 4 mm thickness."
+      },
+      {
+        "q": "What is the usual inside diameter of a coil?",
+        "a": "508 mm and 610 mm are the usual bores. Check your decoiler and write the one you need in the order."
+      },
+      {
+        "q": "What do you need for a coil quotation?",
+        "a": "Grade, thickness, width, finish, edge, bore, the heaviest coil you can lift and the total weight. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "Stainless coil is ordered to ASTM A240 with grade, thickness, width, finish, edge, bore and maximum coil weight. One tonne of 1.5 mm × 1250 mm coil in 304 is 67 metres long. SS 347 strip is the choice for welded parts that run hot and later get wet. 17-4 PH strip follows ASTM A693, not A240."
   },
   {
     "S.No": "75",
@@ -3494,21 +3815,46 @@
     "Category": "Seamless Pipes",
     "Product Name": "310S Stainless Steel Seamless Pipe",
     "URL Slug": "310s-stainless-steel-seamless-pipe",
-    "Meta Title (<=60 chars)": "310S SS Seamless Pipe Manufacturer | Low Carbon Heat",
-    "Meta Description (<=160 chars)": "Low-carbon 310S seamless pipes for continuous oxidising high-temperature service. Sakshi Forge Mumbai.",
-    "H1 Tag": "310S Stainless Steel Seamless Pipe - Oxidation Grade",
-    "Primary Keyword": "310S SS seamless pipe manufacturer",
-    "Secondary Keywords (3-5)": "ASTM A312 TP310S seamless pipe, 310S low carbon pipe, 1.4845 seamless pipe India",
-    "Target Industries": "Furnaces | Incinerators | Chemical | Cryogenic | Power",
-    "Key Specs": "Grade: 310S | C <=0.08% | OD: 1/2\"-24\" | Std: ASTM A312 | Temp: up to 1050C continuous",
+    "Meta Title (<=60 chars)": "310S Seamless Pipe, SS 310 | ASTM A312 TP310S, TP310H",
+    "Meta Description (<=160 chars)": "SS 310S seamless pipe to ASTM A312 TP310S or TP310H: why plain TP310 is not in the standard, heat limits in air and steam, weights, RFQ line.",
+    "H1 Tag": "SS 310 and 310S Seamless Pipe: ASTM A312 TP310S, TP310H and Heat Limits",
+    "Primary Keyword": "310S seamless pipe supplier",
+    "Secondary Keywords (3-5)": "SS 310 seamless pipe, ASTM A312 TP310S pipe, TP310H pipe, 1.4845 pipe, SS 310S pipe weight",
+    "Key Specs": "Specification | Value\nProduct | SS 310 / 310S seamless pipe\nPipe standard | ASTM A312, grade TP310S or TP310H\nNumbers | UNS S31008, S31009 (H); EN 1.4845\nChromium, nickel | 24–26%, 19–22%\nCarbon | 0.08% max (S); 0.04–0.10% (H)\nStrength, minimum | 515 MPa tensile, 205 MPa yield\nHighest temperature | About 1050 °C in dry air (guidance figure)\nWeight | NPS 2 Sch 40S 5.5 kg/m; NPS 4 Sch 40S 16.3 kg/m\nCertificate | EN 10204 3.1, traced to the heat number; PMI on every length\nState in the order | TP310S or TP310H, NPS, schedule, metres, lengths, ends",
     "Schema Type": "Product",
-    "Internal Links": "'310S Stainless Steel Pipe Fittings' -> https://steelmanufacturer.in/310s-stainless-steel-pipe-fittings/\n'SS 310S Flange' -> https://steelmanufacturer.in/flanges/ss-310s-flange/\n'310 Stainless Steel Seamless Pipe' -> https://steelmanufacturer.in/310-stainless-steel-seamless-pipe/\n'310S Stainless Steel Round Bar' -> https://steelmanufacturer.in/310s-stainless-steel-round-bar/",
-    "CTA": "Send Inquiry",
-    "Product Description": "310S Stainless Steel Seamless Pipe are precision manufactured using quality raw materials to provide superior strength, corrosion resistance and long-term reliability. Suitable for oil & gas, chemical processing, marine, pharmaceutical, food processing, engineering and fabrication industries.",
-    "Key Features": "Excellent corrosion resistance; Precision engineered; Durable finish; High strength; Custom sizes",
-    "Applications": "Oil & Gas, Chemical Processing, Marine, Pharmaceutical, Food Processing, Engineering, Construction",
-    "Standards": "ASTM / ASME / EN / DIN (as applicable)",
-    "Image": "/flanges_pipes.webp"
+    "Internal Links": "'SS 310S Flange' -> https://steelmanufacturer.in/flanges/ss-310s-flange/\n'SS 321 Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/ss-321-seamless-pipe/\n'SS 347H Seamless Pipe' -> https://steelmanufacturer.in/seamless-pipes/ss-347h-seamless-pipe/\n'310 Stainless Steel Round Bar' -> https://steelmanufacturer.in/310-stainless-steel-round-bar/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "SS 310S is the pipe for hot, dry gas. It has about 25% chromium and 20% nickel, so it can run some 250 °C hotter in air than 304H before the scale breaks away. Sakshi Forge supplies SS 310 and 310S seamless pipe to ASTM A312 with an EN 10204 3.1 certificate for every heat.",
+    "Key Features": "Works in dry air up to about 1050 °C; TP310S for furnace and gas lines, TP310H for creep design; Strong against nitrogen and low-oxygen gas; Chromium and nickel checked by PMI on every length",
+    "Applications": "Furnace gas lines, Heat treatment equipment, Heat exchangers, Steam boiler parts, Thermowells",
+    "Image": "/ss-310s-seamless-pipe.webp",
+    "FAQs": [
+      {
+        "q": "Is SS 310 the same as 310S?",
+        "a": "Nearly. Both have about 25% chromium and 20% nickel. 310S has 0.08% carbon at most, plain 310 up to 0.25%. For pipe, ASTM A312 lists 310S and 310H only."
+      },
+      {
+        "q": "What is the EN number of 310S pipe?",
+        "a": "1.4845. The UNS number is S31008, and S31009 for 310H."
+      },
+      {
+        "q": "Which is better for hot lines, 304H or 310S?",
+        "a": "It depends on the pressure. Between 600 and 750 °C, 304H holds more load. 310S resists scaling to a much higher temperature: about 1050 °C in air against 800 °C."
+      },
+      {
+        "q": "Does 310S pipe need heat treatment after welding?",
+        "a": "Often not, because the line gets hot in service anyway. If the code asks for it, a solution anneal at 1050 to 1150 °C is the best choice."
+      },
+      {
+        "q": "What does a 6 m length of NPS 4 Sch 40S weigh in 310S?",
+        "a": "About 98 kg: 16.3 kg per metre times 6. The real weight differs a little, because the wall may vary within its tolerance."
+      },
+      {
+        "q": "What do you need for a 310S pipe quotation?",
+        "a": "The grade with its letter, NPS, schedule, metres, lengths and ends, plus the highest temperature and the gas inside. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "SS 310 pipe is ordered to ASTM A312 as TP310S or TP310H; plain TP310 is not in the standard. It resists scaling up to about 1050 °C in dry air and less in steam. It holds little load when hot: at 800 °C the average breaking stress after 100,000 hours is 7 MPa, so send temperature and pressure with the enquiry."
   },
   {
     "S.No": "121",
@@ -4444,20 +4790,18 @@
     "Category": "Fasteners",
     "Product Name": "Inconel 601 Fasteners",
     "URL Slug": "inconel-601-fasteners",
-    "Meta Title (<=60 chars)": "Inconel 601 Fasteners Manufacturer Mumbai | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality Inconel 601 fasteners (bolts, nuts, washers, studs) from Sakshi Forge Mumbai. Superior corrosion resistance, custom sizing, MTC provided.",
-    "H1 Tag": "Inconel 601 Fasteners - High Performance Alloy | Mumbai",
-    "Primary Keyword": "inconel 601 fasteners manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "Inconel 601 bolts, Inconel 601 nuts, Inconel 601 stud bolts, Inconel 601 washers, Inconel 601 fasteners price",
-    "Target Industries": "Petrochemical Processing | Incinerators | Gas Turbines | Thermal Processing",
-    "Key Specs": "Grade: Inconel 601 (UNS N06601) | Bolts/Nuts/Washers/Studs | Std: ASTM B166",
+    "Meta Title (<=60 chars)": "Inconel 601 Fasteners Supplier India | Furnace Bolts, Studs",
+    "Meta Description (<=160 chars)": "Inconel 601 bolts, studs and nuts for furnaces: 601, 600, 800H or 310S, annealed or solution treated, why hot joints work loose, order line, checks.",
+    "H1 Tag": "Inconel 601 Fasteners: Bolts, Studs and Nuts for Furnaces",
+    "Primary Keyword": "Inconel 601 fasteners supplier in India",
+    "Secondary Keywords (3-5)": "Inconel 601 bolts, Inconel 601 stud bolts, N06601 bolts, furnace bolts, high temperature bolts, 2.4851 fasteners",
+    "Key Specs": "Specification | Value\nProducts | Hex bolts, stud bolts, nuts, washers\nMaterial | UNS N06601, W.Nr. 2.4851\nNickel, chromium | 58–63%, 21–25%\nAluminium | 1.0–1.7%\nBar standard | ASTM B166\nCondition | Annealed below 540 °C; solution treated above it\nResists scale to | About 1200 °C\nCertificate | EN 10204 3.1, traced to the heat number; PMI check\nState in the order | Heat treatment, thread, length, nuts, gas, metal temperature",
     "Schema Type": "Product",
-    "Internal Links": "'Inconel 601 Flange' -> https://steelmanufacturer.in/flanges/inconel-601-flange/\n'Inconel 600 Fasteners' -> https://steelmanufacturer.in/inconel-600-fasteners/\n'Inconel 625 Fasteners' -> https://steelmanufacturer.in/inconel-625-fasteners/\n'Incoloy 800H Fasteners' -> https://steelmanufacturer.in/incoloy-800h-fasteners/",
-    "CTA": "Request Quote",
-    "Product Description": "Inconel 601 Fasteners are alloyed with aluminum to provide outstanding resistance to high-temperature oxidation and spalling, even under severe thermal cycling conditions.",
-    "Key Features": "Outstanding corrosion resistance; High tensile strength; Precision thread matching; Certified raw materials; Custom specifications",
-    "Applications": "Offshore drilling, chemical reactors, marine hardware, aerospace joints, industrial furnace structures, pharmaceutical processing piping.",
-    "Standards": "ASTM / ASME / DIN / ISO / EN",
+    "Internal Links": "'Inconel 601 Flange' -> https://steelmanufacturer.in/flanges/inconel-601-flange/\n'Inconel 600 Fasteners' -> https://steelmanufacturer.in/inconel-600-fasteners/\n'Incoloy 800H Fasteners' -> https://steelmanufacturer.in/incoloy-800h-fasteners/\n'310 Stainless Steel Round Bar' -> https://steelmanufacturer.in/310-stainless-steel-round-bar/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "Furnace bolts fail in three ways: they scale away, they stretch, or they work loose. Inconel 601 was made against the first one. Sakshi Forge, Mumbai, supplies 601 bolts, studs and nuts from ASTM B166 bar. This page also covers the other two: which heat treatment to order and why hot joints loosen.",
+    "Key Features": "Made for hot air with many heating cycles; Annealed or solution treated, named on the certificate; Studs with matching nuts and washers; Chromium checked by alloy test",
+    "Applications": "Heat treatment furnaces, Burner and duct joints, Radiant tubes, Baskets and fixtures, Kiln parts",
     "Hero Sub-Headline": "Premium Inconel 601 alloy fasteners designed for extreme temperature and highly corrosive industrial environments.",
     "3 Hero Key Feature Bullets": "Outstanding resistance to corrosion\nHigh tensile and yield strength\nPrecision manufactured to ASTM/ASME standards",
     "Trust Badges (copy Remax style)": "ISO Quality | MTC EN10204 3.1 | Fast Delivery | Custom Sizes",
@@ -4491,7 +4835,34 @@
     "FAQ 4 A": "Yes, we offer PTFE (Teflon), Hot Dip Galvanizing, Zinc plating, and Cadmium plating for Inconel 601 fasteners.",
     "CTA Button 1 Text": "Request a Quote",
     "CTA Button 2 Text": "Download Catalog",
-    "Image": "/Inconel 601 Fasteners.webp"
+    "Image": "/Inconel 601 Fasteners.webp",
+    "FAQs": [
+      {
+        "q": "What temperature can Inconel 601 bolts take?",
+        "a": "They resist scale up to about 1200 °C. The load they carry falls long before that, so ask for a creep calculation above 540 °C."
+      },
+      {
+        "q": "Inconel 600 or 601 for furnace bolts?",
+        "a": "601 in hot air with many heating cycles. 600 in gas that adds carbon: in the same test it gained 2.78 mg/cm², and 601 gained 3.67."
+      },
+      {
+        "q": "Should 601 bolts be annealed or solution treated?",
+        "a": "Annealed for service below about 540 °C, solution treated above it. Special Metals gives this rule for the alloy."
+      },
+      {
+        "q": "Which standard covers Inconel 601 bolts?",
+        "a": "Bar to ASTM B166, UNS N06601. ASTM A193 does not list the alloy."
+      },
+      {
+        "q": "Are 601 bolts better than 310S bolts?",
+        "a": "In air above 1050 °C, yes. 310S is rated to 1050 °C in air (Outokumpu), 601 to about 1200 °C."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "Bolt type, thread, length, quantity, the gas and the metal temperature. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "Inconel 601 bolts are for hot air with many heating cycles; the alloy resists scale to about 1200 °C. Order annealed bar for service below 540 °C and solution-treated bar above it. In a 310S joint the flange grows more than the 601 bolt and stretches it, so check the nuts after the first cooling."
   },
   {
     "S.No": "143",
@@ -4712,22 +5083,20 @@
   {
     "S.No": "146",
     "Category": "Fasteners",
-    "Product Name": "Incoloy 800H Fasteners",
+    "Product Name": "Incoloy 800 and 800H Fasteners",
     "URL Slug": "incoloy-800h-fasteners",
-    "Meta Title (<=60 chars)": "Incoloy 800H Fasteners Manufacturer Mumbai | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality Incoloy 800H fasteners (bolts, nuts, washers, studs) from Sakshi Forge Mumbai. Superior corrosion resistance, custom sizing, MTC provided.",
-    "H1 Tag": "Incoloy 800H Fasteners - High Performance Alloy | Mumbai",
-    "Primary Keyword": "incoloy 800h fasteners manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "Incoloy 800H bolts, Incoloy 800H nuts, Incoloy 800H stud bolts, Incoloy 800H washers, Incoloy 800H fasteners price",
-    "Target Industries": "Petrochemical Refineries | Power Plant Piping | Reformer Tubes",
-    "Key Specs": "Grade: Incoloy 800H (UNS N08810) | Bolts/Nuts/Washers/Studs | Std: ASTM B408",
+    "Meta Title (<=60 chars)": "Incoloy 800 and 800H Fasteners Supplier India | Bolts, Studs",
+    "Meta Description (<=160 chars)": "Incoloy 800 and 800H bolts, studs and nuts: which one for which temperature, the load a stud still holds at 650 to 870 °C, order line, checks on arrival.",
+    "H1 Tag": "Incoloy 800 and 800H Fasteners: Bolts, Studs and Nuts for Hot Joints",
+    "Primary Keyword": "Incoloy 800H fasteners supplier in India",
+    "Secondary Keywords (3-5)": "Incoloy 800 fasteners, Incoloy 800 bolts, 800H stud bolts, N08810 bolts, N08800 fasteners, 800HT bolts",
+    "Key Specs": "Specification | Value\nProducts | Hex bolts, stud bolts, nuts, washers\nIncoloy 800 | UNS N08800, W.Nr. 1.4876\nIncoloy 800H | UNS N08810, W.Nr. 1.4958\nBar standard | ASTM B408\nCarbon | 0.10% max in 800; 0.05–0.10% in 800H\nGrain size of 800H | ASTM No. 5 or coarser\nAnnealing of 800H | About 1150 °C\nCertificate | EN 10204 3.1, traced to the heat number; PMI check\nState in the order | UNS number, annealing, grain size, thread, length, nuts, metal temperature",
     "Schema Type": "Product",
-    "Internal Links": "'Incoloy 800H Flange' -> https://steelmanufacturer.in/flanges/incoloy-800h-flange/\n'Incoloy 800HT Flange' -> https://steelmanufacturer.in/flanges/incoloy-800ht-flange/\n'Inconel 600 Fasteners' -> https://steelmanufacturer.in/inconel-600-fasteners/\n'Inconel 601 Fasteners' -> https://steelmanufacturer.in/inconel-601-fasteners/",
-    "CTA": "Request Quote",
-    "Product Description": "Incoloy 800H Fasteners feature controlled carbon and grain size to deliver significantly higher creep and rupture strength than standard Incoloy 800 in high-temperature environments.",
-    "Key Features": "Outstanding corrosion resistance; High tensile strength; Precision thread matching; Certified raw materials; Custom specifications",
-    "Applications": "Offshore drilling, chemical reactors, marine hardware, aerospace joints, industrial furnace structures, pharmaceutical processing piping.",
-    "Standards": "ASTM / ASME / DIN / ISO / EN",
+    "Internal Links": "'Incoloy 800H Flange' -> https://steelmanufacturer.in/flanges/incoloy-800h-flange/\n'Inconel 601 Fasteners' -> https://steelmanufacturer.in/inconel-601-fasteners/\n'Inconel 600 Fasteners' -> https://steelmanufacturer.in/inconel-600-fasteners/\n'Stainless Steel Fasteners' -> https://steelmanufacturer.in/stainless-steel-fasteners/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "In a reformer, a cracking furnace or a hot duct the bolt must hold for years at red heat. Sakshi Forge, Mumbai, supplies bolts, studs and nuts in Incoloy 800 and 800H from ASTM B408 bar. This page shows when plain 800 is enough and how much load an 800H stud still carries when it is hot.",
+    "Key Features": "800 and 800H kept apart by certificate, not by looks; Carbon, grain size and annealing on request in the 3.1 certificate; Studs with matching nuts and washers; Metric or inch threads",
+    "Applications": "Reformer and cracking furnaces, Radiant tubes and muffles, Hot flanges, Steam superheaters, Furnace fixtures",
     "Hero Sub-Headline": "Premium Incoloy 800H alloy fasteners designed for extreme temperature and highly corrosive industrial environments.",
     "3 Hero Key Feature Bullets": "Outstanding resistance to corrosion\nHigh tensile and yield strength\nPrecision manufactured to ASTM/ASME standards",
     "Trust Badges (copy Remax style)": "ISO Quality | MTC EN10204 3.1 | Fast Delivery | Custom Sizes",
@@ -4761,7 +5130,34 @@
     "FAQ 4 A": "Yes, we offer PTFE (Teflon), Hot Dip Galvanizing, Zinc plating, and Cadmium plating for Incoloy 800H fasteners.",
     "CTA Button 1 Text": "Request a Quote",
     "CTA Button 2 Text": "Download Catalog",
-    "Image": "/ncoloy 800H Fasteners.webp"
+    "Image": "/ncoloy 800H Fasteners.webp",
+    "FAQs": [
+      {
+        "q": "What is the difference between Incoloy 800 and 800H bolts?",
+        "a": "Carbon, grain size and annealing. 800H holds 0.05–0.10% carbon, has coarse grains and is annealed at about 1150 °C, so it creeps less above 600 °C."
+      },
+      {
+        "q": "Up to which temperature can Incoloy 800H bolts be used?",
+        "a": "ASME allows 800H up to 982 °C in pressure vessels, but the load must be small there. At 870 °C a steady 2.7 kN breaks an M16 stud after 100,000 hours."
+      },
+      {
+        "q": "Which standard covers Incoloy 800H bolts?",
+        "a": "Bar to ASTM B408, UNS N08810. ASTM A193 lists no 800H, so write the annealing temperature and the grain size on the order."
+      },
+      {
+        "q": "Can 800H bolts replace 800 bolts?",
+        "a": "In a hot joint yes. In a cold joint check the strength first, because plain 800 is the stronger one at room temperature."
+      },
+      {
+        "q": "Can an analyser tell 800 from 800H?",
+        "a": "No. Nickel, chromium and iron are the same. Only the carbon, the grain size and the annealing on the certificate show it."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "Alloy with UNS number, bolt type, thread, length, quantity and the metal temperature. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "Use Incoloy 800 bolts below about 600 °C and 800H bolts above it. An M16 stud in 800H breaks at 84 kN when cold, but at 705 °C a steady 8.6 kN breaks it after 100,000 hours. Order bar to ASTM B408 with UNS number, annealing temperature and grain size. An analyser cannot tell the two alloys apart."
   },
   {
     "S.No": "147",
@@ -5009,22 +5405,20 @@
   {
     "S.No": "150",
     "Category": "Fasteners",
-    "Product Name": "Nickel 200 Fasteners",
+    "Product Name": "Nickel 200 and 201 Fasteners",
     "URL Slug": "nickel-200-fasteners",
-    "Meta Title (<=60 chars)": "Nickel 200 Fasteners Manufacturer Mumbai | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality Nickel 200 fasteners (bolts, nuts, washers, studs) from Sakshi Forge Mumbai. Superior corrosion resistance, custom sizing, MTC provided.",
-    "H1 Tag": "Nickel 200 Fasteners - High Performance Alloy | Mumbai",
-    "Primary Keyword": "nickel 200 fasteners manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "Nickel 200 bolts, Nickel 200 nuts, Nickel 200 stud bolts, Nickel 200 washers, Nickel 200 fasteners price",
-    "Target Industries": "Caustic Evaporators | Synthetic Fibers | Soap Manufacture | Aerospace",
-    "Key Specs": "Grade: Nickel 200 (UNS N02200) | Bolts/Nuts/Washers/Studs | Std: ASTM B160",
+    "Meta Title (<=60 chars)": "Nickel 200 Fasteners Supplier India | Nickel 201 Bolts",
+    "Meta Description (<=160 chars)": "Nickel 200 and 201 bolts, nuts and studs for caustic soda: annealed or cold drawn, load in kN by size, life in hot caustic, order line and checks.",
+    "H1 Tag": "Nickel 200 and 201 Fasteners: Bolts, Nuts and Studs for Caustic Soda",
+    "Primary Keyword": "Nickel 200 fasteners supplier in India",
+    "Secondary Keywords (3-5)": "nickel 201 fasteners, nickel bolts, nickel 200 stud bolts, N02200 bolts, N02201 bolts, pure nickel nuts",
+    "Key Specs": "Specification | Value\nProducts | Hex bolts, stud bolts, nuts, washers\nNickel 200 | UNS N02200, W.Nr. 2.4060 / 2.4066; carbon 0.15% max\nNickel 201 | UNS N02201, W.Nr. 2.4061 / 2.4068; carbon 0.02% max\nNickel | 99.0% or more\nBar standard | ASTM B160\nCondition | Annealed or cold drawn: state it\nHighest temperature | 315 °C for 200; 677 °C for 201 (ASME VIII-1)\nCertificate | EN 10204 3.1, traced to the heat number; PMI check\nState in the order | UNS number, condition, minimum yield strength, thread, length, nuts",
     "Schema Type": "Product",
-    "Internal Links": "'Nickel 200 Flange' -> https://steelmanufacturer.in/flanges/nickel-200-flange/\n'Nickel 201 Fasteners' -> https://steelmanufacturer.in/nickel-201-fasteners/\n'Monel 400 Fasteners' -> https://steelmanufacturer.in/monel-400-fasteners/\n'Inconel 600 Fasteners' -> https://steelmanufacturer.in/inconel-600-fasteners/",
-    "CTA": "Request Quote",
-    "Product Description": "Nickel 200 Fasteners are made of commercially pure nickel, offering high thermal/electrical conductivity and excellent resistance to caustic alkalies, especially sodium hydroxide.",
-    "Key Features": "Outstanding corrosion resistance; High tensile strength; Precision thread matching; Certified raw materials; Custom specifications",
-    "Applications": "Offshore drilling, chemical reactors, marine hardware, aerospace joints, industrial furnace structures, pharmaceutical processing piping.",
-    "Standards": "ASTM / ASME / DIN / ISO / EN",
+    "Internal Links": "'Nickel 200 Flange' -> https://steelmanufacturer.in/flanges/nickel-200-flange/\n'Nickel 201 Flange' -> https://steelmanufacturer.in/flanges/nickel-201-flange/\n'Monel 400 Fasteners' -> https://steelmanufacturer.in/monel-400-fasteners/\n'Inconel 600 Fasteners' -> https://steelmanufacturer.in/inconel-600-fasteners/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "Pure nickel is the metal for caustic soda, and the bolts inside a caustic evaporator or tank must be nickel too. Sakshi Forge, Mumbai, supplies bolts, studs and nuts in Nickel 200 and Nickel 201. Pure nickel is soft, so this page shows how much load each size takes.",
+    "Key Features": "Nickel 200 or 201 with the carbon on the certificate; Annealed or cold-drawn bar, as your drawing asks; Studs with matching nuts and washers; Metric or inch threads",
+    "Applications": "Caustic soda evaporators, Storage tanks, Agitators and pumps, Heating elements, Food and fibre plants",
     "Hero Sub-Headline": "Premium Nickel 200 alloy fasteners designed for extreme temperature and highly corrosive industrial environments.",
     "3 Hero Key Feature Bullets": "Outstanding resistance to corrosion\nHigh tensile and yield strength\nPrecision manufactured to ASTM/ASME standards",
     "Trust Badges (copy Remax style)": "ISO Quality | MTC EN10204 3.1 | Fast Delivery | Custom Sizes",
@@ -5058,7 +5452,34 @@
     "FAQ 4 A": "Yes, we offer PTFE (Teflon), Hot Dip Galvanizing, Zinc plating, and Cadmium plating for Nickel 200 fasteners.",
     "CTA Button 1 Text": "Request a Quote",
     "CTA Button 2 Text": "Download Catalog",
-    "Image": "/Nickel 200 Fasteners.webp"
+    "Image": "/Nickel 200 Fasteners.webp",
+    "FAQs": [
+      {
+        "q": "Nickel 200 or Nickel 201 for bolts?",
+        "a": "200 up to 315 °C, 201 above that. 201 has only 0.02% carbon, so no graphite can form in it when it is hot."
+      },
+      {
+        "q": "How strong is a Nickel 200 bolt?",
+        "a": "Annealed bar yields at 105 MPa or more, cold-drawn bar at 275 MPa or more (Special Metals). An M16 bolt starts to stretch at 16 or 43 kN."
+      },
+      {
+        "q": "Are nickel bolts magnetic?",
+        "a": "Yes, at room temperature. Above 360 °C the effect disappears."
+      },
+      {
+        "q": "Which standard covers Nickel 200 bolts?",
+        "a": "Bar to ASTM B160, UNS N02200. Write the condition and the minimum strength on the order."
+      },
+      {
+        "q": "Are nickel-plated bolts the same?",
+        "a": "No. They are steel bolts with a thin nickel coat. Hot caustic reaches the steel at the first scratch."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "Alloy, bolt type, thread, length, quantity, and the strength and temperature of the caustic. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "Nickel 200 bolts belong where hot caustic soda touches the bolt itself. Cold-drawn bar takes more than twice the load of annealed bar: 43 against 16 kN for M16 before it stretches. Above 315 °C take Nickel 201. In 50% caustic at 130 °C an M16 bolt loses about 8% of its strength in ten years."
   },
   {
     "S.No": "151",
@@ -5117,22 +5538,20 @@
   {
     "S.No": "152",
     "Category": "Fasteners",
-    "Product Name": "Titanium Grade 2 Fasteners",
+    "Product Name": "Titanium Fasteners",
     "URL Slug": "titanium-grade-2-fasteners",
-    "Meta Title (<=60 chars)": "Titanium Grade 2 Fasteners Mumbai | Sakshi Forge",
-    "Meta Description (<=160 chars)": "Buy high quality Titanium Grade 2 fasteners (bolts, nuts, washers, studs) from Sakshi Forge Mumbai. Superior corrosion resistance, custom sizing, MTC provided.",
-    "H1 Tag": "Titanium Grade 2 Fasteners - High Performance Alloy | Mumbai",
-    "Primary Keyword": "titanium grade 2 fasteners manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "Titanium Grade 2 bolts, Titanium Grade 2 nuts, Titanium Grade 2 stud bolts, Titanium Grade 2 washers, Titanium Grade 2 fasteners price",
-    "Target Industries": "Desalination | Marine | Chemical Processing | Chlor-Alkali",
-    "Key Specs": "Grade: Titanium Grade 2 (UNS R50400) | Bolts/Nuts/Washers/Studs | Std: ASTM F468",
+    "Meta Title (<=60 chars)": "Titanium Fasteners Supplier India | Grade 2, Grade 5 Bolts",
+    "Meta Description (<=160 chars)": "Titanium bolts, studs and nuts in Grade 2 and Grade 5: strength next to A4-70 stainless, stuck threads, steel beside titanium, order line and checks.",
+    "H1 Tag": "Titanium Fasteners: Grade 2 and Grade 5 Bolts, Studs and Nuts",
+    "Primary Keyword": "titanium fasteners supplier in India",
+    "Secondary Keywords (3-5)": "titanium grade 2 fasteners, titanium grade 5 fasteners, titanium bolts, titanium stud bolts, Ti-6Al-4V bolts, R50400 bolts",
+    "Key Specs": "Specification | Value\nProducts | Hex bolts, stud bolts, nuts, washers\nGrade 2 | UNS R50400, pure titanium; 345 MPa tensile, min\nGrade 5 | UNS R56400, Ti-6Al-4V, W.Nr. 3.7164 / 3.7165; 895 MPa tensile, min\nBolts, inch sizes | ASTM F468\nNuts, inch sizes | ASTM F467\nBar for studs | ASTM B348\nDensity | 4.51 g/cm³ (Grade 2), 4.43 g/cm³ (Grade 5)\nCertificate | EN 10204 3.1, traced to the heat number; PMI check\nState in the order | Grade, standard, thread, length, nuts, fluid, temperature",
     "Schema Type": "Product",
-    "Internal Links": "'Titanium Grade 2 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-2-flange/\n'Titanium Grade 5 Fasteners' -> https://steelmanufacturer.in/titanium-grade-5-fasteners/\n'Inconel 625 Fasteners' -> https://steelmanufacturer.in/inconel-625-fasteners/\n'Hastelloy C276 Fasteners' -> https://steelmanufacturer.in/hastelloy-c276-fasteners/",
-    "CTA": "Request Quote",
-    "Product Description": "Titanium Grade 2 Fasteners are commercially pure titanium fasteners offering an outstanding strength-to-weight ratio, high ductility, and extreme resistance to corrosion in seawater.",
-    "Key Features": "Outstanding corrosion resistance; High tensile strength; Precision thread matching; Certified raw materials; Custom specifications",
-    "Applications": "Offshore drilling, chemical reactors, marine hardware, aerospace joints, industrial furnace structures, pharmaceutical processing piping.",
-    "Standards": "ASTM / ASME / DIN / ISO / EN",
+    "Internal Links": "'Titanium Grade 2 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-2-flange/\n'Titanium Grade 5 Flange' -> https://steelmanufacturer.in/flanges/titanium-grade-5-flange/\n'Hastelloy C276 Fasteners' -> https://steelmanufacturer.in/hastelloy-c276-fasteners/\n'Inconel 625 Fasteners' -> https://steelmanufacturer.in/inconel-625-fasteners/",
+    "CTA": "Request Price & Specs",
+    "Product Description": "Titanium bolts are light and do not rust in sea water or wet chlorine. But the two common grades are very different: Grade 5 is stronger than a normal stainless bolt, Grade 2 is weaker. Sakshi Forge, Mumbai, supplies both. This page helps you choose and shows how to keep the threads from seizing.",
+    "Key Features": "Grade 2 for corrosion, Grade 5 for strength; Grade proved by alloy test; Studs with matching nuts and washers; Inch bolts to ASTM F468, metric studs from ASTM B348 bar",
+    "Applications": "Bleaching and chlorine plants, Sea water systems, Titanium heat exchangers and flanges, Light machine parts, Plating lines",
     "Hero Sub-Headline": "Premium Titanium Grade 2 alloy fasteners designed for extreme temperature and highly corrosive industrial environments.",
     "3 Hero Key Feature Bullets": "Outstanding resistance to corrosion\nHigh tensile and yield strength\nPrecision manufactured to ASTM/ASME standards",
     "Trust Badges (copy Remax style)": "ISO Quality | MTC EN10204 3.1 | Fast Delivery | Custom Sizes",
@@ -5167,7 +5586,33 @@
     "CTA Button 1 Text": "Request a Quote",
     "CTA Button 2 Text": "Download Catalog",
     "Image": "/Titanium Grade 2 Fasteners.webp",
-    "Meta Title": "Titanium Grade 2 Fasteners Mumbai | Sakshi Forge"
+    "FAQs": [
+      {
+        "q": "Which is stronger, titanium Grade 2 or Grade 5?",
+        "a": "Grade 5. Its minimum tensile strength is 895 MPa, against 345 MPa for Grade 2."
+      },
+      {
+        "q": "Can titanium bolts replace A4-70 stainless bolts?",
+        "a": "Grade 5 bolts of the same size can take the load. Grade 2 bolts cannot: they break at about half the load."
+      },
+      {
+        "q": "Why do titanium nuts seize?",
+        "a": "The dry surfaces weld together when the nut is turned fast. Use anti-seize paste and turn slowly by hand."
+      },
+      {
+        "q": "Do titanium bolts make steel rust?",
+        "a": "Where the joint is wet, yes: the steel beside them rusts faster. A few titanium bolts in a big steel part do little harm."
+      },
+      {
+        "q": "Which standards cover titanium bolts?",
+        "a": "ASTM F468 for bolts and studs from 1/4 to 1-1/2 inch, ASTM F467 for nuts and ASTM B348 for bar."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "Grade, bolt type, thread, length, quantity, and the fluid if the bolt gets wet. We quote within 30 minutes of a complete enquiry, 24×7."
+      }
+    ],
+    "TL;DR": "Grade 5 titanium bolts are for strength, Grade 2 bolts for corrosion. An M16 bolt breaks at 54 kN in Grade 2, 110 kN in A4-70 stainless and 140 kN in Grade 5. Use anti-seize paste, because titanium threads weld together. Never use titanium in dry chlorine gas. Inch bolts follow ASTM F468."
   },
   {
     "S.No": "153",
@@ -6886,54 +7331,50 @@
   },
   {
     "S.No": "203",
-    "Product Name": "SMS Unions & Dairy Couplings",
+    "Product Name": "SMS and DIN Dairy Unions",
     "Category": "SMS Unions & Dairy Couplings",
     "URL Slug": "dairy-fittings/sms-unions",
-    "Meta Title": "SMS Unions & Dairy Couplings Manufacturer | Sakshi Forge",
-    "Meta Description": "Sakshi Forge: SMS Unions & Dairy Couplings manufacturer in Mumbai, India. SMS 1145, EN 10204 3.1 MTC, PMI tested. 30-minute quote turnaround.",
-    "H1 Tag": "SMS Unions & Dairy Couplings Manufacturer & Supplier in India - Sakshi Forge, Mumbai",
-    "Robots": "index, follow",
-    "Sitemap priority": "0.7",
-    "Changefreq": "monthly",
-    "Breadcrumb trail": "Home > Dairy & Sanitary Fittings > SMS Unions & Dairy Couplings",
-    "Schema on page": "Product + BreadcrumbList + FAQPage",
-    "Primary Keyword": "SMS union manufacturer",
-    "Secondary Keywords (3-5)": "SMS 1145 union supplier India, dairy coupling Mumbai",
-    "Product Description": "Sakshi Forge is a sms unions & dairy couplings manufacturer and supplier based in Mumbai, India, producing 304, 316L to SMS 1145, DIN 11851. Our range covers 1/2\" to 8\", supplied with EN 10204 3.1 mill test certificates, PMI verification and full dimensional reports. Typical applications include dairy & beverage line connections. Material is dispatched from Mumbai, and the dispatch date and transit are confirmed in writing on the quotation. Send your requirement through the quote form - we respond with a firm quotation within 30 minutes.",
-    "TL;DR": "SMS Unions & Dairy Couplings: manufactured by Sakshi Forge, Mumbai in 304 and more, sizes 1/2\" to 8\", per SMS 1145. EN 10204 3.1 MTC + PMI standard. Quote within 30 minutes: send your RFQ through the quote form.",
-    "H2 Outline": "1. What is SMS Unions & Dairy Couplings? (definition + where it's used - 120w)\n2. SMS Unions & Dairy Couplings Specifications ( the spec table)\n3. Grades & Chemical Composition (per-grade table: C, Cr, Ni, Mo %)\n4. Size Range & Dimensional Standards\n5. Manufacturing Process & Quality Testing at Sakshi Forge\n6. Applications by Industry (H3 per industry)\n7. Why Buy SMS Unions & Dairy Couplings from Sakshi Forge (MTC, PMI, 30-minute quote, export docs)\n8. Frequently Asked Questions (render FAQ Bank rows)\n9. Related Products (4 sibling links)",
-    "Key Specs": "Specification | Value\nProduct | SMS Unions & Dairy Couplings\nGrades / Materials | 304, 316L\nSize range | 1/2\" to 8\"\nStandards | SMS 1145, DIN 11851\nOrigin | Manufactured in Mumbai, India\nCertification | EN 10204 3.1 MTC traced to heat number, PMI on every length\nTesting | PMI on every length; internal Ra report per EP lot\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Dairy & beverage line connections",
-    "Internal Links Raw": "'Dairy & Sanitary Fittings' -> https://steelmanufacturer.in/dairy-fittings/\n'Tri-Clover (TC) Clamp Fittings' -> https://steelmanufacturer.in/dairy-fittings/tc-clamp-fittings/\n'Metal Weight Calculator' -> https://steelmanufacturer.in/weight-calculator/\n'Quality Assurance' -> https://steelmanufacturer.in/quality-assurance/",
+    "H1 Tag": "SMS Unions and DIN 11851 Dairy Couplings in Stainless Steel",
+    "Primary Keyword": "SMS union supplier in India",
+    "Secondary Keywords (3-5)": "stainless steel SMS union, SS union fitting, dairy union, DIN 11851 union, SMS 1145, IS 3382 milk pipe union",
+    "Product Description": "A dairy union lets you open a milk line by hand, clean it and close it again. Sakshi Forge, Mumbai, supplies stainless unions to SMS 1145 and DIN 11851, complete or as single parts. SMS, DIN and Indian standard unions do not fit together, so this page first helps you find out which one you have.",
+    "TL;DR": "SMS 1145, DIN 11851 and Indian standard IS 3382 unions look alike but do not screw together. SMS has a flat face and a square seal, DIN a cone and a rounded ring. An IS 3382 union for 50.8 mm tube has a 64.1 mm male thread. Always say whether you want the complete union or single parts.",
+    "Key Specs": "Specification | Value\nProduct | Dairy unions: complete, or male part, liner, nut and seal ring alone\nConnection | SMS 1145 or DIN 11851; IS 3382 on enquiry\nGrades | 304, 316L\nSize range | 1/2 to 8 inch\nTube ends | Weld ends\nInside surface | Polished; state an Ra limit if you need one\nCertificate | EN 10204 3.1, traced to the heat number; PMI check\nState in the order | Standard, size, tube outside and wall, grade, complete or parts, seal",
     "Image": "/Stainless Steel SMS Union.webp",
-    "Image Alt Texts": "Hero: 'SMS Unions & Dairy Couplings manufactured by Sakshi Forge Mumbai India'\n2: 'SMS Unions & Dairy Couplings - 304 supplied by Sakshi Forge'\n3: 'SMS Unions & Dairy Couplings dimensional inspection with EN 10204 3.1 MTC'\nFile names: sms-unions-&-dairy-couplings-manufacturer-india-1.webp, -2.webp, -3.webp",
     "FAQs": [
       {
-        "q": "What is the price of SMS Unions & Dairy Couplings in India?",
-        "a": "SMS Unions & Dairy Couplings pricing depends on grade, size, quantity and current raw-material (nickel/chrome) rates. Sakshi Forge quotes within 30 minutes with a validity window - send your size list and grade through the quote form for today's best ex-Mumbai price."
+        "q": "What is an SMS union?",
+        "a": "A threaded pipe joint for milk and food lines that opens by hand. SMS 1145 is a Swedish standard. The union has a male part, a liner, a nut and a square seal ring."
       },
       {
-        "q": "Which grades of SMS Unions & Dairy Couplings does Sakshi Forge manufacture?",
-        "a": "Sakshi Forge manufactures SMS Unions & Dairy Couplings in 304, 316L. Every heat is PMI-verified and shipped with EN 10204 3.1 mill test certificates traced to the heat number."
+        "q": "Can I join an SMS union to a DIN union?",
+        "a": "No. The threads, the sealing faces and the tube sizes differ. Use an adapter with an SMS end and a DIN end, and give the outside diameter of both tubes."
       },
       {
-        "q": "What size range is available for SMS Unions & Dairy Couplings?",
-        "a": "Standard range: 1/2\" to 8\". Non-standard sizes are produced to drawing - share your dimension sheet for a custom quotation."
+        "q": "Which tube fits a 2-inch SMS union?",
+        "a": "Tube with 51 mm outside diameter. A DN 50 union to DIN 11851 fits 53 mm tube."
       },
       {
-        "q": "Which standards do your SMS Unions & Dairy Couplings comply with?",
-        "a": "Sakshi Forge's SMS Unions & Dairy Couplings conform to SMS 1145, DIN 11851. Dimensional and material compliance is documented in the MTC supplied with every consignment."
+        "q": "Can I buy only the nut or the seal ring?",
+        "a": "Yes. Name the standard, the size and the part. For the seal also give the product, the highest temperature and the cleaning liquid."
       },
       {
-        "q": "What industries use SMS Unions & Dairy Couplings?",
-        "a": "Typical applications include Dairy & beverage line connections. Sakshi Forge has supplied to oil & gas, pharmaceutical, dairy, semiconductor and petrochemical clients across India."
+        "q": "304 or 316L for a dairy union?",
+        "a": "304 for milk, water and most drinks. 316L where salt, brine or strong acid cleaning reaches the joint."
       },
       {
-        "q": "What is the delivery time for SMS Unions & Dairy Couplings from Mumbai?",
-        "a": "Dispatch and transit are confirmed in writing with each quotation."
+        "q": "What do you need for a quotation?",
+        "a": "Standard, size, tube wall, grade, complete or parts, and the quantity. A photo of the open union helps. We quote within 30 minutes of a complete enquiry, 24×7."
       }
     ],
     "Secondary Keywords": "SMS 1145 union supplier India, dairy coupling Mumbai",
-    "Long-tail Keywords": "what is sms unions & dairy couplings; SMS union manufacturer price; SMS union manufacturer specification pdf"
+    "Long-tail Keywords": "what is sms unions & dairy couplings; SMS union manufacturer price; SMS union manufacturer specification pdf",
+    "Meta Title (<=60 chars)": "SMS Union Supplier India | SMS 1145 and DIN 11851 Unions",
+    "Meta Description (<=160 chars)": "Stainless steel SMS unions and DIN 11851 dairy couplings in 304 and 316L: tell the three union types apart, sizes in mm, spare parts, order lines.",
+    "Internal Links": "'Dairy & Sanitary Fittings' -> https://steelmanufacturer.in/dairy-fittings/\n'Electropolished Tri-Clover Clamp' -> https://steelmanufacturer.in/electropolished-pipe-fittings/electropolished-tri-clover-clamp/\n'Electropolished Tubes' -> https://steelmanufacturer.in/electropolished-tubes/\n'Stainless Steel Elbow' -> https://steelmanufacturer.in/stainless-steel-elbow/",
+    "Key Features": "SMS 1145 or DIN 11851, named on the quotation; Complete unions or single parts; 304 or 316L with a heat-number certificate; Seal material named on the quotation",
+    "Applications": "Milk and curd lines, Juice and beverage plants, Tank outlets, Pump connections, Cleaning lines",
+    "CTA": "Request Price & Specs"
   },
   {
     "S.No": "204",
@@ -6988,54 +7429,50 @@
   },
   {
     "S.No": "205",
-    "Product Name": "Stud Bolts (B7/B8/B8M)",
+    "Product Name": "Stud Bolts",
     "Category": "Stud Bolts (B7/B8/B8M)",
     "URL Slug": "fasteners/stud-bolts",
-    "Meta Title": "Stud Bolts (B7/B8/B8M) Manufacturer in India | Sakshi Forge",
-    "Meta Description": "Sakshi Forge: Stud Bolts (B7/B8/B8M) manufacturer in Mumbai, India. ASTM A193/A194/A320, EN 10204 3.1 MTC, PMI tested. 30-minute quote turnaround.",
-    "H1 Tag": "Stud Bolts (B7/B8/B8M) Manufacturer & Supplier in India - Sakshi Forge, Mumbai",
-    "Robots": "index, follow",
-    "Sitemap priority": "0.8",
-    "Changefreq": "monthly",
-    "Breadcrumb trail": "Home > Fasteners > Stud Bolts (B7/B8/B8M)",
-    "Schema on page": "Product + BreadcrumbList + FAQPage",
-    "Primary Keyword": "stud bolt manufacturer India",
-    "Secondary Keywords (3-5)": "A193 B7 stud supplier, B8M stud bolt with 2H nuts",
-    "Product Description": "Sakshi Forge is a stud bolts (b7/b8/b8m) manufacturer and supplier based in Mumbai, India, producing A193 B7, B8, B8M Cl.1/2 to ASTM A193/A194/A320, ASME B18.31.2. Our range covers 1/4\" to 4\"; M6-M100, supplied with EN 10204 3.1 mill test certificates, PMI verification and full dimensional reports. Typical applications include flange joint bolting in refineries & plants. Material is dispatched from Mumbai, and the dispatch date and transit are confirmed in writing on the quotation. Send your requirement through the quote form - we respond with a firm quotation within 30 minutes.",
-    "TL;DR": "Stud Bolts (B7/B8/B8M): manufactured by Sakshi Forge, Mumbai in A193 B7 and more, sizes 1/4\" to 4\", per ASTM A193/A194/A320. EN 10204 3.1 MTC + PMI standard. Quote within 30 minutes: send your RFQ through the quote form.",
-    "H2 Outline": "1. What is Stud Bolts (B7/B8/B8M)? (definition + where it's used - 120w)\n2. Stud Bolts (B7/B8/B8M) Specifications ( the spec table)\n3. Grades & Chemical Composition (per-grade table: C, Cr, Ni, Mo %)\n4. Size Range & Dimensional Standards\n5. Manufacturing Process & Quality Testing at Sakshi Forge\n6. Applications by Industry (H3 per industry)\n7. Why Buy Stud Bolts (B7/B8/B8M) from Sakshi Forge (MTC, PMI, 30-minute quote, export docs)\n8. Frequently Asked Questions (render FAQ Bank rows)\n9. Related Products (4 sibling links)",
-    "Key Specs": "Specification | Value\nProduct | Stud Bolts (B7/B8/B8M)\nGrades / Materials | A193 B7, B8, B8M Cl.1/2; A320 L7\nSize range | 1/4\" to 4\"; M6-M100\nStandards | ASTM A193/A194/A320, ASME B18.31.2\nOrigin | Manufactured in Mumbai, India\nCertification | EN 10204 3.1 MTC traced to heat number, PMI on every length\nTesting | PMI on every length; internal Ra report per EP lot\nSupply condition | Dispatch and transit confirmed in writing on the quotation\nKey applications | Flange joint bolting in refineries & plants",
-    "Internal Links Raw": "'Fasteners' -> https://steelmanufacturer.in/fasteners/\n'SS Hex Bolts & Nuts' -> https://steelmanufacturer.in/fasteners/ss-bolts-nuts/\n'Metal Weight Calculator' -> https://steelmanufacturer.in/weight-calculator/\n'Quality Assurance' -> https://steelmanufacturer.in/quality-assurance/",
+    "H1 Tag": "Stud Bolts: ASTM A193 B7, B7M, B16, B8, B8M and A320 L7",
+    "Primary Keyword": "stud bolts supplier in India",
+    "Secondary Keywords (3-5)": "ASTM A193 B7 stud bolts, B8M stud bolts, A320 L7 stud bolts, B7M studs, B16 stud bolt, SS stud bolts",
+    "Product Description": "A flange joint is only as good as its studs. Sakshi Forge, Mumbai, supplies stud bolts with nuts in B7, B7M, B16, L7, B8 and B8M for refineries, power stations and process plants. This page shows what each grade carries, when L7 must replace B7 and what to read on the certificate.",
+    "TL;DR": "B7 is the standard stud for steel flanges, L7 the one for cold lines, B16 for hot steam, B8 and B8M where the stud must not rust. A 3/4-inch B7 stud stretches from about 155 kN, a B8 Class 1 stud from 44 kN, so never swap them. ASTM A193 forbids coatings that were not ordered.",
+    "Key Specs": "Specification | Value\nProduct | Stud bolts, threaded over the full length, with heavy hex nuts\nAlloy steel | ASTM A193 B7, B7M, B16; ASTM A320 L7\nStainless steel | ASTM A193 B8 and B8M, Class 1 or Class 2\nNuts | ASTM A194 2H, 4 or 7, 8 or 8M, to suit the stud\nSize range | 1/4 to 4 inch; M6 to M100\nCoating | Plain; galvanised, zinc plated or PTFE only if ordered\nCertificate | EN 10204 3.1, traced to the heat number; PMI check\nState in the order | Standard, grade, class, thread, length, nuts, coating",
     "Image": "/Stainless Steel Fasteners.webp",
-    "Image Alt Texts": "Hero: 'Stud Bolts (B7/B8/B8M) manufactured by Sakshi Forge Mumbai India'\n2: 'Stud Bolts (B7/B8/B8M) - A193 B7 supplied by Sakshi Forge'\n3: 'Stud Bolts (B7/B8/B8M) dimensional inspection with EN 10204 3.1 MTC'\nFile names: stud-bolts-b7-b8-b8m-manufacturer-india-1.webp, -2.webp, -3.webp",
     "FAQs": [
       {
-        "q": "What is the price of Stud Bolts (B7/B8/B8M) in India?",
-        "a": "Stud Bolts (B7/B8/B8M) pricing depends on grade, size, quantity and current raw-material (nickel/chrome) rates. Sakshi Forge quotes within 30 minutes with a validity window - send your size list and grade through the quote form for today's best ex-Mumbai price."
+        "q": "What is an ASTM A193 B7 stud bolt?",
+        "a": "A fully threaded rod of chromium-molybdenum steel with a minimum tensile strength of 860 MPa up to 2-1/2 inch. It is the normal stud for steel flanges."
       },
       {
-        "q": "Which grades of Stud Bolts (B7/B8/B8M) does Sakshi Forge manufacture?",
-        "a": "Sakshi Forge manufactures Stud Bolts (B7/B8/B8M) in A193 B7, B8, B8M Cl.1/2; A320 L7. Every heat is PMI-verified and shipped with EN 10204 3.1 mill test certificates traced to the heat number."
+        "q": "What is the difference between B7 and L7?",
+        "a": "The impact test. L7 to ASTM A320 is tested at −101 °C. The minimum tensile strength is the same up to 2-1/2 inch."
       },
       {
-        "q": "What size range is available for Stud Bolts (B7/B8/B8M)?",
-        "a": "Standard range: 1/4\" to 4\"; M6-M100. Non-standard sizes are produced to drawing - share your dimension sheet for a custom quotation."
+        "q": "What is the difference between B7 and B7M?",
+        "a": "B7M is softer: 235 HBW at most and 690 MPa tensile, against 321 HBW and 860 MPa for B7."
       },
       {
-        "q": "Which standards do your Stud Bolts (B7/B8/B8M) comply with?",
-        "a": "Sakshi Forge's Stud Bolts (B7/B8/B8M) conform to ASTM A193/A194/A320, ASME B18.31.2. Dimensional and material compliance is documented in the MTC supplied with every consignment."
+        "q": "What is the difference between B8M Class 1 and Class 2?",
+        "a": "Class 2 is strain hardened. A 3/4-inch stud starts to stretch at 141 kN in Class 2 and at 44 kN in Class 1. Class 2 ends at 1-1/2 inch."
       },
       {
-        "q": "What industries use Stud Bolts (B7/B8/B8M)?",
-        "a": "Typical applications include Flange joint bolting in refineries & plants. Sakshi Forge has supplied to oil & gas, pharmaceutical, dairy, semiconductor and petrochemical clients across India."
+        "q": "How is the length of a stud bolt measured?",
+        "a": "From the first full thread to the last, without the pointed ends."
       },
       {
-        "q": "What is the delivery time for Stud Bolts (B7/B8/B8M) from Mumbai?",
-        "a": "Dispatch and transit are confirmed in writing with each quotation."
+        "q": "What do you need for a quotation?",
+        "a": "Grade, class, thread, length, nuts, coating and the number of sets. We quote within 30 minutes of a complete enquiry, 24×7."
       }
     ],
     "Secondary Keywords": "A193 B7 stud supplier, B8M stud bolt with 2H nuts",
-    "Long-tail Keywords": "what is stud bolts (b7/b8/b8m); stud bolt manufacturer India price; stud bolt manufacturer India specification pdf"
+    "Long-tail Keywords": "what is stud bolts (b7/b8/b8m); stud bolt manufacturer India price; stud bolt manufacturer India specification pdf",
+    "Meta Title (<=60 chars)": "Stud Bolts Supplier India | ASTM A193 B7, B8M, A320 L7",
+    "Meta Description (<=160 chars)": "Stud bolts in ASTM A193 B7, B7M, B16, B8, B8M and A320 L7: strength by grade, load in kN by size, B7 or L7, coatings, order lines, checks on arrival.",
+    "Internal Links": "'Flange Bolt Chart' -> https://steelmanufacturer.in/flange-bolt-chart/\n'Stainless Steel Fasteners' -> https://steelmanufacturer.in/stainless-steel-fasteners/\n'304 Stainless Steel Fasteners' -> https://steelmanufacturer.in/304-stainless-steel-fasteners/\n'316 Stainless Steel Fasteners' -> https://steelmanufacturer.in/316-stainless-steel-fasteners/",
+    "Key Features": "Alloy steel and stainless grades from one enquiry; Studs with matching heavy hex nuts; Class 1 or Class 2 named on the certificate; Impact test result with L7 studs",
+    "Applications": "Flange joints, Valves and pumps, Heat exchangers, Pressure vessels, Steam lines, Cold service lines",
+    "CTA": "Request Price & Specs"
   },
   {
     "S.No": "206",
@@ -11561,40 +11998,47 @@
     "Product Name": "Stainless Steel Decorative Sheet",
     "Category": "SS Decorative Sheet",
     "URL Slug": "stainless-steel-decorative-sheet",
-    "Meta Title": "Stainless Steel Decorative Sheet Manufacturer & Supplier",
-    "Meta Description": "Premium stainless steel decorative sheet manufactured as per international standards and available in multiple grades, sizes and finishes.",
-    "H1 Tag": "Stainless Steel Decorative Sheet",
-    "Robots": "index, follow",
-    "Sitemap priority": "0.8",
-    "Changefreq": "monthly",
-    "Breadcrumb trail": "Home > Products > Sheets, Plates & Coils > Stainless Steel Decorative Sheet",
-    "Schema on page": "Product + BreadcrumbList + FAQPage",
-    "Primary Keyword": "SS decorative sheet manufacturer Mumbai",
-    "Secondary Keywords (3-5)": "PVD SS sheet, coloured stainless sheet, decorative SS panel, SS architectural sheet India",
-    "Product Description": "Stainless Steel Decorative Sheet are precision manufactured using quality raw materials to provide superior strength, corrosion resistance and long-term reliability. Suitable for oil & gas, chemical processing, marine, pharmaceutical, food processing, engineering and fabrication industries.",
-    "TL;DR": "Stainless Steel Decorative Sheet manufactured by Sakshi Forge, Mumbai. Premium quality materials, conforming to international standards. Get a quote within 30 minutes.",
-    "H2 Outline": "1. Overview\n2. Specifications\n3. Key Features\n4. Applications\n5. Quality Assurance\n6. FAQs",
-    "Key Specs": "Grades: 304/316 | Finishes: All types | Size: 4x8/4x10 ft | Anti-fingerprint option available",
-    "Internal Links Raw": "SS Gold Sheet | SS Rose Gold Sheet | SS Linen Sheet | SS Coil",
-    "Image": "/Stainless Steel Tee.webp",
-    "Image Alt Texts": "Stainless Steel Decorative Sheet manufacturer supplier India",
+    "H1 Tag": "Stainless Steel Decorative Sheet: Gold, Rose Gold, Blue, Linen and Water Ripple",
+    "Primary Keyword": "stainless steel decorative sheet supplier in India",
+    "Secondary Keywords (3-5)": "stainless steel gold sheet, rose gold stainless sheet, SS linen sheet, water ripple sheet, blue decorative sheet, golden steel sheet",
+    "Product Description": "Decorative stainless sheet turns a lift lobby, a door frame or a ceiling into the first thing visitors notice. Sakshi Forge, Mumbai, supplies coloured, patterned and polished sheet on 304 or 316 steel. This page helps you pick the finish, count the sheets and avoid the usual mistakes.",
+    "TL;DR": "Decorative stainless sheet is 304 or 316 steel with a colour, a pattern or a polish. Gold is a thin hard layer, not real gold, and a weld destroys it. Linen hides scratches, mirror shows them. Ask for the base grade in writing, because 201 looks the same under a colour. A 4 × 8 ft sheet of 1.0 mm weighs 23.6 kg.",
+    "Key Specs": "Specification | Value\nProduct | Stainless steel decorative sheet\nColours | Gold, rose gold, blue, black\nPatterns and polish | Linen, water ripple, mirror, hairline\nBase steel | 304 or 316 to ASTM A240\nSheet size | 4 × 8 ft (1219 × 2438 mm) or 4 × 10 ft (1219 × 3048 mm)\nThickness | 0.6 to 2 mm in colours; 0.8 to 2 mm in linen and ripple\nWeight | 23.6 kg for a 4 × 8 ft sheet of 1.0 mm\nProtection | Film on the face side\nCertificate | EN 10204 3.1 for the base steel; PMI check",
+    "Image": "/stainless-steel-decorative-sheet-finishes.webp",
     "FAQs": [
       {
-        "q": "What is the price of Stainless Steel Decorative Sheet in India?",
-        "a": "The pricing of Stainless Steel Decorative Sheet depends on the specifications, grade, size, and order volume. Sakshi Forge quotes within 30 minutes with a validity window - contact us with your requirements for a current price."
+        "q": "Is gold stainless steel sheet made of real gold?",
+        "a": "No. It is stainless steel with a very thin, hard coloured layer, usually titanium nitride. The steel below is normal 304 or 316."
       },
       {
-        "q": "Does Sakshi Forge provide Material Test Certificates (MTC) for Stainless Steel Decorative Sheet?",
-        "a": "Yes, all our products are supplied with Material Test Certificates (MTC) as per EN 10204 3.1 along with relevant testing reports."
+        "q": "Which sizes and thicknesses of decorative sheet are available?",
+        "a": "4 × 8 ft and 4 × 10 ft sheets. Coloured sheets come in 0.6 to 2 mm, linen and water ripple in 0.8 to 2 mm."
       },
       {
-        "q": "Which grades of Stainless Steel Decorative Sheet are available?",
-        "a": "We manufacture and stock Stainless Steel Decorative Sheet in various grades matching international standards. Please refer to the specifications or contact our team for availability."
+        "q": "Can coloured sheet be bent or welded?",
+        "a": "Bending often works, but test one piece with your radius first. Welding destroys the colour, so weld before the sheet is coloured."
+      },
+      {
+        "q": "Which finish hides scratches best?",
+        "a": "A pattern such as linen, because the eye does not find the scratch. A mirror sheet shows everything."
+      },
+      {
+        "q": "Do I need 304 or 316 for a decorative sheet?",
+        "a": "304 is enough indoors. Take 316L near the sea, because salt marks 304 with small brown spots."
+      },
+      {
+        "q": "What do you need for a quotation?",
+        "a": "Finish and colour, base grade, thickness, sheet size, number of sheets and a photo or sample. We quote within 30 minutes of a complete enquiry, 24×7."
       }
     ],
     "Secondary Keywords": "PVD SS sheet, coloured stainless sheet, decorative SS panel, SS architectural sheet India",
     "Long-tail Keywords": "what is stainless steel decorative sheet; buy stainless steel decorative sheet in India; stainless steel decorative sheet price",
-    "Meta Title (<=60 chars)": "Stainless Steel Decorative Sheet Manufacturer & Supplier"
+    "Meta Title (<=60 chars)": "Stainless Steel Decorative Sheet | Gold, Linen, Ripple",
+    "Meta Description (<=160 chars)": "Stainless steel decorative sheet in gold, rose gold, blue, mirror, hairline, linen and water ripple: how colour is made, 304 or 201, sheets per wall.",
+    "Internal Links": "'Sheets, Plates & Coils' -> https://steelmanufacturer.in/sheets-plates-coils/\n'Stainless Steel Coil' -> https://steelmanufacturer.in/stainless-steel-coil/\n'Stainless Steel Shims' -> https://steelmanufacturer.in/stainless-steel-shims/",
+    "Key Features": "Colours, patterns and polish from one enquiry; Base steel named and certified; Colour agreed on a sample before the order; Protective film on the face side",
+    "Applications": "Lift cabins and lobbies, Door frames, Ceilings, Columns, Shop counters, Signs and letters",
+    "CTA": "Request Price & Specs"
   },
   {
     "S.No": "315",

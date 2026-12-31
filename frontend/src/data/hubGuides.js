@@ -326,5 +326,159 @@ export const HUB_GUIDES = {
       { q: 'Should dairy fittings be 304 or 316L?', a: '304 or 304L covers most milk and beverage lines. 316L is preferred where acid cleaning, brines or chloride-bearing water are present, because its molybdenum content raises resistance to pitting.' },
       { q: 'Do clamp fittings need a special gasket?', a: 'A clamp joint seals with a gasket between the two ferrule faces. The gasket must match the ferrule standard and size, and its material must suit the product and the cleaning chemicals.' }
     ]
-  }
+  },
+  'buttweld-fittings': {
+    updated: '2026-12-30',
+    sources: [
+      'https://law.resource.org/pub/us/cfr/ibr/002/asme.b16.9.2003.pdf',
+      'https://standards.iteh.ai/catalog/standards/astm/8c369558-499b-483a-b4e1-61d32779e7cb/astm-a403-a403m-22b',
+      'https://www.wermac.org/fittings/buttweld_fittings_part3.html',
+      'https://www.wermac.org/fittings/buttweld_fittings_part4.html',
+      'https://www.asme.org/codes-standards/find-codes-standards/b16-49-factory-made-wrought-steel-buttwelding-induction-bends-transportation-distribution-systems',
+    ],
+    sections: [
+      {
+        h2: 'Which Butt Weld Fitting Do You Need?',
+        paragraphs: [
+          'Butt weld fittings are welded end to end with the pipe, so the bore stays smooth and the joint cannot leak at a thread. Start with what the pipe has to do. The right-hand column shows the detail that buyers forget most often.',
+        ],
+        table: {
+          caption: 'From the job to the fitting',
+          head: ['The pipe has to', 'Fitting', 'Do not forget to say'],
+          rows: [
+            ['Turn a corner', '[Elbow](/stainless-steel-elbow/), 45° or 90°', 'Long or short radius'],
+            ['Turn slowly', '[Bend](#bends), 3D or 5D', 'Radius, angle, straight ends'],
+            ['Branch off to one side', '[Tee](#tees), equal or reducing', 'Size of the outlet'],
+            ['Branch off to both sides', '[Cross](#crosses)', 'Ask first; two tees are easier to get'],
+            ['Change its size', '[Reducer](#reducers)', 'Concentric or eccentric'],
+            ['End', '[Cap](#caps)', 'Schedule of the pipe'],
+            ['Open again at a flange', '[Stub end](#stub-ends) with a lap joint flange', 'Long or short pattern'],
+          ],
+        },
+      },
+      {
+        h2: 'How Much Length Does Each Fitting Take?',
+        paragraphs: [
+          'You need these figures to cut the pipe. The length does not change with the schedule, except for caps. A tee is measured from its centre to one end; the others are measured over their full length.',
+        ],
+        table: {
+          caption: 'A choice of sizes from ASME B16.9 (2003 edition), in mm. The standard goes up to NPS 48; check the edition named in your project',
+          compact: true,
+          head: ['NPS', 'Pipe OD', 'Equal tee, centre to end', 'Reducer', 'Cap', 'Stub end, long / short'],
+          rows: [
+            ['1', '33.4', '38', '51', '38', '102 / 51'],
+            ['2', '60.3', '64', '76', '38', '152 / 64'],
+            ['3', '88.9', '86', '89', '51', '152 / 64'],
+            ['4', '114.3', '105', '102', '64', '152 / 76'],
+            ['6', '168.3', '143', '140', '89', '203 / 89'],
+            ['8', '219.1', '178', '152', '102', '203 / 102'],
+            ['10', '273.0', '216', '178', '127', '254 / 127'],
+            ['12', '323.8', '254', '203', '152', '254 / 152'],
+          ],
+        },
+        bullets: [
+          'Read the reducer by its large end: a 6 × 4 and a 6 × 3 are both 140 mm long.',
+          'Example: two NPS 3 tees welded end to end put the branches 172 mm apart (2 × 86). If the pumps stand further apart, the rest is pipe.',
+          'Allowed deviation up to NPS 24: 2 mm on tees, reducers and stub ends, 3 mm on caps up to NPS 4 and 6 mm on larger caps.',
+          'Elbow lengths have a table of their own on the [elbow page](/stainless-steel-elbow/).',
+        ],
+      },
+      {
+        h2: 'What Should You Know About Each Type?',
+        subsections: [
+          {
+            h3: 'Equal and reducing tees',
+            id: 'tees',
+            paragraphs: [
+              'Name the run first and the outlet last: 6 × 6 × 4, or 6 × 4 for short. Most suppliers know that size. A tee such as 16 × 2 is hardly made by anyone. For a small branch on a large pipe, use a [weldolet](/forged-fittings/weldolet/) instead.',
+              'The metal is pulled out to make the branch, so the inside corner (the crotch) needs extra thickness. ASME B16.9 leaves the way to get there to the maker, and many start with one schedule more. If your specification asks for a certain crotch thickness, often written as 1.3 × wall, put it in the enquiry. It changes the price.',
+            ],
+          },
+          {
+            h3: 'Concentric and eccentric reducers',
+            id: 'reducers',
+            paragraphs: [
+              'A concentric reducer keeps both pipes on one centre line and is the normal choice in vertical pipes. An eccentric reducer keeps one side flat, for horizontal pipes. Flat side down holds the pipe at one level on a rack. Flat side up stops gas pockets in front of a pump.',
+            ],
+            table: {
+              caption: 'How far an eccentric reducer moves the centre line: (large OD − small OD) ÷ 2, in mm',
+              compact: true,
+              head: ['Size', '2 × 1', '3 × 2', '4 × 2', '4 × 3', '6 × 4', '8 × 6', '10 × 8'],
+              rows: [['Offset', '13.5', '14.3', '27.0', '12.7', '27.0', '25.4', '27.0']],
+            },
+            bullets: [
+              'Big steps are abrupt. A 6 × 2½ reducer goes from 168.3 to 73 mm outside diameter within 140 mm. Two reducers in a row flow better.',
+            ],
+          },
+          {
+            h3: 'Caps',
+            id: 'caps',
+            paragraphs: [
+              'A cap closes the end of a pipe for good. Its length depends on the wall: an NPS 4 cap is 64 mm long up to a wall of 8.64 mm, and 76 mm above that. If the end may have to be opened one day, a [blind flange](/flanges/blind-flanges/) is the better choice.',
+            ],
+          },
+          {
+            h3: 'Stub ends',
+            id: 'stub-ends',
+            paragraphs: [
+              'A stub end is a short pipe with a flat lap at one end. A loose [lap joint flange](/flanges/lap-joint-flanges/) sits behind the lap. The flange never touches the liquid, so it can be carbon steel in a stainless line, and it turns freely to find the bolt holes.',
+              'You must say long or short pattern. The short one can be too short with the larger flanges in Class 300 and 600 and with most flanges from Class 900 up, because the flange would cover the weld.',
+            ],
+          },
+          {
+            h3: 'Bends, 3D, 5D and 10D',
+            id: 'bends',
+            paragraphs: [
+              'A bend is pipe that was bent, with a radius of 3, 5 or 10 times the pipe size. It loses less pressure than an elbow and lets a cleaning pig pass. Many offers name ASME B16.49 for it. That standard covers bends of carbon steel for transport pipelines, and it leaves process piping out.',
+              'So for a stainless bend, do not order by that number. Send a drawing with the pipe standard and grade, the radius to the centre line, the angle, the straight length at both ends and the thinnest wall you accept on the outside of the bend.',
+            ],
+          },
+          {
+            h3: 'Crosses',
+            id: 'crosses',
+            paragraphs: [
+              'A cross has two branches at the same point. It has the same centre-to-end length as the equal tee of its size. Reducing crosses are hard to get. If there is room, two tees do the same work.',
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'What Does a Clear Order Line Look Like?',
+        paragraphs: [
+          'One line per type, and nothing left to guess. The material is written once: ASTM A403 for 304 and 316 steels, ASTM A815 for duplex. The page on [stainless fittings by grade](/stainless-steel-pipe-fittings/) shows which stamp belongs to which pipe.',
+        ],
+        table: {
+          caption: 'Order lines to copy. All to ASME B16.9 except the bend',
+          head: ['Type', 'Order line'],
+          rows: [
+            ['Equal tee', 'NPS 3 Sch 10S, A403 WP304L-S, bevelled ends'],
+            ['Reducing tee', 'NPS 6 × 6 × 4 Sch 10S, A403 WP316L-S'],
+            ['Eccentric reducer', 'NPS 4 × 2 Sch 40S, A403 WP316L-S'],
+            ['Cap', 'NPS 4 Sch 10S, A403 WP304L-S'],
+            ['Stub end', 'NPS 4 Sch 10S, long pattern, A403 WP316L-S, for Class 150 lap joint flange'],
+            ['Bend', 'NPS 3 Sch 40S, A312 TP316L pipe, 5D, 90°, 300 mm straight at both ends, drawing no. __'],
+          ],
+        },
+        cta: { label: 'Request a fittings quotation', href: '/contact-us/' },
+      },
+      {
+        h2: 'What Do You Check When the Fittings Arrive?',
+        bullets: [
+          'Lay a tee on a flat table and measure centre to end on all three sides. A tee that is 5 mm short moves the whole branch.',
+          'Compare the schedule on the stamp with the pipe. Sch 10S and Sch 40S have the same outside diameter, so the mistake only shows at the weld.',
+          'Measure the wall at the end. The standard allows 12.5% under the nominal wall unless you ordered closer.',
+          'On a reducer, put a straight edge along one side. If it touches from end to end, the reducer is eccentric.',
+          'On a stub end, look at the lap: flat, free of deep marks, and no thinner than the pipe wall.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What is the difference between butt weld and socket weld fittings?', a: 'A butt weld fitting is welded end to end with the pipe and is ordered by pipe schedule. In a socket weld fitting the pipe slides into a socket and gets a fillet weld outside; it is ordered by class and used for small sizes.' },
+      { q: 'Which standard covers butt weld fittings?', a: 'ASME B16.9 gives the sizes of factory-made butt weld fittings from NPS ½ to 48. The steel is covered by ASTM A403 for stainless grades such as 304 and 316, and by ASTM A815 for duplex.' },
+      { q: 'Can I use a reducing tee instead of a tee and a reducer?', a: 'Yes, if the size is made. A reducing tee saves one weld. If the size is not made, take an equal tee and weld a reducer to the outlet.' },
+      { q: 'Why are concentric reducers not used before a pump?', a: 'In a horizontal suction pipe a concentric reducer leaves a high spot where gas collects. An eccentric reducer with the flat side up avoids it.' },
+      { q: 'What does 5D mean on a bend?', a: 'The radius to the centre line is five times the nominal pipe size. For NPS 4 that is about 20 inches, or 508 mm.' },
+      { q: 'What do you need for a quotation?', a: 'Type, size, schedule, grade and number of pieces for each line. For bends, send a drawing. We quote within 30 minutes of a complete enquiry, 24×7.' },
+    ],
+  },
 };

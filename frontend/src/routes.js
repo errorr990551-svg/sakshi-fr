@@ -393,7 +393,7 @@ function buildSitemapGroups() {
   const resources = links([
     link('Resources', '/resources/'),
     ...epBuildSpecData.filter((p) => p.page_type.startsWith('Resource/')).map((p) => link(p.h1, p.url)),
-    link('Metal Weight Calculator', '/weight-calculator/'),
+    link('Steel Weight Calculator', '/weight-calculator/'),
     link('Procurement Tools', '/procurement-tools/'),
     link('Flange Dimension Chart', '/flange-dimension-chart/'), link('Flange Weight Chart', '/flange-weight-chart/'),
     link('Flange Bolt Chart', '/flange-bolt-chart/'), link('ASME B16.47 Flange Dimensions', '/asme-b16-47-flange-dimensions/'),

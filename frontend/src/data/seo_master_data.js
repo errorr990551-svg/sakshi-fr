@@ -3,51 +3,299 @@
 export const gradePages = {
   'ss-304-pipe-fittings-flanges': {
     slug: 'ss-304-pipe-fittings-flanges',
-    title: 'SS 304/304L Pipes, Fittings & Flanges | Sakshi Forge',
-    h1: 'Stainless Steel 304 / 304L Products (Flanges, Fittings & Pipes)',
-    gradeCode: 'SS 304 / 304L (UNS S30400 / S30403)',
+    title: 'SS 304 & 304L Flanges, Pipe Fittings, Pipe | Supplier India',
+    h1: 'SS 304 and 304L Flanges, Pipe Fittings and Pipe',
+    crumbs: [{ name: 'Products', url: '/products/' }, { name: 'SS 304 and 304L Products', url: '/ss-304-pipe-fittings-flanges/' }],
+    gradeCode: 'SS 304 and 304L',
     category: 'Austenitic Stainless Steel',
-    desc: 'ISO 9001:2015 certified manufacturer of SS 304 and 304L forged flanges, ASME B16.11 fittings, and ASTM A312 pipes. Complete chemistry, pressure-temperature ratings, and EN 10204 3.1 MTC.',
-    chemistryTable: [
-      { grade: 'SS 304 (UNS S30400)', c: '0.08 max', cr: '18.0 - 20.0', ni: '8.0 - 10.5', mo: '-', other: 'Si 0.75, Mn 2.0, P 0.045, S 0.03' },
-      { grade: 'SS 304L (UNS S30403)', c: '0.03 max', cr: '18.0 - 20.0', ni: '8.0 - 12.0', mo: '-', other: 'Low Carbon for Carbide Weld Protection' }
+    desc: '304 has another name in every product: TP304 for pipe, F304 for flanges, WP304 for elbows, B8 or A2 for bolts. Sakshi Forge, Mumbai, supplies all of them with an EN 10204 3.1 certificate traced to the heat number. This page shows what to write, what pressure a 304 flange takes and how to tell 304 from 201.',
+    elementsHead: ['Property', 'F304 (S30400)', 'F304L (S30403)'],
+    elements: [
+      ['Carbon, max', '0.08%', '0.030%'],
+      ['Chromium', '18.0–20.0%', '18.0–20.0%'],
+      ['Nickel', '8.0–11.0%', '8.0–13.0%'],
+      ['Nitrogen, max', '0.10%', '0.10%'],
+      ['Tensile, min', '515 MPa', '485 MPa'],
+      ['Yield, min', '205 MPa', '170 MPa'],
+      ['European number', '1.4301', '1.4307'],
+      ['Pitting index', '18', '18']
     ],
-    mechanicalTable: [
-      { property: 'SS 304 Annealed', tensile: '515 min', yield: '205 min', elongation: '40% min', hardness: '201 HB max' },
-      { property: 'SS 304L Annealed', tensile: '485 min', yield: '170 min', elongation: '40% min', hardness: '201 HB max' }
-    ],
+    elementsNote: 'Limits for flanges and forged fittings in ASTM A182-24. Pipe to ASTM A312 may hold up to 0.035% carbon in 304L. European number and pitting index from Outokumpu.',
     applications: [
-      { title: 'Food & Dairy Processing', desc: 'Hygienic WFI piping and tank flanges resistant to organic acids and sanitizing agents.' },
-      { title: 'Chemical & Petrochemical', desc: 'Low-to-medium temperature nitric acid and general chemical transport.' },
-      { title: 'Architectural & Heavy Engineering', desc: 'Structural forging rings, pressure vessel nozzles, and high-strength industrial flanges.' }
+      { title: 'Food and Dairy', desc: 'Milk, juice and water lines. Where salt is in the product, take 316L.' },
+      { title: 'Water and Air', desc: 'Treated water, condensate and compressed air inside buildings.' },
+      { title: 'Chemical Plants', desc: 'Nitric acid, and organic acids that are not hot.' },
+      { title: 'Cold Gas Lines', desc: 'F304 and F304L are listed for flanges down to −195 °C.' }
     ],
+    guide: {
+      updated: '2026-12-30',
+      sources: [
+        'https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24',
+        'https://standards.iteh.ai/catalog/standards/astm/b0ed42f2-0eca-4cc0-a501-c727ed22148b/astm-a240-a240m-23a',
+        'https://www.wermac.org/valves/valves_pressure_temperature_ratings.html',
+        'https://www.wermac.org/flanges/flanges_pressure-temperature-ratings_astm_asme.html',
+        'https://www.wermac.org/documents/engineering_standard_part3.html',
+        'https://www.wermac.org/bolts/bolts_stud-bolts_for-flanged-connections.html',
+        'https://www.outokumpu.com/en/products/product-ranges/core',
+        'https://www.atimaterials.com/Products/Documents/datasheets/stainless-specialty-steel/austenitic/ati_321_347_348_tds_en3_v1.pdf'
+      ],
+      sections: [
+        {
+          h2: 'What Is 304 Called in Each Product?',
+          paragraphs: [
+            'The steel is the same, the name is not. Each product has its own standard with its own prefix, and the certificate carries that name. Take the last column when the line will be welded.'
+          ],
+          table: {
+            caption: 'Names of 304 and 304L by product',
+            head: ['Product', 'Standard', '304', '304L'],
+            rows: [
+              ['[Pipe](/304-stainless-steel-pipe/)', 'ASTM A312', 'TP304', 'TP304L'],
+              ['Flanges', 'ASTM A182, ASME B16.5', 'F304', 'F304L'],
+              ['[Butt-weld fittings](/304-stainless-steel-pipe-fittings/)', 'ASTM A403, ASME B16.9', 'WP304', 'WP304L'],
+              ['[Forged fittings](/304-stainless-steel-forged-fittings/)', 'ASTM A182, ASME B16.11', 'F304', 'F304L'],
+              ['[Stud bolts](/fasteners/stud-bolts/)', 'ASTM A193', 'B8', '–'],
+              ['[Metric bolts](/304-stainless-steel-fasteners/)', 'ISO 3506-1', 'A2-70', '–'],
+              ['[Round bar](/304-stainless-steel-round-bar/)', 'ASTM A276', '304', '304L'],
+              ['[Coil and sheet](/stainless-steel-coil/)', 'ASTM A240', '304', '304L'],
+              ['[Electropolished pipe](/ss-304l-electropolished-pipes/)', 'ASTM A312 and the Ra limit', 'TP304', 'TP304L']
+            ]
+          }
+        },
+        {
+          h2: 'What Pressure Can a 304 Flange Take?',
+          paragraphs: [
+            'A Class 150 flange in F304 is rated for 19.0 bar up to 38 °C. F304L is the softer steel and gets 15.9 bar. In Class 150 both are equal from about 315 °C. In Class 300 F304L stays 16 to 18% lower at every temperature.'
+          ],
+          table: {
+            caption: 'Highest working pressure in bar for flanged valves to ASME B16.34, listed by Wermac',
+            compact: true,
+            head: ['Temperature', 'F304, Class 150', 'F304L, Class 150', 'F304, Class 300', 'F304L, Class 300'],
+            rows: [
+              ['−29 to 38 °C', '19.0', '15.9', '49.6', '41.4'],
+              ['93 °C', '15.9', '13.4', '41.4', '34.8'],
+              ['204 °C', '13.1', '11.0', '34.1', '28.6'],
+              ['316 °C', '9.7', '9.7', '30.0', '24.8'],
+              ['427 °C', '5.5', '5.5', '27.9', '22.8']
+            ]
+          },
+          bullets: [
+            'The table is for flanges on valves. Loose flanges have their own table in ASME B16.5, with similar values. Your engineer takes the final figure from there.',
+            '304/304L on one certificate means the low carbon of 304L and the strength of 304. A piping specification on Wermac rates such steel like plain 304 up to 427 °C. Check that your own specification says the same.',
+            'Do not use F304L above 425 °C. For hotter lines there is the [304H flange](/flanges/ss-304h-flange/).'
+          ]
+        },
+        {
+          h2: 'What Goes Wrong When You Only Write "SS 304"?',
+          paragraphs: [
+            'A short line leaves gaps, and every seller fills them in a different way. Then you compare prices for different goods.'
+          ],
+          table: {
+            caption: 'Short lines, what they leave open, and the complete line',
+            head: ['You write', 'What stays open', 'Better'],
+            rows: [
+              ['SS 304 pipe, 2 inch', 'Pipe with 60.3 mm or tube with 50.8 mm outside, wall, seamless or welded', 'ASTM A312 TP304/304L, welded, NPS 2 Sch 10S, 6 m lengths'],
+              ['304 flange, 3 inch, 150', 'Type, facing, bore', 'Weld neck, ASTM A182 F304/304L, ASME B16.5, NPS 3 Class 150, raised face, bore for Sch 10S'],
+              ['304 elbow, 3 inch', 'Long or short radius, butt weld or socket weld', '90° long radius, ASTM A403 WP304/304L, ASME B16.9, NPS 3 Sch 10S'],
+              ['304 bolts, M16', 'Length, strength class, nut', 'Hex bolt ISO 4014, M16 × 80, A2-70, with ISO 4032 nut'],
+              ['With test certificate', 'Whose test results it shows', 'EN 10204 3.1 certificate with the heat number']
+            ]
+          },
+          cta: { label: 'Send your 304 list', href: '/contact-us/' }
+        },
+        {
+          h2: 'Is It 304 or Is It 201?',
+          paragraphs: [
+            '201 looks the same but has about half the nickel. Manganese fills the gap. The eye cannot see it, and a magnet does not help, because soft-annealed 304 and 201 are both non-magnetic. An analyser shows it at once.'
+          ],
+          table: {
+            caption: 'Limits for sheet and plate in ASTM A240-23a',
+            compact: true,
+            head: ['Element', '304', '201'],
+            rows: [
+              ['Nickel', '8.0–11.0%', '3.5–5.5%'],
+              ['Manganese', '2.00% max', '5.50–7.50%'],
+              ['Chromium', '18.0–20.0%', '16.0–18.0%']
+            ]
+          },
+          bullets: [
+            'Read nickel first. Below 8.0% the piece is not 304.',
+            'Then manganese. Above 2.00% it is not 304 either.',
+            'Ask for both figures on the EN 10204 3.1 certificate.'
+          ]
+        },
+        {
+          h2: 'Where Should You Not Use 304?',
+          bullets: [
+            'Water with more than about 100 ppm chloride, above all under gaskets. ATI gives this as the general limit for 304-type steels. The next step is [316 and 316L](/ss-316-316l-pipe-fittings-flanges/).',
+            'Warm salt water in parts under tension. Above about 50 °C 304 can crack there, says Outokumpu. Look at [duplex 2205](/duplex-2205-products/).',
+            'Outdoors near the sea or in dirty city air, if the parts must stay bright. Outokumpu finds steel without molybdenum good enough for country and light city air.',
+            'Welded lines for acids in plain 304. Order 304L or 304/304L, so that the steel beside the weld keeps its resistance.'
+          ]
+        },
+        {
+          h2: 'What Should You Check When 304 Goods Arrive?',
+          bullets: [
+            'The name fits the product: TP304 on pipe, F304 on flanges, WP304 on elbows.',
+            'The heat number on the piece is also on the certificate.',
+            'Carbon: at most 0.030% for F304L flanges and WP304L fittings, at most 0.035% for TP304L pipe.',
+            'Nickel 8.0% or more, manganese 2.00% or less.',
+            'Common mistake: F304L flanges in a line that was calculated with F304. Read the pressure table again before you change the grade.'
+          ]
+        }
+      ],
+      faqs: []
+    },
     faqs: [
-      { q: 'What is the difference between SS 304 and SS 304L?', a: 'SS 304L has a lower carbon content (<=0.03%) which prevents intergranular chromium carbide precipitation during welding, making 304L superior for heavy welded flange assemblies.' },
-      { q: 'What pressure classes do Sakshi Forge SS 304 flanges handle?', a: 'We manufacture ASME B16.5 SS 304 flanges in Class 150, 300, 600, 900, 1500, and 2500.' },
-      { q: 'Do SS 304 products come with MTC?', a: 'Yes, every batch is supplied with an EN 10204 3.1 Mill Test Certificate including PMI chemistry reports and heat number traceability.' }
+      { q: 'Which 304 products does Sakshi Forge supply?', a: 'Flanges, butt-weld and forged fittings, pipe, bolts, round bar, sheet, coil and electropolished pipe. You can send one list for all of them.' },
+      { q: 'What pressure can an SS 304 Class 150 flange take?', a: '19.0 bar up to 38 °C and about 13 bar near 200 °C. In 304L it is 15.9 bar and about 11 bar.' },
+      { q: 'Is 1.4301 the same as SS 304?', a: '1.4301 is the European number for 304, and 1.4307 is the one for 304L. The limits differ a little, so name one standard in the order.' },
+      { q: 'Which bolts fit 304 flanges?', a: 'Stud bolts to ASTM A193 B8 with grade 8 nuts, or A2-70 bolts if the drawing asks for metric threads. Our flange bolt chart gives number and length by flange size.' },
+      { q: 'Can you weld plain 304?', a: 'Yes, but it may hold up to 0.08% carbon, and then the steel beside the weld can lose resistance to acids. For welded lines order 304L or 304/304L.' },
+      { q: 'What do you need to quote a 304 list?', a: 'For each line the product, standard, grade, size, schedule or class and quantity, plus the liquid and its temperature. We quote within 30 minutes of a complete enquiry, 24×7. Dispatch and transit are confirmed in writing with each quotation.' }
     ]
   },
   'ss-316-316l-pipe-fittings-flanges': {
     slug: 'ss-316-316l-pipe-fittings-flanges',
-    title: 'SS 316/316L Pipes, Fittings & Flanges | Sakshi Forge',
-    h1: 'Stainless Steel 316 / 316L Products (Marine & EP Grade)',
-    gradeCode: 'SS 316 / 316L (UNS S31600 / S31603)',
-    category: 'Austenitic Marine Stainless Steel',
-    desc: 'High molybdenum austenitic steel flanges, fittings, and electropolished sanitary tubes. Superior chloride pitting resistance for marine, chemical, and pharmaceutical systems.',
-    chemistryTable: [
-      { grade: 'SS 316 (UNS S31600)', c: '0.08 max', cr: '16.0 - 18.0', ni: '10.0 - 14.0', mo: '2.0 - 3.0', other: 'Si 0.75, Mn 2.0' },
-      { grade: 'SS 316L (UNS S31603)', c: '0.03 max', cr: '16.0 - 18.0', ni: '10.0 - 14.0', mo: '2.0 - 3.0', other: 'Low Carbon Marine Grade' }
+    title: 'SS 316 & 316L Pipe, Fittings, Flanges | Supplier India',
+    h1: 'SS 316 and 316L Pipe, Fittings and Flanges',
+    crumbs: [{ name: 'Products', url: '/products/' }, { name: 'SS 316 and 316L Products', url: '/ss-316-316l-pipe-fittings-flanges/' }],
+    gradeCode: 'SS 316 and 316L',
+    category: 'Austenitic Stainless Steel',
+    desc: '316 is stainless steel with 2 to 3% molybdenum, and the molybdenum slows down the small pits that salt eats into 304. Sakshi Forge, Mumbai, supplies pipe, fittings, flanges and bolts in 316 and 316L with an EN 10204 3.1 certificate traced to the heat number. This page shows which parts of a line need it, how to prove the grade and where it is not enough.',
+    elementsHead: ['Property', 'F316 (S31600)', 'F316L (S31603)'],
+    elements: [
+      ['Carbon, max', '0.08%', '0.030%'],
+      ['Chromium', '16.0–18.0%', '16.0–18.0%'],
+      ['Nickel', '10.0–14.0%', '10.0–15.0%'],
+      ['Molybdenum', '2.00–3.00%', '2.00–3.00%'],
+      ['Nitrogen, max', '0.10%', '0.10%'],
+      ['Tensile, min', '515 MPa', '485 MPa'],
+      ['Yield, min', '205 MPa', '170 MPa'],
+      ['European number', '1.4401', '1.4404'],
+      ['Pitting index', '24', '24']
     ],
-    mechanicalTable: [
-      { property: 'SS 316 Annealed', tensile: '515 min', yield: '205 min', elongation: '40% min', hardness: '217 HB max' },
-      { property: 'SS 316L Annealed', tensile: '485 min', yield: '170 min', elongation: '40% min', hardness: '217 HB max' }
-    ],
+    elementsNote: 'Limits for flanges and forged fittings in ASTM A182-24. European number and pitting index from Outokumpu. 304 has a pitting index of 18.',
     applications: [
-      { title: 'Pharmaceutical Cleanrooms', desc: 'Electropolished tubes (Ra <= 0.4 um) and BPE fittings for WFI and sterile fluids.' },
-      { title: 'Marine & Offshore Piping', desc: 'Seawater handling, ballast systems, and coastal refinery piping.' }
+      { title: 'Pharma and Biotech', desc: 'Purified water and product lines in 316L, often electropolished inside.' },
+      { title: 'Chemical Plants', desc: 'Phosphoric acid and other acids at moderate strength and temperature.' },
+      { title: 'Coastal Plants', desc: 'Pipe, supports and bolts in salt air.' },
+      { title: 'Salty Food', desc: 'Sauces, pickles and brine that are not hot.' }
     ],
+    guide: {
+      updated: '2026-12-30',
+      sources: [
+        'https://standards.iteh.ai/catalog/standards/astm/34bd58c4-e55c-4d9d-a349-b797cabde1ae/astm-a182-a182m-24',
+        'https://standards.iteh.ai/catalog/standards/astm/b0ed42f2-0eca-4cc0-a501-c727ed22148b/astm-a240-a240m-23a',
+        'https://www.alleima.com/en/technical-center/material-datasheets/tube-and-pipe-seamless/alleima-3r60/',
+        'https://www.alleima.com/en/technical-center/material-datasheets/tube-and-pipe-seamless/alleima-3r12/',
+        'https://www.outokumpu.com/en/products/product-ranges/supra'
+      ],
+      sections: [
+        {
+          h2: 'What Changes When a 304 Line Becomes a 316 Line?',
+          paragraphs: [
+            'The sizes stay the same, so a 316 elbow fits a 304 pipe. The names, the bolts and the welding wire change. Go through the list line by line, because one forgotten 304 part is the place where the line starts to leak.'
+          ],
+          table: {
+            caption: 'What to write instead of 304',
+            head: ['Item', 'In 304', 'In 316', 'In 316L'],
+            rows: [
+              ['[Pipe](/316l-stainless-steel-pipe/), ASTM A312', 'TP304', 'TP316', 'TP316L'],
+              ['[Flanges](/316-stainless-steel-flange/), ASTM A182', 'F304', 'F316', 'F316L'],
+              ['[Butt-weld fittings](/316-stainless-steel-pipe-fittings/), ASTM A403', 'WP304', 'WP316', 'WP316L'],
+              ['[Forged fittings](/316-stainless-steel-forge-fittings/), ASTM A182', 'F304', 'F316', 'F316L'],
+              ['[Stud bolts](/fasteners/stud-bolts/), ASTM A193', 'B8', 'B8M', 'B8M'],
+              ['Nuts, ASTM A194', '8', '8M', '8M'],
+              ['[Metric bolts](/316-stainless-steel-fasteners/), ISO 3506-1', 'A2', 'A4', 'A4'],
+              ['Welding wire, AWS A5.9', 'ER308L', 'ER316L', 'ER316L']
+            ]
+          }
+        },
+        {
+          h2: 'Which Parts Need 316, and Which Do Not?',
+          paragraphs: [
+            'Ask one question for each part: does the liquid touch it? If yes, it gets the full grade. If no, look at the air around it.'
+          ],
+          table: {
+            caption: 'Where 316 pays in a line, and where a plainer steel does the job',
+            head: ['Part', 'Touches the liquid?', 'What to order'],
+            rows: [
+              ['Pipe, fittings, weld neck and slip-on flanges', 'Yes', '316L, or 316/316L on one certificate'],
+              ['Drain, vent and sample branches', 'Yes', '316L, like the main line'],
+              ['Stub end behind a loose flange', 'Yes', '316L'],
+              ['[Loose flange](/flanges/lap-joint-flanges/) on that stub end', 'No', '304, or [carbon steel A105](/astm-a105-flanges/) with paint'],
+              ['Studs and nuts', 'Only if the joint leaks', 'B8M near the sea, B8 inside a building'],
+              ['[U clamps](/stainless-steel-u-clamp/) and supports', 'No', '316 near the sea, 304 inside a building']
+            ]
+          }
+        },
+        {
+          h2: 'How Do You Prove That a Piece Is 316?',
+          paragraphs: [
+            '304 and 316 look alike, and neither holds a magnet when it is annealed. Molybdenum decides. An analyser reads it without cutting the piece.'
+          ],
+          table: {
+            caption: 'What the analyser should show. Limits in % from ASTM A240-23a',
+            compact: true,
+            head: ['Grade', 'Chromium', 'Nickel', 'Molybdenum'],
+            rows: [
+              ['304', '18.0–20.0', '8.0–11.0', 'no limit set'],
+              ['316, 316L', '16.0–18.0', '10.0–14.0', '2.00–3.00'],
+              ['317L', '18.0–20.0', '11.0–15.0', '3.0–4.0'],
+              ['904L', '19.0–23.0', '23.0–28.0', '4.00–5.00'],
+              ['Duplex 2205', '22.0–23.0', '4.5–6.5', '3.0–3.5']
+            ]
+          },
+          bullets: [
+            'Below 2.00% molybdenum the piece is not 316, whatever the stamp says.',
+            'The L does not show. A hand-held analyser cannot read carbon, so take it from the certificate.',
+            'We check the alloy (PMI) on every length of pipe before dispatch.'
+          ]
+        },
+        {
+          h2: 'When Is 316 Not Enough?',
+          bullets: [
+            'Warm salt water in parts under tension. Outokumpu warns of cracks above about 50 °C, in 316 as in 304. Take [duplex 2205](/duplex-2205-products/).',
+            'Splash zones, and hot, humid sea air. Outokumpu then points to higher alloys, for example [254 SMO](/seamless-pipes/254-smo-6mo-seamless-pipe/).',
+            'Hangers and other parts that carry load above an indoor swimming pool. Outokumpu calls its 316 grades not suitable there.',
+            'Sulphuric acid between moderate strength and 90%. Alleima lists 316L for moderate acid that is not hot, and above 90% only when cold. In between look at [904L](/seamless-pipes/ss-904l-seamless-pipe/).'
+          ]
+        },
+        {
+          h2: 'How Do You Write a 316L Enquiry?',
+          paragraphs: [
+            'Name the water or product first. It tells us whether 316L is right before anyone counts pieces. An example for a cooling water unit near the coast:'
+          ],
+          bullets: [
+            '"Water with 400 ppm chloride, 35 °C, 6 bar."',
+            '"Pipe: ASTM A312 TP316/316L, seamless, NPS 2 Sch 10S, 48 m in 6 m lengths." That is about 190 kg.',
+            '"Fittings: ASTM A403 WP316/316L, ASME B16.9, NPS 2 Sch 10S: 6 elbows 90° long radius, 2 equal tees."',
+            '"Flanges: 8 weld neck, ASTM A182 F316/316L, ASME B16.5, NPS 2 Class 150, raised face, bore for Sch 10S."',
+            '"Studs: 16 pieces 5/8 in, ASTM A193 B8M Class 2, with two 8M nuts each." Eight flanges make four joints with four bolts each.',
+            '"EN 10204 3.1 certificates, molybdenum checked on every piece."'
+          ],
+          cta: { label: 'Send your 316 list', href: '/contact-us/' }
+        },
+        {
+          h2: 'What Should You Check When 316 Goods Arrive?',
+          bullets: [
+            'Molybdenum between 2.00 and 3.00% on every certificate, and on the pieces that you test yourself.',
+            'Carbon: at most 0.030% for F316L and WP316L, at most 0.035% for TP316L pipe.',
+            'The heat number on the piece is also on the certificate.',
+            'Look at the small parts first: nipples, plugs, thermowells and bolts. One 304 part is easy to miss there.',
+            'Common mistake: 316 flanges with 304 bolts outdoors at the coast. The bolts rust first.'
+          ]
+        }
+      ],
+      faqs: []
+    },
     faqs: [
-      { q: 'Why is SS 316L required for pharmaceutical electropolished tubes?', a: 'Its 2–3% molybdenum resists chloride pitting better than 304L (pitting index, PREN, about 24). That matters where lines are cleaned and sterilized in place (CIP/SIP).' }
+      { q: 'Which 316 products does Sakshi Forge supply?', a: 'Pipe, flanges, butt-weld and forged fittings, bolts, round bar, coil and electropolished pipe and tube. You can send one list for all of them.' },
+      { q: 'Is SS 316 marine grade?', a: 'It is often called that, and it suits salt air. Warm sea water, splash zones and gaps under gaskets can still attack it, so they need a higher alloy.' },
+      { q: 'Why is 316L used for pharmaceutical pipe?', a: 'Its carbon is low, so welds keep their resistance, and its 2 to 3% molybdenum resists chlorides better than 304L. The smooth inside comes on top: ask for electropolishing with an Ra limit.' },
+      { q: 'Is 316L weaker than 316?', a: 'A little. ASTM A182 asks for 485 against 515 MPa tensile and 170 against 205 MPa yield. Steel with 316/316L on the certificate meets both.' },
+      { q: 'Can I use 316 and 304 in the same line?', a: 'You can weld them, but the line then resists only as much as 304. Use 304 for parts that the liquid does not touch.' },
+      { q: 'What do you need to quote a 316 list?', a: 'The liquid with its chlorides and temperature, then for each line the product, standard, grade, size, schedule or class and quantity. We quote within 30 minutes of a complete enquiry, 24×7. Dispatch and transit are confirmed in writing with each quotation.' }
     ]
   },
   'duplex-2205-products': {
@@ -609,15 +857,130 @@ export const standardPages = {
   },
   'astm-a105-flanges': {
     slug: 'astm-a105-flanges',
-    title: 'ASTM A105 Carbon Steel Flanges Manufacturer | India',
-    h1: 'ASTM A105 Carbon Steel Forged Flanges',
-    standardCode: 'ASTM A105 / ASME SA105',
-    desc: 'High quality normalized carbon steel forged flanges for ambient and higher-temperature service in pressure systems. Available with NACE MR0175 and EN 10204 3.1 MTC.',
+    title: 'ASTM A105 Flanges Supplier India | Carbon Steel, A105N',
+    h1: 'ASTM A105 Carbon Steel Flanges',
+    crumbs: [{ name: 'Flanges', url: '/flanges/' }, { name: 'ASTM A105 Flanges', url: '/astm-a105-flanges/' }],
+    standardCode: 'ASTM A105',
+    desc: 'A105 is the usual forged carbon steel for pipe flanges. It is strong and can be welded, but it rusts. Sakshi Forge, Mumbai, supplies ASTM A105 flanges to ASME B16.5 with an EN 10204 3.1 certificate traced to the heat number. This page shows what pressure each class takes, when A105 must be normalised and when you need another steel.',
     pressureClasses: [
-      { class: 'Class 150 to 2500', desc: 'Full range of pressure ratings in weld neck, slip-on, blind, and socket weld patterns.' }
+      { class: 'Class 150 and 300', desc: 'ASTM A105 does not ask for heat treatment here. Write "normalised" if your specification wants it.' },
+      { class: 'Above Class 300', desc: 'Heat treatment is compulsory: annealed, normalised, normalised and tempered, or quenched and tempered.' },
+      { class: 'Sizes', desc: 'ASME B16.5 covers NPS 1/2 to 24, and Class 2500 up to NPS 12. Larger flanges follow ASME B16.47.' }
     ],
+    guide: {
+      updated: '2026-12-30',
+      sources: [
+        'https://standards.iteh.ai/catalog/standards/astm/2f4c1e51-777d-4e48-a566-599537ce82ec/astm-a105-a105m-24',
+        'https://www.wermac.org/flanges/flanges_pressure-temperature-ratings_astm_asme.html',
+        'https://www.wermac.org/flanges/astm_a105.html',
+        'https://www.wermac.org/bolts/bolts_stud-bolts_for-flanged-connections.html'
+      ],
+      sections: [
+        {
+          h2: 'What Pressure Can an A105 Flange Take?',
+          paragraphs: [
+            'A105 stands in Group 1.1 of ASME B16.5. Up to 38 °C a Class 150 flange in A105 is rated for 19.6 bar, the same flange in 316L for 15.9 bar. In Class 150 this lead is gone at 325 °C. In Class 300 and above A105 stays ahead up to 425 °C.'
+          ],
+          table: {
+            caption: 'Highest working pressure in bar to ASME B16.5, listed by Wermac',
+            compact: true,
+            head: ['Temperature', 'A105, Class 150', 'A105, Class 300', 'A105, Class 600', '316L, Class 150', '316L, Class 300'],
+            rows: [
+              ['−29 to 38 °C', '19.6', '51.1', '102.1', '15.9', '41.4'],
+              ['100 °C', '17.7', '46.6', '93.2', '13.3', '34.8'],
+              ['200 °C', '13.8', '43.8', '87.6', '11.2', '29.2'],
+              ['300 °C', '10.2', '39.8', '79.6', '10.0', '26.1'],
+              ['400 °C', '6.5', '34.7', '69.4', '6.5', '24.3'],
+              ['425 °C', '5.5', '28.8', '57.5', '5.5', '23.9']
+            ]
+          },
+          bullets: [
+            'Example: 12 bar at 250 °C. A105 in Class 150 is rated for 12.1 bar there and just fits. 316L gets 10.5 bar and must go to Class 300.',
+            'ASME B16.5 does not recommend long service above 425 °C. Over time the carbide in the steel can turn into graphite.'
+          ]
+        },
+        {
+          h2: 'A105 or A105N: Do You Need Normalised Flanges?',
+          paragraphs: [
+            'A105N is not a grade in the standard. It is the everyday name for A105 that has been normalised, which means heated again after forging and cooled in air. ASTM A105 asks for a heat treatment only in these cases:'
+          ],
+          bullets: [
+            'Flanges above Class 300.',
+            'Special flanges for more pressure than Class 300 allows, or with unknown pressure or temperature.',
+            'Fittings and valves over NPS 4 and above Class 300.',
+            'All other parts may stay as forged. If you want normalised steel in Class 150 or 300 too, write it in the order.'
+          ]
+        },
+        {
+          h2: 'What Must the A105 Certificate Show?',
+          table: {
+            caption: 'Limits of ASTM A105/A105M-24',
+            compact: true,
+            head: ['Item', 'Limit'],
+            rows: [
+              ['Carbon', '0.35% max'],
+              ['Manganese', '0.60–1.05%'],
+              ['Silicon', '0.10–0.35%'],
+              ['Phosphorus', '0.035% max'],
+              ['Sulphur', '0.040% max'],
+              ['Copper, nickel, chromium, molybdenum and vanadium together', '1.00% max'],
+              ['Tensile strength', '485 MPa min'],
+              ['Yield strength', '250 MPa min'],
+              ['Elongation, round test piece', '22% min'],
+              ['Hardness', '197 HBW max']
+            ]
+          },
+          bullets: [
+            'More manganese is allowed when carbon is low: 0.06% more for each 0.01% less carbon, up to 1.65%.',
+            'If your welding procedure sets a limit for the carbon equivalent, ask for that figure on the certificate.'
+          ]
+        },
+        {
+          h2: 'When Is A105 the Wrong Steel?',
+          table: {
+            caption: 'What to order instead of A105',
+            head: ['Your line', 'Order', 'Reason'],
+            rows: [
+              ['Colder than −29 °C', 'ASTM A350 LF2', 'Forged steel for cold service with an impact test. Same pressure group as A105'],
+              ['Long service above 425 °C', '[ASTM A182 F11](/p11-flanges/)', 'Chromium-molybdenum steel for hot steam'],
+              ['The liquid must stay free of rust', '[304L](/ss-304-pipe-fittings-flanges/) or [316L](/316l-stainless-steel-flange/)', 'Stainless steel'],
+              ['Pipe in stainless steel or nickel alloy', '[Loose flange](/flanges/lap-joint-flanges/) in A105 on a stub end', 'The carbon steel does not touch the liquid'],
+              ['Larger than NPS 24', 'A105 to [ASME B16.47](/asme-b16-47-flange-dimensions/), Series A or B', 'ASME B16.5 ends at NPS 24']
+            ]
+          }
+        },
+        {
+          h2: 'How Do You Order A105 Flanges?',
+          paragraphs: [
+            'Give type, material, standard, size, class, facing and bore. For carbon steel add the heat treatment and the rust protection. Two examples:'
+          ],
+          bullets: [
+            '"36 weld neck flanges, ASTM A105 normalised, ASME B16.5, NPS 6 Class 300, raised face, bore for Sch 40, oiled, EN 10204 3.1 certificate."',
+            '"20 slip-on flanges, ASTM A105, ASME B16.5, NPS 4 Class 150, raised face, painted, gasket face without paint, EN 10204 3.1 certificate."',
+            'Weights for transport are in the [flange weight chart](/flange-weight-chart/), studs and nuts in the [flange bolt chart](/flange-bolt-chart/).'
+          ],
+          cta: { label: 'Request an A105 flange quotation', href: '/contact-us/' }
+        },
+        {
+          h2: 'What Should You Check on Arrival?',
+          bullets: [
+            'Stamp: maker, A105, size, class and heat number. The heat number must also be on the certificate.',
+            'Heat treatment on the certificate for every flange above Class 300, and for all flanges that you ordered normalised.',
+            'Hardness 197 HBW or less.',
+            'Gasket face without rust pits, dents and paint.',
+            'Common mistake: A105 in a line that runs below −29 °C in winter or when gas expands. Read the lowest temperature, not only the highest.'
+          ]
+        }
+      ],
+      faqs: []
+    },
     faqs: [
-      { q: 'Is ASTM A105 carbon steel suitable for high temperature?', a: 'Yes, ASTM A105 forged flanges are rated for ambient and elevated temperature service up to 800°F (425°C).' }
+      { q: 'What is ASTM A105?', a: 'A standard for forged carbon steel parts in pressure pipework: flanges, fittings and valves. The steel must have at least 485 MPa tensile and 250 MPa yield strength.' },
+      { q: 'Is A105 the same as SA-105?', a: 'SA-105 is the version of the specification in the ASME Boiler and Pressure Vessel Code. If your boiler or vessel is built to that code, write SA-105 in the order.' },
+      { q: 'What is the temperature range of A105 flanges?', a: 'From −29 °C to 425 °C. Long service above that is not recommended.' },
+      { q: 'What is the difference between A105 and A350 LF2?', a: 'LF2 is made for cold lines and must pass an impact test. In ASME B16.5 both stand in Group 1.1, so they take the same pressure.' },
+      { q: 'Do A105 flanges rust?', a: 'Yes. A105 holds 0.30% chromium at most, so it has no protection of its own. Order the flanges oiled, painted or galvanised and store them dry.' },
+      { q: 'What do you need for a quotation?', a: 'Type, size, class, facing, bore or schedule, heat treatment, surface protection and quantity. We quote within 30 minutes of a complete enquiry, 24×7.' }
     ]
   },
   'astm-a270-sanitary-tube': {

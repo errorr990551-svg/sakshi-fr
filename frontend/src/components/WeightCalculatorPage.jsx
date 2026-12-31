@@ -2,6 +2,19 @@ import React, { useState } from 'react';
 import { ArrowRight, Calculator, Sparkles, Scale, Info, AlertTriangle } from 'lucide-react';
 import { handleLinkClick } from '../utils/router';
 import { trackEvent, trackQuoteRequest } from '../utils/analytics';
+import Breadcrumbs from './Breadcrumbs';
+import CategoryGuide from './CategoryGuide';
+import { WEIGHT_GUIDE } from '../data/weightGuide';
+
+// Names for the result box and the quote request (the keys are the values of the form)
+const GRADES = { 304: 'SS 304 / 304L', 316: 'SS 316 / 316L', 321: 'SS 321', 310: 'SS 310S', duplex: 'Duplex 2205', carbon: 'Carbon steel (MS)' };
+const SHAPES = { pipe: 'Pipe / Tube', bar: 'Round Bar', sheet: 'Sheet / Plate', flange: 'Flange ring' };
+const sizeText = (shape, d) => ({
+  pipe: `${d.od} × ${d.wall} mm, ${d.length} m`,
+  bar: `${d.diameter} mm, ${d.length} m`,
+  sheet: `${d.thickness} × ${d.width} mm, ${d.length} m`,
+  flange: `${d.outerDiameter}${parseFloat(d.innerDiameter) ? ` × ${d.innerDiameter}` : ''} × ${d.thickness} mm`,
+}[shape]);
 
 export default function WeightCalculatorPage({ onEnquireClick }) {
   const [shape, setShape] = useState('pipe');
@@ -133,7 +146,8 @@ export default function WeightCalculatorPage({ onEnquireClick }) {
       setResult({
         single: weight.toFixed(2),
         total: (weight * qty).toFixed(2),
-        quantity: qty
+        quantity: qty,
+        size: sizeText(shape, dimensions)
       });
       trackEvent('weight_calculated', {
         shape: shape,
@@ -147,7 +161,8 @@ export default function WeightCalculatorPage({ onEnquireClick }) {
 
   return (
     <div className="calculator-page-wrapper" style={{ backgroundColor: 'var(--bg-dark-900)', color: 'var(--text-primary)', paddingBottom: '6rem', paddingTop: '5.5rem' }}>
-      
+      <Breadcrumbs items={[{ name: 'Weight Calculator', url: '/weight-calculator/' }]} />
+
       {/* 1. Header Banner */}
       <section style={{ 
         background: 'linear-gradient(rgba(11, 12, 16, 0.8), rgba(18, 21, 28, 0.95)), url("/hero_forge.webp")',
@@ -174,10 +189,10 @@ export default function WeightCalculatorPage({ onEnquireClick }) {
             Engineering Tools
           </span>
           <h1 style={{ fontSize: '2.8rem', fontWeight: '800', marginBottom: '1rem', lineHeight: '1.2' }}>
-            Metal <span>Weight Calculator</span>
+            Steel <span>Weight Calculator</span>
           </h1>
           <p style={{ color: 'var(--text-secondary)', maxWidth: '700px', margin: '0 auto', fontSize: '1.1rem', lineHeight: '1.6' }}>
-            Quickly calculate the theoretical weight of stainless steel pipes, round bars, sheets, plates, and flanges in various grades instantly. For an ASME flange by size and class, use the <a href="/flange-weight-chart/" onClick={(e) => handleLinkClick(e, '/flange-weight-chart/')} style={{ color: 'var(--primary-yellow)', textDecoration: 'underline' }}>flange weight calculator</a>.
+            Choose shape and grade, type the sizes in millimetres and the length in metres, and read the weight in kilograms. It works for round pipe, tube, round bar, sheet and plate in stainless steel, duplex and MS. For an ASME flange by size and class, use the <a href="/flange-weight-chart/" onClick={(e) => handleLinkClick(e, '/flange-weight-chart/')} style={{ color: 'var(--primary-yellow)', textDecoration: 'underline' }}>flange weight calculator</a>.
           </p>
         </div>
       </section>
@@ -249,7 +264,7 @@ export default function WeightCalculatorPage({ onEnquireClick }) {
                     <option value="321">SS 321 (Density 7.93)</option>
                     <option value="310">SS 310S (Density 7.98)</option>
                     <option value="duplex">Duplex 2205 (Density 7.82)</option>
-                    <option value="carbon">Carbon Steel (Density 7.85)</option>
+                    <option value="carbon">Carbon Steel, MS (Density 7.85)</option>
                   </select>
                 </div>
 
@@ -384,17 +399,21 @@ export default function WeightCalculatorPage({ onEnquireClick }) {
                   <div style={{ borderTop: '1px solid var(--border-color)', paddingTop: '1.5rem', marginTop: '1.5rem', textAlign: 'left', display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
                     <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.9rem' }}>
                       <span style={{ color: 'var(--text-muted)' }}>Material:</span>
-                      <span style={{ fontWeight: '600' }}>Stainless Steel {grade}</span>
+                      <span style={{ fontWeight: '600' }}>{GRADES[grade]}</span>
                     </div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.9rem' }}>
                       <span style={{ color: 'var(--text-muted)' }}>Shape Profile:</span>
-                      <span style={{ fontWeight: '600', textTransform: 'capitalize' }}>{shape}</span>
+                      <span style={{ fontWeight: '600' }}>{SHAPES[shape]}</span>
+                    </div>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.9rem' }}>
+                      <span style={{ color: 'var(--text-muted)' }}>Size:</span>
+                      <span style={{ fontWeight: '600' }}>{result.size}</span>
                     </div>
                   </div>
 
                   <button 
                     onClick={() => {
-                    const spec = `SS ${grade} ${shape.charAt(0).toUpperCase() + shape.slice(1)} - Weight: ${result.total}kg`;
+                    const spec = `${GRADES[grade]} ${SHAPES[shape]}, ${result.size}, ${result.quantity} pcs, ${result.total} kg`;
                     trackQuoteRequest({ product: spec, source: 'weight_calculator' });
                     onEnquireClick(spec);
                   }}
@@ -419,10 +438,10 @@ export default function WeightCalculatorPage({ onEnquireClick }) {
                 }}>
                   <Info size={40} style={{ opacity: 0.4 }} />
                   <p style={{ fontSize: '1rem', fontWeight: '500' }}>
-                    Enter dimensions on the left and click Calculate to view theoretical metal weights.
+                    Type the sizes and press Calculate Weight. The result appears here.
                   </p>
                   <p style={{ fontSize: '0.8rem' }}>
-                    Note: Values are calculated based on standard material density tolerances.
+                    The result is exact for the sizes you type. Real steel can differ by a few percent.
                   </p>
                 </div>
               )}
@@ -432,7 +451,8 @@ export default function WeightCalculatorPage({ onEnquireClick }) {
           </div>
         </div>
       </section>
-      
+
+      <CategoryGuide guide={WEIGHT_GUIDE} />
     </div>
   );
 }

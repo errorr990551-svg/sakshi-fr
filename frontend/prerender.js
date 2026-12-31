@@ -10,6 +10,7 @@ import { visibleProductFaqs } from './src/utils/productFaqs.js';
 import { formatTitle, formatMetaDesc } from './src/utils/titles.js';
 import { CATEGORY_GUIDES } from './src/data/categoryGuides.js';
 import { ELBOW_GUIDE } from './src/data/elbowGuide.js';
+import { WEIGHT_GUIDE } from './src/data/weightGuide.js';
 import { QUALITY_FAQS } from './src/data/qualityPage.js';
 import { CERT_FAQS, MARKET_FAQS } from './src/data/trustPages.js';
 import { gradePages, standardPages } from './src/data/seo_master_data.js';
@@ -165,14 +166,14 @@ async function runPrerender() {
     { url: `${BASE_URL}/catalogue/`, type: 'catalogue', slug: 'catalogue', title: 'Electropolished Pipe & Tube Catalogue (PDF) | Sakshi Forge', description: 'Free 3-page PDF of our electropolished pipe and tube range: standards, grades, SF1/SF4 finishes, 3.1 documents, tube OD and pipe schedule tables.', data: null },
     { url: `${BASE_URL}/team/`, type: 'team', slug: 'team', title: 'Leadership & Engineering Team | Sakshi Forge', description: 'Meet the Sakshi Forge leadership, metallurgy and quality assurance team behind our stainless steel flanges, forged fittings and electropolished pipes.', data: null },
     { url: `${BASE_URL}/stainless-steel-elbow/`, type: 'stainless-steel-elbow', slug: 'stainless-steel-elbow', title: 'Stainless Steel Elbow Manufacturer in India | Sakshi Forge', description: 'SS elbow supplier in Mumbai: ASME B16.9 buttweld 45°, 90° and 180° elbows in A403 WP304 to WP316L, and B16.11 forged elbows. 3.1 certificate, PMI.', data: null },
-    { url: `${BASE_URL}/ss-304-pipe-fittings-flanges/`, type: 'grade', slug: 'ss-304-pipe-fittings-flanges', title: 'SS 304/304L Pipes, Fittings & Flanges | Sakshi Forge', description: 'SS 304 / 304L pipes, pipe fittings, flanges and forged fittings from Sakshi Forge, supplied to ASTM and ASME standards with mill test certificates.', data: null },
-    { url: `${BASE_URL}/ss-316-316l-pipe-fittings-flanges/`, type: 'grade', slug: 'ss-316-316l-pipe-fittings-flanges', title: 'SS 316/316L Pipes, Fittings & Flanges | Sakshi Forge', description: 'SS 316 / 316L pipes, pipe fittings, flanges and forged fittings from Sakshi Forge for chemical, pharma and food plants, with mill test certificates.', data: null },
+    { url: `${BASE_URL}/ss-304-pipe-fittings-flanges/`, type: 'grade', slug: 'ss-304-pipe-fittings-flanges', title: 'SS 304 & 304L Flanges, Pipe Fittings, Pipe | Supplier India', description: 'SS 304 and 304L flanges, fittings, pipe and bolts: the right name for each product, pressure table, 304 or 201 check. 3.1 certificate, quote in 30 min.', data: null },
+    { url: `${BASE_URL}/ss-316-316l-pipe-fittings-flanges/`, type: 'grade', slug: 'ss-316-316l-pipe-fittings-flanges', title: 'SS 316 & 316L Pipe, Fittings, Flanges | Supplier India', description: 'SS 316 and 316L pipe, fittings, flanges and bolts: which parts of a line need 316, how to prove the grade, when it is not enough. Quote in 30 minutes.', data: null },
     { url: `${BASE_URL}/duplex-2205-products/`, type: 'grade', slug: 'duplex-2205-products', title: 'Duplex 2205 Flanges, Fittings, Pipe & Bolts Supplier | Mumbai', description: 'Duplex 2205 (S31803/S32205) flanges F51/F60, pipe A790, fittings A815 and bolts: what to write for each product. 3.1 certificate. Quote within 30 minutes.', data: null },
     { url: `${BASE_URL}/super-duplex-2507-products/`, type: 'grade', slug: 'super-duplex-2507-products', title: 'Super Duplex 2507 & S32760 Flanges, Fittings, Pipe | Mumbai', description: 'Super duplex S32750 (F53) and S32760 (F55): pipe, flanges, fittings and bolts, the right name for each product, tests and an order list. Quote in 30 minutes.', data: null },
     { url: `${BASE_URL}/inconel-625-flanges/`, type: 'grade', slug: 'inconel-625-flanges', title: 'Inconel 625 Flanges Supplier in Mumbai | ASTM B564 N06625', description: 'Inconel 625 flanges to ASTM B564 (UNS N06625, 2.4856) from Mumbai: Grade 1 or 2, B16.5 Group 3.8, 3.1 certificate, PMI on every piece. Quote in 30 min.', data: null },
     { url: `${BASE_URL}/asme-b16-11-forged-fittings/`, type: 'standard', slug: 'asme-b16-11-forged-fittings', title: 'ASME B16.11 Forged Fittings Manufacturer | Class 2000–9000', description: 'B16.11 socket weld and NPT fittings in A182 F304/F316L: which class exists for each end, pipe wall per class, unions, olets. 3.1 MTC, PMI. Quote in 30 min.', data: null },
     { url: `${BASE_URL}/asme-b16-5-flanges/`, type: 'standard', slug: 'asme-b16-5-flanges', title: 'ASME B16.5 Flanges Manufacturer in Mumbai | Sakshi Forge', description: 'ASME B16.5 flanges in A182 F304/F304L/F316/F316L: classes and sizes the standard covers, rating by material group, RFQ list. 3.1 MTC, quote in 30 min.', data: null },
-    { url: `${BASE_URL}/astm-a105-flanges/`, type: 'standard', slug: 'astm-a105-flanges', title: 'ASTM A105 Carbon Steel Flanges Manufacturer', description: 'ASTM A105 carbon steel forged flanges from Sakshi Forge: weld neck, slip-on, blind and socket weld flanges to ASME B16.5 dimensions.', data: null },
+    { url: `${BASE_URL}/astm-a105-flanges/`, type: 'standard', slug: 'astm-a105-flanges', title: 'ASTM A105 Flanges Supplier India | Carbon Steel, A105N', description: 'ASTM A105 carbon steel flanges to ASME B16.5: pressure by class, when A105 must be normalised, when to take LF2 or F11. 3.1 certificate, quote in 30 min.', data: null },
     { url: `${BASE_URL}/astm-a270-sanitary-tube/`, type: 'standard', slug: 'astm-a270-sanitary-tube', title: 'ASTM A270 Sanitary Tubes | EP & BA Finish', description: 'ASTM A270 sanitary stainless steel tubing in 304L and 316L with electropolished (EP) and bright annealed (BA) finishes for food, dairy and pharma lines.', data: null },
     { url: `${BASE_URL}/flange-dimension-chart/`, type: 'draft', slug: 'flange-dimension-chart', data: null }, // title and description: batch1Pages.js
     ...Object.entries(FLANGE_CHART_PAGES).map(([slug, { title, description }]) => ({ url: `${BASE_URL}/${slug}/`, type: 'flange-chart', slug, title, description, data: null })),
@@ -426,6 +427,20 @@ async function runPrerender() {
       schemasGraph.push({
         "@type": "FAQPage",
         "mainEntity": QUALITY_FAQS.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
+      });
+    }
+
+    if (route.type === 'weight-calculator') {
+      schemasGraph.push({
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": `${BASE_URL}/` },
+          { "@type": "ListItem", "position": 2, "name": "Weight Calculator", "item": route.url }
+        ]
+      });
+      schemasGraph.push({
+        "@type": "FAQPage",
+        "mainEntity": WEIGHT_GUIDE.faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
       });
     }
 

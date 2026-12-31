@@ -258,7 +258,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         h2: 'Bulk RFQ Line for SS 347 Seamless Pipe',
         paragraphs: [
           '"ASTM A312 TP347, seamless, NPS 8 Sch 80S (12.70 mm), 180 m in 6 m cut lengths (30 pieces), solution annealed and pickled, bevelled ends, EN 10204 3.1 certificate showing C and Nb, hydrostatic test pressure stated, PMI on every length."',
-          'This lot weighs about 11.7 tonnes. Matching [347 flanges](/347-stainless-steel-flange/) and [347 fittings](/347-stainless-steel-pipe-fittings/) can go in the same enquiry, so that the whole line has one certificate set.',
+          'This lot weighs about 11.7 tonnes. Matching [347 flanges](/347-stainless-steel-flange/) and [347 fittings](/stainless-steel-pipe-fittings/#ss-347) can go in the same enquiry, so that the whole line has one certificate set.',
         ],
       },
       {
@@ -1573,7 +1573,7 @@ export const SEAMLESS_PIPE_GUIDES = {
         h2: 'Bulk RFQ Line for 17-4 PH Tube',
         paragraphs: [
           '"17-4 PH, UNS S17400, seamless tube to AMS 5643, alternative bored from bar to ASTM A564 Type 630, 88.9 mm outside diameter × 11.13 mm wall, 20 pieces of 2,000 mm, condition H1150, bore finished after ageing, straightness ___ mm per metre, hardness on every piece, ultrasonic test, EN 10204 3.1 certificate with ageing temperature and hours."',
-          'These 20 pieces weigh about 850 kg. Say what the tube does and at which pressure, so that the right form can be offered with the price. If the bar is enough, see [17-4 PH round bar](/round-bars/17-4ph-round-bar/).',
+          'These 20 pieces weigh about 850 kg. Say what the tube does and at which pressure, so that the right form can be offered with the price. If the bar is enough, see [17-4 PH round bar](/17-4-ph-stainless-steel-round-bar/).',
         ],
       },
       {

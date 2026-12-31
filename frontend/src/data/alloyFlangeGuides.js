@@ -634,7 +634,7 @@ export const ALLOY_FLANGE_GUIDES = {
         "h2": "Do You Need K-500 Flanges, or Monel 400 Flanges With K-500 Bolts?",
         "paragraphs": [
           "Corrosion rarely decides it. Special Metals calls the two alloys substantially equal, except that aged K-500 is more likely to crack from stress corrosion in some environments. What K-500 adds is strength.",
-          "In a flanged joint the bolts are where that strength helps most. The thickness of an ASME B16.5 flange is already fixed by the table, whatever the alloy. ASME Code Case 1192 accepts K-500 as bolting up to 500 °F (260 °C). So ask for both options: K-500 flanges, or [Monel 400 flanges](/flanges/monel-400-flange/) with [K-500 studs and nuts](/monel-k500-fasteners/)."
+          "In a flanged joint the bolts are where that strength helps most. The thickness of an ASME B16.5 flange is already fixed by the table, whatever the alloy. ASME Code Case 1192 accepts K-500 as bolting up to 500 °F (260 °C). So ask for both options: K-500 flanges, or [Monel 400 flanges](/flanges/monel-400-flange/) with [K-500 studs and nuts](/monel-400-fasteners/#k500)."
         ],
         "table": {
           "caption": "Monel 400 and K-500 on a flange order. Scopes of ASTM B564 and B865, material groups of ASME B16.5",
@@ -3338,7 +3338,7 @@ export const ALLOY_FLANGE_GUIDES = {
         "h2": "RFQ Line for Monel 400 Flanges",
         "paragraphs": [
           "\"40 weld neck flanges, NPS 3, ASME B16.5 Class 300, raised face, bore for Schedule 40, ASTM B564 UNS N04400, annealed, stress relief 1 hour at 538–649 °C (HF service), NACE MR0175 if the line is sour, EN 10204 3.1.\"",
-          "Add the studs. [Monel 400 fasteners](/monel-400-fasteners/) match the flange, and [K-500 studs](/monel-k500-fasteners/) are the stronger choice."
+          "Add the studs. [Monel 400 fasteners](/monel-400-fasteners/) match the flange, and [K-500 studs](/monel-400-fasteners/#k500) are the stronger choice."
         ]
       },
       {
@@ -3630,7 +3630,7 @@ export const ALLOY_FLANGE_GUIDES = {
         "h2": "RFQ Line for Grade 5 Flanges",
         "paragraphs": [
           "\"10 blind flanges to drawing ___, dimensions to ASME B16.5 NPS 4 Class 600, ASTM B381 F-5 (UNS R56400), annealed, 895 MPa tensile and 828 MPa yield minimum in the full section, tested from the thickest part, ultrasonic test, rating by purchaser, EN 10204 3.1 certificate.\"",
-          "Bolts are part of the same calculation. [Grade 5 fasteners](/titanium-grade-5-fasteners/) save weight, but they stretch more than steel bolts under the same load."
+          "Bolts are part of the same calculation. [Grade 5 fasteners](/titanium-grade-2-fasteners/) save weight, but they stretch more than steel bolts under the same load."
         ]
       },
       {

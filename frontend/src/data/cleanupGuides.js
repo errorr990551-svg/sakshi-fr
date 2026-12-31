@@ -241,30 +241,35 @@ export const CLEANUP_GUIDES = {
         subsections: [
           {
             h3: '310 and 310S fittings',
+            id: 'ss-310',
             paragraphs: [
               'ASTM A403 lists WP310S with 0.08% carbon at most and WP310H with 0.04 to 0.10%. "WP310" without a letter is not in the table, so ask which one the seller means. Both carry about 25% chromium and 20% nickel.',
             ],
           },
           {
             h3: '321 and 321H fittings',
+            id: 'ss-321',
             paragraphs: [
               'Titanium holds the carbon, so the steel beside the weld keeps its resistance in long hot service. The weld itself is usually made with a 347-type filler (19 9 Nb). Have titanium read by the analyser: without it, a 321 fitting looks exactly like 304.',
             ],
           },
           {
             h3: '347 and 347H fittings',
+            id: 'ss-347',
             paragraphs: [
               'Niobium does the same job here. WP347H has 0.04 to 0.10% carbon for lines that are designed on creep strength. ASTM A403 also wants a separate solution anneal and a coarse grain, size 7 or coarser, for every H fitting. So a WP347 elbow cannot be renamed WP347H because its carbon happens to fit.',
             ],
           },
           {
             h3: '904L fittings',
+            id: 'ss-904l',
             paragraphs: [
               'WP904L has 23 to 28% nickel, 4 to 5% molybdenum and 1 to 2% copper. It is far dearer than 316L, so count each piece twice and order the caps and reducers together with the pipe.',
             ],
           },
           {
             h3: '17-4 PH fittings',
+            id: 'ss-17-4-ph',
             paragraphs: [
               '17-4 PH is made for strong machined parts, not for welded pipelines. What people call 17-4 fittings are threaded or special parts, cut from bar to ASTM A564 or forged to ASTM A705. Send a drawing and name the hardening condition, for example H1025. The bar standard speaks of service up to 315 °C.',
             ],
@@ -1084,6 +1089,7 @@ export const CLEANUP_GUIDES = {
       },
       {
         h2: 'Which Grades Can You Order as Coil?',
+        id: 'grades',
         paragraphs: [
           'Everything from 304 to super duplex. All of them follow ASTM A240, except 17-4 PH, which has its own sheet and strip standard, ASTM A693.',
         ],

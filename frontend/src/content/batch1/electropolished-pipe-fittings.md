@@ -105,7 +105,7 @@ Dimensions as published in ASME BPE manufacturer catalogues; confirm against the
 | Sulphur (316L) | 0.005–0.017% on fittings and tube for orbital welding |
 | Finish | Same maximum Ra on fitting ID and tube bore |
 
-See [orbital weld fittings](/electropolished-pipe-fittings/electropolished-orbital-weld-fittings/), [orbital welding of EP tube](/blog/orbital-welding-ep-tube/) and [tri-clamp fittings](/dairy-fittings/tc-clamp-fittings/).
+See [orbital weld fittings](/electropolished-pipe-fittings/electropolished-orbital-weld-fittings/), [orbital welding of EP tube](/blog/orbital-welding-ep-tube/) and [tri-clamp fittings](/electropolished-pipe-fittings/electropolished-tri-clover-clamp/).
 
 ## Hygienic Design Points That Affect Fitting Choice
 

@@ -93,7 +93,7 @@ Duplex welds are not made like autogenous 316L orbital welds. Duplex welding use
 | Super duplex 2507 flanges (F53 / F55) | [duplex 2507 flange](/duplex-2507-f53-f55-flange/) |
 | Super duplex S32760 flanges | [super duplex S32760 flange](/flanges/super-duplex-s32760-flange/) |
 | All stainless steel flanges | [stainless steel flanges](/stainless-steel-flanges/) |
-| Duplex pipe fittings | [duplex 2205 pipe fittings](/duplex-2205-pipe-fittings/), [duplex pipe fittings](/duplex-pipe-fittings/) |
+| Duplex pipe fittings | [duplex and super duplex pipe fittings](/duplex-pipe-fittings/) |
 | Duplex seamless pipe | [duplex 2205 seamless pipe](/seamless-pipes/duplex-2205-seamless-pipe/), [super duplex 2507 seamless pipe](/seamless-pipes/super-duplex-2507-seamless-pipe/) |
 | Electropolished tube and fittings | [electropolished tubes](/electropolished-tubes/), [electropolished pipe fittings](/electropolished-pipe-fittings/) |
 

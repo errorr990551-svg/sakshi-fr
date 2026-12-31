@@ -130,7 +130,7 @@ const boltPage = {
         },
         bullets: [
           'The table does not cover every case. For stainless flanges above 102 °C, sour gas or seawater, follow the piping class.',
-          'What we supply: [stud bolts](/fasteners/stud-bolts/), [stainless steel bolts and nuts](/fasteners/ss-bolts-nuts/) and [316 stainless steel fasteners](/316-stainless-steel-fasteners/).',
+          'What we supply: [stud bolts](/fasteners/stud-bolts/), [stainless steel bolts and nuts](/stainless-steel-fasteners/) and [316 stainless steel fasteners](/316-stainless-steel-fasteners/).',
         ],
       },
       {
@@ -279,7 +279,7 @@ const weightPage = {
         paragraphs: [
           `ASME B16.5 has only one minimum thickness for each size and class. It has no light version. If a seller offers a “light” 300# flange, measure the thickness at the rim, without the raised face. A 4 inch Class 300 flange must be at least ${mm1(f300('4').t)} mm thick there.`,
           'Our weights already use the minimum sizes. So a blind or slip-on flange that is clearly lighter than the chart is probably too thin. For a weld neck, check the bore first, because a thin pipe schedule makes it lighter.',
-          `One light flange has its own standard: Class 150LW (light weight) in stainless steel, to MSS SP-51. It has the outside diameter and bolt circle of a Class 150 flange, so it fits. But it is thinner, 17.5 mm instead of ${mm1(f150('4').t)} mm at 4 inch, and rated for only 6.9 bar at up to 38 °C. A Class 150 flange in F316 is rated for 19.0 bar: see [flange pressure ratings](/blog/asme-b16-5-flange-dimensions-pressure-ratings/). Take 150LW only when the drawing asks for it.`,
+          `One light flange has its own standard: Class 150LW (light weight) in stainless steel, to MSS SP-51. It has the outside diameter and bolt circle of a Class 150 flange, so it fits. But it is thinner, 17.5 mm instead of ${mm1(f150('4').t)} mm at 4 inch, and rated for only 6.9 bar at up to 38 °C. A Class 150 flange in F316 is rated for 19.0 bar: see the [F316 pressure table](/316-stainless-steel-flange/#ratings). Take 150LW only when the drawing asks for it.`,
         ],
       },
       {

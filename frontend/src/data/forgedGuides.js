@@ -1296,7 +1296,7 @@ export const FORGED_GUIDES = {
         "h2": "How a Reducing Tee Size Is Written",
         "paragraphs": [
           "A reducing tee has a branch smaller than the run. Write the size in the order run × run × branch: 2 × 2 × 1 means a 2 inch run with a 1 inch branch. If the two run ends also differ, give all three in the order of your drawing, for example 2 × 1-1/2 × 1, and mark which end is which.",
-          "Most small-bore reducing tees are socket weld. The socket for each end follows its own NPS, so the run sockets and the branch socket are sized from different rows of the table below. The class follows the pipe wall: Class 3000 socket weld suits Schedule 80 pipe and Class 6000 suits Schedule 160, as the [ASME B16.11 guide](/blog/asme-b16-11-forged-fittings-guide/) explains."
+          "Most small-bore reducing tees are socket weld. The socket for each end follows its own NPS, so the run sockets and the branch socket are sized from different rows of the table below. The class follows the pipe wall: Class 3000 socket weld suits Schedule 80 pipe and Class 6000 suits Schedule 160, as the [ASME B16.11 page](/asme-b16-11-forged-fittings/#class-and-schedule) explains."
         ]
       },
       {
@@ -1597,7 +1597,7 @@ export const FORGED_GUIDES = {
         "h2": "Pull the Pipe Back Before You Weld",
         "paragraphs": [
           "When the branch pipe goes into the socket, it should not touch the bottom. The published bottoming clearance is at least 1/16 inch (1.6 mm). It lowers the stress at the root of the fillet weld as the weld metal cools and leaves room for the pipe and fitting to expand differently. Mark the pipe at full insertion, then withdraw it by the clearance before tacking.",
-          "Socket weld outlets are made in Class 3000 and 6000 (and 9000). Match the class to the branch pipe wall in the same way as other B16.11 socket weld fittings: Class 3000 with Schedule 80, Class 6000 with Schedule 160. The [ASME B16.11 guide](/blog/asme-b16-11-forged-fittings-guide/) has the full class table."
+          "Socket weld outlets are made in Class 3000 and 6000 (and 9000). Match the class to the branch pipe wall in the same way as other B16.11 socket weld fittings: Class 3000 with Schedule 80, Class 6000 with Schedule 160. The [ASME B16.11 page](/asme-b16-11-forged-fittings/#class-and-schedule) has the full class table."
         ]
       },
       {
@@ -2456,7 +2456,7 @@ export const FORGED_GUIDES = {
         "h2": "Long Radius, Short Radius and the Elbow Itself",
         "paragraphs": [
           "The base is cut to the elbow, so the elbow has to be specified too. Give its size, its wall, and whether it is long radius, the case Wermac's data is for, or short radius, which has to be asked for. A base cut for one radius will not seat properly on the other.",
-          "The root gap is set as on other outlets: the fitting is lifted off the elbow on packing pieces, such as short lengths of welding rod, so the weld gap stays even round the curve. Long-radius [buttweld elbows](/buttweld-fittings/buttweld-elbows/) are listed on their own page."
+          "The root gap is set as on other outlets: the fitting is lifted off the elbow on packing pieces, such as short lengths of welding rod, so the weld gap stays even round the curve. Long-radius [buttweld elbows](/stainless-steel-elbow/) are listed on their own page."
         ]
       },
       {
@@ -2554,7 +2554,7 @@ export const FORGED_GUIDES = {
         "h2": "Class and Pipe Wall for Socket Weld Fittings",
         "paragraphs": [
           "Rating a socket weld fitting starts with the pipe it joins. The class pairs in B16.11, as Engineering ToolBox sets them out, are 3000 with Schedule 80 or XS, 6000 with Schedule 160 and 9000 with XXS. Threaded fittings put the same three walls at 2000, 3000 and 6000. That is why a class number is never enough without the end type; the [threaded fittings](/forged-fittings/threaded-fittings/) page has their side.",
-          "For the full class tables and a walk through the standard, see the [ASME B16.11 guide](/blog/asme-b16-11-forged-fittings-guide/)."
+          "For the full class tables and a walk through the standard, see the [ASME B16.11 page](/asme-b16-11-forged-fittings/)."
         ]
       },
       {
@@ -3204,7 +3204,7 @@ export const FORGED_GUIDES = {
           "Flow-induced or acoustic-induced vibration at the branch.",
           "Many load cycles: the contour gives a low stress intensification factor and a long fatigue life.",
           "A branch weld that has to be radiographed. ASME B31.3-2022 gives such branches their own drawing, Fig. 328.5.4E, \"Acceptable Details for Branch Attachments Suitable for 100% Radiography\".",
-          "If none of these applies, a weldolet does the job. If the branch is nearly as large as the run, compare a [reducing tee](/stainless-steel-tee/)."
+          "If none of these applies, a weldolet does the job. If the branch is nearly as large as the run, compare a [reducing tee](/buttweld-fittings/#tees)."
         ]
       },
       {
@@ -3971,7 +3971,7 @@ export const FORGED_GUIDES = {
           "On a horizontal line that has to vent or drain. The small pipe sits in the middle of the large one, so gas can collect above it and liquid below it. Wermac gives the usual rule for reducers: concentric in vertical lines, eccentric in horizontal ones. So on a level line, use an [eccentric swage nipple](/forged-fittings/swage-nipple-eccentric/)."
         ],
         "bullets": [
-          "Both ends butt welded and little space: a [butt weld reducer](/buttweld-fittings/buttweld-reducers/) is shorter.",
+          "Both ends butt welded and little space: a [butt weld reducer](/buttweld-fittings/#reducers) is shorter.",
           "Both ends threaded and little space: a [reducing nipple](/forged-fittings/reducing-nipple/)."
         ]
       },
@@ -4069,7 +4069,7 @@ export const FORGED_GUIDES = {
         "h2": "Eccentric Swage, Eccentric Reducer or Concentric Swage?",
         "bullets": [
           "Horizontal line with a threaded or socket weld end: eccentric swage nipple.",
-          "Horizontal line, butt welded at both ends: eccentric [butt weld reducer](/buttweld-fittings/buttweld-reducers/). At NPS 2 it is less than half as long.",
+          "Horizontal line, butt welded at both ends: eccentric [butt weld reducer](/buttweld-fittings/#reducers). At NPS 2 it is less than half as long.",
           "Vertical line: [concentric swage nipple](/forged-fittings/swage-nipple-concentric/).",
           "Threaded at both ends and short: [reducing nipple](/forged-fittings/reducing-nipple/), but that has no flat side."
         ]
@@ -4167,7 +4167,7 @@ export const FORGED_GUIDES = {
           "Screwed pipes: a threaded return bend, with the centre distance written on the order.",
           "Welded coil with normal spacing: butt weld, long radius.",
           "Welded coil with tight spacing: butt weld, short radius. Wermac lists none at NPS 1/2 and 3/4.",
-          "A spacing the table does not have: two [butt weld elbows](/buttweld-fittings/buttweld-elbows/) with a cut length of pipe between them."
+          "A spacing the table does not have: two [butt weld elbows](/stainless-steel-elbow/) with a cut length of pipe between them."
         ]
       },
       {

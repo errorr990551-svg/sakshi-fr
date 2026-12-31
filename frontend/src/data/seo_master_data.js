@@ -347,11 +347,11 @@ export const gradePages = {
               ['Pipe', 'ASTM A790, UNS S32205, seamless or welded', '[2205 pipe](/seamless-pipes/duplex-2205-seamless-pipe/)'],
               ['Exchanger tube', 'ASTM A789, UNS S32205, outside diameter and wall', '[2205 pipe](/seamless-pipes/duplex-2205-seamless-pipe/)'],
               ['Flanges', 'ASTM A182 F60 (S32205) or F51 (S31803), ASME B16.5', '[2205 flanges](/duplex-2205-f51-f60-flange/)'],
-              ['Butt-weld fittings', 'ASTM A815, UNS S32205, ASME B16.9', '[2205 fittings](/duplex-2205-pipe-fittings/)'],
+              ['Butt-weld fittings', 'ASTM A815, UNS S32205, ASME B16.9', '[2205 fittings](/duplex-pipe-fittings/)'],
               ['Forged fittings', 'ASTM A182 F60 or F51, ASME B16.11', '[Forged fittings](/asme-b16-11-forged-fittings/)'],
               ['Bolts and nuts', 'ASTM A1082, bar to A276 or A479', '[2205 fasteners](/duplex-2205-fasteners/)'],
               ['Round bar', 'ASTM A276 or A479, UNS S32205', '[Duplex bar](/duplex-steel-round-bar/)'],
-              ['Sheet and coil', 'ASTM A240, UNS S32205', '[2205 coil](/duplex-2205-f1-f60-steel-coil/)'],
+              ['Sheet and coil', 'ASTM A240, UNS S32205', '[2205 coil](/stainless-steel-coil/#grades)'],
               ['Electropolished pipe', 'ASTM A790 or A789, and the Ra limit', '[Duplex EP pipe](/electropolished-pipes/duplex-electropolished-pipe/)']
             ]
           }
@@ -467,8 +467,8 @@ export const gradePages = {
               ['Flanges', '[ASTM A182 F53](/duplex-2507-f53-f55-flange/)', '[ASTM A182 F55](/flanges/super-duplex-s32760-flange/)'],
               ['Butt-weld fittings', 'ASTM A815 S32750', 'ASTM A815 S32760'],
               ['Round bar', 'ASTM A479 S32750', 'ASTM A479 S32760'],
-              ['Bolts and nuts', '[S32750 fasteners](/super-duplex-2507-fasteners/)', '[S32760 fasteners](/super-duplex-s32760-fasteners/)'],
-              ['Sheet and coil', '[ASTM A240 S32750](/duplex-2507-f53-f55-steel-coil/)', 'ASTM A240 S32760'],
+              ['Bolts and nuts', '[S32750 fasteners](/super-duplex-s32760-fasteners/#s32750)', '[S32760 fasteners](/super-duplex-s32760-fasteners/)'],
+              ['Sheet and coil', '[ASTM A240 S32750](/stainless-steel-coil/#grades)', 'ASTM A240 S32760'],
               ['EN number', '1.4410', '1.4501']
             ]
           }

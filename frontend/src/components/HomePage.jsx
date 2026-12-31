@@ -942,7 +942,7 @@ export default function HomePage({ onEnquireClick }) {
               <span style={{ color: 'var(--text-muted)', fontWeight: '700', textTransform: 'uppercase' }}>Key Products:</span>
               <a href="/forged-fittings/" onClick={(e) => handleLinkClick(e, '/forged-fittings/')} style={{ color: 'var(--primary-yellow)', textDecoration: 'underline' }}>Forged Fittings</a>
               <a href="/stainless-steel-pipe/" onClick={(e) => handleLinkClick(e, '/stainless-steel-pipe/')} style={{ color: 'var(--primary-yellow)', textDecoration: 'underline' }}>Stainless Steel Pipe</a>
-              <a href="/ss-347-stainless-steel-coil-2/" onClick={(e) => handleLinkClick(e, '/ss-347-stainless-steel-coil-2/')} style={{ color: 'var(--primary-yellow)', textDecoration: 'underline' }}>SS 347 Coil</a>
+              <a href="/stainless-steel-coil/#ss-347" onClick={(e) => handleLinkClick(e, '/stainless-steel-coil/#ss-347')} style={{ color: 'var(--primary-yellow)', textDecoration: 'underline' }}>SS 347 Coil</a>
               <span style={{ color: 'var(--text-muted)', fontWeight: '700', textTransform: 'uppercase', marginLeft: '0.5rem' }}>Reference Tools:</span>
               <a href="/pipe-schedule-chart/" onClick={(e) => handleLinkClick(e, '/pipe-schedule-chart/')} style={{ color: 'var(--primary-yellow)', textDecoration: 'underline' }}>Pipe Schedule Chart</a>
               <a href="/flange-dimension-chart/" onClick={(e) => handleLinkClick(e, '/flange-dimension-chart/')} style={{ color: 'var(--primary-yellow)', textDecoration: 'underline' }}>Flange Dimension Chart</a>

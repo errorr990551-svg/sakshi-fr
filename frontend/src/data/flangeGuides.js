@@ -728,7 +728,7 @@ export const FLANGE_GUIDES = {
           'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with chemistry from a NABL-accredited laboratory.',
         ],
         paragraphs: [
-          'Matching material: [SS 310S pipe](/310s-stainless-steel-pipe/), [SS 310S round bar](/310s-stainless-steel-round-bar/) and [SS 310S coil](/ss-310s-stainless-steel-coil/). For other grades, see [stainless steel flanges](/stainless-steel-flanges/) or all [flanges](/flanges/).',
+          'Matching material: [SS 310S pipe](/310s-stainless-steel-seamless-pipe/), [SS 310S round bar](/310-stainless-steel-round-bar/) and [SS 310S coil](/stainless-steel-coil/#grades). For other grades, see [stainless steel flanges](/stainless-steel-flanges/) or all [flanges](/flanges/).',
         ],
         cta: CTA,
       },
@@ -790,7 +790,7 @@ export const FLANGE_GUIDES = {
           'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with a PMI check on every piece.',
         ],
         paragraphs: [
-          'Matching 321 material: [321 seamless pipe](/seamless-pipes/ss-321-seamless-pipe/), [321 pipe fittings](/321-stainless-steel-pipe-fittings/) and [321 coil](/ss-321-stainless-steel-coil/). The niobium-stabilised alternative is [347 flanges](/347-stainless-steel-flange/). Other grades: [stainless steel flanges](/stainless-steel-flanges/).',
+          'Matching 321 material: [321 seamless pipe](/seamless-pipes/ss-321-seamless-pipe/), [321 pipe fittings](/stainless-steel-pipe-fittings/#ss-321) and [321 coil](/stainless-steel-coil/#grades). The niobium-stabilised alternative is [347 flanges](/347-stainless-steel-flange/). Other grades: [stainless steel flanges](/stainless-steel-flanges/).',
         ],
         cta: CTA,
       },

@@ -96,7 +96,7 @@ The inside of the joint is purged with inert gas, normally high-purity argon, so
 | 316L hygienic tube by OD and wall | [SS 316L electropolished tubes](/ss-316l-electropolished-tubes/), [electropolished tubes](/electropolished-tubes/) |
 | 316L tube to ASME BPE | [ASME BPE electropolished tubes](/asme-bpe-electropolished-tubes/) |
 | 316L NPS pipe to ASTM A312 | [ASTM A312 electropolished pipes](/astm-a312-electropolished-pipes/) |
-| Elbows, tees, reducers, clamp ferrules | [electropolished pipe fittings](/electropolished-pipe-fittings/), [316L stainless steel pipe fittings](/316l-stainless-steel-pipe-fittings/) |
+| Elbows, tees, reducers, clamp ferrules | [electropolished pipe fittings](/electropolished-pipe-fittings/), [316 and 316L stainless steel pipe fittings](/316-stainless-steel-pipe-fittings/) |
 | Flanged connections | [stainless steel flanges](/stainless-steel-flanges/), [316L stainless steel flange](/316l-stainless-steel-flange/) |
 
 ## Quality Control and Documentation

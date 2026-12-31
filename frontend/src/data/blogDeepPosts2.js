@@ -605,7 +605,7 @@ ${cta('Need flanges to a piping class?', 'Send the flange type, size, class, fac
 </tbody>
 </table>
 <p>A class is a label, not a working pressure. Each class has a pressure–temperature table for each material group, and the allowed pressure falls as the temperature rises. A Class 150 flange in stainless steel at room temperature can hold more than the same flange at 300 °C. Always read the table for your material and design temperature.</p>
-<p>Do not confuse flange classes with forged fitting classes. A Class 3000 socket weld fitting to ASME B16.11 has nothing to do with a Class 300 flange; the B16.11 number comes from the matching pipe wall. Our <a href="/blog/asme-b16-11-forged-fittings-guide/">ASME B16.11 guide</a> explains those classes, and the <a href="/flange-dimension-chart/">flange dimension chart</a> and <a href="/flange-bolt-chart/">flange bolt chart</a> give the B16.5 sizes.</p>
+<p>Do not confuse flange classes with forged fitting classes. A Class 3000 socket weld fitting to ASME B16.11 has nothing to do with a Class 300 flange; the B16.11 number comes from the matching pipe wall. Our <a href="/asme-b16-11-forged-fittings/#class-and-schedule">ASME B16.11 guide</a> explains those classes, and the <a href="/flange-dimension-chart/">flange dimension chart</a> and <a href="/flange-bolt-chart/">flange bolt chart</a> give the B16.5 sizes.</p>
 
 <h2>5. Forged Stainless Grades: ASTM A182</h2>
 <p>Stainless steel flanges are forged to ASTM A182. The grades we supply are F304, F304L, F316 and F316L.</p>
@@ -788,7 +788,7 @@ ${cta('Ordering forged fittings?', 'Send the fitting type, NPS, class, end type 
 <h2>2. How Each Joint Is Made</h2>
 <p><strong>Socket weld.</strong> The pipe slides into a recess in the fitting. The fitter pulls it back to leave a gap of about 1.6 mm (1/16 in) at the bottom of the socket, so the pipe can expand with the heat of welding, then closes the joint with a fillet weld around the outside of the pipe.</p>
 <p><strong>Threaded.</strong> The pipe end and the fitting carry matching taper threads, NPT to ASME B1.20.1 in most plants. The joint seals as the taper is tightened, helped by thread sealant or tape. No welding, no hot-work permit.</p>
-<p>Both types are made to ASME B16.11 in sizes from NPS 1/8 to NPS 4. Socket weld fittings come in Class 3000, 6000 and 9000; threaded fittings in Class 2000, 3000 and 6000. Our <a href="/blog/asme-b16-11-forged-fittings-guide/">ASME B16.11 guide</a> explains the classes.</p>
+<p>Both types are made to ASME B16.11 in sizes from NPS 1/8 to NPS 4. Socket weld fittings come in Class 3000, 6000 and 9000; threaded fittings in Class 2000, 3000 and 6000. Our <a href="/asme-b16-11-forged-fittings/#class-and-schedule">ASME B16.11 guide</a> explains the classes.</p>
 
 <h2>3. Side-by-Side Comparison</h2>
 <table>

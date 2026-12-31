@@ -108,7 +108,7 @@ export const CATEGORY_GUIDES = {
           {
             h3: 'Food, Beverage and Dairy Lines',
             paragraphs: [
-              'Dairy and beverage plants use sanitary tube to ASTM A270 with 3-A Sanitary Standards practice, connected by clamp, SMS or welded joints. Mechanically polished tube is adequate for many lines. Electropolishing pays back where product sticks or ferments: cultured products, syrups, flavoured milk, and CIP return legs used to prove a circuit is clean. Our [dairy electropolished pipes](/industries/dairy-electropolished-pipes/) page covers grade selection by product, and [tri-clamp ferrules and fittings](/dairy-fittings/tc-clamp-fittings/) complete the connection.'
+              'Dairy and beverage plants use sanitary tube to ASTM A270 with 3-A Sanitary Standards practice, connected by clamp, SMS or welded joints. Mechanically polished tube is adequate for many lines. Electropolishing pays back where product sticks or ferments: cultured products, syrups, flavoured milk, and CIP return legs used to prove a circuit is clean. Our [dairy electropolished pipes](/industries/dairy-electropolished-pipes/) page covers grade selection by product, and [tri-clamp ferrules and fittings](/electropolished-pipe-fittings/electropolished-tri-clover-clamp/) complete the connection.'
             ]
           },
           {
@@ -598,7 +598,7 @@ export const CATEGORY_GUIDES = {
           'Quantity per item and the delivery city.',
         ],
         paragraphs: [
-          'Full class and standard detail is on the [ASME B16.11 forged fittings](/asme-b16-11-forged-fittings/) page and in the [B16.11 guide](/blog/asme-b16-11-forged-fittings-guide/).',
+          'Full class and standard detail is on the [ASME B16.11 forged fittings](/asme-b16-11-forged-fittings/) page.',
         ],
         cta: { label: 'Request a forged fittings quotation', href: '/contact-us/' },
       },

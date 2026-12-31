@@ -35,6 +35,7 @@ export const GRADE_GUIDES = {
       },
       {
         h2: 'F316 vs F316L Flange Ratings, ASME B16.5 (bar)',
+        id: 'ratings',
         paragraphs: [
           'Maximum working pressure in bar at the shell temperature. F316 values are from the Group 2.2 table as reproduced in Fike bulletin TB8106; F316L values are from the Group 2.3 table as published by Wermac. Read the edition your project names before you fix the class.',
         ],
@@ -92,7 +93,7 @@ export const GRADE_GUIDES = {
           'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, with a PMI check on every piece.',
         ],
         paragraphs: [
-          'For 3 to 4% molybdenum in the same pressure group, see [SS 317 flanges](/flanges/ss-317-flange/). Matching pipe: [316 stainless steel pipe](/316-stainless-steel-pipe/). Dimensions and the B16.5 background: [ASME B16.5 flange dimensions and pressure ratings](/blog/asme-b16-5-flange-dimensions-pressure-ratings/).',
+          'For 3 to 4% molybdenum in the same pressure group, see [SS 317 flanges](/flanges/ss-317-flange/). Matching pipe: [316 stainless steel pipe](/316-stainless-steel-pipe/). Sizes stand in the [flange dimension chart](/flange-dimension-chart/). What the standard covers is on the [ASME B16.5 page](/asme-b16-5-flanges/).',
         ],
         cta: CTA,
       },
@@ -226,7 +227,7 @@ export const GRADE_GUIDES = {
       {
         h2: 'Class Is Not Pressure',
         paragraphs: [
-          'A B16.11 class (2000, 3000, 6000 or 9000) does not mean psi. The fitting is rated as if it were the straight pipe it matches: a Class 3000 socket weld fitting goes with Sch 80 pipe and Class 6000 with Sch 160. The [ASME B16.11 guide](/blog/asme-b16-11-forged-fittings-guide/) and the [B16.11 page](/asme-b16-11-forged-fittings/) explain the pairing. Unions are the exception: MSS SP-83 publishes their own pressure–temperature table, shown on the [union page](/forged-fittings/union/).',
+          'A B16.11 class (2000, 3000, 6000 or 9000) does not mean psi. The fitting is rated as if it were the straight pipe it matches: a Class 3000 socket weld fitting goes with Sch 80 pipe and Class 6000 with Sch 160. The [ASME B16.11 page](/asme-b16-11-forged-fittings/#class-and-schedule) explains the pairing. Unions are the exception: MSS SP-83 publishes their own pressure–temperature table, shown on the [union page](/forged-fittings/union/).',
         ],
       },
       {
@@ -372,7 +373,7 @@ export const GRADE_GUIDES = {
       {
         h2: 'Socket Weld Class and Pipe Schedule',
         paragraphs: [
-          'Order the class that matches the pipe wall. The pairing below is the one ASME B16.11 uses for socket weld fittings; the [B16.11 guide](/blog/asme-b16-11-forged-fittings-guide/) explains it.',
+          'Order the class that matches the pipe wall. The pairing below is the one ASME B16.11 uses for socket weld fittings; the [B16.11 page](/asme-b16-11-forged-fittings/#class-and-schedule) explains it.',
         ],
         table: {
           caption: 'ASME B16.11 socket weld class and matching pipe schedule',
@@ -457,7 +458,7 @@ export const GRADE_GUIDES = {
           ]
         },
         "bullets": [
-          "One fitting can be both 304 and 304L if the carbon is 0.030% or less and the strength reaches the 304 minimum. Ask for \"WP304 / WP304L\" and one stock covers both. For the L grade alone see [304L pipe fittings](/304l-stainless-steel-pipe-fittings/)."
+          "One fitting can be both 304 and 304L if the carbon is 0.030% or less and the strength reaches the 304 minimum. Ask for \"WP304 / WP304L\" and one stock covers both."
         ]
       },
       {
@@ -473,7 +474,7 @@ export const GRADE_GUIDES = {
           "\"304 pipe fittings\" covers three families. The way the pipe is joined decides which one you need."
         ],
         "bullets": [
-          "Butt weld, ASME B16.9: elbows, tees, reducers, caps and stub ends. Ordered by pipe schedule. See [elbows](/buttweld-fittings/buttweld-elbows/).",
+          "Butt weld, ASME B16.9: elbows, tees, reducers, caps and stub ends. Ordered by pipe schedule. See [elbows](/stainless-steel-elbow/) and the [other types](/buttweld-fittings/).",
           "Socket weld and threaded, ASME B16.11: small sizes, ordered by Class 3000 or 6000 in [ASTM A182 F304](/forged-fittings/).",
           "Light-wall butt weld, MSS SP-43: Schedule 5S and 10S lines at low pressure."
         ]

@@ -73,7 +73,7 @@ export default function Footer({ onNavigate, onEnquireClick, hasUnlockedContact 
               <li><a href="/products/" onClick={(e) => handleLinkClick(e, '/products/')}>Products Range</a></li>
               <li><a href="/forged-fittings/" onClick={(e) => handleLinkClick(e, '/forged-fittings/')}>Forged Fittings</a></li>
               <li><a href="/stainless-steel-pipe/" onClick={(e) => handleLinkClick(e, '/stainless-steel-pipe/')}>Stainless Steel Pipes</a></li>
-              <li><a href="/ss-347-stainless-steel-coil-2/" onClick={(e) => handleLinkClick(e, '/ss-347-stainless-steel-coil-2/')}>SS 347 Coils</a></li>
+              <li><a href="/stainless-steel-coil/#ss-347" onClick={(e) => handleLinkClick(e, '/stainless-steel-coil/#ss-347')}>SS 347 Coils</a></li>
               <li><a href="/blog/" onClick={(e) => handleLinkClick(e, '/blog/')}>Technical Blogs</a></li>
               <li><a href="/about-us/" onClick={(e) => handleLinkClick(e, '/about-us/')}>About Sakshi Forge</a></li>
               <li><a href="/gallery/" onClick={(e) => handleLinkClick(e, '/gallery/')}>Facility Gallery</a></li>
@@ -111,7 +111,7 @@ export default function Footer({ onNavigate, onEnquireClick, hasUnlockedContact 
               <li><a href="/astm-a105-flanges/" onClick={(e) => handleLinkClick(e, '/astm-a105-flanges/')}>ASTM A105 Flanges</a></li>
               <li><a href="/stainless-steel-flanges/" onClick={(e) => handleLinkClick(e, '/stainless-steel-flanges/')}>Stainless Steel Flanges</a></li>
               <li><a href="/stainless-steel-flanges-with-hub/" onClick={(e) => handleLinkClick(e, '/stainless-steel-flanges-with-hub/')}>SS Flanges with Hub</a></li>
-              <li><a href="/316ti-stainless-steel-seamless-pipe/" onClick={(e) => handleLinkClick(e, '/316ti-stainless-steel-seamless-pipe/')}>316Ti Seamless Pipes</a></li>
+              <li><a href="/316-stainless-steel-seamless-pipe/#316ti" onClick={(e) => handleLinkClick(e, '/316-stainless-steel-seamless-pipe/#316ti')}>316Ti Seamless Pipes</a></li>
               <li><a href="/sheets-plates-coils/" onClick={(e) => handleLinkClick(e, '/sheets-plates-coils/')}>Sheets, Plates & Coils</a></li>
               <li><a href="/flange-exporter-usa/" onClick={(e) => handleLinkClick(e, '/flange-exporter-usa/')}>Flange Exporter to USA</a></li>
               <li><a href="/flange-supplier-uae/" onClick={(e) => handleLinkClick(e, '/flange-supplier-uae/')}>Flange Supplier to UAE</a></li>

@@ -22,7 +22,7 @@ export const ELBOW_GUIDE = {
       h2: 'Long Radius or Short Radius',
       paragraphs: [
         'A long radius elbow has a centre-to-end of 1.5 × NPS, so an NPS 2 LR 90° elbow measures 76.2 mm. A short radius elbow has 1.0 × NPS, so the NPS 2 SR elbow measures 50.8 mm. The table above gives both for NPS 1/2 to 8.',
-        'Choose LR unless space forces SR: the gentler bend loses less pressure and wears less in erosive service. ASME B16.9 makes SR elbows from NPS 1. For a 3D or 5D radius, see [buttweld bends](/buttweld-fittings/buttweld-bends/).',
+        'Choose LR unless space forces SR: the gentler bend loses less pressure and wears less in erosive service. ASME B16.9 makes SR elbows from NPS 1. For a 3D or 5D radius, see [buttweld bends](/buttweld-fittings/#bends).',
       ],
     },
     {
@@ -51,7 +51,7 @@ export const ELBOW_GUIDE = {
         'Quantity per size. Each lot ships with an EN 10204 3.1 certificate traced to heat number, and every piece gets a PMI check.',
       ],
       paragraphs: [
-        'Related: [forged 90° elbows](/forged-fittings/90-degree-elbow/), [electropolished 90° elbows](/electropolished-pipe-fittings/electropolished-90-degree-elbow/), [stainless steel tees](/stainless-steel-tee/), [304 pipe fittings](/304-stainless-steel-pipe-fittings/), all [buttweld fittings](/buttweld-fittings/), and wall thicknesses on the [pipe schedule chart](/pipe-schedule-chart/).',
+        'Related: [forged 90° elbows](/forged-fittings/90-degree-elbow/), [electropolished 90° elbows](/electropolished-pipe-fittings/electropolished-90-degree-elbow/), [stainless steel tees](/buttweld-fittings/#tees), [304 pipe fittings](/304-stainless-steel-pipe-fittings/), all [buttweld fittings](/buttweld-fittings/), and wall thicknesses on the [pipe schedule chart](/pipe-schedule-chart/).',
       ],
       cta: {
         label: 'Request an elbow quotation',

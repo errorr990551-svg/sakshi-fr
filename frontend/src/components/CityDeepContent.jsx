@@ -97,7 +97,7 @@ const FLANGE_LINKS = [
   ['Forged fittings', '/forged-fittings/'],
   ['Stainless steel flanges', '/stainless-steel-flanges/'],
   ['Industrial flanges guide', '/blog/industrial-flanges-guide-types-faces-classes/'],
-  ['ASME B16.11 fittings guide', '/blog/asme-b16-11-forged-fittings-guide/'],
+  ['ASME B16.11 fittings guide', '/asme-b16-11-forged-fittings/'],
   ['Weld neck flanges', '/flanges/weld-neck-flanges/'],
   ['Blind flanges', '/flanges/blind-flanges/'],
   ['Forged couplings', '/forged-fittings/coupling/'],

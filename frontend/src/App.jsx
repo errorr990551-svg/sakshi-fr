@@ -8,7 +8,7 @@ import EnquiryModal from './components/EnquiryModal';
 import { ArrowRight } from 'lucide-react';
 import { REDIRECTED_PATHS } from './data/redirects';
 import { navigate } from './utils/router';
-import { POPUP_DELAY, visitorIsBusy, rfqSent } from './utils/enquiryPopup';
+import { rfqSent } from './utils/enquiryPopup';
 
 // `route` ({ type, data, ... }) comes from routes.js: resolved at build time and embedded in
 // each prerendered page. `Page` is that route type's component (see pages.js).
@@ -50,20 +50,19 @@ function App({ path, route, Page }) {
     setEnquiryCustomTitle('');
   };
 
-  // Timed enquiry popup, on every page (rules in utils/enquiryPopup.js). Counts seconds in view,
-  // so a page opened in a background tab doesn't greet the visitor with the popup.
-  const enquiryShown = useRef(false); // already opened on this page, by the timer or by a button
+  // Enquiry popup opens at once on every page (owner, 2 Jan 2027). A page opened in a background
+  // tab opens it when the visitor switches to that tab.
+  const enquiryShown = useRef(false); // already opened on this page, on load or by a button
   useEffect(() => { if (isEnquiryOpen) enquiryShown.current = true; }, [isEnquiryOpen]);
   useEffect(() => {
-    let seconds = 0;
-    const timer = setInterval(() => {
+    const open = () => {
       if (document.hidden) return;
-      seconds += 1;
-      if (seconds < POPUP_DELAY || visitorIsBusy()) return;
-      clearInterval(timer);
+      document.removeEventListener('visibilitychange', open);
       if (!enquiryShown.current && !rfqSent()) setIsEnquiryOpen(true);
-    }, 1000);
-    return () => clearInterval(timer);
+    };
+    open();
+    document.addEventListener('visibilitychange', open);
+    return () => document.removeEventListener('visibilitychange', open);
   }, []);
 
   // Every URL is a prerendered page, so links load the next page. A history entry with a

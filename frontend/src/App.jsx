@@ -8,7 +8,7 @@ import EnquiryModal from './components/EnquiryModal';
 import { ArrowRight } from 'lucide-react';
 import { REDIRECTED_PATHS } from './data/redirects';
 import { navigate } from './utils/router';
-import { rfqSent } from './utils/enquiryPopup';
+import { loadVisit, saveVisit, popupDue, countPopupShown, cameFromSite, visitorIsBusy } from './utils/enquiryPopup';
 
 // `route` ({ type, data, ... }) comes from routes.js: resolved at build time and embedded in
 // each prerendered page. `Page` is that route type's component (see pages.js).
@@ -50,19 +50,36 @@ function App({ path, route, Page }) {
     setEnquiryCustomTitle('');
   };
 
-  // Enquiry popup opens at once on every page (owner, 2 Jan 2027). A page opened in a background
-  // tab opens it when the visitor switches to that tab.
-  const enquiryShown = useRef(false); // already opened on this page, on load or by a button
-  useEffect(() => { if (isEnquiryOpen) enquiryShown.current = true; }, [isEnquiryOpen]);
+  // Automatic enquiry popup: at once on the first page of a visit, once more after 2 minutes on the
+  // site, then no more (rules in utils/enquiryPopup.js). Only time with a page in view counts, so a
+  // page opened in a background tab opens it when the visitor switches to that tab.
+  const enquiryOpen = useRef(false);
   useEffect(() => {
-    const open = () => {
-      if (document.hidden) return;
-      document.removeEventListener('visibilitychange', open);
-      if (!enquiryShown.current && !rfqSent()) setIsEnquiryOpen(true);
+    enquiryOpen.current = isEnquiryOpen;
+    if (isEnquiryOpen) countPopupShown(); // by the timer or by a button
+  }, [isEnquiryOpen]);
+  useEffect(() => {
+    let counted = 0; // when this page's time on the site was last added (ms)
+    let firstLook = true;
+    const step = () => {
+      if (document.hidden) { counted = 0; return; }
+      const now = Date.now();
+      const visit = loadVisit(now);
+      if (!visit) { // storage blocked: open once, on a page not reached from another page of the site
+        if (firstLook && !cameFromSite()) { enquiryOpen.current = true; setIsEnquiryOpen(true); }
+        firstLook = false;
+        return;
+      }
+      if (counted && !enquiryOpen.current) visit.seconds += Math.min(now - counted, 2000) / 1000;
+      counted = now;
+      visit.last = now;
+      saveVisit(visit);
+      if (!enquiryOpen.current && popupDue(visit) && !visitorIsBusy()) { enquiryOpen.current = true; setIsEnquiryOpen(true); }
     };
-    open();
-    document.addEventListener('visibilitychange', open);
-    return () => document.removeEventListener('visibilitychange', open);
+    step();
+    const timer = setInterval(step, 1000);
+    document.addEventListener('visibilitychange', step);
+    return () => { clearInterval(timer); document.removeEventListener('visibilitychange', step); };
   }, []);
 
   // Every URL is a prerendered page, so links load the next page. A history entry with a
